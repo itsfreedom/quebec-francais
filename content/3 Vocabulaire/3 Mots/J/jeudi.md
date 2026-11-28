@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le jeudi"]
 ---
-[🔊 lə ʒødi](_Audio/le-jeudi-602d7a.m4a)
+[🔊 lə ʒødi](Media/le-jeudi-602d7a.m4a)
 
 **le jeudi** · *명사 · 남성*
 

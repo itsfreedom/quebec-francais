@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 liʁ](_Audio/lire-62db9e.m4a)
+[🔊 liʁ](Media/lire-62db9e.m4a)
 
 **lire** · *동사*
 
@@ -41,7 +41,7 @@ aliases: []
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| lisez | [🔊 lize](_Audio/lisez-113019.m4a) | 읽으세요 |
+| lisez | [🔊 lize](Media/lisez-113019.m4a) | 읽으세요 |
 
 ## 발음 · 쓰임
 명령형 → [[04 Impératif|Impératif]]

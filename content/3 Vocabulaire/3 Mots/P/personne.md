@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la personne"]
 ---
-une personne [🔊 yn pɛʁsɔn](_Audio/une-personne-eb9e79.m4a) · les personnes [🔊 le pɛʁsɔn](_Audio/les-personnes-1cb6e9.m4a)
+une personne [🔊 yn pɛʁsɔn](Media/une-personne-eb9e79.m4a) · les personnes [🔊 le pɛʁsɔn](Media/les-personnes-1cb6e9.m4a)
 
 **la personne** · *명사 · 여성*
 

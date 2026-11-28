@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le/la dactylo"]
 ---
-un dactylo [🔊 œ̃ daktilo](_Audio/un-dactylo-72fe5e.m4a) · une dactylo [🔊 yn daktilo](_Audio/une-dactylo-dae02e.m4a) · les dactylos [🔊 le daktilo](_Audio/les-dactylos-9969f8.m4a)
+un dactylo [🔊 œ̃ daktilo](Media/un-dactylo-72fe5e.m4a) · une dactylo [🔊 yn daktilo](Media/une-dactylo-dae02e.m4a) · les dactylos [🔊 le daktilo](Media/les-dactylos-9969f8.m4a)
 
 **le/la dactylo** · *명사 · 남녀 공통*
 

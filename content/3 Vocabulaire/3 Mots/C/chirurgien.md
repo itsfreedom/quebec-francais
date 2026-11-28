@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le chirurgien"]
 ---
-un chirurgien [🔊 œ̃ ʃiʁyʁʒjɛ̃](_Audio/un-chirurgien-96c0cb.m4a) · les chirurgiens [🔊 le ʃiʁyʁʒjɛ̃](_Audio/les-chirurgiens-e9f7d2.m4a)
+un chirurgien [🔊 œ̃ ʃiʁyʁʒjɛ̃](Media/un-chirurgien-96c0cb.m4a) · les chirurgiens [🔊 le ʃiʁyʁʒjɛ̃](Media/les-chirurgiens-e9f7d2.m4a)
 
 **le chirurgien** · *명사 · 남성* · 여성형 **chirurgienne**
 
@@ -41,7 +41,7 @@ un chirurgien [🔊 œ̃ ʃiʁyʁʒjɛ̃](_Audio/un-chirurgien-96c0cb.m4a) · le
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| chirurgienne | [🔊 ʃiʁyʁʒjɛn](_Audio/chirurgienne-c68104.m4a) | 여성형 |
+| chirurgienne | [🔊 ʃiʁyʁʒjɛn](Media/chirurgienne-c68104.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 남성 → 여성: -ien [jɛ̃] → **-ienne** [jɛn]

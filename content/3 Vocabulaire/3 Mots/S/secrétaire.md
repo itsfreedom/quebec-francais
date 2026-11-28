@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["secretaire", "le/la secrétaire"]
 ---
-un secrétaire [🔊 œ̃ səkʁetɛʁ](_Audio/un-secretaire-973b77.m4a) · une secrétaire [🔊 yn səkʁetɛʁ](_Audio/une-secretaire-9cd7fa.m4a) · les secrétaires [🔊 le səkʁetɛʁ](_Audio/les-secretaires-a82295.m4a)
+un secrétaire [🔊 œ̃ səkʁetɛʁ](Media/un-secretaire-973b77.m4a) · une secrétaire [🔊 yn səkʁetɛʁ](Media/une-secretaire-9cd7fa.m4a) · les secrétaires [🔊 le səkʁetɛʁ](Media/les-secretaires-a82295.m4a)
 
 **le/la secrétaire** · *명사 · 남녀 공통*
 

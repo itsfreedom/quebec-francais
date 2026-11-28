@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["sil-vous-plait"]
 ---
-[🔊 sil vu plɛ](_Audio/s-il-vous-plait-d3aa36.m4a)
+[🔊 sil vu plɛ](Media/s-il-vous-plait-d3aa36.m4a)
 
 **s'il vous plaît** · *감탄사*
 

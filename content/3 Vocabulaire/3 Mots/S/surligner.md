@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 syʁliɲe](_Audio/surligner-926a31.m4a)
+[🔊 syʁliɲe](Media/surligner-926a31.m4a)
 
 **surligner** · *동사*
 
@@ -41,7 +41,7 @@ aliases: []
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| surlignez | [🔊 syʁliɲe](_Audio/surlignez-937232.m4a) | 칠하세요 |
+| surlignez | [🔊 syʁliɲe](Media/surlignez-937232.m4a) | 칠하세요 |
 
 ## 발음 · 쓰임
 gn = [ɲ]

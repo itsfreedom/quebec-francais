@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɛɡzaktəmɑ̃](_Audio/exactement-38e584.m4a)
+[🔊 ɛɡzaktəmɑ̃](Media/exactement-38e584.m4a)
 
 **exactement** · *부사*
 

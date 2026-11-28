@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la peur"]
 ---
-[🔊 la pœʁ](_Audio/la-peur-2ea03d.m4a)
+[🔊 la pœʁ](Media/la-peur-2ea03d.m4a)
 
 **la peur** · *명사 · 여성*
 

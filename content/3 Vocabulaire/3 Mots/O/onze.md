@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɔ̃z](_Audio/onze-0a077f.m4a)
+[🔊 ɔ̃z](Media/onze-0a077f.m4a)
 
 **onze** · *숫자*
 

@@ -25,7 +25,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 pəti](_Audio/petit-e3ab6d.m4a)
+[🔊 pəti](Media/petit-e3ab6d.m4a)
 
 **petit** · *형용사 · 남성* · 여성형 **petite**
 

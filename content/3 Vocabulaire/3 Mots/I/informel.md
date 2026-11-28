@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɛ̃fɔʁmɛl](_Audio/informel-f116ba.m4a)
+[🔊 ɛ̃fɔʁmɛl](Media/informel-f116ba.m4a)
 
 **informel** · *형용사 · 남성* · 여성형 **informelle**
 

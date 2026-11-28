@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kwa](_Audio/quoi-6f6b9c.m4a)
+[🔊 kwa](Media/quoi-6f6b9c.m4a)
 
 **quoi** · *대명사*
 

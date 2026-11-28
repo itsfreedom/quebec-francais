@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kalm](_Audio/calme-cb2a43.m4a)
+[🔊 kalm](Media/calme-cb2a43.m4a)
 
 **calme** · *형용사 · 남녀 공통*
 

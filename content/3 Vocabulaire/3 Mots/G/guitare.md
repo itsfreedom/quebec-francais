@@ -25,7 +25,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la guitare"]
 ---
-une guitare [🔊 yn ɡitaʁ](_Audio/une-guitare-4a8b4b.m4a) · les guitares [🔊 le ɡitaʁ](_Audio/les-guitares-4ebcf5.m4a)
+une guitare [🔊 yn ɡitaʁ](Media/une-guitare-4a8b4b.m4a) · les guitares [🔊 le ɡitaʁ](Media/les-guitares-4ebcf5.m4a)
 
 **la guitare** · *명사 · 여성*
 

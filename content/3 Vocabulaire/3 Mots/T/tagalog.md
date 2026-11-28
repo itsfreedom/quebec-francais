@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le tagalog"]
 ---
-[🔊 lə taɡalɔɡ](_Audio/le-tagalog-ea3014.m4a)
+[🔊 lə taɡalɔɡ](Media/le-tagalog-ea3014.m4a)
 
 **le tagalog** · *명사 · 남성*
 

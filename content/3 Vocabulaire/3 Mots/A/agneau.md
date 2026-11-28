@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'agneau"]
 ---
-[🔊 laɲo](_Audio/l-agneau-43c65d.m4a)
+[🔊 laɲo](Media/l-agneau-43c65d.m4a)
 
 **l'agneau** · *명사 · 남성*
 

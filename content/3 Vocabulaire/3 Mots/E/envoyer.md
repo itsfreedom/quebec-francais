@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɑ̃vwaje](_Audio/envoyer-ce0b7d.m4a)
+[🔊 ɑ̃vwaje](Media/envoyer-ce0b7d.m4a)
 
 **envoyer** · *동사*
 
@@ -41,7 +41,7 @@ aliases: []
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| envoyez | [🔊 ɑ̃vwaje](_Audio/envoyez-43d373.m4a) | 보내세요 |
+| envoyez | [🔊 ɑ̃vwaje](Media/envoyez-43d373.m4a) | 보내세요 |
 
 ## 발음 · 쓰임
 명령형 → [[04 Impératif|Impératif]]

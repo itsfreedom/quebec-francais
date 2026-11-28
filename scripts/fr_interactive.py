@@ -4,7 +4,7 @@
   python3 scripts/fr_interactive.py content
 
 - 단어 뜻은 content 안의 단어 노트(3 Vocabulaire/3 Mots) 머리말(text · feminine · meaning · forms)에서 읽어요.
-- 단어 소리: 그 모양 그대로의 소리 파일(_Audio/allez-xxxxxx.m4a)이 있으면 그것, 없으면 단어 노트의 소리.
+- 단어 소리: 그 모양 그대로의 소리 파일(Media/allez-xxxxxx.m4a)이 있으면 그것, 없으면 단어 노트의 소리.
   둘 다 없으면 뜻 말풍선 없이 글자만.
 - 여러 번 실행해도 결과가 같아요 (이미 바뀐 문장은 건드리지 않음). 표준 라이브러리만 써요.
 볼트 쪽 같은 규칙: Francisation_notes/_Tools/gen/tokens.py
@@ -12,7 +12,7 @@
 import glob, hashlib, json, os, re, sys, unicodedata
 
 ROOT = sys.argv[1] if len(sys.argv) > 1 else 'content'
-AUD = os.path.join(ROOT, '_Audio')
+AUD = os.path.join(ROOT, 'Media')
 HAVE = {os.path.basename(p) for p in glob.glob(os.path.join(AUD, '*.m4a'))}
 NAME = re.compile(r'junhyung|준형|\bkye\b', re.I)   # 실명은 건드리지 않기
 
@@ -27,7 +27,7 @@ def norm(t):
 # ---------- 한글 발음 빼기 ----------
 PV=re.compile(r'[aeiouyøœɛɔɑəɥ]')
 HANG=re.compile(r'[가-힣]')
-PIPA=r'(?:\[🔊 [^\]]+\]\(_Audio/[^)\s]+\)|\[\[_Audio/[^\]|]+\\?\|🔊 [^\]]+\]\]|`?\[(?!!)(?![^\]]*[가-힣])[^\]\n]+\]`?(?![(\[]))'
+PIPA=r'(?:\[🔊 [^\]]+\]\(Media/[^)\s]+\)|\[\[Media/[^\]|]+\\?\|🔊 [^\]]+\]\]|`?\[(?!!)(?![^\]]*[가-힣])[^\]\n]+\]`?(?![(\[]))'
 PPRON=r'[가-힣][가-힣 ·,.?!…~\-]*?'
 PEND=r'(?=[ \t]*(?:\||≠|$|\)|\(|→|\.\s|\.$|,|;))'
 def _ok(ipa,pron):
@@ -57,7 +57,7 @@ for p in glob.glob(os.path.join(ROOT, '3 Vocabulaire', '3 Mots', '**', '*.md'), 
     if fval(fm, 'type') != 'word': continue
     sid = fval(fm, 'id')
     if not sid: continue
-    a = re.search(r'\]\(_Audio/([^)\s]+\.m4a)\)', body)
+    a = re.search(r'\]\(Media/([^)\s]+\.m4a)\)', body)
     WORDS[sid] = {'path': os.path.relpath(p, ROOT).replace(os.sep, '/'), 'pos': fval(fm, 'pos') or '', 'text': fval(fm, 'text') or '', 'fem': fval(fm, 'feminine') or '', 'meaning': fval(fm, 'meaning') or [],
                   'display': fval(fm, 'display') or '', 'display_ipa': fval(fm, 'display_ipa') or '', 'forms': re.findall(r'^\s+- text: "?(.*?)"?$', fm, re.M), 'audio': a.group(1) if a else None}
 
@@ -181,7 +181,7 @@ def words(text, hints=()):
     return ''.join(res)
 
 PLAIN = r"[^\[\]\n|*`]+?"
-LINK = r"\(_Audio/([^)\s]+\.m4a)\)"
+LINK = r"\(Media/([^)\s]+\.m4a)\)"
 def is_sentence(t):
     return bool(re.search(r'[?.!…]$', t.strip())) or len(t.split()) >= 3
 
@@ -208,7 +208,7 @@ def transform(t):
                 mean = ', '.join(w['meaning'][:2]) if isinstance(w['meaning'], list) else w['meaning']
                 ipa = re.search(r'(?m)^ipa:\s*"?([^"\n]*)', open(os.path.join(ROOT, w['path']), encoding='utf-8').read())
                 dip = w['display_ipa'] or (ipa.group(1) if ipa else '')
-                snd = f"[🔊 {dip}](_Audio/{w['audio']})" if w['audio'] in HAVE else f"[{dip}]"
+                snd = f"[🔊 {dip}](Media/{w['audio']})" if w['audio'] in HAVE else f"[{dip}]"
                 base = os.path.basename(w['path'])[:-3]; disp = w['display'] or base
                 m2 = re.match(r'(.*?)( \([mf]\.\))?$', disp)   # 성 표시는 링크 밖
                 link = f"[[{base}]]" if m2.group(1) == base else f"[[{base}\\|{m2.group(1)}]]"
@@ -217,7 +217,7 @@ def transform(t):
                 e = tbl.end(1); body = body[:e] + ('' if body[e-1:e] == '\n' or e == tbl.start(1) else '\n') + '\n'.join(add) + '\n' + body[e:]
     def row(m):
         pre, w, ipa, rest = m.group(1), m.group(2), m.group(3), m.group(4)
-        a = re.search(r'\s*\[🔊\]\(_Audio/([^)\s]+)\)\s*$', w)
+        a = re.search(r'\s*\[🔊\]\(Media/([^)\s]+)\)\s*$', w)
         name = re.sub(r'\[\[(?:[^\]|]*\\?\|)?([^\]]+)\]\]', r'\1', re.sub(r'\[([^\]]*)\]\([^)]*\)', r'\1', w)).split(' (')[0].replace('🔊', '').strip()
         tm = re.search(r'\[\[([^\]|\\]+)', w) or re.search(r'<[^>]*/([^/>#]+)\.md', w)
         sid = (lookup(tm.group(1)) if tm else None) or PHRASE.get(norm(name)) or (lookup(name.split()[-1]) if name else None)
@@ -225,7 +225,7 @@ def transform(t):
         else: f = WORDS[sid]['audio'] if sid and WORDS[sid]['audio'] in HAVE else None
         if not f: return m.group(0)
         if sid and '[' not in w: w = f'[{w.strip()}](<{WORDS[sid]["path"]}>)'   # 단어 칸: 마우스 올리면 단어 팝업
-        return f'{pre}{w.strip()} | [🔊 {ipa}](_Audio/{f}){rest}'
+        return f'{pre}{w.strip()} | [🔊 {ipa}](Media/{f}){rest}'
 
     def plain(m):
         name = m.group(2).split(' (')[0].strip(); sid = PHRASE.get(norm(name)) or (lookup(name.split()[-1]) if name else None)
@@ -254,17 +254,17 @@ def transform(t):
     # 1) 문장 노트: "[🔊 듣기](소리) · 👉 뜻" → "**문장** 🔊" + "👉 뜻"
     if fval(fm, 'type') == 'sentence' and fval(fm, 'text'):
         body = re.sub(r'(?m)^\[🔊 듣기\]' + LINK + r' · 👉 (.*)$',
-                      lambda m: f"**{words(fval(fm, 'text'), hints)}** [🔊](_Audio/{m.group(1)})\n\n👉 {m.group(2)}", body)
+                      lambda m: f"**{words(fval(fm, 'text'), hints)}** [🔊](Media/{m.group(1)})\n\n👉 {m.group(2)}", body)
     # 2) 대화: "> **A** : [문장](소리)" → "> **A** : 문장 🔊"
     body = re.sub(r'(?m)^(> (?:\*\*[^*\n]+\*\* : )?)\[(?!🔊|▶)(' + PLAIN + r')\]' + LINK + r'\s*$',
-                  lambda m: f'{m.group(1)}{words(m.group(2), hints)} [🔊](_Audio/{m.group(3)})', body)
+                  lambda m: f'{m.group(1)}{words(m.group(2), hints)} [🔊](Media/{m.group(3)})', body)
     # 3) 문장 블록: "> **문장**" 다음 줄 "> [🔊 ipa](소리) 한글" → 소리는 문장 끝으로
     body = re.sub(r'(?m)^(> \*\*)(' + PLAIN + r')(\*\*)\s*\n> \[🔊 ([^\]]+)\]' + LINK + r'(.*)$',
-                  lambda m: f'{m.group(1)}{words(m.group(2), hints)}{m.group(3)} [🔊](_Audio/{m.group(5)})\n> [{m.group(4)}]{m.group(6)}', body)
+                  lambda m: f'{m.group(1)}{words(m.group(2), hints)}{m.group(3)} [🔊](Media/{m.group(5)})\n> [{m.group(4)}]{m.group(6)}', body)
     # 4) 표: "| 문장 | [🔊 ipa](소리) 한글 |" → "| 문장 🔊 | [ipa] 한글 |"
     def row(m):
         if not is_sentence(m.group(2)): return m.group(0)
-        return f'{m.group(1)}{words(m.group(2).strip(), hints)} [🔊](_Audio/{m.group(4)}) | [{m.group(3)}]{m.group(5)}'
+        return f'{m.group(1)}{words(m.group(2).strip(), hints)} [🔊](Media/{m.group(4)}) | [{m.group(3)}]{m.group(5)}'
     body = re.sub(r'(?m)^(\| )(' + PLAIN + r') \| \[🔊 ([^\]]+)\]' + LINK + r'([^|\n]*)', row, body)
     # 5) 상황 표: "| [[문장]] | [🔊](소리) | 뜻 |" → "| [[문장]] 🔊 | 뜻 |"
     if re.search(r'(?m)^\| 문장 \| 🔊 \| 뜻 \|$', body):
@@ -272,19 +272,19 @@ def transform(t):
         body = re.sub(r'(?m)^(\| \[\[[^\n]*?\]\]) \| (\[🔊\]' + LINK + r') \|', r'\1 \2 |', body)
     # 6) 이미 "문장 🔊" 모양 (볼트 새 형식): 앞의 문장을 단어로
     body = re.sub(r'(?m)^((?:# )?(?:> )?(?:\*\*[^*\n]+\*\* : )?(?:\| )?)(\*\*)?(' + PLAIN + r')(\*\*)? \[🔊\]' + LINK,
-                  lambda m: f"{m.group(1)}{m.group(2) or ''}{words(m.group(3), hints) if re.search('[A-Za-zÀ-ÿ]', m.group(3)) else m.group(3)}{m.group(4) or ''} [🔊](_Audio/{m.group(5)})", body)
-    # 7) 예전 모양 [단어](_Audio/소리 "뜻") → 단어 노트 링크 (마우스 올리면 단어 팝업)
+                  lambda m: f"{m.group(1)}{m.group(2) or ''}{words(m.group(3), hints) if re.search('[A-Za-zÀ-ÿ]', m.group(3)) else m.group(3)}{m.group(4) or ''} [🔊](Media/{m.group(5)})", body)
+    # 7) 예전 모양 [단어](Media/소리 "뜻") → 단어 노트 링크 (마우스 올리면 단어 팝업)
     def old(m):
         sid = PHRASE.get(norm(m.group(1))) or lookup(m.group(1), hints)
         if sid and norm(m.group(1)) in ("m'", "t'", "s'") and norm(WORDS[sid]['text']).startswith("s'"): return m.group(0)   # 7-1에서 동사와 합침
         return wlink(m.group(1), sid, m.group(2), m.group(3)) if sid else m.group(0)
-    body = re.sub(r'\[([^\[\]\n]+)\]\(_Audio/([^)\s]+\.m4a) "([^"]*)"\)', old, body)
+    body = re.sub(r'\[([^\[\]\n]+)\]\(Media/([^)\s]+\.m4a) "([^"]*)"\)', old, body)
     # 7-1) m' t' s' + 동사 → 한 단어로 (t'appelles 를 누르면 "t'appelles" 소리)
     def eli(m):
         text = m.group(1) + m.group(2)
         f = next((c for c in (fname(text), fname(norm(text))) if c in HAVE), m.group(4) + '.m4a')
         return f'[{text}](<{m.group(3)}#snd-{f[:-4]}> "{m.group(5)}")'
-    body = re.sub(r"\[([MmTtSs]')\]\((?:_Audio/[^)\s]+|<[^>]+>)(?: \"[^\"]*\")?\)\[([^\[\]\n]+)\]\(<([^>#]+\.md)#snd-([^>]+)> \"([^\"]*)\"\)", eli, body)
+    body = re.sub(r"\[([MmTtSs]')\]\((?:Media/[^)\s]+|<[^>]+>)(?: \"[^\"]*\")?\)\[([^\[\]\n]+)\]\(<([^>#]+\.md)#snd-([^>]+)> \"([^\"]*)\"\)", eli, body)
     # 7-2) 나중에 그 모양 그대로의 소리(allez …)가 생기면 그 소리로
     def up(m):
         cands = [c for c in (fname(m.group(1)), fname(norm(m.group(1)))) if c in HAVE]

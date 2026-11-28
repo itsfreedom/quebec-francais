@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["celibataire"]
 ---
-[🔊 selibatɛʁ](_Audio/celibataire-f1bc64.m4a)
+[🔊 selibatɛʁ](Media/celibataire-f1bc64.m4a)
 
 **célibataire** · *형용사 · 남녀 공통*
 

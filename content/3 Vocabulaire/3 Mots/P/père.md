@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["pere", "le père"]
 ---
-un père [🔊 œ̃ pɛʁ](_Audio/un-pere-4f37cc.m4a) · les pères [🔊 le pɛʁ](_Audio/les-peres-642919.m4a)
+un père [🔊 œ̃ pɛʁ](Media/un-pere-4f37cc.m4a) · les pères [🔊 le pɛʁ](Media/les-peres-642919.m4a)
 
 **le père** · *명사 · 남성*
 

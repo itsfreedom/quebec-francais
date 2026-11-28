@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la lettre"]
 ---
-une lettre [🔊 yn lɛtʁ](_Audio/une-lettre-708d48.m4a) · les lettres [🔊 le lɛtʁ](_Audio/les-lettres-0dc0d4.m4a)
+une lettre [🔊 yn lɛtʁ](Media/une-lettre-708d48.m4a) · les lettres [🔊 le lɛtʁ](Media/les-lettres-0dc0d4.m4a)
 
 **la lettre** · *명사 · 여성*
 

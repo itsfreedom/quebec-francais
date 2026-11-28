@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 pakistanɛ](_Audio/pakistanais-4f8130.m4a)
+[🔊 pakistanɛ](Media/pakistanais-4f8130.m4a)
 
 **pakistanais** · *형용사 · 남성* · 여성형 **pakistanaise**
 
@@ -41,7 +41,7 @@ aliases: []
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| pakistanaise | [🔊 pakistanɛz](_Audio/pakistanaise-ff7a11.m4a) | 여성형 |
+| pakistanaise | [🔊 pakistanɛz](Media/pakistanaise-ff7a11.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

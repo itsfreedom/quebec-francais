@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 fu](_Audio/fou-f4f8fa.m4a)
+[🔊 fu](Media/fou-f4f8fa.m4a)
 
 **fou** · *형용사 · 남성* · 여성형 **folle**
 

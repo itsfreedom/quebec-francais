@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 tu](_Audio/tout-8fee03.m4a)
+[🔊 tu](Media/tout-8fee03.m4a)
 
 **tout** · *대명사*
 

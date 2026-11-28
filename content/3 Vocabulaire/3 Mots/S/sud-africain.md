@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 sydafʁikɛ̃](_Audio/sud-africain-7c0400.m4a)
+[🔊 sydafʁikɛ̃](Media/sud-africain-7c0400.m4a)
 
 **sud-africain** · *형용사 · 남성* · 여성형 **sud-africaine**
 
@@ -41,7 +41,7 @@ aliases: []
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| sud-africaine | [🔊 sydafʁikɛn](_Audio/sud-africaine-a6dfbc.m4a) | 여성형 |
+| sud-africaine | [🔊 sydafʁikɛn](Media/sud-africaine-a6dfbc.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

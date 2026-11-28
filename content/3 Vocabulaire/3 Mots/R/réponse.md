@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["reponse", "la réponse"]
 ---
-une réponse [🔊 yn ʁepɔ̃s](_Audio/une-reponse-d891ae.m4a) · les réponses [🔊 le ʁepɔ̃s](_Audio/les-reponses-95442c.m4a)
+une réponse [🔊 yn ʁepɔ̃s](Media/une-reponse-d891ae.m4a) · les réponses [🔊 le ʁepɔ̃s](Media/les-reponses-95442c.m4a)
 
 **la réponse** · *명사 · 여성*
 

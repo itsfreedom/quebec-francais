@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["slovene"]
 ---
-[🔊 slɔvɛn](_Audio/slovene-1346b7.m4a)
+[🔊 slɔvɛn](Media/slovene-1346b7.m4a)
 
 **slovène** · *형용사 · 남녀 공통*
 

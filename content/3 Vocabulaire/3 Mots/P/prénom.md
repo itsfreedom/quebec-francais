@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["prenom", "le prénom"]
 ---
-un prénom [🔊 œ̃ pʁenɔ̃](_Audio/un-prenom-a205eb.m4a) · les prénoms [🔊 le pʁenɔ̃](_Audio/les-prenoms-7117ae.m4a)
+un prénom [🔊 œ̃ pʁenɔ̃](Media/un-prenom-a205eb.m4a) · les prénoms [🔊 le pʁenɔ̃](Media/les-prenoms-7117ae.m4a)
 
 **le prénom** · *명사 · 남성*
 

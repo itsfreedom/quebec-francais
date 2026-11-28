@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le chanteur"]
 ---
-un chanteur [🔊 œ̃ ʃɑ̃tœʁ](_Audio/un-chanteur-b6f39c.m4a) · les chanteurs [🔊 le ʃɑ̃tœʁ](_Audio/les-chanteurs-996cfd.m4a)
+un chanteur [🔊 œ̃ ʃɑ̃tœʁ](Media/un-chanteur-b6f39c.m4a) · les chanteurs [🔊 le ʃɑ̃tœʁ](Media/les-chanteurs-996cfd.m4a)
 
 **le chanteur** · *명사 · 남성* · 여성형 **chanteuse**
 
@@ -41,7 +41,7 @@ un chanteur [🔊 œ̃ ʃɑ̃tœʁ](_Audio/un-chanteur-b6f39c.m4a) · les chante
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| chanteuse | [🔊 ʃɑ̃tøz](_Audio/chanteuse-4fbe04.m4a) | 여성형 |
+| chanteuse | [🔊 ʃɑ̃tøz](Media/chanteuse-4fbe04.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 남성 → 여성: -eur [œʁ] → **-euse** [øz]

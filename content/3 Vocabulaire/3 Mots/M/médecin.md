@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["medecin", "le médecin"]
 ---
-un médecin [🔊 œ̃ mɛdsɛ̃](_Audio/un-medecin-15034d.m4a) · les médecins [🔊 le mɛdsɛ̃](_Audio/les-medecins-e571d7.m4a)
+un médecin [🔊 œ̃ mɛdsɛ̃](Media/un-medecin-15034d.m4a) · les médecins [🔊 le mɛdsɛ̃](Media/les-medecins-e571d7.m4a)
 
 **le médecin** · *명사 · 남성*
 

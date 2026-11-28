@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["se-joindre"]
 ---
-[🔊 sə ʒwɛ̃dʁ](_Audio/se-joindre-854023.m4a)
+[🔊 sə ʒwɛ̃dʁ](Media/se-joindre-854023.m4a)
 
 **se joindre** · *동사*
 

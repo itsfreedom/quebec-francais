@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le cuisinier"]
 ---
-un cuisinier [🔊 œ̃ kɥizinje](_Audio/un-cuisinier-f6f355.m4a) · les cuisiniers [🔊 le kɥizinje](_Audio/les-cuisiniers-8d6276.m4a)
+un cuisinier [🔊 œ̃ kɥizinje](Media/un-cuisinier-f6f355.m4a) · les cuisiniers [🔊 le kɥizinje](Media/les-cuisiniers-8d6276.m4a)
 
 **le cuisinier** · *명사 · 남성* · 여성형 **cuisinière**
 
@@ -41,7 +41,7 @@ un cuisinier [🔊 œ̃ kɥizinje](_Audio/un-cuisinier-f6f355.m4a) · les cuisin
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| cuisinière | [🔊 kɥizinjɛʁ](_Audio/cuisiniere-3ea4cf.m4a) | 여성형 |
+| cuisinière | [🔊 kɥizinjɛʁ](Media/cuisiniere-3ea4cf.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 남성 → 여성: -er → **-ère** [e] → [ɛʁ]

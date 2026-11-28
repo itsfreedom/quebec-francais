@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le chemin"]
 ---
-un chemin [🔊 œ̃ ʃəmɛ̃](_Audio/un-chemin-fdc8bb.m4a) · les chemins [🔊 le ʃəmɛ̃](_Audio/les-chemins-81065a.m4a)
+un chemin [🔊 œ̃ ʃəmɛ̃](Media/un-chemin-fdc8bb.m4a) · les chemins [🔊 le ʃəmɛ̃](Media/les-chemins-81065a.m4a)
 
 **le chemin** · *명사 · 남성*
 

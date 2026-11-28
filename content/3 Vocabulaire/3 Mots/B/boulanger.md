@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le boulanger"]
 ---
-un boulanger [🔊 œ̃ bulɑ̃ʒe](_Audio/un-boulanger-2f9354.m4a) · les boulangers [🔊 le bulɑ̃ʒe](_Audio/les-boulangers-9c81a3.m4a)
+un boulanger [🔊 œ̃ bulɑ̃ʒe](Media/un-boulanger-2f9354.m4a) · les boulangers [🔊 le bulɑ̃ʒe](Media/les-boulangers-9c81a3.m4a)
 
 **le boulanger** · *명사 · 남성* · 여성형 **boulangère**
 
@@ -41,7 +41,7 @@ un boulanger [🔊 œ̃ bulɑ̃ʒe](_Audio/un-boulanger-2f9354.m4a) · les boula
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| boulangère | [🔊 bulɑ̃ʒɛʁ](_Audio/boulangere-e7b2c0.m4a) | 여성형 |
+| boulangère | [🔊 bulɑ̃ʒɛʁ](Media/boulangere-e7b2c0.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 남성 → 여성: -er → **-ère** [e] → [ɛʁ]

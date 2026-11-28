@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 dɔʁmiʁ](_Audio/dormir-bb3a21.m4a)
+[🔊 dɔʁmiʁ](Media/dormir-bb3a21.m4a)
 
 **dormir** · *동사*
 
@@ -41,7 +41,7 @@ aliases: []
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| il dort | [🔊 il dɔʁ](_Audio/il-dort-1258f0.m4a) | 그가 자다 |
+| il dort | [🔊 il dɔʁ](Media/il-dort-1258f0.m4a) | 그가 자다 |
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

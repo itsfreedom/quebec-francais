@@ -25,7 +25,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɛl](_Audio/elle-1aec34.m4a)
+[🔊 ɛl](Media/elle-1aec34.m4a)
 
 **elle** · *대명사*
 

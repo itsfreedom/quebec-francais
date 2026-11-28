@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 saly](_Audio/salut-3ed7dc.m4a)
+[🔊 saly](Media/salut-3ed7dc.m4a)
 
 **salut** · *감탄사*
 

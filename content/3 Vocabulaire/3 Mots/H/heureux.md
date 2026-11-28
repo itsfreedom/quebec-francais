@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 øʁø](_Audio/heureux-c26042.m4a)
+[🔊 øʁø](Media/heureux-c26042.m4a)
 
 **heureux** · *형용사 · 남성* · 여성형 **heureuse**
 

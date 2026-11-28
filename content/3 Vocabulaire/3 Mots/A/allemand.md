@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 almɑ̃](_Audio/allemand-e9c689.m4a)
+[🔊 almɑ̃](Media/allemand-e9c689.m4a)
 
 **allemand** · *형용사 · 남성* · 여성형 **allemande**
 
@@ -42,7 +42,7 @@ aliases: []
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| allemande | [🔊 almɑ̃d](_Audio/allemande-d29b2f.m4a) | 여성형 |
+| allemande | [🔊 almɑ̃d](Media/allemande-d29b2f.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

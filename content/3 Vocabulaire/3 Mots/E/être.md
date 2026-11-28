@@ -53,7 +53,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["etre"]
 ---
-[🔊 ɛtʁ](_Audio/etre-1e529d.m4a)
+[🔊 ɛtʁ](Media/etre-1e529d.m4a)
 
 **être** · *동사*
 
@@ -66,13 +66,13 @@ aliases: ["etre"]
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| je suis | [🔊 ʒə sɥi](_Audio/je-suis-950155.m4a) | 나는 ~이다 |
-| nous sommes | [🔊 nu sɔm](_Audio/nous-sommes-3e4959.m4a) | 우리는 ~이다 |
-| été | [🔊 ete](_Audio/ete-deaf6a.m4a) | ~였다 (과거분사, avoir와 함께) |
-| tu es | [🔊 ty ɛ](_Audio/tu-es-e64875.m4a) | 너는 ~이다 |
-| il est | [🔊 il ɛ](_Audio/il-est-429bdb.m4a) | 그는 ~이다 |
-| vous êtes | [🔊 vuzɛt](_Audio/vous-etes-0d9bf3.m4a) | 당신은 ~이다 |
-| ils sont | [🔊 il sɔ̃](_Audio/ils-sont-8e22cb.m4a) | 그들은 ~이다 |
+| je suis | [🔊 ʒə sɥi](Media/je-suis-950155.m4a) | 나는 ~이다 |
+| nous sommes | [🔊 nu sɔm](Media/nous-sommes-3e4959.m4a) | 우리는 ~이다 |
+| été | [🔊 ete](Media/ete-deaf6a.m4a) | ~였다 (과거분사, avoir와 함께) |
+| tu es | [🔊 ty ɛ](Media/tu-es-e64875.m4a) | 너는 ~이다 |
+| il est | [🔊 il ɛ](Media/il-est-429bdb.m4a) | 그는 ~이다 |
+| vous êtes | [🔊 vuzɛt](Media/vous-etes-0d9bf3.m4a) | 당신은 ~이다 |
+| ils sont | [🔊 il sɔ̃](Media/ils-sont-8e22cb.m4a) | 그들은 ~이다 |
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 문법: [[01 Verbe être|Verbe être]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

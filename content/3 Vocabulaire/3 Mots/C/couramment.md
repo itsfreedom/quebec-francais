@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kuʁamɑ̃](_Audio/couramment-d5ccd5.m4a)
+[🔊 kuʁamɑ̃](Media/couramment-d5ccd5.m4a)
 
 **couramment** · *부사*
 

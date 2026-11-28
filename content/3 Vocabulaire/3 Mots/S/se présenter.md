@@ -41,7 +41,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["se-presenter"]
 ---
-[🔊 sə pʁezɑ̃te](_Audio/se-presenter-a3ef82.m4a)
+[🔊 sə pʁezɑ̃te](Media/se-presenter-a3ef82.m4a)
 
 **se présenter** · *동사*
 
@@ -53,9 +53,9 @@ aliases: ["se-presenter"]
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| je me présente | [🔊 ʒə mə pʁezɑ̃t](_Audio/je-me-presente-6c8d9e.m4a) | 나를 소개할게요 |
-| tu te présentes | [🔊 ty tə pʁezɑ̃t](_Audio/tu-te-presentes-ad1288.m4a) | 너는 자기소개를 해 |
-| vous vous présentez | [🔊 vu vu pʁezɑ̃te](_Audio/vous-vous-presentez-0b09f2.m4a) | 당신은 자기소개를 해요 |
+| je me présente | [🔊 ʒə mə pʁezɑ̃t](Media/je-me-presente-6c8d9e.m4a) | 나를 소개할게요 |
+| tu te présentes | [🔊 ty tə pʁezɑ̃t](Media/tu-te-presentes-ad1288.m4a) | 너는 자기소개를 해 |
+| vous vous présentez | [🔊 vu vu pʁezɑ̃te](Media/vous-vous-presentez-0b09f2.m4a) | 당신은 자기소개를 해요 |
 
 ## 예문
 - **Se présenter** — 자기소개 (11/18 대화 제목)

@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ty](_Audio/tu-b6b4ce.m4a)
+[🔊 ty](Media/tu-b6b4ce.m4a)
 
 **tu** · *대명사*
 

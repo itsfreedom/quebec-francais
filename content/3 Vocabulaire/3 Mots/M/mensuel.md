@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 mɑ̃sɥɛl](_Audio/mensuel-7e7565.m4a)
+[🔊 mɑ̃sɥɛl](Media/mensuel-7e7565.m4a)
 
 **mensuel** · *형용사 · 남성* · 여성형 **mensuelle**
 

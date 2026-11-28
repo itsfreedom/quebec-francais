@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 me](_Audio/mes-d2db8a.m4a)
+[🔊 me](Media/mes-d2db8a.m4a)
 
 **mes** · *한정사*
 

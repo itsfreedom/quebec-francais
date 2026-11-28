@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 wi](_Audio/oui-b2a5ab.m4a)
+[🔊 wi](Media/oui-b2a5ab.m4a)
 
 **oui** · *부사*
 

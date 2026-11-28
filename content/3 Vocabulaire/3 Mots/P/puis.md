@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 pɥi](_Audio/puis-691937.m4a)
+[🔊 pɥi](Media/puis-691937.m4a)
 
 **puis** · *부사*
 

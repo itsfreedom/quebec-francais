@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʁəlje](_Audio/relier-e557a0.m4a)
+[🔊 ʁəlje](Media/relier-e557a0.m4a)
 
 **relier** · *동사*
 
@@ -42,7 +42,7 @@ aliases: []
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| reliez | [🔊 ʁəlje](_Audio/reliez-017ab5.m4a) | 이으세요 (명령) |
+| reliez | [🔊 ʁəlje](Media/reliez-017ab5.m4a) | 이으세요 (명령) |
 
 ## 발음 · 쓰임
 명령형 → [[04 Impératif|Impératif]]

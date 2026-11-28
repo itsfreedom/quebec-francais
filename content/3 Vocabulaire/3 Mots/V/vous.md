@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 vu](_Audio/vous-593ffa.m4a)
+[🔊 vu](Media/vous-593ffa.m4a)
 
 **vous** · *대명사*
 

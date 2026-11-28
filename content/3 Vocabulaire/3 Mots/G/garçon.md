@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["garcon", "le garçon"]
 ---
-un garçon [🔊 œ̃ ɡaʁsɔ̃](_Audio/un-garcon-bcf8ae.m4a) · les garçons [🔊 le ɡaʁsɔ̃](_Audio/les-garcons-8107be.m4a)
+un garçon [🔊 œ̃ ɡaʁsɔ̃](Media/un-garcon-bcf8ae.m4a) · les garçons [🔊 le ɡaʁsɔ̃](Media/les-garcons-8107be.m4a)
 
 **le garçon** · *명사 · 남성*
 

@@ -31,7 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["se-debrouiller"]
 ---
-[🔊 sə debʁuje](_Audio/se-debrouiller-055774.m4a)
+[🔊 sə debʁuje](Media/se-debrouiller-055774.m4a)
 
 **se débrouiller** · *동사*
 
@@ -43,7 +43,7 @@ aliases: ["se-debrouiller"]
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| je me débrouille | [🔊 ʒə mə debʁuj](_Audio/je-me-debrouille-12e00f.m4a) | 나는 꽤 해요 |
+| je me débrouille | [🔊 ʒə mə debʁuj](Media/je-me-debrouille-12e00f.m4a) | 나는 꽤 해요 |
 
 ## 예문
 - **Je me débrouille bien en français.** — 프랑스어를 꽤 잘해요.

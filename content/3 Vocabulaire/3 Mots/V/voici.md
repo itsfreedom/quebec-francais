@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 vwasi](_Audio/voici-a08a11.m4a)
+[🔊 vwasi](Media/voici-a08a11.m4a)
 
 **voici** · *부사*
 

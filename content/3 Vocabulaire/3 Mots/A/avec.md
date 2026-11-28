@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 avɛk](_Audio/avec-ba36fe.m4a)
+[🔊 avɛk](Media/avec-ba36fe.m4a)
 
 **avec** · *전치사*
 

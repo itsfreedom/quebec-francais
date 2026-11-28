@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 tʁɑ̃skʁiʁ](_Audio/transcrire-b8203e.m4a)
+[🔊 tʁɑ̃skʁiʁ](Media/transcrire-b8203e.m4a)
 
 **transcrire** · *동사*
 
@@ -41,7 +41,7 @@ aliases: []
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| transcrivez | [🔊 tʁɑ̃skʁive](_Audio/transcrivez-0ef34b.m4a) | 옮겨 적으세요 |
+| transcrivez | [🔊 tʁɑ̃skʁive](Media/transcrivez-0ef34b.m4a) | 옮겨 적으세요 |
 
 ## 발음 · 쓰임
 명령형 → [[04 Impératif|Impératif]]

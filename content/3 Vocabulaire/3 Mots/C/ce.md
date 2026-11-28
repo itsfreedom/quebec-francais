@@ -29,7 +29,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 sə](_Audio/ce-9b5394.m4a)
+[🔊 sə](Media/ce-9b5394.m4a)
 
 **ce** · *대명사*
 
@@ -41,7 +41,7 @@ aliases: []
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| c'est | [🔊 sɛ](_Audio/c-est-019a81.m4a) | 이것은 ~이다 |
+| c'est | [🔊 sɛ](Media/c-est-019a81.m4a) | 이것은 ~이다 |
 
 ## 발음 · 쓰임
 모음 앞에서 c' ([[02 Élision|Élision]])

@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la signature"]
 ---
-une signature [🔊 yn siɲatyʁ](_Audio/une-signature-10e468.m4a) · les signatures [🔊 le siɲatyʁ](_Audio/les-signatures-feef12.m4a)
+une signature [🔊 yn siɲatyʁ](Media/une-signature-10e468.m4a) · les signatures [🔊 le siɲatyʁ](Media/les-signatures-feef12.m4a)
 
 **la signature** · *명사 · 여성*
 

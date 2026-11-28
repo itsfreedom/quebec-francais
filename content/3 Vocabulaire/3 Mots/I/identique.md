@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 idɑ̃tik](_Audio/identique-8bfc0d.m4a)
+[🔊 idɑ̃tik](Media/identique-8bfc0d.m4a)
 
 **identique** · *형용사 · 남녀 공통*
 

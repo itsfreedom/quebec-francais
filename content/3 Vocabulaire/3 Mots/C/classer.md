@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 klase](_Audio/classer-63745a.m4a)
+[🔊 klase](Media/classer-63745a.m4a)
 
 **classer** · *동사*
 
@@ -42,7 +42,7 @@ aliases: []
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| classez | [🔊 klase](_Audio/classez-71cafc.m4a) | 분류하세요 (명령) |
+| classez | [🔊 klase](Media/classez-71cafc.m4a) | 분류하세요 (명령) |
 
 ## 발음 · 쓰임
 -er 동사, 끝 r 묵음 ([[02 Lettres muettes|Lettres muettes]]) · 명령형 → [[04 Impératif|Impératif]]

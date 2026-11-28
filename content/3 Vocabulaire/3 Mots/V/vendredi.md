@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le vendredi"]
 ---
-[🔊 lə vɑ̃dʁədi](_Audio/le-vendredi-a8ed86.m4a)
+[🔊 lə vɑ̃dʁədi](Media/le-vendredi-a8ed86.m4a)
 
 **le vendredi** · *명사 · 남성*
 

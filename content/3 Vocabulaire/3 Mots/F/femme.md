@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la femme"]
 ---
-une femme [🔊 yn fam](_Audio/une-femme-be4ffc.m4a) · les femmes [🔊 le fam](_Audio/les-femmes-900e4f.m4a)
+une femme [🔊 yn fam](Media/une-femme-be4ffc.m4a) · les femmes [🔊 le fam](Media/les-femmes-900e4f.m4a)
 
 **la femme** · *명사 · 여성*
 

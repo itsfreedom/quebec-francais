@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 vɛ̃](_Audio/vingt-254fe2.m4a)
+[🔊 vɛ̃](Media/vingt-254fe2.m4a)
 
 **vingt** · *숫자*
 

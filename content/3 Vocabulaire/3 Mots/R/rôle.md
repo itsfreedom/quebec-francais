@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["role", "le rôle"]
 ---
-un rôle [🔊 œ̃ ʁol](_Audio/un-role-48b228.m4a) · les rôles [🔊 le ʁol](_Audio/les-roles-16014b.m4a)
+un rôle [🔊 œ̃ ʁol](Media/un-role-48b228.m4a) · les rôles [🔊 le ʁol](Media/les-roles-16014b.m4a)
 
 **le rôle** · *명사 · 남성*
 

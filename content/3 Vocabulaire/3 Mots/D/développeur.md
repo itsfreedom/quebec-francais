@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["developpeur", "le développeur"]
 ---
-un développeur [🔊 œ̃ devlɔpœʁ](_Audio/un-developpeur-94169e.m4a) · les développeurs [🔊 le devlɔpœʁ](_Audio/les-developpeurs-27c7ca.m4a)
+un développeur [🔊 œ̃ devlɔpœʁ](Media/un-developpeur-94169e.m4a) · les développeurs [🔊 le devlɔpœʁ](Media/les-developpeurs-27c7ca.m4a)
 
 **le développeur** · *명사 · 남성* · 여성형 **développeuse**
 
@@ -41,7 +41,7 @@ un développeur [🔊 œ̃ devlɔpœʁ](_Audio/un-developpeur-94169e.m4a) · les
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| développeuse | [🔊 devlɔpøz](_Audio/developpeuse-38cde0.m4a) | 여성형 |
+| développeuse | [🔊 devlɔpøz](Media/developpeuse-38cde0.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 남성 → 여성: -eur [œʁ] → **-euse** [øz]

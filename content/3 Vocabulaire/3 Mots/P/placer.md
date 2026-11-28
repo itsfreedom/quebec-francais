@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 plase](_Audio/placer-379b73.m4a)
+[🔊 plase](Media/placer-379b73.m4a)
 
 **placer** · *동사*
 
@@ -42,7 +42,7 @@ aliases: []
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| placez | [🔊 plase](_Audio/placez-a27cfd.m4a) | 놓으세요 |
+| placez | [🔊 plase](Media/placez-a27cfd.m4a) | 놓으세요 |
 
 ---
 📂 주제: [[18 Consignes|Consignes]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

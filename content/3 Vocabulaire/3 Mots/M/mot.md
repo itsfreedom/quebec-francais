@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le mot"]
 ---
-un mot [🔊 œ̃ mo](_Audio/un-mot-2a774c.m4a) · les mots [🔊 le mo](_Audio/les-mots-6c7833.m4a)
+un mot [🔊 œ̃ mo](Media/un-mot-2a774c.m4a) · les mots [🔊 le mo](Media/les-mots-6c7833.m4a)
 
 **le mot** · *명사 · 남성*
 

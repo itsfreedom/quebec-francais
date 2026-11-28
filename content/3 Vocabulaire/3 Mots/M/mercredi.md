@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le mercredi"]
 ---
-[🔊 lə mɛʁkʁədi](_Audio/le-mercredi-22b9ba.m4a)
+[🔊 lə mɛʁkʁədi](Media/le-mercredi-22b9ba.m4a)
 
 **le mercredi** · *명사 · 남성*
 

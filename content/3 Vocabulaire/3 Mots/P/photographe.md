@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le/la photographe"]
 ---
-un photographe [🔊 œ̃ fɔtɔɡʁaf](_Audio/un-photographe-7ea190.m4a) · une photographe [🔊 yn fɔtɔɡʁaf](_Audio/une-photographe-1fe2cd.m4a) · les photographes [🔊 le fɔtɔɡʁaf](_Audio/les-photographes-500d09.m4a)
+un photographe [🔊 œ̃ fɔtɔɡʁaf](Media/un-photographe-7ea190.m4a) · une photographe [🔊 yn fɔtɔɡʁaf](Media/une-photographe-1fe2cd.m4a) · les photographes [🔊 le fɔtɔɡʁaf](Media/les-photographes-500d09.m4a)
 
 **le/la photographe** · *명사 · 남녀 공통*
 

@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'inscription"]
 ---
-l'inscription [🔊 lɛ̃skʁipsjɔ̃](_Audio/l-inscription-0c029a.m4a) · une inscription [🔊 ynɛ̃skʁipsjɔ̃](_Audio/une-inscription-47da0d.m4a) · les inscriptions [🔊 lez‿ɛ̃skʁipsjɔ̃](_Audio/les-inscriptions-9833b2.m4a)
+l'inscription [🔊 lɛ̃skʁipsjɔ̃](Media/l-inscription-0c029a.m4a) · une inscription [🔊 ynɛ̃skʁipsjɔ̃](Media/une-inscription-47da0d.m4a) · les inscriptions [🔊 lez‿ɛ̃skʁipsjɔ̃](Media/les-inscriptions-9833b2.m4a)
 
 **l'inscription** · *명사 · 여성*
 

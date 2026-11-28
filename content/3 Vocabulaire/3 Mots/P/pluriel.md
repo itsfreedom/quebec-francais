@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le pluriel"]
 ---
-un pluriel [🔊 œ̃ plyʁjɛl](_Audio/un-pluriel-4615f3.m4a) · les pluriels [🔊 le plyʁjɛl](_Audio/les-pluriels-48df19.m4a)
+un pluriel [🔊 œ̃ plyʁjɛl](Media/un-pluriel-4615f3.m4a) · les pluriels [🔊 le plyʁjɛl](Media/les-pluriels-48df19.m4a)
 
 **le pluriel** · *명사 · 남성*
 

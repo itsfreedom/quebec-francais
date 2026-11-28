@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["identite", "l'identité"]
 ---
-[🔊 lidɑ̃tite](_Audio/l-identite-aa43f7.m4a)
+[🔊 lidɑ̃tite](Media/l-identite-aa43f7.m4a)
 
 **l'identité** · *명사 · 여성*
 

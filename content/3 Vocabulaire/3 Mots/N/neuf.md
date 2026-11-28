@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 nœf](_Audio/neuf-dc0b8b.m4a)
+[🔊 nœf](Media/neuf-dc0b8b.m4a)
 
 **neuf** · *숫자*
 

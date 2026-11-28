@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["createur", "le créateur"]
 ---
-un créateur [🔊 œ̃ kʁeatœʁ](_Audio/un-createur-eb8beb.m4a) · les créateurs [🔊 le kʁeatœʁ](_Audio/les-createurs-8aec97.m4a)
+un créateur [🔊 œ̃ kʁeatœʁ](Media/un-createur-eb8beb.m4a) · les créateurs [🔊 le kʁeatœʁ](Media/les-createurs-8aec97.m4a)
 
 **le créateur** · *명사 · 남성* · 여성형 **créatrice**
 
@@ -41,7 +41,7 @@ un créateur [🔊 œ̃ kʁeatœʁ](_Audio/un-createur-eb8beb.m4a) · les créat
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| créatrice | [🔊 kʁeatʁis](_Audio/creatrice-cf450c.m4a) | 여성형 |
+| créatrice | [🔊 kʁeatʁis](Media/creatrice-cf450c.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 남성 → 여성: -teur → **-trice** [tʁis]

@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 pɑ](_Audio/pas-cd0acf.m4a)
+[🔊 pɑ](Media/pas-cd0acf.m4a)
 
 **pas** · *부사*
 

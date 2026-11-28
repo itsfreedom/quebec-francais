@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le banc"]
 ---
-un banc [🔊 œ̃ bɑ̃](_Audio/un-banc-ef0508.m4a) · les bancs [🔊 le bɑ̃](_Audio/les-bancs-d1b76d.m4a)
+un banc [🔊 œ̃ bɑ̃](Media/un-banc-ef0508.m4a) · les bancs [🔊 le bɑ̃](Media/les-bancs-d1b76d.m4a)
 
 **le banc** · *명사 · 남성*
 

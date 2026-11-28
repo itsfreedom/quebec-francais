@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʃwaziʁ](_Audio/choisir-1ed980.m4a)
+[🔊 ʃwaziʁ](Media/choisir-1ed980.m4a)
 
 **choisir** · *동사*
 
@@ -41,7 +41,7 @@ aliases: []
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| choisissez | [🔊 ʃwazise](_Audio/choisissez-ee66de.m4a) | 고르세요 |
+| choisissez | [🔊 ʃwazise](Media/choisissez-ee66de.m4a) | 고르세요 |
 
 ## 발음 · 쓰임
 명령형 → [[04 Impératif|Impératif]]

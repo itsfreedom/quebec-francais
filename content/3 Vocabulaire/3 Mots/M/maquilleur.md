@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le maquilleur"]
 ---
-un maquilleur [🔊 œ̃ makijœʁ](_Audio/un-maquilleur-3316a1.m4a) · les maquilleurs [🔊 le makijœʁ](_Audio/les-maquilleurs-e060c6.m4a)
+un maquilleur [🔊 œ̃ makijœʁ](Media/un-maquilleur-3316a1.m4a) · les maquilleurs [🔊 le makijœʁ](Media/les-maquilleurs-e060c6.m4a)
 
 **le maquilleur** · *명사 · 남성* · 여성형 **maquilleuse**
 

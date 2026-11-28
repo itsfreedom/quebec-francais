@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["marie"]
 ---
-[🔊 maʁje](_Audio/marie-e49c65.m4a)
+[🔊 maʁje](Media/marie-e49c65.m4a)
 
 **marié** · *형용사 · 남성* · 여성형 **mariée**
 

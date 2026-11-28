@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 twa](_Audio/toi-501446.m4a)
+[🔊 twa](Media/toi-501446.m4a)
 
 **toi** · *대명사*
 

@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kɛl](_Audio/quel-4e1555.m4a)
+[🔊 kɛl](Media/quel-4e1555.m4a)
 
 **quel** · *한정사 · 남성* · 여성형 **quelle**
 

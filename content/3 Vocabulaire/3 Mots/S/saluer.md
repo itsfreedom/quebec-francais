@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 salɥe](_Audio/saluer-da91e7.m4a)
+[🔊 salɥe](Media/saluer-da91e7.m4a)
 
 **saluer** · *동사*
 

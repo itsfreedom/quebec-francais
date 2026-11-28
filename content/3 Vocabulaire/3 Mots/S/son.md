@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 sɔ̃](_Audio/son-498d3c.m4a)
+[🔊 sɔ̃](Media/son-498d3c.m4a)
 
 **son** · *한정사* · 여성형 **sa**
 

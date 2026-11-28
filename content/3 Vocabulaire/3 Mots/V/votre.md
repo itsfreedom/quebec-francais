@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 vɔtʁ](_Audio/votre-8982fd.m4a)
+[🔊 vɔtʁ](Media/votre-8982fd.m4a)
 
 **votre** · *한정사 · 남녀 공통*
 

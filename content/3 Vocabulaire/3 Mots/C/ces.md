@@ -25,7 +25,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 se](_Audio/ces-9d89e2.m4a)
+[🔊 se](Media/ces-9d89e2.m4a)
 
 **ces** · *한정사*
 

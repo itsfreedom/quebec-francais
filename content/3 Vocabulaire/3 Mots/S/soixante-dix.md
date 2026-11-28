@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 swasɑ̃t dis](_Audio/soixante-dix-bd3259.m4a)
+[🔊 swasɑ̃t dis](Media/soixante-dix-bd3259.m4a)
 
 **soixante-dix** · *숫자*
 

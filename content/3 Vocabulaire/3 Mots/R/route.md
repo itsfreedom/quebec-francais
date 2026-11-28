@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la route"]
 ---
-une route [🔊 yn ʁut](_Audio/une-route-89b952.m4a) · les routes [🔊 le ʁut](_Audio/les-routes-93fcc1.m4a)
+une route [🔊 yn ʁut](Media/une-route-89b952.m4a) · les routes [🔊 le ʁut](Media/les-routes-93fcc1.m4a)
 
 **la route** · *명사 · 여성*
 

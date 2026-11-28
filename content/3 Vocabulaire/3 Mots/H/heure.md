@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'heure"]
 ---
-l'heure [🔊 lœʁ](_Audio/l-heure-fb1db1.m4a) · une heure [🔊 ynœʁ](_Audio/une-heure-865805.m4a) · les heures [🔊 lez‿œʁ](_Audio/les-heures-ee19ed.m4a)
+l'heure [🔊 lœʁ](Media/l-heure-fb1db1.m4a) · une heure [🔊 ynœʁ](Media/une-heure-865805.m4a) · les heures [🔊 lez‿œʁ](Media/les-heures-ee19ed.m4a)
 
 **l'heure** · *명사 · 여성*
 

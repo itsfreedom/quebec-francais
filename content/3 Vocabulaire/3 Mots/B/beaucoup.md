@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 boku](_Audio/beaucoup-e3aa4b.m4a)
+[🔊 boku](Media/beaucoup-e3aa4b.m4a)
 
 **beaucoup** · *부사*
 

@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la naissance"]
 ---
-[🔊 la nɛsɑ̃s](_Audio/la-naissance-8493f9.m4a)
+[🔊 la nɛsɑ̃s](Media/la-naissance-8493f9.m4a)
 
 **la naissance** · *명사 · 여성*
 

@@ -33,7 +33,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["invite", "l'invité"]
 ---
-l'invité [🔊 lɛ̃vite](_Audio/l-invite-61cc09.m4a) · un invité [🔊 œ̃n‿ɛ̃vite](_Audio/un-invite-6ae7c8.m4a) · les invités [🔊 lez‿ɛ̃vite](_Audio/les-invites-074778.m4a)
+l'invité [🔊 lɛ̃vite](Media/l-invite-61cc09.m4a) · un invité [🔊 œ̃n‿ɛ̃vite](Media/un-invite-6ae7c8.m4a) · les invités [🔊 lez‿ɛ̃vite](Media/les-invites-074778.m4a)
 
 **l'invité** · *명사 · 남성* · 여성형 **invitée**
 
@@ -45,7 +45,7 @@ l'invité [🔊 lɛ̃vite](_Audio/l-invite-61cc09.m4a) · un invité [🔊 œ̃n
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| invitée | [🔊 ɛ̃vite](_Audio/invitee-46642b.m4a) | 여성형 |
+| invitée | [🔊 ɛ̃vite](Media/invitee-46642b.m4a) | 여성형 |
 
 ## 예문
 - **Voici le deuxième invité.** — 두 번째 손님이에요.

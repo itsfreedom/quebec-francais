@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le bateau"]
 ---
-un bateau [🔊 œ̃ bato](_Audio/un-bateau-e4252f.m4a) · les bateaux [🔊 le bato](_Audio/les-bateaux-4e0096.m4a)
+un bateau [🔊 œ̃ bato](Media/un-bateau-e4252f.m4a) · les bateaux [🔊 le bato](Media/les-bateaux-4e0096.m4a)
 
 **le bateau** · *명사 · 남성*
 

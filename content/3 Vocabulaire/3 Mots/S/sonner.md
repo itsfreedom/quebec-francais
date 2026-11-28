@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 sɔne](_Audio/sonner-1f1efe.m4a)
+[🔊 sɔne](Media/sonner-1f1efe.m4a)
 
 **sonner** · *동사*
 

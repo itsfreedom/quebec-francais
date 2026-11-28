@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["ou-where"]
 ---
-[🔊 u](_Audio/ou-5ac527.m4a)
+[🔊 u](Media/ou-5ac527.m4a)
 
 **où** · *부사*
 

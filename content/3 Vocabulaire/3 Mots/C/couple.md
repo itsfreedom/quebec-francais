@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le couple"]
 ---
-un couple [🔊 œ̃ kupl](_Audio/un-couple-c7b7c2.m4a) · les couples [🔊 le kupl](_Audio/les-couples-8cf6e8.m4a)
+un couple [🔊 œ̃ kupl](Media/un-couple-c7b7c2.m4a) · les couples [🔊 le kupl](Media/les-couples-8cf6e8.m4a)
 
 **le couple** · *명사 · 남성*
 

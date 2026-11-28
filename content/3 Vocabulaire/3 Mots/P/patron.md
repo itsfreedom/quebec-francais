@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le patron"]
 ---
-un patron [🔊 œ̃ patʁɔ̃](_Audio/un-patron-37b5e1.m4a) · les patrons [🔊 le patʁɔ̃](_Audio/les-patrons-f04ea2.m4a)
+un patron [🔊 œ̃ patʁɔ̃](Media/un-patron-37b5e1.m4a) · les patrons [🔊 le patʁɔ̃](Media/les-patrons-f04ea2.m4a)
 
 **le patron** · *명사 · 남성* · 여성형 **patronne**
 

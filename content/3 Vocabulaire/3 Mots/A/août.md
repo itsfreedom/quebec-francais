@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["aout"]
 ---
-[🔊 u](_Audio/aout-3daa4c.m4a)
+[🔊 u](Media/aout-3daa4c.m4a)
 
 **août** · *명사 · 남성*
 

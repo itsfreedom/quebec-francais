@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["tres"]
 ---
-[🔊 tʁɛ](_Audio/tres-9a2a96.m4a)
+[🔊 tʁɛ](Media/tres-9a2a96.m4a)
 
 **très** · *부사*
 

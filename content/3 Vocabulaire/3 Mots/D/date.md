@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la date"]
 ---
-une date [🔊 yn dat](_Audio/une-date-ff5be7.m4a) · les dates [🔊 le dat](_Audio/les-dates-77b2cc.m4a)
+une date [🔊 yn dat](Media/une-date-ff5be7.m4a) · les dates [🔊 le dat](Media/les-dates-77b2cc.m4a)
 
 **la date** · *명사 · 여성*
 

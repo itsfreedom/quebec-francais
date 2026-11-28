@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kɔmɑ̃](_Audio/comment-06d4cd.m4a)
+[🔊 kɔmɑ̃](Media/comment-06d4cd.m4a)
 
 **comment** · *부사*
 

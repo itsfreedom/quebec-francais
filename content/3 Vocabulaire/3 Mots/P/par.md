@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 paʁ](_Audio/par-d01826.m4a)
+[🔊 paʁ](Media/par-d01826.m4a)
 
 **par** · *전치사*
 

@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 məsjø](_Audio/monsieur-d8187c.m4a)
+[🔊 məsjø](Media/monsieur-d8187c.m4a)
 
 **monsieur** · *명사 · 남성*
 

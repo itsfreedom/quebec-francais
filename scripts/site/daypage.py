@@ -33,14 +33,14 @@ def clean(t):
     t = re.sub(r'(?m)^←.*→\s*$\n?', '', t)
     return t
 
-EXITEM = r'(\[\[[^\]|]+(?:\|[^\]]*)?\]\]) \[\[_Audio/([^|\]]+)\|🔊 ?([^\]]*)\]\]'
+EXITEM = r'(\[\[[^\]|]+(?:\|[^\]]*)?\]\]) \[\[Media/([^|\]]+)\|🔊 ?([^\]]*)\]\]'
 def ex_tables(t):
     """예시 줄 'six 🔊 · salut 🔊 …' → 단어 | 발음 표 (한 줄에 몰려 있으면 단어와 발음 기호가 구분이 안 돼요)"""
     def block(m):
         rows = []
         for line in m.group(0).strip('\n').split('\n'):
             for w, f, ipa in re.findall(EXITEM, line):
-                rows.append(f'| {w} | [[_Audio/{f}\\|🔊 {ipa}]] |' if ipa else f'| {w} | [[_Audio/{f}\\|🔊]] |')
+                rows.append(f'| {w} | [[Media/{f}\\|🔊 {ipa}]] |' if ipa else f'| {w} | [[Media/{f}\\|🔊]] |')
         return '| 단어 | 발음 |\n|---|---|\n' + '\n'.join(rows) + '\n'
     return re.sub(r'(?m)(^(?:- )?' + EXITEM + r'(?: · ' + EXITEM + r')*[ \t]*$\n?)+', '', t)   # 예시 줄은 빼기 (아래 📖 노트 표에 같은 예시가 있음)
     return re.sub(r'(?m)(^(?:- )?' + EXITEM + r'(?: · ' + EXITEM + r')*[ \t]*$\n?)+', block, t)
@@ -85,9 +85,9 @@ def summary(pres):
         for l in m.group(1).split('\n'):
             l = l.strip()
             if '_복습.m4a' in l:                                      # 복습 오디오: 사이트 소리 링크로
-                m2 = re.search(r'\[\[(\d{8})_복습\.m4a[^\]]*\]\](.*)', l)
-                if m2 and m2.group(1) not in NOREVIEW and glob.glob(f'{V}/5 Cours/*/{m2.group(1)}/{m2.group(1)}_복습.m4a'):   # 파일이 있을 때만
-                    l = f'> 🎧 [복습 듣기](_Audio/{m2.group(1)}_복습.m4a){m2.group(2)}'
+                m2 = re.search(r'\[\[(?:Media/)?(\d{8})_복습\.m4a[^\]]*\]\](.*)', l)
+                if m2 and m2.group(1) not in NOREVIEW and os.path.exists(f'{V}/Media/{m2.group(1)}_복습.m4a'):   # 파일이 있을 때만
+                    l = f'> 🎧 [복습 듣기](Media/{m2.group(1)}_복습.m4a){m2.group(2)}'
                 else: continue
             if not l or l in seen: continue
             seen.add(l); lines.append(l)

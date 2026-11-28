@@ -33,7 +33,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["sappeler"]
 ---
-[🔊 saple](_Audio/s-appeler-c5a4b3.m4a)
+[🔊 saple](Media/s-appeler-c5a4b3.m4a)
 
 **s'appeler** · *동사*
 
@@ -45,8 +45,8 @@ aliases: ["sappeler"]
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| je m'appelle | [🔊 ʒə mapɛl](_Audio/je-m-appelle-644147.m4a) | 내 이름은 ~이다 |
-| tu t'appelles | [🔊 ty tapɛl](_Audio/tu-t-appelles-468081.m4a) | 네 이름은 ~이다 |
+| je m'appelle | [🔊 ʒə mapɛl](Media/je-m-appelle-644147.m4a) | 내 이름은 ~이다 |
+| tu t'appelles | [🔊 ty tapɛl](Media/tu-t-appelles-468081.m4a) | 네 이름은 ~이다 |
 
 ## 발음 · 쓰임
 me, te + 모음 → m', t' ([[02 Élision|Élision]])

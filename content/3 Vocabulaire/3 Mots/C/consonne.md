@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la consonne"]
 ---
-une consonne [🔊 yn kɔ̃sɔn](_Audio/une-consonne-74f671.m4a) · les consonnes [🔊 le kɔ̃sɔn](_Audio/les-consonnes-fa7e58.m4a)
+une consonne [🔊 yn kɔ̃sɔn](Media/une-consonne-74f671.m4a) · les consonnes [🔊 le kɔ̃sɔn](Media/les-consonnes-fa7e58.m4a)
 
 **la consonne** · *명사 · 여성*
 

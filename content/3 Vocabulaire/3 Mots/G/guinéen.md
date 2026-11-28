@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["guineen"]
 ---
-[🔊 ɡineɛ̃](_Audio/guineen-0c28ea.m4a)
+[🔊 ɡineɛ̃](Media/guineen-0c28ea.m4a)
 
 **guinéen** · *형용사 · 남성* · 여성형 **guinéenne**
 
@@ -41,7 +41,7 @@ aliases: ["guineen"]
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| guinéenne | [🔊 ɡineɛn](_Audio/guineenne-d4fbcd.m4a) | 여성형 |
+| guinéenne | [🔊 ɡineɛn](Media/guineenne-d4fbcd.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

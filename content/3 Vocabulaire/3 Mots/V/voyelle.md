@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la voyelle"]
 ---
-une voyelle [🔊 yn vwajɛl](_Audio/une-voyelle-02bdef.m4a) · les voyelles [🔊 le vwajɛl](_Audio/les-voyelles-d6e0f2.m4a)
+une voyelle [🔊 yn vwajɛl](Media/une-voyelle-02bdef.m4a) · les voyelles [🔊 le vwajɛl](Media/les-voyelles-d6e0f2.m4a)
 
 **la voyelle** · *명사 · 여성*
 

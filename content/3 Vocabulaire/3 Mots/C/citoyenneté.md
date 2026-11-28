@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["citoyennete", "la citoyenneté"]
 ---
-[🔊 la sitwajɛnte](_Audio/la-citoyennete-103ecd.m4a)
+[🔊 la sitwajɛnte](Media/la-citoyennete-103ecd.m4a)
 
 **la citoyenneté** · *명사 · 여성*
 

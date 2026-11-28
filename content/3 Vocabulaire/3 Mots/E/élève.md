@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["eleve", "l'élève"]
 ---
-l'élève [🔊 lelɛv](_Audio/l-eleve-bef501.m4a) · un élève [🔊 œ̃n‿elɛv](_Audio/un-eleve-eeed2f.m4a) · une élève [🔊 ynelɛv](_Audio/une-eleve-5cf567.m4a) · les élèves [🔊 lez‿elɛv](_Audio/les-eleves-f76459.m4a)
+l'élève [🔊 lelɛv](Media/l-eleve-bef501.m4a) · un élève [🔊 œ̃n‿elɛv](Media/un-eleve-eeed2f.m4a) · une élève [🔊 ynelɛv](Media/une-eleve-5cf567.m4a) · les élèves [🔊 lez‿elɛv](Media/les-eleves-f76459.m4a)
 
 **l'élève** · *명사 · 남녀 공통*
 

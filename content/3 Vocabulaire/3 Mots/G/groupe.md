@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le groupe"]
 ---
-un groupe [🔊 œ̃ ɡʁup](_Audio/un-groupe-8866f9.m4a) · les groupes [🔊 le ɡʁup](_Audio/les-groupes-58dfc8.m4a)
+un groupe [🔊 œ̃ ɡʁup](Media/un-groupe-8866f9.m4a) · les groupes [🔊 le ɡʁup](Media/les-groupes-58dfc8.m4a)
 
 **le groupe** · *명사 · 남성*
 

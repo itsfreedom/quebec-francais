@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 nɔtʁ](_Audio/notre-75c5ab.m4a)
+[🔊 nɔtʁ](Media/notre-75c5ab.m4a)
 
 **notre** · *한정사*
 

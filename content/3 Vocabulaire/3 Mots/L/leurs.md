@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 lœʁ](_Audio/leurs-388fcf.m4a)
+[🔊 lœʁ](Media/leurs-388fcf.m4a)
 
 **leurs** · *한정사*
 

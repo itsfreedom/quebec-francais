@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'ouest"]
 ---
-[🔊 lwɛst](_Audio/l-ouest-0153db.m4a)
+[🔊 lwɛst](Media/l-ouest-0153db.m4a)
 
 **l'ouest** · *명사 · 남성*
 

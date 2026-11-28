@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["togo", "le Togo"]
 ---
-[🔊 lə tɔɡo](_Audio/le-togo-eb1f3a.m4a)
+[🔊 lə tɔɡo](Media/le-togo-eb1f3a.m4a)
 
 **le Togo** · *명사 · 남성*
 

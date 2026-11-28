@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["secretariat", "le secrétariat"]
 ---
-[🔊 lə səkʁetaʁja](_Audio/le-secretariat-186062.m4a)
+[🔊 lə səkʁetaʁja](Media/le-secretariat-186062.m4a)
 
 **le secrétariat** · *명사 · 남성*
 

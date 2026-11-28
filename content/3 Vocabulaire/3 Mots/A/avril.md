@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 avʁil](_Audio/avril-c7e55c.m4a)
+[🔊 avʁil](Media/avril-c7e55c.m4a)
 
 **avril** · *명사 · 남성*
 

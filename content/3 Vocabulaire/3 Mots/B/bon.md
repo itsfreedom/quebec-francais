@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 bɔ̃](_Audio/bon-c7f86e.m4a)
+[🔊 bɔ̃](Media/bon-c7f86e.m4a)
 
 **bon** · *형용사 · 남성* · 여성형 **bonne**
 

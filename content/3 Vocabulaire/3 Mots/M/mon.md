@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 mɔ̃](_Audio/mon-197639.m4a)
+[🔊 mɔ̃](Media/mon-197639.m4a)
 
 **mon** · *한정사 · 남성* · 여성형 **ma**
 

@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le mariage"]
 ---
-un mariage [🔊 œ̃ maʁjaʒ](_Audio/un-mariage-686b11.m4a) · les mariages [🔊 le maʁjaʒ](_Audio/les-mariages-6d9fba.m4a)
+un mariage [🔊 œ̃ maʁjaʒ](Media/un-mariage-686b11.m4a) · les mariages [🔊 le maʁjaʒ](Media/les-mariages-6d9fba.m4a)
 
 **le mariage** · *명사 · 남성*
 

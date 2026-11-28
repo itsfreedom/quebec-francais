@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["libye", "la Libye"]
 ---
-[🔊 la libi](_Audio/la-libye-4d1c73.m4a)
+[🔊 la libi](Media/la-libye-4d1c73.m4a)
 
 **la Libye** · *명사 · 여성*
 

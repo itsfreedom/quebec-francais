@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 dəpɥi](_Audio/depuis-2540c3.m4a)
+[🔊 dəpɥi](Media/depuis-2540c3.m4a)
 
 **depuis** · *전치사*
 

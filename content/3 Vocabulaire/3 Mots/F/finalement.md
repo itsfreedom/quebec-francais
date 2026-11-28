@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 finalmɑ̃](_Audio/finalement-c61bad.m4a)
+[🔊 finalmɑ̃](Media/finalement-c61bad.m4a)
 
 **finalement** · *부사*
 

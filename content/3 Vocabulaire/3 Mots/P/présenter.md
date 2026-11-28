@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["presenter"]
 ---
-[🔊 pʁezɑ̃te](_Audio/presenter-cefbcf.m4a)
+[🔊 pʁezɑ̃te](Media/presenter-cefbcf.m4a)
 
 **présenter** · *동사*
 

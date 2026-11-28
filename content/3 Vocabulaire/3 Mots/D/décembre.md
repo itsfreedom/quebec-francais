@@ -25,7 +25,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["decembre"]
 ---
-[🔊 desɑ̃bʁ](_Audio/decembre-6a671d.m4a)
+[🔊 desɑ̃bʁ](Media/decembre-6a671d.m4a)
 
 **décembre** · *명사 · 남성*
 

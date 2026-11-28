@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 te](_Audio/tes-28b662.m4a)
+[🔊 te](Media/tes-28b662.m4a)
 
 **tes** · *한정사*
 

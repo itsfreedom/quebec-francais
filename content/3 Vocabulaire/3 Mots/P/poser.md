@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 poze](_Audio/poser-f7370f.m4a)
+[🔊 poze](Media/poser-f7370f.m4a)
 
 **poser** · *동사*
 

@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["chili", "le Chili"]
 ---
-[🔊 lə ʃili](_Audio/le-chili-2e73e8.m4a)
+[🔊 lə ʃili](Media/le-chili-2e73e8.m4a)
 
 **le Chili** · *명사 · 남성*
 

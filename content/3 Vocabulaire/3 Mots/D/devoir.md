@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 dəvwaʁ](_Audio/devoir-4d4bcb.m4a)
+[🔊 dəvwaʁ](Media/devoir-4d4bcb.m4a)
 
 **devoir** · *동사*
 
@@ -41,7 +41,7 @@ aliases: []
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| vous devez | [🔊 vu dəve](_Audio/vous-devez-1ebc48.m4a) | 당신은 ~해야 한다 |
+| vous devez | [🔊 vu dəve](Media/vous-devez-1ebc48.m4a) | 당신은 ~해야 한다 |
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

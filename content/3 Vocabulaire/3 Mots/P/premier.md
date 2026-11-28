@@ -31,7 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 pʁəmje](_Audio/premier-7168f8.m4a)
+[🔊 pʁəmje](Media/premier-7168f8.m4a)
 
 **premier** · *형용사 · 남성* · 여성형 **première**
 
@@ -43,7 +43,7 @@ aliases: []
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| première | [🔊 pʁəmjɛʁ](_Audio/premiere-818bbb.m4a) | 여성형 |
+| première | [🔊 pʁəmjɛʁ](Media/premiere-818bbb.m4a) | 여성형 |
 
 ## 예문
 - **la première invitée** — 첫 번째 (여자) 손님

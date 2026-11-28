@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 mɛʁsi](_Audio/merci-8e105c.m4a)
+[🔊 mɛʁsi](Media/merci-8e105c.m4a)
 
 **merci** · *감탄사*
 

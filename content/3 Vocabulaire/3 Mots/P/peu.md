@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 pø](_Audio/peu-a9539d.m4a)
+[🔊 pø](Media/peu-a9539d.m4a)
 
 **peu** · *부사*
 
