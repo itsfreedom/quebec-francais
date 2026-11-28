@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 fɛʁ](_Audio/faire-85be86.m4a)
+[🔊 fɛʁ](Media/faire-85be86.m4a)
 
 **faire** · *동사*
 
@@ -42,7 +42,7 @@ aliases: []
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| il fait | [🔊 il fɛ](_Audio/il-fait-a80b3a.m4a) | 그가 하다 |
+| il fait | [🔊 il fɛ](Media/il-fait-a80b3a.m4a) | 그가 하다 |
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#F|사전 F]]

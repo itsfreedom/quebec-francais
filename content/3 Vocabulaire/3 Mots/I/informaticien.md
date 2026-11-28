@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'informaticien"]
 ---
-l'informaticien [🔊 lɛ̃fɔʁmatisjɛ̃](_Audio/l-informaticien-b13c64.m4a) · un informaticien [🔊 œ̃n‿ɛ̃fɔʁmatisjɛ̃](_Audio/un-informaticien-d980da.m4a) · les informaticiens [🔊 lez‿ɛ̃fɔʁmatisjɛ̃](_Audio/les-informaticiens-5f7538.m4a)
+l'informaticien [🔊 lɛ̃fɔʁmatisjɛ̃](Media/l-informaticien-b13c64.m4a) · un informaticien [🔊 œ̃n‿ɛ̃fɔʁmatisjɛ̃](Media/un-informaticien-d980da.m4a) · les informaticiens [🔊 lez‿ɛ̃fɔʁmatisjɛ̃](Media/les-informaticiens-5f7538.m4a)
 
 **l'informaticien** · *명사 · 남성* · 여성형 **informaticienne**
 
@@ -41,7 +41,7 @@ l'informaticien [🔊 lɛ̃fɔʁmatisjɛ̃](_Audio/l-informaticien-b13c64.m4a) �
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| informaticienne | [🔊 ɛ̃fɔʁmatisjɛn](_Audio/informaticienne-679d6b.m4a) | 여성형 |
+| informaticienne | [🔊 ɛ̃fɔʁmatisjɛn](Media/informaticienne-679d6b.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 남성 → 여성: -ien [jɛ̃] → **-ienne** [jɛn]

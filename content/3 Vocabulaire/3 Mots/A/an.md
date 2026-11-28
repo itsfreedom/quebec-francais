@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'an"]
 ---
-l'an [🔊 lɑ̃](_Audio/l-an-215650.m4a) · un an [🔊 œ̃n‿ɑ̃](_Audio/un-an-4e5605.m4a) · les ans [🔊 lez‿ɑ̃](_Audio/les-ans-95ff7c.m4a)
+l'an [🔊 lɑ̃](Media/l-an-215650.m4a) · un an [🔊 œ̃n‿ɑ̃](Media/un-an-4e5605.m4a) · les ans [🔊 lez‿ɑ̃](Media/les-ans-95ff7c.m4a)
 
 **l'an** · *명사 · 남성*
 

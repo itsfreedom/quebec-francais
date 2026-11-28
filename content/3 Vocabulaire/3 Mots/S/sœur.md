@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["soeur", "la sœur"]
 ---
-une sœur [🔊 yn sœʁ](_Audio/une-sur-f8bb08.m4a) · les sœurs [🔊 le sœʁ](_Audio/les-surs-f51b37.m4a)
+une sœur [🔊 yn sœʁ](Media/une-sur-f8bb08.m4a) · les sœurs [🔊 le sœʁ](Media/les-surs-f51b37.m4a)
 
 **la sœur** · *명사 · 여성*
 

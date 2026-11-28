@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la soif"]
 ---
-[🔊 la swaf](_Audio/la-soif-379d1d.m4a)
+[🔊 la swaf](Media/la-soif-379d1d.m4a)
 
 **la soif** · *명사 · 여성*
 

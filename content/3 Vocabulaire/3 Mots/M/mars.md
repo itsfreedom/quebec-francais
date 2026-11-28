@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 maʁs](_Audio/mars-68834f.m4a)
+[🔊 maʁs](Media/mars-68834f.m4a)
 
 **mars** · *명사 · 남성*
 

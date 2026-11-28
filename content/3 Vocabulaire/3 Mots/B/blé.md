@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["ble", "le blé"]
 ---
-[🔊 lə ble](_Audio/le-ble-e8fd5f.m4a)
+[🔊 lə ble](Media/le-ble-e8fd5f.m4a)
 
 **le blé** · *명사 · 남성*
 

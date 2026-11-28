@@ -25,7 +25,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["le poisson"]
 ---
-un poisson [🔊 œ̃ pwasɔ̃](_Audio/un-poisson-9bfa5c.m4a) · les poissons [🔊 le pwasɔ̃](_Audio/les-poissons-91f151.m4a)
+un poisson [🔊 œ̃ pwasɔ̃](Media/un-poisson-9bfa5c.m4a) · les poissons [🔊 le pwasɔ̃](Media/les-poissons-91f151.m4a)
 
 **le poisson** · *명사 · 남성*
 

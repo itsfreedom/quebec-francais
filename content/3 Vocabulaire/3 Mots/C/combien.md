@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kɔ̃bjɛ̃](_Audio/combien-71d769.m4a)
+[🔊 kɔ̃bjɛ̃](Media/combien-71d769.m4a)
 
 **combien** · *부사*
 

@@ -25,7 +25,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["le parc"]
 ---
-un parc [🔊 œ̃ paʁk](_Audio/un-parc-24e515.m4a) · les parcs [🔊 le paʁk](_Audio/les-parcs-1fd85f.m4a)
+un parc [🔊 œ̃ paʁk](Media/un-parc-24e515.m4a) · les parcs [🔊 le paʁk](Media/les-parcs-1fd85f.m4a)
 
 **le parc** · *명사 · 남성*
 

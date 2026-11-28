@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 lɑ̃](_Audio/lent-177f6b.m4a)
+[🔊 lɑ̃](Media/lent-177f6b.m4a)
 
 **lent** · *형용사 · 남성* · 여성형 **lente**
 

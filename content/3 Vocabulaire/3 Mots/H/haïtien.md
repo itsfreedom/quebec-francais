@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["haitien"]
 ---
-[🔊 aisjɛ̃](_Audio/haitien-6f8aa0.m4a)
+[🔊 aisjɛ̃](Media/haitien-6f8aa0.m4a)
 
 **haïtien** · *형용사 · 남성* · 여성형 **haïtienne**
 
@@ -41,7 +41,7 @@ aliases: ["haitien"]
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| haïtienne | [🔊 aisjɛn](_Audio/haitienne-3b81b7.m4a) | 여성형 |
+| haïtienne | [🔊 aisjɛn](Media/haitienne-3b81b7.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

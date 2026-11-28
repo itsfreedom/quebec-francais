@@ -25,7 +25,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 nə](_Audio/ne-d4f917.m4a)
+[🔊 nə](Media/ne-d4f917.m4a)
 
 **ne** · *부사*
 

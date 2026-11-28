@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 də](_Audio/de-5f02f0.m4a)
+[🔊 də](Media/de-5f02f0.m4a)
 
 **de** · *전치사*
 

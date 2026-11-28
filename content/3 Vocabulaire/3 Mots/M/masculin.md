@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 maskylɛ̃](_Audio/masculin-2eb8b6.m4a)
+[🔊 maskylɛ̃](Media/masculin-2eb8b6.m4a)
 
 **masculin** · *형용사 · 남성* · 여성형 **masculine**
 

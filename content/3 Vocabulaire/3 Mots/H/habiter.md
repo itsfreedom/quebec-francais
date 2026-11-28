@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 abite](_Audio/habiter-ed9477.m4a)
+[🔊 abite](Media/habiter-ed9477.m4a)
 
 **habiter** · *동사*
 

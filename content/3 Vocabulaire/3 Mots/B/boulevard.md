@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le boulevard"]
 ---
-un boulevard [🔊 œ̃ bulvaʁ](_Audio/un-boulevard-ab4bb8.m4a) · les boulevards [🔊 le bulvaʁ](_Audio/les-boulevards-809cb6.m4a)
+un boulevard [🔊 œ̃ bulvaʁ](Media/un-boulevard-ab4bb8.m4a) · les boulevards [🔊 le bulvaʁ](Media/les-boulevards-809cb6.m4a)
 
 **le boulevard** · *명사 · 남성*
 

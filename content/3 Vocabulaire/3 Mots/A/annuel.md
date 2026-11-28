@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 anɥɛl](_Audio/annuel-0f9e41.m4a)
+[🔊 anɥɛl](Media/annuel-0f9e41.m4a)
 
 **annuel** · *형용사 · 남성* · 여성형 **annuelle**
 

@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["etat-civil", "l'état civil"]
 ---
-[🔊 leta sivil](_Audio/l-etat-civil-a2c0f9.m4a)
+[🔊 leta sivil](Media/l-etat-civil-a2c0f9.m4a)
 
 **l'état civil** · *명사 · 남성*
 

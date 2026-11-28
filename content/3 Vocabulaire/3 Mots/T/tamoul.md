@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le tamoul"]
 ---
-[🔊 lə tamul](_Audio/le-tamoul-8d0461.m4a)
+[🔊 lə tamul](Media/le-tamoul-8d0461.m4a)
 
 **le tamoul** · *명사 · 남성*
 

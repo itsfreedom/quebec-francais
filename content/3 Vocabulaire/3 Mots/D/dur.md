@@ -25,7 +25,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 dyʁ](_Audio/dur-8ca195.m4a)
+[🔊 dyʁ](Media/dur-8ca195.m4a)
 
 **dur** · *형용사 · 남성* · 여성형 **dure**
 

@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 lɔ̃tɑ̃](_Audio/longtemps-2bf350.m4a)
+[🔊 lɔ̃tɑ̃](Media/longtemps-2bf350.m4a)
 
 **longtemps** · *부사*
 

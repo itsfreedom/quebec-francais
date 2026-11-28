@@ -25,7 +25,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 dɑ̃](_Audio/dans-ef8691.m4a)
+[🔊 dɑ̃](Media/dans-ef8691.m4a)
 
 **dans** · *전치사*
 

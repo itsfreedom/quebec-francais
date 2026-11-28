@@ -25,7 +25,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 tʁɑ̃kil](_Audio/tranquille-a114ed.m4a)
+[🔊 tʁɑ̃kil](Media/tranquille-a114ed.m4a)
 
 **tranquille** · *형용사 · 남성*
 

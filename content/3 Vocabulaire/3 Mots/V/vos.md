@@ -25,7 +25,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 vo](_Audio/vos-aa3807.m4a)
+[🔊 vo](Media/vos-aa3807.m4a)
 
 **vos** · *한정사*
 

@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'avocat"]
 ---
-l'avocat [🔊 lavɔka](_Audio/l-avocat-121bfe.m4a) · un avocat [🔊 œ̃n‿avɔka](_Audio/un-avocat-091e6d.m4a) · les avocats [🔊 lez‿avɔka](_Audio/les-avocats-0fd798.m4a)
+l'avocat [🔊 lavɔka](Media/l-avocat-121bfe.m4a) · un avocat [🔊 œ̃n‿avɔka](Media/un-avocat-091e6d.m4a) · les avocats [🔊 lez‿avɔka](Media/les-avocats-0fd798.m4a)
 
 **l'avocat** · *명사 · 남성* · 여성형 **avocate**
 
@@ -41,7 +41,7 @@ l'avocat [🔊 lavɔka](_Audio/l-avocat-121bfe.m4a) · un avocat [🔊 œ̃n‿a
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| avocate | [🔊 avɔkat](_Audio/avocate-5a9666.m4a) | 여성형 |
+| avocate | [🔊 avɔkat](Media/avocate-5a9666.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 남성 → 여성: 끝에 **-e** (끝 자음을 읽어요)

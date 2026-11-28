@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 sɑ̃](_Audio/cent-2d95b1.m4a)
+[🔊 sɑ̃](Media/cent-2d95b1.m4a)
 
 **cent** · *숫자*
 

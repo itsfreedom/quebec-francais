@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 madam](_Audio/madame-43ee1d.m4a)
+[🔊 madam](Media/madame-43ee1d.m4a)
 
 **madame** · *명사 · 여성*
 

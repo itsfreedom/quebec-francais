@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["iles-salomon", "les Îles Salomon"]
 ---
-[🔊 lez‿il salɔmɔ̃](_Audio/les-iles-salomon-6fa813.m4a)
+[🔊 lez‿il salɔmɔ̃](Media/les-iles-salomon-6fa813.m4a)
 
 **les Îles Salomon** · *명사 · 여성*
 

@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le renseignement"]
 ---
-un renseignement [🔊 œ̃ ʁɑ̃sɛɲmɑ̃](_Audio/un-renseignement-d3d80e.m4a) · les renseignements [🔊 le ʁɑ̃sɛɲmɑ̃](_Audio/les-renseignements-0f7baa.m4a)
+un renseignement [🔊 œ̃ ʁɑ̃sɛɲmɑ̃](Media/un-renseignement-d3d80e.m4a) · les renseignements [🔊 le ʁɑ̃sɛɲmɑ̃](Media/les-renseignements-0f7baa.m4a)
 
 **le renseignement** · *명사 · 남성*
 

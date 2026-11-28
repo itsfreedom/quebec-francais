@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 mwa](_Audio/moi-8f8ad2.m4a)
+[🔊 mwa](Media/moi-8f8ad2.m4a)
 
 **moi** · *대명사*
 

@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 piʁ](_Audio/pire-4b0ccf.m4a)
+[🔊 piʁ](Media/pire-4b0ccf.m4a)
 
 **pire** · *형용사 · 남성*
 

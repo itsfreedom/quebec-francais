@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 duz](_Audio/douze-e3ca7f.m4a)
+[🔊 duz](Media/douze-e3ca7f.m4a)
 
 **douze** · *숫자*
 

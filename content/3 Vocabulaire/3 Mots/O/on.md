@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɔ̃](_Audio/on-ed2b5c.m4a)
+[🔊 ɔ̃](Media/on-ed2b5c.m4a)
 
 **on** · *대명사*
 

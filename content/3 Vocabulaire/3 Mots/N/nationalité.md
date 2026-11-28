@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["nationalite", "la nationalité"]
 ---
-une nationalité [🔊 yn nasjɔnalite](_Audio/une-nationalite-6da5ef.m4a) · les nationalités [🔊 le nasjɔnalite](_Audio/les-nationalites-7d4aff.m4a)
+une nationalité [🔊 yn nasjɔnalite](Media/une-nationalite-6da5ef.m4a) · les nationalités [🔊 le nasjɔnalite](Media/les-nationalites-7d4aff.m4a)
 
 **la nationalité** · *명사 · 여성*
 

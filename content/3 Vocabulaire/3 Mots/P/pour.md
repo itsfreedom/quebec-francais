@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 puʁ](_Audio/pour-37670f.m4a)
+[🔊 puʁ](Media/pour-37670f.m4a)
 
 **pour** · *전치사*
 

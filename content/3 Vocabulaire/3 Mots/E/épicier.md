@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["epicier", "l'épicier"]
 ---
-l'épicier [🔊 lepisje](_Audio/l-epicier-4bfe57.m4a) · un épicier [🔊 œ̃n‿episje](_Audio/un-epicier-159234.m4a) · les épiciers [🔊 lez‿episje](_Audio/les-epiciers-ef8d43.m4a)
+l'épicier [🔊 lepisje](Media/l-epicier-4bfe57.m4a) · un épicier [🔊 œ̃n‿episje](Media/un-epicier-159234.m4a) · les épiciers [🔊 lez‿episje](Media/les-epiciers-ef8d43.m4a)
 
 **l'épicier** · *명사 · 남성* · 여성형 **épicière**
 
@@ -41,7 +41,7 @@ l'épicier [🔊 lepisje](_Audio/l-epicier-4bfe57.m4a) · un épicier [🔊 œ̃
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| épicière | [🔊 episjɛʁ](_Audio/epiciere-437c98.m4a) | 여성형 |
+| épicière | [🔊 episjɛʁ](Media/epiciere-437c98.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 남성 → 여성: -er → **-ère** [e] → [ɛʁ]

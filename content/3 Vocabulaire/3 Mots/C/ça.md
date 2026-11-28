@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["ca"]
 ---
-[🔊 sa](_Audio/ca-25596d.m4a)
+[🔊 sa](Media/ca-25596d.m4a)
 
 **ça** · *대명사*
 

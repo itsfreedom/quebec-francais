@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 sis](_Audio/six-f52b5e.m4a)
+[🔊 sis](Media/six-f52b5e.m4a)
 
 **six** · *숫자*
 

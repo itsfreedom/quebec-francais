@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 maljɛ̃](_Audio/malien-08c366.m4a)
+[🔊 maljɛ̃](Media/malien-08c366.m4a)
 
 **malien** · *형용사 · 남성* · 여성형 **malienne**
 
@@ -41,7 +41,7 @@ aliases: []
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| malienne | [🔊 maljɛn](_Audio/malienne-541904.m4a) | 여성형 |
+| malienne | [🔊 maljɛn](Media/malienne-541904.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

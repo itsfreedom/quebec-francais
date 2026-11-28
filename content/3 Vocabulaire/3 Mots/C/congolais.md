@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kɔ̃ɡɔlɛ](_Audio/congolais-beb067.m4a)
+[🔊 kɔ̃ɡɔlɛ](Media/congolais-beb067.m4a)
 
 **congolais** · *형용사 · 남성* · 여성형 **congolaise**
 
@@ -41,7 +41,7 @@ aliases: []
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| congolaise | [🔊 kɔ̃ɡɔlɛz](_Audio/congolaise-0c0b46.m4a) | 여성형 |
+| congolaise | [🔊 kɔ̃ɡɔlɛz](Media/congolaise-0c0b46.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

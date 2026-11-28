@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 dy](_Audio/du-13a014.m4a)
+[🔊 dy](Media/du-13a014.m4a)
 
 **du** · *전치사*
 

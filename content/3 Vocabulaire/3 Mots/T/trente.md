@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 tʁɑ̃t](_Audio/trente-9b61ba.m4a)
+[🔊 tʁɑ̃t](Media/trente-9b61ba.m4a)
 
 **trente** · *숫자*
 

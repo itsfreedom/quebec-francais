@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le parent"]
 ---
-un parent [🔊 œ̃ paʁɑ̃](_Audio/un-parent-bbeafc.m4a) · les parents [🔊 le paʁɑ̃](_Audio/les-parents-dee833.m4a)
+un parent [🔊 œ̃ paʁɑ̃](Media/un-parent-bbeafc.m4a) · les parents [🔊 le paʁɑ̃](Media/les-parents-dee833.m4a)
 
 **le parent** · *명사 · 남성*
 

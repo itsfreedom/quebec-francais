@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le chercheur"]
 ---
-un chercheur [🔊 œ̃ ʃɛʁʃœʁ](_Audio/un-chercheur-378a51.m4a) · les chercheurs [🔊 le ʃɛʁʃœʁ](_Audio/les-chercheurs-8fe6fb.m4a)
+un chercheur [🔊 œ̃ ʃɛʁʃœʁ](Media/un-chercheur-378a51.m4a) · les chercheurs [🔊 le ʃɛʁʃœʁ](Media/les-chercheurs-8fe6fb.m4a)
 
 **le chercheur** · *명사 · 남성* · 여성형 **chercheuse**
 
@@ -41,7 +41,7 @@ un chercheur [🔊 œ̃ ʃɛʁʃœʁ](_Audio/un-chercheur-378a51.m4a) · les che
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| chercheuse | [🔊 ʃɛʁʃøz](_Audio/chercheuse-e5d990.m4a) | 여성형 |
+| chercheuse | [🔊 ʃɛʁʃøz](Media/chercheuse-e5d990.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 남성 → 여성: -eur [œʁ] → **-euse** [øz]

@@ -29,7 +29,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɑ̃](_Audio/en-9cfefe.m4a)
+[🔊 ɑ̃](Media/en-9cfefe.m4a)
 
 **en** · *전치사*
 

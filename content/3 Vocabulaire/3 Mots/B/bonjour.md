@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 bɔ̃ʒuʁ](_Audio/bonjour-f02368.m4a)
+[🔊 bɔ̃ʒuʁ](Media/bonjour-f02368.m4a)
 
 **bonjour** · *감탄사*
 

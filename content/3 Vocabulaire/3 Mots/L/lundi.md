@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le lundi"]
 ---
-[🔊 lə lœ̃di](_Audio/le-lundi-7499e0.m4a)
+[🔊 lə lœ̃di](Media/le-lundi-7499e0.m4a)
 
 **le lundi** · *명사 · 남성*
 

@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le chum"]
 ---
-un chum [🔊 œ̃ tʃɔm](_Audio/un-chum-297b9c.m4a) · les chums [🔊 le tʃɔm](_Audio/les-chums-9c9d93.m4a)
+un chum [🔊 œ̃ tʃɔm](Media/un-chum-297b9c.m4a) · les chums [🔊 le tʃɔm](Media/les-chums-9c9d93.m4a)
 
 **le chum** · *명사 · 남성*
 

@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʒɥɛ̃](_Audio/juin-2bc13d.m4a)
+[🔊 ʒɥɛ̃](Media/juin-2bc13d.m4a)
 
 **juin** · *명사 · 남성*
 

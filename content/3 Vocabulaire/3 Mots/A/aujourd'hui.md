@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["aujourdhui"]
 ---
-[🔊 oʒuʁdɥi](_Audio/aujourd-hui-874ced.m4a)
+[🔊 oʒuʁdɥi](Media/aujourd-hui-874ced.m4a)
 
 **aujourd'hui** · *부사*
 

@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'exemple"]
 ---
-l'exemple [🔊 lɛɡzɑ̃pl](_Audio/l-exemple-3a059d.m4a) · un exemple [🔊 œ̃n‿ɛɡzɑ̃pl](_Audio/un-exemple-06f2dd.m4a) · les exemples [🔊 lez‿ɛɡzɑ̃pl](_Audio/les-exemples-6151f5.m4a)
+l'exemple [🔊 lɛɡzɑ̃pl](Media/l-exemple-3a059d.m4a) · un exemple [🔊 œ̃n‿ɛɡzɑ̃pl](Media/un-exemple-06f2dd.m4a) · les exemples [🔊 lez‿ɛɡzɑ̃pl](Media/les-exemples-6151f5.m4a)
 
 **l'exemple** · *명사 · 남성*
 

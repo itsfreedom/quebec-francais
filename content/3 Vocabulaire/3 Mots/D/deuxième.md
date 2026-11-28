@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["deuxieme"]
 ---
-[🔊 døzjɛm](_Audio/deuxieme-0d69c6.m4a)
+[🔊 døzjɛm](Media/deuxieme-0d69c6.m4a)
 
 **deuxième** · *형용사 · 남녀 공통*
 

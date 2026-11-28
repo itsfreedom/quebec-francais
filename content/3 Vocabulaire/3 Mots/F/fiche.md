@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la fiche"]
 ---
-une fiche [🔊 yn fiʃ](_Audio/une-fiche-307514.m4a) · les fiches [🔊 le fiʃ](_Audio/les-fiches-58c562.m4a)
+une fiche [🔊 yn fiʃ](Media/une-fiche-307514.m4a) · les fiches [🔊 le fiʃ](Media/les-fiches-58c562.m4a)
 
 **la fiche** · *명사 · 여성*
 

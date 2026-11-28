@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 italjɛ̃](_Audio/italien-19cb29.m4a)
+[🔊 italjɛ̃](Media/italien-19cb29.m4a)
 
 **italien** · *형용사 · 남성* · 여성형 **italienne**
 

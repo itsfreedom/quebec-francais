@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le tour"]
 ---
-un tour [🔊 œ̃ tuʁ](_Audio/un-tour-05953c.m4a) · les tours [🔊 le tuʁ](_Audio/les-tours-d01ed5.m4a)
+un tour [🔊 œ̃ tuʁ](Media/un-tour-05953c.m4a) · les tours [🔊 le tuʁ](Media/les-tours-d01ed5.m4a)
 
 **le tour** · *명사 · 남성*
 

@@ -25,7 +25,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["the", "le thé"]
 ---
-[🔊 lə te](_Audio/le-the-9a06bd.m4a)
+[🔊 lə te](Media/le-the-9a06bd.m4a)
 
 **le thé** · *명사 · 남성*
 

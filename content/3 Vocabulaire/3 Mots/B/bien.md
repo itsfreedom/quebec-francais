@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 bjɛ̃](_Audio/bien-67d6c2.m4a)
+[🔊 bjɛ̃](Media/bien-67d6c2.m4a)
 
 **bien** · *부사*
 

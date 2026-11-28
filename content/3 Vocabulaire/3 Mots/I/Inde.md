@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["inde", "l'Inde"]
 ---
-[🔊 lɛ̃d](_Audio/l-inde-5bbe79.m4a)
+[🔊 lɛ̃d](Media/l-inde-5bbe79.m4a)
 
 **l'Inde** · *명사 · 여성*
 

@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kuku](_Audio/coucou-721a9b.m4a)
+[🔊 kuku](Media/coucou-721a9b.m4a)
 
 **coucou** · *감탄사*
 

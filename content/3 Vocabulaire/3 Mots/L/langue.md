@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la langue"]
 ---
-une langue [🔊 yn lɑ̃ɡ](_Audio/une-langue-882f02.m4a) · les langues [🔊 le lɑ̃ɡ](_Audio/les-langues-1e4c89.m4a)
+une langue [🔊 yn lɑ̃ɡ](Media/une-langue-882f02.m4a) · les langues [🔊 le lɑ̃ɡ](Media/les-langues-1e4c89.m4a)
 
 **la langue** · *명사 · 여성*
 

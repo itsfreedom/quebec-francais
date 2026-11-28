@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["australie", "l'Australie"]
 ---
-[🔊 lostʁali](_Audio/l-australie-dbe61b.m4a)
+[🔊 lostʁali](Media/l-australie-dbe61b.m4a)
 
 **l'Australie** · *명사 · 여성*
 

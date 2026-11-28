@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 e](_Audio/et-4de1b7.m4a)
+[🔊 e](Media/et-4de1b7.m4a)
 
 **et** · *접속사*
 

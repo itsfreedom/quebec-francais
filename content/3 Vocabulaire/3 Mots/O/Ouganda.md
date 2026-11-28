@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["ouganda", "l'Ouganda"]
 ---
-[🔊 luɡɑ̃da](_Audio/l-ouganda-d8b14d.m4a)
+[🔊 luɡɑ̃da](Media/l-ouganda-d8b14d.m4a)
 
 **l'Ouganda** · *명사 · 남성*
 

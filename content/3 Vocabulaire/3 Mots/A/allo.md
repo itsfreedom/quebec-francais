@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 alo](_Audio/allo-ce92c2.m4a)
+[🔊 alo](Media/allo-ce92c2.m4a)
 
 **allo** · *감탄사*
 

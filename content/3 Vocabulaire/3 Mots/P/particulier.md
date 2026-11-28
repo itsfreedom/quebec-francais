@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 paʁtikylje](_Audio/particulier-1f4165.m4a)
+[🔊 paʁtikylje](Media/particulier-1f4165.m4a)
 
 **particulier** · *형용사 · 남성* · 여성형 **particulière**
 

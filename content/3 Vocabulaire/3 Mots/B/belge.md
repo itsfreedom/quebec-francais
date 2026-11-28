@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 bɛlʒ](_Audio/belge-4315c9.m4a)
+[🔊 bɛlʒ](Media/belge-4315c9.m4a)
 
 **belge** · *형용사 · 남녀 공통*
 

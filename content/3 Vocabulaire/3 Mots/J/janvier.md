@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʒɑ̃vje](_Audio/janvier-76951e.m4a)
+[🔊 ʒɑ̃vje](Media/janvier-76951e.m4a)
 
 **janvier** · *명사 · 남성*
 

@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le technicien"]
 ---
-un technicien [🔊 œ̃ tɛknisjɛ̃](_Audio/un-technicien-6c502b.m4a) · les techniciens [🔊 le tɛknisjɛ̃](_Audio/les-techniciens-1b654e.m4a)
+un technicien [🔊 œ̃ tɛknisjɛ̃](Media/un-technicien-6c502b.m4a) · les techniciens [🔊 le tɛknisjɛ̃](Media/les-techniciens-1b654e.m4a)
 
 **le technicien** · *명사 · 남성* · 여성형 **technicienne**
 
@@ -41,7 +41,7 @@ un technicien [🔊 œ̃ tɛknisjɛ̃](_Audio/un-technicien-6c502b.m4a) · les t
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| technicienne | [🔊 tɛknisjɛn](_Audio/technicienne-e5eab9.m4a) | 여성형 |
+| technicienne | [🔊 tɛknisjɛn](Media/technicienne-e5eab9.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 남성 → 여성: -ien [jɛ̃] → **-ienne** [jɛn]

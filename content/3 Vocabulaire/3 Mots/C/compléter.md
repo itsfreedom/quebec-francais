@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["completer"]
 ---
-[🔊 kɔ̃plete](_Audio/completer-211691.m4a)
+[🔊 kɔ̃plete](Media/completer-211691.m4a)
 
 **compléter** · *동사*
 
@@ -42,7 +42,7 @@ aliases: ["completer"]
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| complétez | [🔊 kɔ̃plete](_Audio/completez-338dae.m4a) | 채우세요 |
+| complétez | [🔊 kɔ̃plete](Media/completez-338dae.m4a) | 채우세요 |
 
 ## 발음 · 쓰임
 명령형 → [[04 Impératif|Impératif]]

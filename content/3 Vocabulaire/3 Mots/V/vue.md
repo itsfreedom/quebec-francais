@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la vue"]
 ---
-[🔊 la vy](_Audio/la-vue-797002.m4a)
+[🔊 la vy](Media/la-vue-797002.m4a)
 
 **la vue** · *명사 · 여성*
 

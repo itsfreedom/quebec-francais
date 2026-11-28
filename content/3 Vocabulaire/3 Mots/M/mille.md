@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 mil](_Audio/mille-cd827c.m4a)
+[🔊 mil](Media/mille-cd827c.m4a)
 
 **mille** · *숫자*
 

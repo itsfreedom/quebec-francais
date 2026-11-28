@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le sexe"]
 ---
-[🔊 lə sɛks](_Audio/le-sexe-cf145e.m4a)
+[🔊 lə sɛks](Media/le-sexe-cf145e.m4a)
 
 **le sexe** · *명사 · 남성*
 

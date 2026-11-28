@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kə](_Audio/que-8cfbcf.m4a)
+[🔊 kə](Media/que-8cfbcf.m4a)
 
 **que** · *접속사*
 

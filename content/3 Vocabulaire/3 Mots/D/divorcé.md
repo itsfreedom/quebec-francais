@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["divorce"]
 ---
-[🔊 divɔʁse](_Audio/divorce-4332d5.m4a)
+[🔊 divɔʁse](Media/divorce-4332d5.m4a)
 
 **divorcé** · *형용사 · 남성* · 여성형 **divorcée**
 

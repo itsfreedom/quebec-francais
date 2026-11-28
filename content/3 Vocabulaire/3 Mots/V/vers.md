@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 vɛʁ](_Audio/vers-3bae61.m4a)
+[🔊 vɛʁ](Media/vers-3bae61.m4a)
 
 **vers** · *전치사*
 

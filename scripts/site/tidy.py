@@ -18,7 +18,7 @@ def set_title(t,title):
 # 1) 색인 노트 → 폴더 index.md
 IDX={}
 for d,dirs,files in os.walk(Q):
-    if '/_Audio' in d+'/' or d==Q: continue
+    if '/Media' in d+'/' or d==Q: continue
     rel=os.path.relpath(d,Q)
     zero=[f for f in files if f.startswith('00 ') and f.endswith('.md')] or [f for f in files if f==os.path.basename(d)+'.md']
     if zero:
@@ -93,7 +93,7 @@ def children(d):
     items=[]
     for n in sorted(os.listdir(d),key=lambda s:[int(x) if x.isdigit() else x.lower() for x in re.split(r'(\d+)',s)]):
         p=f'{d}/{n}'; rel=os.path.relpath(p,Q)
-        if os.path.isdir(p) and n!='_Audio': items.append(f'- 📁 [[{rel}/index|{strip(n)}]]')
+        if os.path.isdir(p) and n!='Media': items.append(f'- 📁 [[{rel}/index|{strip(n)}]]')
         elif n.endswith('.md') and n!='index.md':
             m=FM.match(open(p).read()); tt=re.search(r'(?m)^title:\s*"?(.*?)"?\s*$',m.group(1)).group(1) if m else strip(n[:-3])
             items.append(f'- [[{rel[:-3]}|{tt}]]')

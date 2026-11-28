@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le cellulaire"]
 ---
-un cellulaire [🔊 œ̃ selylɛʁ](_Audio/un-cellulaire-cbbe76.m4a) · les cellulaires [🔊 le selylɛʁ](_Audio/les-cellulaires-c3d361.m4a)
+un cellulaire [🔊 œ̃ selylɛʁ](Media/un-cellulaire-cbbe76.m4a) · les cellulaires [🔊 le selylɛʁ](Media/les-cellulaires-c3d361.m4a)
 
 **le cellulaire** · *명사 · 남성*
 

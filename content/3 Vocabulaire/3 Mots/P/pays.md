@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le pays"]
 ---
-un pays [🔊 œ̃ pei](_Audio/un-pays-0a3c21.m4a) · les pays [🔊 le pei](_Audio/les-pays-282d37.m4a)
+un pays [🔊 œ̃ pei](Media/un-pays-0a3c21.m4a) · les pays [🔊 le pei](Media/les-pays-282d37.m4a)
 
 **le pays** · *명사 · 남성*
 

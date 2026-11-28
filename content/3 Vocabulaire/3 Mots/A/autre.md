@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 otʁ](_Audio/autre-c8f538.m4a)
+[🔊 otʁ](Media/autre-c8f538.m4a)
 
 **autre** · *형용사 · 남녀 공통*
 

@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["fleche", "la flèche"]
 ---
-une flèche [🔊 yn flɛʃ](_Audio/une-fleche-d866e0.m4a) · les flèches [🔊 le flɛʃ](_Audio/les-fleches-b951b9.m4a)
+une flèche [🔊 yn flɛʃ](Media/une-fleche-d866e0.m4a) · les flèches [🔊 le flɛʃ](Media/les-fleches-b951b9.m4a)
 
 **la flèche** · *명사 · 여성*
 

@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʁjɛ̃](_Audio/rien-8dda99.m4a)
+[🔊 ʁjɛ̃](Media/rien-8dda99.m4a)
 
 **rien** · *대명사*
 

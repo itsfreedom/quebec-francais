@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["epeler"]
 ---
-[🔊 eple](_Audio/epeler-3c02b8.m4a)
+[🔊 eple](Media/epeler-3c02b8.m4a)
 
 **épeler** · *동사*
 
@@ -41,7 +41,7 @@ aliases: ["epeler"]
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| épeler votre prénom | [🔊 eple vɔtʁ pʁenɔ̃](_Audio/epeler-votre-prenom-318be5.m4a) | 이름 철자 말하기 |
+| épeler votre prénom | [🔊 eple vɔtʁ pʁenɔ̃](Media/epeler-votre-prenom-318be5.m4a) | 이름 철자 말하기 |
 
 ## 발음 · 쓰임
 글자를 하나씩 불러요: H-i-b-a ([[01 Alphabet|Alphabet]])

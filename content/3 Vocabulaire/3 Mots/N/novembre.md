@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 nɔvɑ̃bʁ](_Audio/novembre-732cad.m4a)
+[🔊 nɔvɑ̃bʁ](Media/novembre-732cad.m4a)
 
 **novembre** · *명사 · 남성*
 

@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɛ̃dike](_Audio/indiquer-841bdd.m4a)
+[🔊 ɛ̃dike](Media/indiquer-841bdd.m4a)
 
 **indiquer** · *동사*
 

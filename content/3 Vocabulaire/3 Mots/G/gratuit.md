@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɡʁatɥi](_Audio/gratuit-59a8c7.m4a)
+[🔊 ɡʁatɥi](Media/gratuit-59a8c7.m4a)
 
 **gratuit** · *형용사 · 남성* · 여성형 **gratuite**
 

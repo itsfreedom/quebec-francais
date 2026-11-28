@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["algerien"]
 ---
-[🔊 alʒeʁjɛ̃](_Audio/algerien-293978.m4a)
+[🔊 alʒeʁjɛ̃](Media/algerien-293978.m4a)
 
 **algérien** · *형용사 · 남성* · 여성형 **algérienne**
 
@@ -41,7 +41,7 @@ aliases: ["algerien"]
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| algérienne | [🔊 alʒeʁjɛn](_Audio/algerienne-7e51d0.m4a) | 여성형 |
+| algérienne | [🔊 alʒeʁjɛn](Media/algerienne-7e51d0.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

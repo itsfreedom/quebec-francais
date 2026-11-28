@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["regulier"]
 ---
-[🔊 ʁeɡylje](_Audio/regulier-8f9905.m4a)
+[🔊 ʁeɡylje](Media/regulier-8f9905.m4a)
 
 **régulier** · *형용사 · 남성* · 여성형 **régulière**
 

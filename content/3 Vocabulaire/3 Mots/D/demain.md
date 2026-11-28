@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 dəmɛ̃](_Audio/demain-2fdb30.m4a)
+[🔊 dəmɛ̃](Media/demain-2fdb30.m4a)
 
 **demain** · *부사*
 

@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 bɔ̃swaʁ](_Audio/bonsoir-b9a6d0.m4a)
+[🔊 bɔ̃swaʁ](Media/bonsoir-b9a6d0.m4a)
 
 **bonsoir** · *감탄사*
 

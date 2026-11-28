@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʁys](_Audio/russe-6f79c3.m4a)
+[🔊 ʁys](Media/russe-6f79c3.m4a)
 
 **russe** · *형용사 · 남녀 공통*
 

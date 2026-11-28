@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 adɔʁabl](_Audio/adorable-08b38d.m4a)
+[🔊 adɔʁabl](Media/adorable-08b38d.m4a)
 
 **adorable** · *형용사 · 남녀 공통*
 

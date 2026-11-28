@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le/la pianiste"]
 ---
-un pianiste [🔊 œ̃ pjanist](_Audio/un-pianiste-b8c731.m4a) · une pianiste [🔊 yn pjanist](_Audio/une-pianiste-5cf9fc.m4a) · les pianistes [🔊 le pjanist](_Audio/les-pianistes-3324c1.m4a)
+un pianiste [🔊 œ̃ pjanist](Media/un-pianiste-b8c731.m4a) · une pianiste [🔊 yn pjanist](Media/une-pianiste-5cf9fc.m4a) · les pianistes [🔊 le pjanist](Media/les-pianistes-3324c1.m4a)
 
 **le/la pianiste** · *명사 · 남녀 공통*
 

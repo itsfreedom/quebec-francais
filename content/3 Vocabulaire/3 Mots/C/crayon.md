@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le crayon"]
 ---
-un crayon [🔊 œ̃ kʁɛjɔ̃](_Audio/un-crayon-2b77b7.m4a) · les crayons [🔊 le kʁɛjɔ̃](_Audio/les-crayons-794ec1.m4a)
+un crayon [🔊 œ̃ kʁɛjɔ̃](Media/un-crayon-2b77b7.m4a) · les crayons [🔊 le kʁɛjɔ̃](Media/les-crayons-794ec1.m4a)
 
 **le crayon** · *명사 · 남성*
 

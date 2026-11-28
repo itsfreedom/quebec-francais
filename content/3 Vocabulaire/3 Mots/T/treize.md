@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 tʁɛz](_Audio/treize-c26f75.m4a)
+[🔊 tʁɛz](Media/treize-c26f75.m4a)
 
 **treize** · *숫자*
 

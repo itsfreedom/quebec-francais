@@ -25,7 +25,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 le](_Audio/les-3f816a.m4a)
+[🔊 le](Media/les-3f816a.m4a)
 
 **les** · *관사*
 

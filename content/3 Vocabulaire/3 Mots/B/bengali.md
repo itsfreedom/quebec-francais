@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le bengali"]
 ---
-[🔊 lə bɛ̃ɡali](_Audio/le-bengali-e0de4e.m4a)
+[🔊 lə bɛ̃ɡali](Media/le-bengali-e0de4e.m4a)
 
 **le bengali** · *명사 · 남성*
 

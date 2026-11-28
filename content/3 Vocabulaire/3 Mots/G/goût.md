@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["gout", "le goût"]
 ---
-[🔊 lə gu](_Audio/le-gout-03d1a0.m4a)
+[🔊 lə gu](Media/le-gout-03d1a0.m4a)
 
 **le goût** · *명사 · 남성*
 

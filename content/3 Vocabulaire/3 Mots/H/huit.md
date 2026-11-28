@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɥit](_Audio/huit-0a753c.m4a)
+[🔊 ɥit](Media/huit-0a753c.m4a)
 
 **huit** · *숫자*
 

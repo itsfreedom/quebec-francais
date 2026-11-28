@@ -25,7 +25,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 sɛt](_Audio/cette-8d204a.m4a)
+[🔊 sɛt](Media/cette-8d204a.m4a)
 
 **cette** · *한정사 · 여성*
 

@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["uruguay", "l'Uruguay"]
 ---
-[🔊 lyʁyɡwɛ](_Audio/l-uruguay-debb80.m4a)
+[🔊 lyʁyɡwɛ](Media/l-uruguay-debb80.m4a)
 
 **l'Uruguay** · *명사 · 남성*
 

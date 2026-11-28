@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["gateau", "le gâteau"]
 ---
-un gâteau [🔊 œ̃ gɑto](_Audio/un-gateau-9e34dd.m4a) · les gâteaux [🔊 le gɑto](_Audio/les-gateaux-a04b35.m4a)
+un gâteau [🔊 œ̃ gɑto](Media/un-gateau-9e34dd.m4a) · les gâteaux [🔊 le gɑto](Media/les-gateaux-a04b35.m4a)
 
 **le gâteau** · *명사 · 남성*
 

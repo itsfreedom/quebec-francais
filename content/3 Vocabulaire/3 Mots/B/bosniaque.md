@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 bɔsnjak](_Audio/bosniaque-970eb3.m4a)
+[🔊 bɔsnjak](Media/bosniaque-970eb3.m4a)
 
 **bosniaque** · *형용사 · 남녀 공통*
 

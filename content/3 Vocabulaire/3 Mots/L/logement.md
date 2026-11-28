@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le logement"]
 ---
-un logement [🔊 œ̃ lɔʒmɑ̃](_Audio/un-logement-d4da5e.m4a) · les logements [🔊 le lɔʒmɑ̃](_Audio/les-logements-e902b3.m4a)
+un logement [🔊 œ̃ lɔʒmɑ̃](Media/un-logement-d4da5e.m4a) · les logements [🔊 le lɔʒmɑ̃](Media/les-logements-e902b3.m4a)
 
 **le logement** · *명사 · 남성*
 

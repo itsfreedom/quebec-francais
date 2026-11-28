@@ -25,7 +25,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 syʁ](_Audio/sur-a587b1.m4a)
+[🔊 syʁ](Media/sur-a587b1.m4a)
 
 **sur** · *전치사*
 

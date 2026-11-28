@@ -31,7 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["hote", "l'hôte"]
 ---
-l'hôte [🔊 lot](_Audio/l-hote-67f984.m4a) · un hôte [🔊 œ̃n‿ot](_Audio/un-hote-682d2d.m4a) · les hôtes [🔊 lez‿ot](_Audio/les-hotes-a0accf.m4a)
+l'hôte [🔊 lot](Media/l-hote-67f984.m4a) · un hôte [🔊 œ̃n‿ot](Media/un-hote-682d2d.m4a) · les hôtes [🔊 lez‿ot](Media/les-hotes-a0accf.m4a)
 
 **l'hôte** · *명사 · 남성* · 여성형 **hôtesse**
 
@@ -43,7 +43,7 @@ l'hôte [🔊 lot](_Audio/l-hote-67f984.m4a) · un hôte [🔊 œ̃n‿ot](_Audi
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| hôtesse | [🔊 otɛs](_Audio/hotesse-c37a08.m4a) | 여성형 |
+| hôtesse | [🔊 otɛs](Media/hotesse-c37a08.m4a) | 여성형 |
 
 ## 예문
 - **Saluer l'hôte ou l'hôtesse.** — 주인에게 인사하기.

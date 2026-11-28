@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["montreal"]
 ---
-[🔊 mɔ̃ʁeal](_Audio/montreal-6c9b44.m4a)
+[🔊 mɔ̃ʁeal](Media/montreal-6c9b44.m4a)
 
 **Montréal** · *명사 · 여성*
 

@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kɑ̃](_Audio/quand-ece202.m4a)
+[🔊 kɑ̃](Media/quand-ece202.m4a)
 
 **quand** · *부사*
 

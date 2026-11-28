@@ -13,7 +13,7 @@ origin: "class"
 tags: [francisation, sentence]
 aliases: ["le-dernier-invite"]
 ---
-# Le dernier invité : Charles. [🔊](_Audio/le-dernier-invite-charles-f87900.m4a)
+# Le dernier invité : Charles. [🔊](Media/le-dernier-invite-charles-f87900.m4a)
 
 👉 마지막 손님, 샤를이에요.
 

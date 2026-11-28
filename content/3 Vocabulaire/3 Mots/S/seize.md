@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 sɛz](_Audio/seize-859446.m4a)
+[🔊 sɛz](Media/seize-859446.m4a)
 
 **seize** · *숫자*
 

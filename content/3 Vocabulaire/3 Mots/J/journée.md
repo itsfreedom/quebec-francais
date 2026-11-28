@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["journee", "la journée"]
 ---
-une journée [🔊 yn ʒuʁne](_Audio/une-journee-430ef4.m4a) · les journées [🔊 le ʒuʁne](_Audio/les-journees-3f369f.m4a)
+une journée [🔊 yn ʒuʁne](Media/une-journee-430ef4.m4a) · les journées [🔊 le ʒuʁne](Media/les-journees-3f369f.m4a)
 
 **la journée** · *명사 · 여성*
 

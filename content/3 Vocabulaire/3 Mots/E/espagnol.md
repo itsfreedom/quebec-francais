@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'espagnol"]
 ---
-[🔊 lɛspaɲɔl](_Audio/l-espagnol-5a3fcd.m4a)
+[🔊 lɛspaɲɔl](Media/l-espagnol-5a3fcd.m4a)
 
 **l'espagnol** · *명사 · 남성* · 여성형 **espagnole**
 

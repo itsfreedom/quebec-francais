@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 nɔ̃](_Audio/non-14b8f0.m4a)
+[🔊 nɔ̃](Media/non-14b8f0.m4a)
 
 **non** · *부사*
 

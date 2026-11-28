@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["ecole", "l'école"]
 ---
-l'école [🔊 lekɔl](_Audio/l-ecole-883194.m4a) · une école [🔊 ynekɔl](_Audio/une-ecole-761192.m4a) · les écoles [🔊 lez‿ekɔl](_Audio/les-ecoles-17fdaa.m4a)
+l'école [🔊 lekɔl](Media/l-ecole-883194.m4a) · une école [🔊 ynekɔl](Media/une-ecole-761192.m4a) · les écoles [🔊 lez‿ekɔl](Media/les-ecoles-17fdaa.m4a)
 
 **l'école** · *명사 · 여성*
 

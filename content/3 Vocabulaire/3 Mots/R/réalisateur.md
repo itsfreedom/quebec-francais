@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["realisateur", "le réalisateur"]
 ---
-un réalisateur [🔊 œ̃ ʁealizatœʁ](_Audio/un-realisateur-fe78e1.m4a) · les réalisateurs [🔊 le ʁealizatœʁ](_Audio/les-realisateurs-8c43a9.m4a)
+un réalisateur [🔊 œ̃ ʁealizatœʁ](Media/un-realisateur-fe78e1.m4a) · les réalisateurs [🔊 le ʁealizatœʁ](Media/les-realisateurs-8c43a9.m4a)
 
 **le réalisateur** · *명사 · 남성* · 여성형 **réalisatrice**
 
@@ -41,7 +41,7 @@ un réalisateur [🔊 œ̃ ʁealizatœʁ](_Audio/un-realisateur-fe78e1.m4a) · l
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| réalisatrice | [🔊 ʁealizatʁis](_Audio/realisatrice-fd8bcd.m4a) | 여성형 |
+| réalisatrice | [🔊 ʁealizatʁis](Media/realisatrice-fd8bcd.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 남성 → 여성: -teur → **-trice** [tʁis]

@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["troisieme"]
 ---
-[🔊 tʁwazjɛm](_Audio/troisieme-659349.m4a)
+[🔊 tʁwazjɛm](Media/troisieme-659349.m4a)
 
 **troisième** · *형용사 · 남녀 공통*
 

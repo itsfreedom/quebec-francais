@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 tɔɡɔlɛ](_Audio/togolais-3643ca.m4a)
+[🔊 tɔɡɔlɛ](Media/togolais-3643ca.m4a)
 
 **togolais** · *형용사 · 남성* · 여성형 **togolaise**
 
@@ -41,7 +41,7 @@ aliases: []
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| togolaise | [🔊 tɔɡɔlɛz](_Audio/togolaise-0bb980.m4a) | 여성형 |
+| togolaise | [🔊 tɔɡɔlɛz](Media/togolaise-0bb980.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

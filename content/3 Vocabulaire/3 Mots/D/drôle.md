@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["drole"]
 ---
-[🔊 dʁol](_Audio/drole-2c3c12.m4a)
+[🔊 dʁol](Media/drole-2c3c12.m4a)
 
 **drôle** · *형용사 · 남녀 공통*
 

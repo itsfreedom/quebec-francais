@@ -25,7 +25,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["fevrier"]
 ---
-[🔊 fevʁije](_Audio/fevrier-c83e04.m4a)
+[🔊 fevʁije](Media/fevrier-c83e04.m4a)
 
 **février** · *명사 · 남성*
 

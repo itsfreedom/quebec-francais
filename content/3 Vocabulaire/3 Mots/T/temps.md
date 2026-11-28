@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le temps"]
 ---
-[🔊 lə tɑ̃](_Audio/le-temps-802f4b.m4a)
+[🔊 lə tɑ̃](Media/le-temps-802f4b.m4a)
 
 **le temps** · *명사 · 남성*
 

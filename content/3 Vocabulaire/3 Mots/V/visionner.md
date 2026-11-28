@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 vizjɔne](_Audio/visionner-d24736.m4a)
+[🔊 vizjɔne](Media/visionner-d24736.m4a)
 
 **visionner** · *동사*
 
@@ -41,7 +41,7 @@ aliases: []
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| visionnez | [🔊 vizjɔne](_Audio/visionnez-678ea6.m4a) | (영상을) 보세요 |
+| visionnez | [🔊 vizjɔne](Media/visionnez-678ea6.m4a) | (영상을) 보세요 |
 
 ## 발음 · 쓰임
 명령형 → [[04 Impératif|Impératif]]

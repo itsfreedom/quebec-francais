@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 matɛʁnɛl](_Audio/maternel-c4570e.m4a)
+[🔊 matɛʁnɛl](Media/maternel-c4570e.m4a)
 
 **maternel** · *형용사 · 남성* · 여성형 **maternelle**
 

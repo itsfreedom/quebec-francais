@@ -13,7 +13,7 @@ origin: "class"
 tags: [francisation, sentence]
 aliases: ["deux-mois-gratuits"]
 ---
-# 250 dollars pour un an ? Ça veut dire que j'ai deux mois gratuits ? [🔊](_Audio/250-dollars-pour-un-an-ca-veut-dire-que--3a59c7.m4a)
+# 250 dollars pour un an ? Ça veut dire que j'ai deux mois gratuits ? [🔊](Media/250-dollars-pour-un-an-ca-veut-dire-que--3a59c7.m4a)
 
 🔢 deux cent cinquante dollars pour un an ? Ça veut dire que j'ai deux mois gratuits ?
 

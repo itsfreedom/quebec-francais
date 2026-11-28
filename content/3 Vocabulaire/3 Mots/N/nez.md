@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le nez"]
 ---
-un nez [🔊 œ̃ ne](_Audio/un-nez-4dd2cd.m4a) · les nez [🔊 le ne](_Audio/les-nez-95c56c.m4a)
+un nez [🔊 œ̃ ne](Media/un-nez-4dd2cd.m4a) · les nez [🔊 le ne](Media/les-nez-95c56c.m4a)
 
 **le nez** · *명사 · 남성*
 

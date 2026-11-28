@@ -9,21 +9,21 @@ origin: "class"
 tags: [francisation, dialogue]
 aliases: ["어학원 등록"]
 ---
-[▶ 이어서 듣기 (문장 사이 3초)](_Audio/dialogue-au-secretariat-e15726.m4a) · 문장 끝 🔊를 누르면 그 문장만 들려요
+[▶ 이어서 듣기 (문장 사이 3초)](Media/dialogue-au-secretariat-e15726.m4a) · 문장 끝 🔊를 누르면 그 문장만 들려요
 
-> **La secrétaire** : Bonjour, c'est pour l'inscription ? [🔊](_Audio/bonjour-c-est-pour-l-inscription-c181e1.m4a)
-> **Moi** : Oui. [🔊](_Audio/oui-057db2.m4a)
-> **La secrétaire** : Quel est votre nom ? [🔊](_Audio/quel-est-votre-nom-f6fa8f.m4a)
-> **Moi** : Mon nom est Minsu Kim. K-I-M. [🔊](_Audio/mon-nom-est-minsu-kim-k-i-m-2d46c6.m4a)
-> **La secrétaire** : De quel pays venez-vous ? [🔊](_Audio/de-quel-pays-venez-vous-0db8cf.m4a)
-> **Moi** : Je viens de la Corée. [🔊](_Audio/je-viens-de-la-coree-ca05a0.m4a)
-> **La secrétaire** : Quel âge avez-vous ? [🔊](_Audio/quel-age-avez-vous-0b5cb9.m4a)
-> **Moi** : J'ai quarante-cinq ans. [🔊](_Audio/j-ai-quarante-cinq-ans-485d56.m4a)
-> **La secrétaire** : Quelle est votre adresse ? [🔊](_Audio/quelle-est-votre-adresse-8b7de9.m4a)
-> **Moi** : C'est le 22, rue Sainte-Catherine, à Montréal. [🔊](_Audio/c-est-le-22-rue-sainte-catherine-a-montr-592f49.m4a)
+> **La secrétaire** : Bonjour, c'est pour l'inscription ? [🔊](Media/bonjour-c-est-pour-l-inscription-c181e1.m4a)
+> **Moi** : Oui. [🔊](Media/oui-057db2.m4a)
+> **La secrétaire** : Quel est votre nom ? [🔊](Media/quel-est-votre-nom-f6fa8f.m4a)
+> **Moi** : Mon nom est Minsu Kim. K-I-M. [🔊](Media/mon-nom-est-minsu-kim-k-i-m-2d46c6.m4a)
+> **La secrétaire** : De quel pays venez-vous ? [🔊](Media/de-quel-pays-venez-vous-0db8cf.m4a)
+> **Moi** : Je viens de la Corée. [🔊](Media/je-viens-de-la-coree-ca05a0.m4a)
+> **La secrétaire** : Quel âge avez-vous ? [🔊](Media/quel-age-avez-vous-0b5cb9.m4a)
+> **Moi** : J'ai quarante-cinq ans. [🔊](Media/j-ai-quarante-cinq-ans-485d56.m4a)
+> **La secrétaire** : Quelle est votre adresse ? [🔊](Media/quelle-est-votre-adresse-8b7de9.m4a)
+> **Moi** : C'est le 22, rue Sainte-Catherine, à Montréal. [🔊](Media/c-est-le-22-rue-sainte-catherine-a-montr-592f49.m4a)
 > 🔢 C'est le vingt-deux, rue Sainte-Catherine, à Montréal.
-> **La secrétaire** : Quel est votre numéro de téléphone ? [🔊](_Audio/quel-est-votre-numero-de-telephone-0c4a4c.m4a)
-> **Moi** : C'est le 514 872-1242. [🔊](_Audio/c-est-le-514-872-1242-d8e2a8.m4a)
+> **La secrétaire** : Quel est votre numéro de téléphone ? [🔊](Media/quel-est-votre-numero-de-telephone-0c4a4c.m4a)
+> **Moi** : C'est le 514 872-1242. [🔊](Media/c-est-le-514-872-1242-d8e2a8.m4a)
 > 🔢 C'est le cinq un quatre, huit sept deux, un deux quatre deux.
 
 ## 포인트
@@ -51,22 +51,22 @@ aliases: ["어학원 등록"]
 > [!note]- 단어
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
-> | [[secrétariat\|le secrétariat]] | [🔊 lə səkʁetaʁja](_Audio/le-secretariat-186062.m4a) | 사무실 (학교 · 기관), 교무실 · *secretariat* |
-> | [[à]] | [🔊 a](_Audio/a-c9759c.m4a) | ~에, ~에서, ~로 |
-> | [[inscription\|une inscription]] | [🔊 ynɛ̃skʁipsjɔ̃](_Audio/une-inscription-47da0d.m4a) | 등록 · *inscription* |
-> | [[secrétaire\|un/une secrétaire]] | [🔊 œ̃ səkʁetɛʁ](_Audio/un-secretaire-973b77.m4a) | 비서, 사무 직원 · *secretary* |
-> | [[oui]] | [🔊 wi](_Audio/oui-b2a5ab.m4a) | 네 |
-> | [[quel\|quel(le)]] | [🔊 kɛl](_Audio/quel-4e1555.m4a) | 어느, 무슨 |
-> | [[nom\|un nom]] | [🔊 œ̃ nɔ̃](_Audio/un-nom-3fe218.m4a) | 이름 |
-> | [[pays\|un pays]] | [🔊 œ̃ pei](_Audio/un-pays-0a3c21.m4a) | 나라 |
-> | [[venir]] | [🔊 vəniʁ](_Audio/venir-2108a7.m4a) | 오다 |
-> | [[Corée\|la Corée]] | [🔊 la kɔʁe](_Audio/la-coree-6b5d33.m4a) | 한국 |
-> | [[âge\|l'âge]] (m.) | [🔊 lɑʒ](_Audio/l-age-88a520.m4a) | 나이 · *age* |
-> | [[avoir]] | [🔊 avwaʁ](_Audio/avoir-f6d928.m4a) | 가지다, 있다 |
-> | [[an\|un an]] | [🔊 œ̃n‿ɑ̃](_Audio/un-an-4e5605.m4a) | 해, 살 (나이) |
-> | [[adresse\|une adresse]] | [🔊 ynadʁɛs](_Audio/une-adresse-9f738b.m4a) | 주소 · *address* |
-> | [[rue\|une rue]] | [🔊 yn ʁy](_Audio/une-rue-ae1aaa.m4a) | 길, 거리 |
-> | [[numéro\|un numéro]] | [🔊 œ̃ nymeʁo](_Audio/un-numero-51f314.m4a) | 번호 |
-> | [[téléphone\|un téléphone]] | [🔊 œ̃ telefɔn](_Audio/un-telephone-bdd741.m4a) | 전화 · *telephone* |
+> | [[secrétariat\|le secrétariat]] | [🔊 lə səkʁetaʁja](Media/le-secretariat-186062.m4a) | 사무실 (학교 · 기관), 교무실 · *secretariat* |
+> | [[à]] | [🔊 a](Media/a-c9759c.m4a) | ~에, ~에서, ~로 |
+> | [[inscription\|une inscription]] | [🔊 ynɛ̃skʁipsjɔ̃](Media/une-inscription-47da0d.m4a) | 등록 · *inscription* |
+> | [[secrétaire\|un/une secrétaire]] | [🔊 œ̃ səkʁetɛʁ](Media/un-secretaire-973b77.m4a) | 비서, 사무 직원 · *secretary* |
+> | [[oui]] | [🔊 wi](Media/oui-b2a5ab.m4a) | 네 |
+> | [[quel\|quel(le)]] | [🔊 kɛl](Media/quel-4e1555.m4a) | 어느, 무슨 |
+> | [[nom\|un nom]] | [🔊 œ̃ nɔ̃](Media/un-nom-3fe218.m4a) | 이름 |
+> | [[pays\|un pays]] | [🔊 œ̃ pei](Media/un-pays-0a3c21.m4a) | 나라 |
+> | [[venir]] | [🔊 vəniʁ](Media/venir-2108a7.m4a) | 오다 |
+> | [[Corée\|la Corée]] | [🔊 la kɔʁe](Media/la-coree-6b5d33.m4a) | 한국 |
+> | [[âge\|l'âge]] (m.) | [🔊 lɑʒ](Media/l-age-88a520.m4a) | 나이 · *age* |
+> | [[avoir]] | [🔊 avwaʁ](Media/avoir-f6d928.m4a) | 가지다, 있다 |
+> | [[an\|un an]] | [🔊 œ̃n‿ɑ̃](Media/un-an-4e5605.m4a) | 해, 살 (나이) |
+> | [[adresse\|une adresse]] | [🔊 ynadʁɛs](Media/une-adresse-9f738b.m4a) | 주소 · *address* |
+> | [[rue\|une rue]] | [🔊 yn ʁy](Media/une-rue-ae1aaa.m4a) | 길, 거리 |
+> | [[numéro\|un numéro]] | [🔊 œ̃ nymeʁo](Media/un-numero-51f314.m4a) | 번호 |
+> | [[téléphone\|un téléphone]] | [🔊 œ̃ telefɔn](Media/un-telephone-bdd741.m4a) | 전화 · *telephone* |
 
 <small>🎙 음성 · La secrétaire: 여성 · Moi: 남성</small>

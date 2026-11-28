@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 bɔlivjɛ̃](_Audio/bolivien-0779ee.m4a)
+[🔊 bɔlivjɛ̃](Media/bolivien-0779ee.m4a)
 
 **bolivien** · *형용사 · 남성* · 여성형 **bolivienne**
 
@@ -41,7 +41,7 @@ aliases: []
 ## 형태
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| bolivienne | [🔊 bɔlivjɛn](_Audio/bolivienne-4463eb.m4a) | 여성형 |
+| bolivienne | [🔊 bɔlivjɛn](Media/bolivienne-4463eb.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

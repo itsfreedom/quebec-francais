@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 vœf](_Audio/veuf-f90b2f.m4a)
+[🔊 vœf](Media/veuf-f90b2f.m4a)
 
 **veuf** · *형용사 · 남성* · 여성형 **veuve**
 

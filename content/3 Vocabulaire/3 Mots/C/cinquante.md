@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 sɛ̃kɑ̃t](_Audio/cinquante-f58059.m4a)
+[🔊 sɛ̃kɑ̃t](Media/cinquante-f58059.m4a)
 
 **cinquante** · *숫자*
 
