@@ -8,6 +8,21 @@ tags: [agir]
 - 원본: [영상](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=144) · [활동지](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=534)
 
 <video controls preload="metadata" playsinline width="100%" src="https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/pluginfile.php/225/mod_resource/content/1/N2_CO_Int-05.mp4"></video>
+
+> [!quote]- 스크립트 (불어)
+> **B** : OK, on y va, c'est l'heure.
+> **A** : Attends, j'ai pas mon portefeuille. Voyons, où est-ce que j'ai mis ça?
+> **A** : Chérie, est-ce que tu vois mon portefeuille quelque part?
+> **B** : Euh, non. Vite comme ça, je le vois pas.
+> **A** : Chérie, est-ce que tu peux m'aider à chercher un peu, s'il te plaît? On va être en retard.
+> **B** : Attends, je le vois. Sur la table, là-bas.
+> **A** : Où ça?
+> **B** : Oui, oui, regarde. Sur la table, là, à côté de la lampe, juste sur le journal.
+> **A** : Ah oui, je le vois. Merci.
+> **B** : Il n'y a pas de quoi.
+> **A** : Hé, il faudrait faire le ménage ici.
+> **B** : Ah oui. On y va.
+> **A** : Allons-y.
 - 상황: 나가려는데 지갑이 안 보여서 배우자에게 같이 찾아 달라고 해요.
 
 ## 예습

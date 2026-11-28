@@ -14,6 +14,21 @@ tags: [agir]
 **부분 1**
 
 <video controls preload="metadata" playsinline width="100%" src="https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/pluginfile.php/288/mod_resource/content/1/N2_CO_Int-04_E1.mp4"></video>
+
+> [!quote]- 스크립트 (불어)
+> **A** : Excusez-moi, monsieur.
+> **B** : Oui?
+> **A** : Oui, je cherche le bureau de poste.
+> **B** : Ah, c'est juste à côté. Tu continues tout droit jusqu'à la rue Ontario, puis à droite jusqu'au prochain coin de rue, rue Champlain.
+> **B** : Puis c'est juste là, dans la pharmacie.
+> **A** : La pharmacie? Non, non, monsieur, je cherche le bureau de poste.
+> **B** : Oui, oui, dans la pharmacie. Vous rentrez dans la pharmacie, puis vous allez jusqu'au fond, et le bureau de poste est là.
+> **A** : Ah, OK, oui, oui, je comprends. Excusez-moi.
+> **A** : Donc, je continue tout droit. Je vais jusqu'à la rue Ontario. Ensuite, je tourne à droite. Je vais jusqu'au coin de la rue Champlain. Et je vais dans la pharmacie, et le bureau de poste est au fond.
+> **B** : C'est ça.
+> **A** : OK. Je vous remercie beaucoup, monsieur.
+> **B** : De rien. Au revoir. Bonne journée.
+> **A** : Merci.
 - 상황: 여자가 지나가는 사람에게 길을 물어요. 몬트리올 거리(Papineau, Ontario, Logan…)가 나와요.
 
 ## 예습
