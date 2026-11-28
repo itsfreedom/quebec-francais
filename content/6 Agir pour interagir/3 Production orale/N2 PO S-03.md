@@ -24,4 +24,4 @@ tags: [agir]
 ## 복습
 - [ ] 집에서 학교까지 가는 길을 실제 거리 이름으로 4문장 이상 말할 수 있다
 - [ ] *jusqu'à la première rue à ta gauche*를 정확히 말할 수 있다
-- [ ](en face de la pharmacie 등)로 설명할 수 있다
+- [ ] 도착지를 랜드마크(en face de la pharmacie 등)로 설명할 수 있다
