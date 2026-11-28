@@ -37,4 +37,4 @@ tags: [agir]
 5. `cellulaire`와 `téléphone`은 각각 어떤 번호예요?
 
 ---
-[[6 Agir pour interagir/1 Compréhension écrite/index|읽기 목록]] · [[N1 CE Int-02|다음]] →
+[[6 Agir pour interagir/2 Compréhension écrite/index|읽기 목록]] · [[N1 CE Int-02|다음]] →
