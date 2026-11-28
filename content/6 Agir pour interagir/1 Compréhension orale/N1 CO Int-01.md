@@ -26,4 +26,4 @@ tags: [agir]
 4. 영상을 다시 보고, 들린 나라 이름을 2개 적어 보세요.
 
 ---
-[[6 Agir pour interagir/2 Compréhension orale/index|듣기 목록]] · [[N1 CO Int-02|다음]] →
+[[6 Agir pour interagir/1 Compréhension orale/index|듣기 목록]] · [[N1 CO Int-02|다음]] →
