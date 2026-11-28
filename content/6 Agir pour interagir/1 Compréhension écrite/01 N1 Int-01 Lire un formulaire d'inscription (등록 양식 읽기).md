@@ -1,9 +1,10 @@
 ---
-title: "N1 Int-01 — Lire un formulaire d'inscription (등록 양식 읽기)"
+title: "N1 · Int-01 — Lire un formulaire d'inscription (등록 양식 읽기)"
 tags: [agir]
 ---
 > [!quote] 출처
-> 퀘벡 정부 교재 **Agir pour interagir** (Stade 1 · Niveaux 1–2)를 보고 공부용으로 정리했어요. 활동지 · 영상은 원본 사이트에 있어요. 저작권은 원저작자에게 있어요. [원본 교재](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/course/view.php?id=4)
+> 이 노트는 퀘벡 정부 교재 **Agir pour interagir** (Français langue d'intégration, Stade 1 · Niveaux 1–2)를 보고 제가 공부용으로 정리한 것이에요. 활동지 · 영상 · 문제는 모두 원본 사이트에 있어요. 저작권은 원저작자에게 있어요.
+> 원본: [Références francisation — Agir pour interagir](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/course/view.php?id=4) (Ministère de l'Immigration, de la Francisation et de l'Intégration, 로그인 없이 볼 수 있어요)
 
 - 원본: [활동지](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=638) · [자료](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=154)
 - 상황: 대학 여름 언어 강좌 등록서를 읽고, 내 등록서도 채워 봐요.
@@ -35,6 +36,3 @@ tags: [agir]
 3. 다음 중 "이름(given name)"을 묻는 항목은? (nom / prénom)
 4. 내 정보로 한 줄 써 보기: *Je m'appelle ___. J'habite au ___, rue ___, app. ___, à Montréal.*
 5. `cellulaire`와 `téléphone`은 각각 어떤 번호예요?
-
----
-[[6 Agir pour interagir/1 Compréhension écrite/index|읽기 목록]] · [[N1 CE Int-02|다음]] →

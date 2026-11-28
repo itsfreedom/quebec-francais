@@ -1,9 +1,10 @@
 ---
-title: "N1 S-01 — S'inscrire à un cours (강좌 등록 양식 쓰기)"
+title: "N1 · S-01 — S'inscrire à un cours (강좌 등록 양식 쓰기)"
 tags: [agir]
 ---
 > [!quote] 출처
-> 퀘벡 정부 교재 **Agir pour interagir** (Stade 1 · Niveaux 1–2)를 보고 공부용으로 정리했어요. 활동지 · 영상은 원본 사이트에 있어요. 저작권은 원저작자에게 있어요. [원본 교재](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/course/view.php?id=4)
+> 이 노트는 퀘벡 정부 교재 **Agir pour interagir** (Français langue d'intégration, Stade 1 · Niveaux 1–2)를 보고 제가 공부용으로 정리한 것이에요. 활동지 · 영상 · 문제는 모두 원본 사이트에 있어요. 저작권은 원저작자에게 있어요.
+> 원본: [Références francisation — Agir pour interagir](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/course/view.php?id=4) (Ministère de l'Immigration, de la Francisation et de l'Intégration, 로그인 없이 볼 수 있어요)
 
 - 원본: [활동지](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=168)
 - 상황: 학교 창구나 웹사이트에서 등록 양식을 채워요. 관계: **formelle** (격식).
@@ -32,6 +33,3 @@ tags: [agir]
 - [ ] 전화번호는 `514 123-4567` 모양이다
 - [ ](.)을 찍었다 (boul., av., app.)
 - [ ]
-
----
-[[6 Agir pour interagir/3 Production écrite/index|쓰기 목록]] · [[N2 PE S-01|다음]] →

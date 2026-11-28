@@ -68,6 +68,8 @@ def run():
     print('audio linked',len(used),'missing',len(used-have))
     leak=[p for p in glob.glob(f'{Q}/**/*.md',recursive=True) if re.search(r'junhyung|준형|\bkye\b|계준형',open(p).read(),re.I)]
     print('pages',len(glob.glob(f'{Q}/**/*.md',recursive=True)),'leaks',leak)
+    ans=[p for p in glob.glob(f'{Q}/6 Agir pour interagir/**/*.md',recursive=True) if re.search(r'정답|\.(?:pdf|mp4)`',open(p).read())]
+    if ans: sys.exit(f'Agir 노트에 정답 · 파일 이름이 남았어요: {ans}')
 if __name__=='__main__':
     run()
     # 사이트용 정리 (번호·날짜·안내 상자·중복 빼기, 색인 노트 → 폴더 첫 화면)
