@@ -8,6 +8,20 @@ tags: [agir]
 - 원본: [영상](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=137) · [활동지](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=530)
 
 <video controls preload="metadata" playsinline width="100%" src="https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/pluginfile.php/218/mod_resource/content/1/N2_CO_Int-01.mp4"></video>
+
+> [!quote]- 스크립트 (불어)
+> **A** : Bonjour.
+> **B** : Bonjour. Comment allez-vous?
+> **A** : Très bien, vous-même?
+> **B** : Très bien. Comment puis-je vous aider?
+> **A** : J'aimerais avoir les dates d'inscription pour les cours d'espagnol, si vous les savez.
+> **B** : La période d'inscription pour les cours d'espagnol est du 1er au 24 août, inclusivement.
+> **A** : Merci. Et quels sont les horaires du secrétariat de la faculté?
+> **B** : Le secrétariat est ouvert du lundi au jeudi de 9 h à 17 h, et le vendredi de 9 h à midi.
+> **A** : Merci beaucoup. Au fait, où sont les toilettes?
+> **B** : Les toilettes sont au fond, à votre droite.
+> **A** : Merci, au revoir.
+> **B** : Au revoir.
 - 상황: 남자가 대학 학부 행정실에 스페인어 수업을 물으러 가요.
 
 ## 예습

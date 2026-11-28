@@ -9,6 +9,10 @@ tags: [agir]
 
 <video controls preload="metadata" playsinline width="100%" src="https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/pluginfile.php/217/mod_resource/content/1/N1_CO_Int-06.mp4"></video>
 
+> [!quote]- 스크립트 (불어)
+> — Merci, madame Bergeron.
+> — Ça fait plaisir.
+
 ## 예습
 | 만날 때 | 헤어질 때 | 감사 |
 |---|---|---|

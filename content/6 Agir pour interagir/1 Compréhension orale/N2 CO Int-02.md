@@ -19,6 +19,16 @@ tags: [agir]
 
 <video controls preload="metadata" playsinline width="100%" src="https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/pluginfile.php/287/mod_resource/content/1/N2_CO_Int-02_E2.mp4"></video>
 
+> [!quote]- 스크립트 (불어)
+> **A** : Excusez-moi, monsieur. Est-ce que vous savez où est le registrariat?
+> **B** : Le registrariat est au premier étage. Vous prenez l'escalier, et puis c'est là.
+> **A** : Le premier étage?
+> **B** : Oui. Donc, vous allez passer devant les ascenseurs. Juste avant la sortie, à droite, vous avez le registrariat.
+> **A** : Donc, je descends les escaliers au premier étage. Ensuite, je passe devant les ascenseurs, juste avant la sortie, et c'est à droite.
+> **B** : C'est ça.
+> **A** : Je vous remercie, monsieur.
+> **B** : De rien. Au revoir.
+
 ## 예습
 | 프랑스어 | 뜻 |
 |---|---|

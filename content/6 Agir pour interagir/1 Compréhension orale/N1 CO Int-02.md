@@ -9,6 +9,15 @@ tags: [agir]
 
 <video controls preload="metadata" playsinline width="100%" src="https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/pluginfile.php/211/mod_resource/content/1/N1_CO_Int-02.mp4"></video>
 
+> [!quote]- 스크립트 (불어)
+> Bon, maintenant, nous allons parler de l'horaire et du fonctionnement de la classe.
+> Comme vous le savez, vous avez deux cours par semaine, le lundi et le mercredi.
+> Très, très important! Le cours commence à 19 h et se termine à 22 h.
+> Il y a une pause. La pause est de 15 minutes.
+> C'est de 20 h 30 à 20 h 45.
+> La pause, ce n'est pas 20 minutes. Ce n'est pas 30 minutes. C'est 15 minutes.
+> Donc, on commence à 19 h pile.
+
 ## 예습
 | 프랑스어 | 뜻 |
 |---|---|

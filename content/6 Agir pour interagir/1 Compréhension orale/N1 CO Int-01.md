@@ -9,6 +9,35 @@ tags: [agir]
 
 <video controls preload="metadata" playsinline width="100%" src="https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/pluginfile.php/210/mod_resource/content/2/N1_CO_Int-01.mp4"></video>
 
+> [!quote]- 스크립트 (불어)
+> — Quand je serai grande, je serai ingénieure de la route.
+> — Et pourquoi ingénieure de la route?
+> — Parce que j'aime les mathématiques.
+> — Quel âge as-tu?
+> — J'ai 7 ans.
+> — D'où viens-tu?
+> — Je viens du Maroc.
+> — Très bien.
+> — J'ai pratiqué le karaté.
+> — J'ai des questions à te poser. Est-ce que tu veux parler un petit peu avec moi, s'il te plaît?
+> — Oui.
+> — Bonjour. Ça va bien?
+> — Ça va bien.
+> — Quel est ton nom?
+> — (…)
+> — Quel âge as-tu?
+> — J'ai 7 ans.
+> — De quel pays viens-tu?
+> — Du Maroc.
+> — Où as-tu appris le français? À l'école où tu allais, est-ce qu'on t'enseignait le français?
+> — Oui.
+> — Donc, tu sais lire et écrire en français?
+> — Oui.
+> — Est-ce qu'on parle arabe à la maison?
+> — Oui, on parle arabe.
+> — Tu pourrais me dire bonjour en arabe?
+> — Assalamu alaykum.
+
 ## 예습
 | 프랑스어 | 뜻 |
 |---|---|

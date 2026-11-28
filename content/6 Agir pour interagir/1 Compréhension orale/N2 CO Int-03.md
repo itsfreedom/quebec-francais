@@ -9,6 +9,20 @@ tags: [agir]
 
 <video controls preload="metadata" playsinline width="100%" src="https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/pluginfile.php/221/mod_resource/content/1/N2_CO_Int-03.mp4"></video>
 
+> [!quote]- 스크립트 (불어)
+> Bonjour tout le monde!
+> Ce matin, nous allons parler de quelque chose de très important : le fonctionnement de la classe.
+> Vous savez déjà que les cours sont du lundi au vendredi, de 8 h 30 à midi et de 1 h à 3 h 30.
+> Le matin, il y a une pause à 10 h, et l'après-midi, il y a une pause à 2 h.
+> Alors, deux choses très importantes.
+> Il est obligatoire d'arriver dans la classe à l'heure.
+> Et on doit fermer le cellulaire.
+> C'est une question de respect pour les autres étudiants et pour moi.
+> Un autre point important : si vous vous absentez, vous devez téléphoner au secrétariat pour prévenir de votre absence.
+> Et aussi, vous devez apporter un billet du médecin ou du spécialiste.
+> Est-ce que vous avez des questions?
+> — Oui, madame.
+
 ## 예습
 | 프랑스어 | 뜻 |
 |---|---|

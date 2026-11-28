@@ -9,6 +9,29 @@ tags: [agir]
 
 <video controls preload="metadata" playsinline width="100%" src="https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/pluginfile.php/212/mod_resource/content/1/N1_CO_Int-03.mp4"></video>
 
+> [!quote]- 스크립트 (불어)
+> **A** : Bonjour, madame.
+> **B** : Bonjour, entrez, entrez. Fermez la porte, s'il vous plaît.
+> **B** : Comment ça va? Ça va bien?
+> **A** : Ça va bien, merci, et vous?
+> **B** : Oui, ça va très bien. Asseyez-vous.
+> **B** : C'est quoi votre nom, déjà?
+> **A** : Liliana. Liliana Vargas.
+> **B** : Pardon, répétez, s'il vous plaît.
+> **A** : Liliana.
+> **B** : Ah oui, oui, je me rappelle, je me souviens. Vous avez une question pour moi?
+> **A** : Oui, je veux savoir : est-ce qu'il est trop tard pour faire l'inscription pour l'activité de (…)?
+> **B** : Ah non, non, non, aujourd'hui, c'est le dernier jour. Attendez. OK. Alors, épelez votre nom, s'il vous plaît.
+> **A** : L-I-L-I-A-N-A, V-A-R-G-A-S.
+> **B** : B comme « bonbon »?
+> **A** : Non, non, non. V comme « Venezuela ».
+> **B** : Ah, OK. Très bien. Donc, l'autobus part à 8 heures devant l'édifice.
+> **B** : Est-ce que c'est bon?
+> **A** : Oui, oui, oui. Merci, professeure.
+> **B** : De rien. Ça fait plaisir.
+> **A** : Au revoir. À demain.
+> **B** : Au revoir. À demain.
+
 ## 예습
 | vous (여러분/존댓말) | tu (너) | 뜻 |
 |---|---|---|
