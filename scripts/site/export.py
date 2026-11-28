@@ -25,10 +25,11 @@ def fix_common(t):
         t=re.sub(r'\[\['+k+r'(?:_[A-Za-z]+)?(?:#[^\]|]*)?\|([^\]]+)\]\]',lambda m,d=d:f'[[{d}|{m.group(1)}]]',t)
         t=re.sub(r'\[\['+k+r'(?:_[A-Za-z]+)?\]\]',f'[[{d}]]',t)
     t=re.sub(r'<!--SR:.*?-->','',t)
+    t=re.sub(r'(?m)^- 묶음 PDF:.*\n','',t)   # 볼트에만 있는 교재 묶음 PDF 링크
     return site_audio(t)
 def run():
     shutil.rmtree(Q,ignore_errors=True); os.makedirs(Q)
-    for folder in ['1 Grammaire','2 Dialogues','3 Vocabulaire','4 Phonétique']:
+    for folder in ['1 Grammaire','2 Dialogues','3 Vocabulaire','4 Phonétique','6 Agir pour interagir']:   # 6: 교재 정리 (md만, 묶음 PDF는 안 올려요)
         for p in glob.glob(f'{V}/{folder}/**/*.md',recursive=True):
             rel=os.path.relpath(p,V); out=f'{Q}/{rel}'
             os.makedirs(os.path.dirname(out),exist_ok=True)
@@ -51,7 +52,7 @@ def run():
     for f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)),'img','*.png')): shutil.copy(f,f'{Q}/수업/자료/')   # 자료에서 잘라 온 그림
     idx='---\ntitle: 퀘벡 불어 노트\n---\n\n몬트리올에서 정부 불어 과정(Francisation)을 들으며 매일 정리하는 노트예요. 🔊 발음기호를 누르면 캐나다 프랑스어 음성으로 들을 수 있어요.\n\n## 📅 수업\n'
     for d,t in sorted(days,reverse=True): idx+=f'- [[{d}|{t}]]\n'
-    idx+='\n## 📚 책\n1. [[00 Grammaire|📐 문법]]\n2. [[00 Dialogues|🗣 대화]]\n3. [[00 Vocabulaire|📚 단어 · 표현]]\n4. [[00 Phonétique|🔤 발음]]\n'
+    idx+='\n## 📚 책\n1. [[00 Grammaire|📐 문법]]\n2. [[00 Dialogues|🗣 대화]]\n3. [[00 Vocabulaire|📚 단어 · 표현]]\n4. [[00 Phonétique|🔤 발음]]\n5. [[00 Agir pour interagir|📖 Agir pour interagir 교재]]\n'
     open(f'{Q}/index.md','w').write(idx)
     # audio
     os.makedirs(f'{Q}/Media',exist_ok=True)

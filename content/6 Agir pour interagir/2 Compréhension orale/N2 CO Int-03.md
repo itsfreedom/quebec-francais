@@ -1,0 +1,30 @@
+---
+title: "N2 Int-03 — 교실 규칙 (En salle de classe)"
+tags: [agir]
+---
+> [!quote] 출처
+> 퀘벡 정부 교재 **Agir pour interagir** (Stade 1 · Niveaux 1–2)를 보고 공부용으로 정리했어요. 활동지 · 영상은 원본 사이트에 있어요. 저작권은 원저작자에게 있어요. [원본 교재](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/course/view.php?id=4)
+
+- 원본: [영상](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/scorm/view.php?id=539) · [활동지](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=532)
+
+## 예습
+| 프랑스어 | 뜻 |
+|---|---|
+| C'est interdit de … | ~하는 것은 금지예요 |
+| C'est permis de … | ~해도 돼요 |
+| C'est important de … | ~하는 게 중요해요 |
+| Il faut … / On doit … | ~해야 해요 |
+| arriver à l'heure | 제시간에 오다 |
+| éteindre / fermer son cellulaire | 휴대폰을 끄다 |
+| une question de respect | 예의의 문제 |
+| rester concentré | 집중하다 |
+
+**포인트**
+- 일반 규칙은 `C'est + 형용사 + de + 동사원형`으로 말해요.
+- 말할 때는 `il faut`를 *faut*로 줄이기도 해요: *Faut arriver à l'heure.*
+
+## 복습
+1. "수업 중에 먹는 것은 금지예요"를 프랑스어로?
+2. 영상 속 중요한 두 가지는?
+3. 왜 휴대폰을 꺼야 한다고 했나요?
+4. 지하철 안에서 금지된 것 하나를 프랑스어로 말해 보세요.
