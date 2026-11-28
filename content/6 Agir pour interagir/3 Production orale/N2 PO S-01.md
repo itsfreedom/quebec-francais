@@ -30,7 +30,7 @@ tags: [agir]
 **포인트**: `en arrière de`(뒤에), `en avant de`(앞에)는 퀘벡에서 자주 써요 (= derrière, devant).
 
 ## 복습
-- [ ](coop, bibliothèque, piscine, café étudiant, gymnase)의 시간을 물을 수 있다
+- [ ] 다섯 곳(coop, bibliothèque, piscine, café étudiant, gymnase)의 시간을 물을 수 있다
 - [ ] *Ça ouvre à … et ça ferme à …*로 답할 수 있다
-- [ ] (Je cherche… / …, s.v.p.? / Où est…?)
-- [ ]
+- [ ] 세 가지 방식으로 위치를 물을 수 있다 (Je cherche… / …, s.v.p.? / Où est…?)
+- [ ] 우리 학교 화장실 위치를 프랑스어로 설명할 수 있다

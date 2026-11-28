@@ -37,5 +37,5 @@ tags: [agir]
 ## 복습
 - [ ] *Vous habitez dans le quartier?*에 내 거리 이름으로 답할 수 있다
 - [ ] *Moi, c'est …*로 소개하고 *Et vous?*로 되물을 수 있다
-- [ ] (없으면 *Je n'ai pas d'enfants.*)
-- [ ]
+- [ ] 아이 수와 나이를 말할 수 있다 (없으면 *Je n'ai pas d'enfants.*)
+- [ ] 감사하고 작별 인사로 끝낼 수 있다
