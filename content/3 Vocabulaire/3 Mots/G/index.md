@@ -5,6 +5,8 @@ title: "G"
 - [[3 Vocabulaire/3 Mots/G/genou|genou]]
 - [[3 Vocabulaire/3 Mots/G/gestionnaire|gestionnaire]]
 - [[3 Vocabulaire/3 Mots/G/goût|goût]]
+- [[3 Vocabulaire/3 Mots/G/grand|grand]]
+- [[3 Vocabulaire/3 Mots/G/grands-parents|grands-parents]]
 - [[3 Vocabulaire/3 Mots/G/gratuit|gratuit]]
 - [[3 Vocabulaire/3 Mots/G/groupe|groupe]]
 - [[3 Vocabulaire/3 Mots/G/guinéen|guinéen]]

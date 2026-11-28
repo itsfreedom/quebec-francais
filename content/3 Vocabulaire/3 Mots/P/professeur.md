@@ -40,3 +40,4 @@ un professeur [🔊 œ̃ pʁɔfesœʁ](Media/un-professeur-87a7e0.m4a) · les pr
 
 ---
 📂 주제: [[19 Professions|Professions]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]
+🎧 듣기 (Agir): [[N1 CO Int-03]]

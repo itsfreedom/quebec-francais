@@ -63,3 +63,4 @@ nous‿allons은 이어 읽어요 ([[01 Liaison|Liaison]]). aller + 동사원형
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]
+🎧 듣기 (Agir): [[N1 CO Int-01]] · [[N1 CO Int-03]] · [[N2 CO Int-01]] · [[N2 CO Int-02]] · [[N2 CO Int-03]] · [[N2 CO Int-04]] · [[N2 CO Int-05]]

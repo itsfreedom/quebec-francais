@@ -41,3 +41,4 @@ aliases: ["l'origine"]
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#O|사전 O]]
+🎧 듣기 (Agir): [[N1 CO Int-05]]

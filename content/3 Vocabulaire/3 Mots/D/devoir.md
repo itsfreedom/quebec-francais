@@ -45,3 +45,4 @@ aliases: []
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]
+🎧 듣기 (Agir): [[N2 CO Int-03]]

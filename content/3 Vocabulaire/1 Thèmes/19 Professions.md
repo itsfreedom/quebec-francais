@@ -51,6 +51,7 @@ aliases: [직업]
 | [[profession\|une profession]] | [🔊 yn pʁɔfɛsjɔ̃](Media/une-profession-606863.m4a) | 직업 · *profession* |
 | [[réalisateur\|un réalisateur / une réalisatrice]] | [🔊 œ̃ ʁealizatœʁ](Media/un-realisateur-fe78e1.m4a) | (영화) 감독 |
 | [[secrétaire\|un/une secrétaire]] | [🔊 œ̃ səkʁetɛʁ](Media/un-secretaire-973b77.m4a) | 비서, 사무 직원 · *secretary* |
+| [[spécialiste\|un/une spécialiste]] | [🔊 œ̃ spesjalist](Media/un-specialiste-9a99e8.m4a) | 전문의, 전문가 · *specialist* |
 | [[technicien\|un(e) technicien(ne)]] | [🔊 œ̃ tɛknisjɛ̃](Media/un-technicien-6c502b.m4a) | 기술자 · *technician* |
 | [[vendeur\|un vendeur / une vendeuse]] | [🔊 œ̃ vɑ̃dœʁ](Media/un-vendeur-c25849.m4a) | 판매원, 점원 |
 | [[vétérinaire\|un/une vétérinaire]] | [🔊 œ̃ veteʁinɛʁ](Media/un-veterinaire-3f40f5.m4a) | 수의사 · *veterinarian* |

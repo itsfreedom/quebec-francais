@@ -41,3 +41,4 @@ un pays [🔊 œ̃ pei](Media/un-pays-0a3c21.m4a) · les pays [🔊 le pei](Medi
 
 ---
 📂 주제: [[09 Pays du monde|Pays du monde]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]
+🎧 듣기 (Agir): [[N1 CO Int-01]]

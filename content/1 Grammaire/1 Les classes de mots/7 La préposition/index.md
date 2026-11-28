@@ -13,5 +13,6 @@ aliases: [전치사]
 
 ## 이 챕터의 순서
 1. [[01 Pays et prépositions|나라와 전치사]]: Je viens **de la** Corée / **du** Canada
+2. [[02 Prépositions de lieu|장소 · 길 안내]]: **à droite**, **devant**, **à côté de**
 
 지금까지 나온 전치사: [[de]] · [[par]] · [[selon]]

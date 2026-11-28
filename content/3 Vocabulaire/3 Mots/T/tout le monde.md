@@ -41,3 +41,4 @@ aliases: ["tout-le-monde"]
 
 ---
 📂 주제: [[01 Salutations|Salutations]] · 🔤 [[3 Vocabulaire/3 Mots/index#T|사전 T]]
+🎧 듣기 (Agir): [[N2 CO Int-03]]

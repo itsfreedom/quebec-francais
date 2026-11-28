@@ -37,4 +37,4 @@ aliases: []
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]
-📌 기본 단어
+🎧 듣기 (Agir): [[N2 CO Int-05]]

@@ -37,3 +37,4 @@ une route [🔊 yn ʁut](Media/une-route-89b952.m4a) · les routes [🔊 le ʁut
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#R|사전 R]]
+🎧 듣기 (Agir): [[N1 CO Int-01]]

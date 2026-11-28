@@ -63,3 +63,4 @@ aliases: []
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#V|사전 V]]
+🎧 듣기 (Agir): [[N1 CO Int-01]]

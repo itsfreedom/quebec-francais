@@ -39,3 +39,4 @@ aliases: ["aout"]
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]
+🎧 듣기 (Agir): [[N2 CO Int-01]]

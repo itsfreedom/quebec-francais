@@ -45,3 +45,4 @@ un mois [🔊 œ̃ mwa](Media/un-mois-8376b3.m4a) · les mois [🔊 le mwa](Medi
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]
+🎧 듣기 (Agir): [[N1 CO Int-05]]

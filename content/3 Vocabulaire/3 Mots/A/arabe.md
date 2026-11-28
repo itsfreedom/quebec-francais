@@ -36,3 +36,4 @@ aliases: ["l'arabe"]
 
 ---
 📂 주제: [[09 Pays du monde|Pays du monde]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]
+🎧 듣기 (Agir): [[N1 CO Int-01]]

@@ -39,3 +39,4 @@ aliases: []
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#J|사전 J]]
+🎧 듣기 (Agir): [[N1 CO Int-05]]

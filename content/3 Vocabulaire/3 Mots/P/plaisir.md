@@ -41,3 +41,4 @@ aliases: ["le plaisir"]
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]
+🎧 듣기 (Agir): [[N1 CO Int-03]] · [[N1 CO Int-06]]

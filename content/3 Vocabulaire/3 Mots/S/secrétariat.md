@@ -45,3 +45,4 @@ aliases: ["secretariat", "le secrétariat"]
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]
+🎧 듣기 (Agir): [[N2 CO Int-01]] · [[N2 CO Int-03]]

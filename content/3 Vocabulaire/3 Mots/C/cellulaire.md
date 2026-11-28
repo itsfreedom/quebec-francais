@@ -39,3 +39,4 @@ un cellulaire [🔊 œ̃ selylɛʁ](Media/un-cellulaire-cbbe76.m4a) · les cellu
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]
+🎧 듣기 (Agir): [[N2 CO Int-03]]

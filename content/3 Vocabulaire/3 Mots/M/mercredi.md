@@ -36,3 +36,4 @@ aliases: ["le mercredi"]
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]
+🎧 듣기 (Agir): [[N1 CO Int-02]]

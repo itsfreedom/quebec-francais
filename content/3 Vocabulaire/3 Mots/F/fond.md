@@ -40,3 +40,4 @@ aliases: ["le fond"]
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#F|사전 F]]
+🎧 듣기 (Agir): [[N2 CO Int-01]] · [[N2 CO Int-04]]

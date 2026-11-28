@@ -37,3 +37,4 @@ un jour [🔊 œ̃ ʒuʁ](Media/un-jour-e950cd.m4a) · les jours [🔊 le ʒuʁ]
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#J|사전 J]]
+🎧 듣기 (Agir): [[N1 CO Int-03]]

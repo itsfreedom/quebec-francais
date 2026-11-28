@@ -27,11 +27,13 @@ aliases: [국적·언어]
 | [[congolais\|congolais(e)]] | [🔊 kɔ̃ɡɔlɛ](Media/congolais-beb067.m4a) | 콩고 사람 · *Congolese* |
 | [[coréen\|coréen(ne)]] | [🔊 kɔʁeɛ̃](Media/coreen-9c306a.m4a) | 한국 사람, 한국어 |
 | [[cubain\|cubain(e)]] | [🔊 kybɛ̃](Media/cubain-3f7b0b.m4a) | 쿠바 사람 · *Cuban* |
+| [[franco-ontarien\|franco-ontarien(ne)]] | [🔊 fʁɑ̃ko ɔ̃taʁjɛ̃](Media/franco-ontarien-8a00db.m4a) | 온타리오의 프랑스어권 사람 · *Franco-Ontarian* |
 | [[guinéen\|guinéen(ne)]] | [🔊 ɡineɛ̃](Media/guineen-0c28ea.m4a) | 기니 사람 · *Guinean* |
 | [[haïtien\|haïtien(ne)]] | [🔊 aisjɛ̃](Media/haitien-6f8aa0.m4a) | 아이티 사람 · *Haitian* |
 | [[hindi\|le hindi]] | [🔊 lə indi](Media/le-hindi-d5e085.m4a) | 힌디어 · *Hindi* |
 | [[indien\|indien(ne)]] | [🔊 ɛ̃djɛ̃](Media/indien-3d39fd.m4a) | 인도 사람 · *Indian* |
 | [[iranien\|iranien(ne)]] | [🔊 iʁanjɛ̃](Media/iranien-add134.m4a) | 이란 사람 · *Iranian* |
+| [[irlandais\|irlandais(e)]] | [🔊 iʁlɑ̃dɛ](Media/irlandais-094765.m4a) | 아일랜드의, 아일랜드 사람 |
 | [[japonais\|japonais(e)]] | [🔊 ʒapɔnɛ](Media/japonais-2ff198.m4a) | 일본 사람, 일본어 |
 | [[kenyan\|kenyan(e)]] | [🔊 kenjɑ̃](Media/kenyan-9a0431.m4a) | 케냐 사람 · *Kenyan* |
 | [[laotien\|laotien(ne)]] | [🔊 laɔsjɛ̃](Media/laotien-9e972c.m4a) | 라오스 사람 · *Laotian* |

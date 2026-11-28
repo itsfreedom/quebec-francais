@@ -53,3 +53,4 @@ me, te + 모음 → m', t' ([[02 Élision|Élision]])
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]
+🎧 듣기 (Agir): [[N1 CO Int-05]]

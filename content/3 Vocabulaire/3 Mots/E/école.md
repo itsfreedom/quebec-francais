@@ -41,3 +41,4 @@ l'école [🔊 lekɔl](Media/l-ecole-883194.m4a) · une école [🔊 ynekɔl](Me
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]
+🎧 듣기 (Agir): [[N1 CO Int-01]] · [[N1 CO Int-05]]

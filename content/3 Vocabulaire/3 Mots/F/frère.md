@@ -44,3 +44,4 @@ un frère [🔊 œ̃ fʁɛʁ](Media/un-frere-619283.m4a) · les frères [🔊 le
 
 ---
 📂 주제: [[08 État civil et famille|État civil et famille]] · 🔤 [[3 Vocabulaire/3 Mots/index#F|사전 F]]
+🎧 듣기 (Agir): [[N1 CO Int-05]]

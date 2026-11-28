@@ -48,3 +48,4 @@ aliases: []
 
 ---
 📂 주제: [[18 Consignes|Consignes]] · 🔤 [[3 Vocabulaire/3 Mots/index#L|사전 L]]
+🎧 듣기 (Agir): [[N1 CO Int-01]]

@@ -42,3 +42,4 @@ une journée [🔊 yn ʒuʁne](Media/une-journee-430ef4.m4a) · les journées [�
 
 ---
 📂 주제: [[01 Salutations|Salutations]] · 🔤 [[3 Vocabulaire/3 Mots/index#J|사전 J]]
+🎧 듣기 (Agir): [[N2 CO Int-04]]

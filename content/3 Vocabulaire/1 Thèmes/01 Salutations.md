@@ -29,10 +29,12 @@ aliases: [인사]
 | [[monsieur]] | [🔊 məsjø](Media/monsieur-d8187c.m4a) | ~씨, 선생님 (남성 존칭) |
 | [[non]] | [🔊 nɔ̃](Media/non-14b8f0.m4a) | 아니요 |
 | [[oui]] | [🔊 wi](Media/oui-b2a5ab.m4a) | 네 |
+| [[pardon]] | [🔊 paʁdɔ̃](Media/pardon-7717fd.m4a) | 죄송해요, 뭐라고요? · *pardon* |
 | [[party\|un party]] | [🔊 œ̃ paʁti](Media/un-party-442e37.m4a) | 파티 · *party* |
 | [[présenter]] | [🔊 pʁezɑ̃te](Media/presenter-cefbcf.m4a) | 소개하다 · *present* |
 | [[rôle\|un rôle]] | [🔊 œ̃ ʁol](Media/un-role-48b228.m4a) | 역할 · *role* |
 | [[s'asseoir]] | [🔊 saswaʁ](Media/s-asseoir-01e58a.m4a) | 앉다 |
+| [[s'il te plaît]] | [🔊 sil tə plɛ](Media/s-il-te-plait-e7699a.m4a) | 부탁해 (tu에게) |
 | [[s'il vous plaît]] | [🔊 sil vu plɛ](Media/s-il-vous-plait-d3aa36.m4a) | 부탁합니다, ~해 주세요 |
 | [[saluer]] | [🔊 salɥe](Media/saluer-da91e7.m4a) | 인사하다 |
 | [[salut]] | [🔊 saly](Media/salut-3ed7dc.m4a) | 안녕 (친한 사이, 만날 때·헤어질 때) |

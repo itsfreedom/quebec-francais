@@ -39,3 +39,4 @@ l'étudiant [🔊 letydjɑ̃](Media/l-etudiant-c2d9e8.m4a) · un étudiant [🔊
 
 ---
 📂 주제: [[08 État civil et famille|État civil et famille]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]
+🎧 듣기 (Agir): [[N2 CO Int-03]]

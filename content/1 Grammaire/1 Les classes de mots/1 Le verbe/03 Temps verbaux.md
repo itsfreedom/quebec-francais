@@ -20,4 +20,9 @@ aliases: [Temps verbaux, 시제, 과거 현재 미래]
 > [!tip] 가까운 미래가 제일 쉬워요
 > aller만 활용하고 뒤에 동사원형을 붙이면 돼요: Je vais parler. (말할 거예요)
 
+## Agir 듣기에 나온 미래
+- 가까운 미래: Nous **allons parler** de l'horaire. · On **va être** en retard! · Je **vais** vous **faire** un tag.
+- 단순 미래 (나중에 배워요): Quand je **serai** grande, je **serai** ingénieure. (크면 엔지니어가 될 거예요) — serai = être의 미래형
+- 과거 (passé composé): Où **as-tu appris** le français? · J'**ai vécu** au Québec. · Je **suis née** en Ontario. · J'**ai arrêté**.
+
 관련: [[01 Verbe être|Verbe être]] · [[06 Temps et jours#📌 날짜 말하는 법|날짜 말하는 법]]

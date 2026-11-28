@@ -2,6 +2,7 @@
 title: "L"
 ---
 - [[3 Vocabulaire/3 Mots/L/laboratoire|laboratoire]]
+- [[3 Vocabulaire/3 Mots/L/lampe|lampe]]
 - [[3 Vocabulaire/3 Mots/L/langue|langue]]
 - [[3 Vocabulaire/3 Mots/L/laotien|laotien]]
 - [[3 Vocabulaire/3 Mots/L/le|le]]
@@ -20,3 +21,5 @@ title: "L"
 - [[3 Vocabulaire/3 Mots/L/logement|logement]]
 - [[3 Vocabulaire/3 Mots/L/longtemps|longtemps]]
 - [[3 Vocabulaire/3 Mots/L/lundi|lundi]]
+- [[3 Vocabulaire/3 Mots/L/là-bas|là-bas]]
+- [[3 Vocabulaire/3 Mots/L/là|là]]
