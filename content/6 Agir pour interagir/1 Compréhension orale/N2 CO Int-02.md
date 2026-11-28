@@ -7,6 +7,18 @@ tags: [agir]
 
 - 원본: [영상](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=138) · [부분 1](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=205) · [부분 2](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=206) · [활동지](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=531)
 
+**전체**
+
+<video controls preload="metadata" playsinline width="100%" src="https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/pluginfile.php/219/mod_resource/content/1/N2_CO_Int-02.mp4"></video>
+
+**부분 1**
+
+<video controls preload="metadata" playsinline width="100%" src="https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/pluginfile.php/286/mod_resource/content/1/N2_CO_Int-02_E1.mp4"></video>
+
+**부분 2**
+
+<video controls preload="metadata" playsinline width="100%" src="https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/pluginfile.php/287/mod_resource/content/1/N2_CO_Int-02_E2.mp4"></video>
+
 ## 예습
 | 프랑스어 | 뜻 |
 |---|---|

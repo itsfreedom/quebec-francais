@@ -7,6 +7,8 @@ tags: [agir]
 
 - 원본: [영상](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=136) (헤마-퀘벡 광고 포함) · [활동지](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=529)
 
+<video controls preload="metadata" playsinline width="100%" src="https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/pluginfile.php/217/mod_resource/content/1/N1_CO_Int-06.mp4"></video>
+
 ## 예습
 | 만날 때 | 헤어질 때 | 감사 |
 |---|---|---|
