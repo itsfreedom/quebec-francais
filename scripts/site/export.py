@@ -52,7 +52,6 @@ def run():
     idx='---\ntitle: 퀘벡 불어 노트\n---\n\n몬트리올에서 정부 불어 과정(Francisation)을 들으며 매일 정리하는 노트예요. 🔊 발음기호를 누르면 캐나다 프랑스어 음성으로 들을 수 있어요.\n\n## 📅 수업\n'
     for d,t in sorted(days,reverse=True): idx+=f'- [[{d}|{t}]]\n'
     idx+='\n## 📚 책\n1. [[00 Grammaire|📐 문법]]\n2. [[00 Dialogues|🗣 대화]]\n3. [[00 Vocabulaire|📚 단어 · 표현]]\n4. [[00 Phonétique|🔤 발음]]\n'
-    idx+='\n## 📖 모아 보기\n섹션마다 노트를 한 페이지로 모았어요: [[모아 보기/1 발음|발음]] · [[모아 보기/2 대화|대화]] · [[모아 보기/3 단어|단어]] · [[모아 보기/4 문법|문법]] · [[모아 보기/5 수업|수업]] · [[모아 보기/6 사전/index|사전 A–Z]]\n'
     open(f'{Q}/index.md','w').write(idx)
     # audio
     os.makedirs(f'{Q}/Media',exist_ok=True)
@@ -72,4 +71,3 @@ if __name__=='__main__':
     run()
     # 사이트용 정리 (번호·날짜·안내 상자·중복 빼기, 색인 노트 → 폴더 첫 화면)
     import subprocess; subprocess.run([sys.executable,os.path.join(os.path.dirname(os.path.abspath(__file__)),'tidy.py'),Q],check=True)
-    import collect; collect.run(Q)   # 모아 보기: 섹션마다 노트를 한 페이지로 (tidy 뒤에)
