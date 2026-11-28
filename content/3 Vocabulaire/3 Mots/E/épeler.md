@@ -48,3 +48,4 @@ aliases: ["epeler"]
 
 ---
 📂 주제: [[18 Consignes|Consignes]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]
+🎧 듣기 (Agir): [[N1 CO Int-03]]

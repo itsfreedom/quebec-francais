@@ -40,3 +40,4 @@ une pile [🔊 yn pil](Media/une-pile-0b9ed0.m4a) · les piles [🔊 le pil](Med
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]
+🎧 듣기 (Agir): [[N1 CO Int-02]]

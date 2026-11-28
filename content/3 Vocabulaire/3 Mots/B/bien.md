@@ -48,3 +48,4 @@ i = [j] ([[04 Semi-consonnes|반자음]]), -ien = [ɛ̃] ([[02 Voyelles nasales|
 
 ---
 📂 주제: [[01 Salutations|Salutations]] · 🔤 [[3 Vocabulaire/3 Mots/index#B|사전 B]]
+🎧 듣기 (Agir): [[N1 CO Int-03]]

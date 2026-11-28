@@ -44,3 +44,4 @@ ou(또는)와 소리가 같아요. ù 위 점은 '어디'라는 표시
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#O|사전 O]]
+🎧 듣기 (Agir): [[N1 CO Int-01]] · [[N2 CO Int-02]]

@@ -41,3 +41,4 @@ l'inscription [🔊 lɛ̃skʁipsjɔ̃](Media/l-inscription-0c029a.m4a) · une in
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#I|사전 I]]
+🎧 듣기 (Agir): [[N1 CO Int-03]] · [[N2 CO Int-01]]

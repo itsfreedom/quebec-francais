@@ -49,3 +49,4 @@ aliases: ["quebecois"]
 
 ---
 📂 주제: [[10 Nationalités et langues|Nationalités et langues]] · 🔤 [[3 Vocabulaire/3 Mots/index#Q|사전 Q]]
+🎧 듣기 (Agir): [[N1 CO Int-05]]

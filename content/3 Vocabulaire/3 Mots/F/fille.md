@@ -37,3 +37,4 @@ une fille [🔊 yn fij](Media/une-fille-c7829a.m4a) · les filles [🔊 le fij](
 
 ---
 📂 주제: [[07 Personnes|Personnes]] · 🔤 [[3 Vocabulaire/3 Mots/index#F|사전 F]]
+🎧 듣기 (Agir): [[N1 CO Int-05]]

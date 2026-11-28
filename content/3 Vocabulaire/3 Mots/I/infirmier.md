@@ -48,3 +48,4 @@ l'infirmier [🔊 lɛ̃fiʁmje](Media/l-infirmier-bcaeee.m4a) · un infirmier [�
 
 ---
 📂 주제: [[19 Professions|Professions]] · 🔤 [[3 Vocabulaire/3 Mots/index#I|사전 I]]
+🎧 듣기 (Agir): [[N1 CO Int-05]]

@@ -36,3 +36,4 @@ une question [🔊 yn kɛstjɔ̃](Media/une-question-672704.m4a) · les question
 
 ---
 📂 주제: [[18 Consignes|Consignes]] · 🔤 [[3 Vocabulaire/3 Mots/index#Q|사전 Q]]
+🎧 듣기 (Agir): [[N1 CO Int-01]] · [[N1 CO Int-03]] · [[N1 CO Int-05]] · [[N2 CO Int-03]]

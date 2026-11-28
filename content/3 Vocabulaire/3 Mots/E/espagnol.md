@@ -36,3 +36,4 @@ aliases: ["l'espagnol"]
 
 ---
 📂 주제: [[09 Pays du monde|Pays du monde]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]
+🎧 듣기 (Agir): [[N2 CO Int-01]]

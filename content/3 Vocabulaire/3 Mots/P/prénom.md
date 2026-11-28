@@ -39,3 +39,4 @@ nom de famille = 성. 질문의 nom은 보통 전체 이름 ([[nom]])
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]
+🎧 듣기 (Agir): [[N1 CO Int-05]]

@@ -41,3 +41,4 @@ une présentation [🔊 yn pʁezɑ̃tasjɔ̃](Media/une-presentation-263c39.m4a)
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]
+🎧 듣기 (Agir): [[N1 CO Int-05]]

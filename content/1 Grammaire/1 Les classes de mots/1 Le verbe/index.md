@@ -18,5 +18,7 @@ aliases: [동사, verbe]
 4. [[04 Impératif|명령법]]: 지시문 (Écoutez, Répétez)
 5. [[05 Conditionnel de politesse|공손하게 말하기]]: je voudrais, j'aimerais
 6. [[06 Verbes en -er|-er 동사 (1군 · 규칙)]]: parler, habiter
+7. [[07 Pouvoir vouloir devoir|pouvoir · vouloir · devoir + 동사원형]]: Tu peux m'aider?
+8. [[08 Verbes pronominaux|대명동사 (se + 동사)]]: je m'appelle, asseyez-vous
 
 단어 목록: [[03 Verbes|동사 단어]]

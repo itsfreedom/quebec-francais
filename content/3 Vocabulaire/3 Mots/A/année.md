@@ -40,3 +40,4 @@ l'année [🔊 lane](Media/l-annee-12e824.m4a) · une année [🔊 ynane](Media/
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]
+🎧 듣기 (Agir): [[N1 CO Int-05]]

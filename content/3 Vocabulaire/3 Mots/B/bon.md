@@ -37,3 +37,4 @@ aliases: []
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#B|사전 B]]
+🎧 듣기 (Agir): [[N2 CO Int-04]]

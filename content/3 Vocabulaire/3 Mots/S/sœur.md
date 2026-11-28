@@ -36,3 +36,4 @@ une sœur [🔊 yn sœʁ](Media/une-sur-f8bb08.m4a) · les sœurs [🔊 le sœʁ
 
 ---
 📂 주제: [[07 Personnes|Personnes]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]
+🎧 듣기 (Agir): [[N1 CO Int-05]]

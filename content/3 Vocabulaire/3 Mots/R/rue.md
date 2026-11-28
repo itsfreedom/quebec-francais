@@ -40,3 +40,4 @@ une rue [🔊 yn ʁy](Media/une-rue-ae1aaa.m4a) · les rues [🔊 le ʁy](Media/
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#R|사전 R]]
+🎧 듣기 (Agir): [[N2 CO Int-04]]

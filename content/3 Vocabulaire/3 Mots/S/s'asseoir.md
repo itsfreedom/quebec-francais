@@ -61,3 +61,4 @@ aliases: ["sasseoir"]
 
 ---
 📂 주제: [[01 Salutations|Salutations]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]
+🎧 듣기 (Agir): [[N1 CO Int-03]]

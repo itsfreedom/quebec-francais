@@ -13,3 +13,5 @@ aliases: [문장]
 
 ## 이 챕터의 순서
 1. [[01 Négation|부정문]]: ne … pas
+2. [[02 Interrogation|의문문]]: Est-ce que …? · Quel âge as-tu?
+3. [[03 Dire l'heure|시간 말하기]]: Le cours commence à 19 h.

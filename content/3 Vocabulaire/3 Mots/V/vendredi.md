@@ -36,3 +36,4 @@ aliases: ["le vendredi"]
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#V|사전 V]]
+🎧 듣기 (Agir): [[N2 CO Int-01]] · [[N2 CO Int-03]]

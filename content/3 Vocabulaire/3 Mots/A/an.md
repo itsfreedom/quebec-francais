@@ -45,3 +45,4 @@ an = [ɑ̃] ([[02 Voyelles nasales|Voyelles nasales]]). ans는 année(해)와 �
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]
+🎧 듣기 (Agir): [[N1 CO Int-01]] · [[N1 CO Int-05]]

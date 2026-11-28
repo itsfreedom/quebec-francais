@@ -46,3 +46,4 @@ aliases: []
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#F|사전 F]]
+🎧 듣기 (Agir): [[N1 CO Int-03]] · [[N1 CO Int-06]] · [[N2 CO Int-05]]

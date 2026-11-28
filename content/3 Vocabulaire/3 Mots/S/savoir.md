@@ -50,3 +50,4 @@ aliases: []
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]
+🎧 듣기 (Agir): [[N1 CO Int-01]] · [[N1 CO Int-02]] · [[N1 CO Int-03]] · [[N2 CO Int-01]] · [[N2 CO Int-02]] · [[N2 CO Int-03]]

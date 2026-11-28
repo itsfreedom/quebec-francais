@@ -41,4 +41,4 @@ aliases: []
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#Q|사전 Q]]
-📌 기본 단어
+🎧 듣기 (Agir): [[N1 CO Int-03]] · [[N2 CO Int-05]]

@@ -9,6 +9,7 @@ aliases: [음식]
 |---|---|---|
 | [[agneau\|l'agneau]] (m.) | [🔊 laɲo](Media/l-agneau-43c65d.m4a) | 어린 양, 양고기 |
 | [[blé\|le blé]] | [🔊 lə ble](Media/le-ble-e8fd5f.m4a) | 밀 |
+| [[bonbon\|un bonbon]] | [🔊 œ̃ bɔ̃bɔ̃](Media/un-bonbon-3201bf.m4a) | 사탕 |
 | [[chocolat\|le chocolat]] | [🔊 lə ʃɔkɔla](Media/le-chocolat-12b976.m4a) | 초콜릿 · *chocolate* |
 | [[eau\|l'eau]] (f.) | [🔊 lo](Media/l-eau-6b33d7.m4a) | 물 |
 | [[gâteau\|un gâteau]] | [🔊 œ̃ gɑto](Media/un-gateau-9e34dd.m4a) | 케이크 |

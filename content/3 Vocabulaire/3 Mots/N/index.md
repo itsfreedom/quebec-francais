@@ -2,7 +2,9 @@
 title: "N"
 ---
 - [[3 Vocabulaire/3 Mots/N/naissance|naissance]]
+- [[3 Vocabulaire/3 Mots/N/national|national]]
 - [[3 Vocabulaire/3 Mots/N/nationalité|nationalité]]
+- [[3 Vocabulaire/3 Mots/N/naître|naître]]
 - [[3 Vocabulaire/3 Mots/N/ne|ne]]
 - [[3 Vocabulaire/3 Mots/N/neige|neige]]
 - [[3 Vocabulaire/3 Mots/N/neuf|neuf]]

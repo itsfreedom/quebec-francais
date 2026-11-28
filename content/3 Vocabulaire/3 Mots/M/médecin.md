@@ -42,3 +42,4 @@ un médecin [🔊 œ̃ mɛdsɛ̃](Media/un-medecin-15034d.m4a) · les médecins 
 
 ---
 📂 주제: [[19 Professions|Professions]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]
+🎧 듣기 (Agir): [[N2 CO Int-03]]

@@ -7,12 +7,6 @@ tags: [agir]
 
 - 원본: [영상](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=136) (헤마-퀘벡 광고 포함) · [활동지](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=529)
 
-<video controls preload="metadata" playsinline width="100%" src="https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/pluginfile.php/217/mod_resource/content/1/N1_CO_Int-06.mp4"></video>
-
-> [!quote]- 스크립트 (불어)
-> — Merci, madame Bergeron.
-> — Ça fait plaisir.
-
 ## 예습
 | 만날 때 | 헤어질 때 | 감사 |
 |---|---|---|
@@ -25,8 +19,40 @@ tags: [agir]
 
 **포인트**: 퀘벡에서 *Allô*는 전화뿐 아니라 만날 때 인사로도 써요. *À tantôt*은 "조금 이따 봐"예요.
 
+## 영상
+
+<video controls preload="metadata" playsinline width="100%" src="https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/pluginfile.php/217/mod_resource/content/1/N1_CO_Int-06.mp4"></video>
+
+> [!quote]- 스크립트 (불어)
+> — Merci, madame Bergeron.
+> — Ça fait plaisir.
+
+> [!abstract]- 번역
+> — 고맙습니다, 베르주롱 씨.
+> — 천만에요. (기꺼이요)
+
+**📚 단어 (4)**
+
+> [!example]- 👋 인사 (2)
+> | 단어 | 발음 | 뜻 |
+> |---|---|---|
+> | [[merci]] | [🔊 mɛʁsi](Media/merci-8e105c.m4a) | 고마워요 |
+> | [[madame]] | [🔊 madam](Media/madame-43ee1d.m4a) | ~씨, 부인 (여성 존칭) · *madam* |
+
+> [!example]- 명사 (1)
+> | 단어 | 발음 | 뜻 |
+> |---|---|---|
+> | [[plaisir\|le plaisir]] | [🔊 lə plɛziʁ](Media/le-plaisir-a31afe.m4a) | 기쁨 |
+
+> [!example]- 동사 (1)
+> | 단어 | 발음 | 뜻 |
+> |---|---|---|
+> | [[faire]] | [🔊 fɛʁ](Media/faire-85be86.m4a) | 하다, 만들다 |
+
 ## 복습
 1. 헤어질 때 인사를 3개 써 보세요.
 2. *Pas pire*는 좋은 뜻이에요, 나쁜 뜻이에요?
 3. 존댓말로 "어떻게 지내세요?"는?
 4. 영상을 다시 보고, 감사 표현만 골라 적어 보세요.
+
+📐 문법: [[02 Tu et vous|tu와 vous]]

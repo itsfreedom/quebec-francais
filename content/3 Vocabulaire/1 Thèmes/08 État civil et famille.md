@@ -21,6 +21,7 @@ aliases: [결혼 상태·가족·직업]
 | [[femme\|une femme]] | [🔊 yn fam](Media/une-femme-be4ffc.m4a) | 여자, 아내 |
 | [[frère\|un frère]] | [🔊 œ̃ fʁɛʁ](Media/un-frere-619283.m4a) | 형제 (형·오빠·남동생) |
 | [[garçon\|un garçon]] | [🔊 œ̃ ɡaʁsɔ̃](Media/un-garcon-bcf8ae.m4a) | 소년, 남자아이, 아들 |
+| [[grands-parents\|des grands-parents]] (m.) | [🔊 de ɡʁɑ̃paʁɑ̃](Media/des-grands-parents-81f4cf.m4a) | 조부모님 · *grandparents* |
 | [[mariage\|un mariage]] | [🔊 œ̃ maʁjaʒ](Media/un-mariage-686b11.m4a) | 결혼, 결혼식 · *marriage* |
 | [[marié\|marié(e)]] | [🔊 maʁje](Media/marie-e49c65.m4a) | 결혼한 (기혼) · *married* |
 | [[mère\|une mère]] | [🔊 yn mɛʁ](Media/une-mere-cb74c0.m4a) | 어머니 |

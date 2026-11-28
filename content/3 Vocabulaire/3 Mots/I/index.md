@@ -1,11 +1,14 @@
 ---
 title: "I"
 ---
+- [[3 Vocabulaire/3 Mots/I/ici|ici]]
 - [[3 Vocabulaire/3 Mots/I/identique|identique]]
 - [[3 Vocabulaire/3 Mots/I/identité|identité]]
 - [[3 Vocabulaire/3 Mots/I/il|il]]
 - [[3 Vocabulaire/3 Mots/I/ils|ils]]
 - [[3 Vocabulaire/3 Mots/I/immeuble|immeuble]]
+- [[3 Vocabulaire/3 Mots/I/important|important]]
+- [[3 Vocabulaire/3 Mots/I/inclusivement|inclusivement]]
 - [[3 Vocabulaire/3 Mots/I/Inde|Inde]]
 - [[3 Vocabulaire/3 Mots/I/indicatif régional|indicatif régional]]
 - [[3 Vocabulaire/3 Mots/I/indien|indien]]
@@ -17,5 +20,6 @@ title: "I"
 - [[3 Vocabulaire/3 Mots/I/inscription|inscription]]
 - [[3 Vocabulaire/3 Mots/I/invité|invité]]
 - [[3 Vocabulaire/3 Mots/I/iranien|iranien]]
+- [[3 Vocabulaire/3 Mots/I/irlandais|irlandais]]
 - [[3 Vocabulaire/3 Mots/I/italien|italien]]
 - [[3 Vocabulaire/3 Mots/I/Îles Salomon|Îles Salomon]]
