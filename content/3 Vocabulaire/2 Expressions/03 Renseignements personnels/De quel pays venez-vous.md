@@ -18,4 +18,4 @@ aliases: ["de-quel-pays-venez-vous"]
 **단어**: [[de]] · [[quel]] · [[pays|le pays]] · [[venir]] · [[vous]]
 
 ---
-💬 상황: [[3 Vocabulaire/2 Expressions/03 Renseignements personnels/index|Renseignements personnels]] · 🗣 대화문: [[07 Identité|Au secrétariat]]
+💬 상황: [[3 Vocabulaire/2 Expressions/03 Renseignements personnels/index|Renseignements personnels]] · 🗣 대화문: [[04 Identité|Au secrétariat]]

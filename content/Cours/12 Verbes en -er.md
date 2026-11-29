@@ -1,5 +1,5 @@
 ---
-title: "Verbes en -er"
+title: "12 · Verbes en -er"
 type: theme-cours
 tags: [francisation, cours]
 ---

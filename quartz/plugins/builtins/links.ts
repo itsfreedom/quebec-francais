@@ -148,6 +148,8 @@ export const Links: QuartzTransformerPlugin<LinksConfig> = (userOpts) => {
                   node.properties.target = "_blank"
                   node.properties.rel = "noopener"
                 }
+                // PDF 자료는 마우스 올려도 미리보기 안 띄움 (활동지 링크와 같게, 2026-11-29)
+                if (isPdf) node.properties.dataNoPopover = "true"
 
                 const isInternal = !(isExternal || dest.startsWith("#"))
                 if (isInternal) {

@@ -1,5 +1,5 @@
 ---
-title: "Nombres"
+title: "10 · Nombres"
 type: theme-cours
 tags: [francisation, cours]
 ---

@@ -22,4 +22,4 @@ aliases: ["deux-mois-gratuits"]
 **단어**: [[dollar|le dollar]] · [[an|l'an]] · [[ça]] · [[vouloir]] · [[dire]] · [[avoir]] · [[deux]] · [[mois|le mois]] · [[gratuit]]
 
 ---
-💬 상황: [[3 Vocabulaire/2 Expressions/06 Au gym/index|Au gym]] · 🗣 대화문: [[07 Identité|Au centre sportif]]
+💬 상황: [[3 Vocabulaire/2 Expressions/06 Au gym/index|Au gym]] · 🗣 대화문: [[04 Identité|Au centre sportif]]

@@ -1,5 +1,5 @@
 ---
-title: "En classe"
+title: "15 · En classe"
 type: theme-cours
 tags: [francisation, cours]
 ---

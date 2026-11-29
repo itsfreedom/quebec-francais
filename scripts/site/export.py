@@ -29,7 +29,7 @@ def fix_common(t):
         t=re.sub(r'\[\['+re.escape(a_)+r'(?:#[^\]|]*)?(\\?\|[^\]]*)?\]\]',lambda m,b_=b_,a_=a_:f'[[{b_}{m.group(1) or "|"+a_[3:]}]]' if b_ else (m.group(1) or '|'+a_[3:])[1:].lstrip('|'),t)
     t=re.sub(r'(?m)^- 묶음 PDF:.*\n','',t)   # 볼트에만 있는 교재 묶음 PDF 링크
     return site_audio(t)
-DLG={'01 Se présenter':'15 Se présenter','02 Au secrétariat':'07 Identité','03 Au centre sportif':'07 Identité','00 Dialogues':''}
+DLG={'01 Se présenter':'03 Se présenter','02 Au secrétariat':'04 Identité','03 Au centre sportif':'04 Identité','00 Dialogues':''}   # Cours 순서가 바뀌면 같이 (theme.py ORDER)
 TEACHER=re.compile(r'(\d{8})_(?:Isabelle|YiLing)_')   # 수업 자료 파일 이름의 선생님 이름
 def run():
     shutil.rmtree(Q,ignore_errors=True); os.makedirs(Q)
@@ -52,7 +52,9 @@ def run():
         for (d_,k_),img in daypage.IMAGES.items():   # 자료에서 잘라 온 그림 (칸 제목 밑)
             t=re.sub(r'(?m)^(### [^\n]*'+re.escape(k_)+r'[^\n]*\n)',lambda m,img=img:m.group(1)+f'\n![[{img}]]\n',t,count=1)
         for pdf in re.findall(r'\[\[([^\]|]+\.(?:pdf|pptx))',t):   # 선생님 이름 없는 파일 이름으로 올려요: 20261124_YiLing_X.pdf → 20261124_X.pdf
-            for f in glob.glob(f'{V}/5 Cours/*/*/{glob.escape(pdf)}'): shutil.copy(f,f'{Q}/Cours/자료/'+TEACHER.sub(r'\1_',pdf))
+            pn=TEACHER.sub(r'\1_',pdf); rb=f'{V}/5 Cours/자료/pdf/{pn}'   # 사진 PDF는 글자 문서로 다시 만든 것을 올려요 (볼트 _Tools/notes/pdf_rebuild.py)
+            if os.path.exists(rb): shutil.copy(rb,f'{Q}/Cours/자료/{pn}'); continue
+            for f in glob.glob(f'{V}/5 Cours/*/*/{glob.escape(pdf)}'): shutil.copy(f,f'{Q}/Cours/자료/'+pn)
         t=TEACHER.sub(r'\1_',t)
         open(f'{Q}/Cours/{os.path.basename(p)}','w').write(fix_common(t))
         m=re.search(r'(?m)^title:\s*"?(.*?)"?\s*$',t)

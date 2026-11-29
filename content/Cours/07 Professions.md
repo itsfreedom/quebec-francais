@@ -1,5 +1,5 @@
 ---
-title: "Professions"
+title: "07 · Professions"
 type: theme-cours
 tags: [francisation, cours]
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Être et avoir"
+title: "11 · Être et avoir"
 type: theme-cours
 tags: [francisation, cours]
 ---

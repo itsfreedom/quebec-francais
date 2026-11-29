@@ -40,4 +40,4 @@ aliases: [Tu et vous, tu vous, 반말 존댓말, informel formel]
 ## 인사에서
 같은 구분이 인사에도 있어요: Comment **vas-tu** ? (반말) / Comment **allez-vous** ? (존댓말) → [[3 Vocabulaire/2 Expressions/01 Saluer et prendre congé/index|Saluer et prendre congé]]
 
-관련: [[01 Pronoms sujets|Pronoms sujets]] · [[03 Quel et quelle|Quel et quelle]] · 대화문: [[07 Identité|Au secrétariat]]
+관련: [[01 Pronoms sujets|Pronoms sujets]] · [[03 Quel et quelle|Quel et quelle]] · 대화문: [[04 Identité|Au secrétariat]]

@@ -18,4 +18,4 @@ aliases: ["quel-age-avez-vous"]
 **단어**: [[quel]] · [[âge|l'âge]] · [[avoir]] · [[vous]]
 
 ---
-💬 상황: [[3 Vocabulaire/2 Expressions/03 Renseignements personnels/index|Renseignements personnels]] · 🗣 대화문: [[07 Identité|Au secrétariat]]
+💬 상황: [[3 Vocabulaire/2 Expressions/03 Renseignements personnels/index|Renseignements personnels]] · 🗣 대화문: [[04 Identité|Au secrétariat]]
