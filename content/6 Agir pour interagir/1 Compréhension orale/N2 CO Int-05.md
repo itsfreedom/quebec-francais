@@ -118,4 +118,16 @@ tags: [agir]
 3. "몇 쪽이에요?"를 프랑스어로?
 4. 영상 속 지갑은 어디에 있었나요?
 
-📐 문법: [[07 Pouvoir vouloir devoir|pouvoir + 동사원형]] · [[04 Impératif|명령법]] · [[01 Négation|부정문]] · [[02 Prépositions de lieu|장소 전치사]]
+## 문법
+
+> [!info]- pouvoir + 동사원형
+> ![[07 Pouvoir vouloir devoir]]
+
+> [!info]- 명령법
+> ![[04 Impératif]]
+
+> [!info]- 부정문
+> ![[01 Négation]]
+
+> [!info]- 장소 전치사
+> ![[02 Prépositions de lieu]]

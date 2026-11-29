@@ -94,4 +94,13 @@ tags: [agir]
 2. "수업은 9시에 시작해요"를 프랑스어로?
 3. 요일을 월요일부터 순서대로 써 보세요.
 
-📐 문법: [[03 Dire l'heure|시간 말하기]] · [[08 Verbes pronominaux|대명동사]] · [[03 Temps verbaux|가까운 미래]]
+## 문법
+
+> [!info]- 시간 말하기
+> ![[03 Dire l'heure]]
+
+> [!info]- 대명동사
+> ![[08 Verbes pronominaux]]
+
+> [!info]- 가까운 미래
+> ![[03 Temps verbaux]]

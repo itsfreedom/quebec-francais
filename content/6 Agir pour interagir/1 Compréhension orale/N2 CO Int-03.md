@@ -135,4 +135,16 @@ tags: [agir]
 3. 왜 휴대폰을 꺼야 한다고 했나요?
 4. 지하철 안에서 금지된 것 하나를 프랑스어로 말해 보세요.
 
-📐 문법: [[07 Pouvoir vouloir devoir|devoir + 동사원형]] · [[03 Dire l'heure|시간 말하기]] · [[08 Verbes pronominaux|대명동사]] · [[03 Temps verbaux|가까운 미래]]
+## 문법
+
+> [!info]- devoir + 동사원형
+> ![[07 Pouvoir vouloir devoir]]
+
+> [!info]- 시간 말하기
+> ![[03 Dire l'heure]]
+
+> [!info]- 대명동사
+> ![[08 Verbes pronominaux]]
+
+> [!info]- 가까운 미래
+> ![[03 Temps verbaux]]

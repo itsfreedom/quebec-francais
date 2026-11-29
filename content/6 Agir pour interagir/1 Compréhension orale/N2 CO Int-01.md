@@ -131,4 +131,16 @@ tags: [agir]
 3. [œ]인지 [ø]인지: une heure, un peu, une sœur, un jeu
 4. `dépanneur`는 무슨 가게예요?
 
-📐 문법: [[05 Conditionnel de politesse|공손하게 말하기]] · [[02 Interrogation|의문문]] · [[03 Dire l'heure|시간 말하기]] · [[02 Prépositions de lieu|장소 전치사]]
+## 문법
+
+> [!info]- 공손하게 말하기
+> ![[05 Conditionnel de politesse]]
+
+> [!info]- 의문문
+> ![[02 Interrogation]]
+
+> [!info]- 시간 말하기
+> ![[03 Dire l'heure]]
+
+> [!info]- 장소 전치사
+> ![[02 Prépositions de lieu]]
