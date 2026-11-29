@@ -85,6 +85,8 @@ IRR.update({'aller': IRR['aller'] + " allais allait", 'pouvoir': IRR['pouvoir'] 
 for sid, fs in IRR.items():
     if sid in WORDS:
         for f in fs.split(): put(f, sid)
+for f in ('au', 'aux'):   # à + le / à + les (au moins 같은 다른 표제어보다 먼저)
+    if 'a' in WORDS: LEMMA[f] = ['a'] + [x for x in LEMMA.get(f, []) if x != 'a']
 def stem(t):
     t = norm(t); return t[2:] if t.startswith("s'") else t
 for sid, w in WORDS.items():   # 활용형: 표제어와 앞 두 글자가 같은 것만 (vous allez → allez = aller)
@@ -92,7 +94,7 @@ for sid, w in WORDS.items():   # 활용형: 표제어와 앞 두 글자가 같�
         for tk in TOK.findall(norm(f)):
             if tk.endswith("'") or tk[:2] != stem(w['text'])[:2]: continue
             if tk not in LEMMA or all(norm(WORDS[s]['text']) != tk for s in LEMMA[tk]): put(tk, sid)
-ELI = {"j'": 'je', "l'": 'le', "d'": 'de', "c'": 'ce', "n'": 'ne', "qu'": 'que', "m'": 'me', "t'": 'te', "s'": 'se'}
+ELI = {"j'": 'je', "l'": 'le', "d'": 'de', "c'": 'ce', "n'": 'ne', "qu'": 'que', "m'": 'me', "t'": 'te', "s'": 'se', "jusqu'": 'jusque'}
 TIP = {'la': '그 (여성 정관사)', "l'": '그 (모음 앞 정관사 le · la)', 'les': '그 (복수 정관사)', 'le': '그 (남성 정관사)'}
 
 def lookup(tok, hints=()):
@@ -131,7 +133,7 @@ def segments(s, hints=()):
                 if not hit or len(ph) > len(hit[0]): hit = (ph, sid)
         if hit:
             seg = s[i:i+len(hit[0])]; out.append((seg, hit[1], sound(seg, hit[1]))); i += len(seg); continue
-        m = re.match(r"(?i)(qu|[jldcnmts])'", s[i:])
+        m = re.match(r"(?i)(jusqu|qu|[jldcnmts])'", s[i:])
         if m and (i == 0 or not s[i-1].isalpha()):
             seg = m.group(0); sid = lookup(seg, hints)
             out.append((seg, sid, sound(seg, sid, WORDS[sid]['text']) if sid else None)); i += len(seg); continue
@@ -217,7 +219,7 @@ def spell_numbers(t):
     t = re.sub(r'(?<![\d(])\b(\d{1,4})\b(?![\d)]| \()(?=( (?:' + FEM_AFTER + r')\b)?)',
                lambda m: f'{fr_num(int(m.group(1)), fem=bool(m.group(2)))} ({m.group(1)})', t)
     return t
-NOLINK = {'se', 'classe'}   # 단어 노트가 없거나 엉뚱한 노트로 가는 것
+NOLINK = set()   # 단어 노트가 없거나 엉뚱한 노트로 가는 것 (se · classe는 2026-11-29 단어 노트 생김)
 def words_plain(text, hints=()):
     """문장 → [단어](<단어 노트> "뜻") … 소리 없이 (마우스 올리면 뜻 · 누르면 단어 노트)
     말하는 사람 표시(**A** :)와 이름 철자(L-I-L-I-A-N-A, B comme …)의 알파벳은 링크 안 함"""

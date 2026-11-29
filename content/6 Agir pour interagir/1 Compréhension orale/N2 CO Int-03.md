@@ -5,9 +5,9 @@ tags: [agir]
 **N2 · Int-03** · 교실 규칙 (En salle de classe)
 
 > [!quote] 출처
-> 퀘벡 정부 교재 **Agir pour interagir** (Stade 1 · Niveaux 1–2)를 보고 공부용으로 정리했어요. 활동지 · 영상은 원본 사이트에 있어요. 저작권은 원저작자에게 있어요. [원본 교재](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/course/view.php?id=4)
+> 퀘벡 정부 교재 **Agir pour interagir** (Stade 1 · Niveaux 1–2)를 보고 공부용으로 정리했어요. 활동지는 원본 사이트에 있어요. 저작권은 원저작자에게 있어요. [원본 교재](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/course/view.php?id=4)
 
-- 원본: [영상](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=140) · [활동지](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=532)
+- 원본: [활동지](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=532)
 
 ## 예습
 | 프랑스어 | 뜻 |
@@ -57,7 +57,7 @@ tags: [agir]
 > 질문 있어요?
 > — 네, 선생님.
 
-**📚 단어 (41)**
+**📚 단어 (42)**
 
 > [!example]- 인사 (4)
 > | 단어 | 발음 | 뜻 |
@@ -79,11 +79,12 @@ tags: [agir]
 > | [[médecin\|un médecin]] | [🔊 œ̃ mɛdsɛ̃](Media/un-medecin-15034d.m4a) | 의사 |
 > | [[spécialiste\|un/une spécialiste]] | [🔊 œ̃ spesjalist](Media/un-specialiste-9a99e8.m4a) | 전문의, 전문가 · *specialist* |
 
-> [!example]- 명사 (16)
+> [!example]- 명사 (17)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[matin\|le matin]] | [🔊 lə matɛ̃](Media/le-matin-0c59cb.m4a) | 아침 |
 > | [[fonctionnement\|le fonctionnement]] | [🔊 lə fɔ̃ksjɔnmɑ̃](Media/le-fonctionnement-086fa3.m4a) | 운영 방식, 돌아가는 방식 |
+> | [[classe\|une classe]] | [🔊 yn klas](Media/une-classe-89da80.m4a) | 반, 교실, 수업 · *class* |
 > | [[cours\|un cours]] | [🔊 œ̃ kuʁ](Media/un-cours-031b13.m4a) | 수업, 강의 |
 > | [[heure\|une heure]] | [🔊 ynœʁ](Media/une-heure-865805.m4a) | 시간, ~시 |
 > | [[midi\|le midi]] | [🔊 lə midi](Media/le-midi-5b882a.m4a) | 정오, 낮 12시 |

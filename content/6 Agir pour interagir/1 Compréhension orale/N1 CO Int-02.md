@@ -5,9 +5,9 @@ tags: [agir]
 **N1 · Int-02** · 수업 운영 정보 (Fonctionnement de la classe)
 
 > [!quote] 출처
-> 퀘벡 정부 교재 **Agir pour interagir** (Stade 1 · Niveaux 1–2)를 보고 공부용으로 정리했어요. 활동지 · 영상은 원본 사이트에 있어요. 저작권은 원저작자에게 있어요. [원본 교재](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/course/view.php?id=4)
+> 퀘벡 정부 교재 **Agir pour interagir** (Stade 1 · Niveaux 1–2)를 보고 공부용으로 정리했어요. 활동지는 원본 사이트에 있어요. 저작권은 원저작자에게 있어요. [원본 교재](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/course/view.php?id=4)
 
-- 원본: [영상](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=130) · [활동지](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=525)
+- 원본: [활동지](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=525)
 
 ## 예습
 | 프랑스어 | 뜻 |
@@ -42,7 +42,7 @@ tags: [agir]
 > 쉬는 시간은 20분이 아니에요. 30분도 아니에요. 15분이에요.
 > 그러니까 19시 **정각**에 시작해요.
 
-**📚 단어 (20)**
+**📚 단어 (21)**
 
 > [!example]- 요일 (2)
 > | 단어 | 발음 | 뜻 |
@@ -55,17 +55,18 @@ tags: [agir]
 > |---|---|---|
 > | [[deux]] | [🔊 dø](Media/deux-f83815.m4a) | 2 |
 
-> [!example]- 명사 (8)
+> [!example]- 명사 (9)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[horaire\|un horaire]] | [🔊 œ̃n‿ɔʁɛʁ](Media/un-horaire-270fd3.m4a) | 시간표, (문 여는) 시간 |
 > | [[fonctionnement\|le fonctionnement]] | [🔊 lə fɔ̃ksjɔnmɑ̃](Media/le-fonctionnement-086fa3.m4a) | 운영 방식, 돌아가는 방식 |
+> | [[classe\|une classe]] | [🔊 yn klas](Media/une-classe-89da80.m4a) | 반, 교실, 수업 · *class* |
 > | [[cours\|un cours]] | [🔊 œ̃ kuʁ](Media/un-cours-031b13.m4a) | 수업, 강의 |
 > | [[semaine\|une semaine]] | [🔊 yn səmɛn](Media/une-semaine-c5f117.m4a) | 주, 일주일 |
 > | [[heure\|une heure]] | [🔊 ynœʁ](Media/une-heure-865805.m4a) | 시간, ~시 |
 > | [[pause\|une pause]] | [🔊 yn poz](Media/une-pause-82cb23.m4a) | 쉬는 시간 |
 > | [[minute\|une minute]] | [🔊 yn minyt](Media/une-minute-105931.m4a) | 분 · *minute* |
-> | [[pile\|une pile]] | [🔊 yn pil](Media/une-pile-0b9ed0.m4a) | 건전지, 더미 |
+> | [[pile\|une pile]] | [🔊 yn pil](Media/une-pile-0b9ed0.m4a) | 건전지, 더미, 정각에 (19 h pile: 7시 정각) |
 
 > [!example]- 동사 (4)
 > | 단어 | 발음 | 뜻 |

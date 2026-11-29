@@ -40,6 +40,7 @@ aliases: [작은 단어]
 | [[inclusivement]] | [🔊 ɛ̃klyzivmɑ̃](Media/inclusivement-b6f61a.m4a) | (끝 날짜까지) 포함해서 · *inclusive(ly)* |
 | [[jamais]] | [🔊 ʒamɛ](Media/jamais-02edcd.m4a) | 한 번도 (ne … jamais: 절대 ~않다) |
 | [[jusqu'à]] | [🔊 ʒyska](Media/jusqu-a-b32ac6.m4a) | ~까지 |
+| [[jusque]] | [🔊 ʒysk](Media/jusque-275141.m4a) | ~까지 (모음 앞 jusqu') |
 | [[juste]] | [🔊 ʒyst](Media/juste-709dab.m4a) | 그냥, 딱, 바로 · *just* |
 | [[là]] | [🔊 la](Media/la-7c9ac3.m4a) | 거기, 저기 |
 | [[là-bas]] | [🔊 laba](Media/la-bas-01f95f.m4a) | 저기, 저쪽에 |

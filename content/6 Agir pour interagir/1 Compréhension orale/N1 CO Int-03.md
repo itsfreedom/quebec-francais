@@ -5,9 +5,9 @@ tags: [agir]
 **N1 · Int-03** · 교실 지시문 (Consignes de classe)
 
 > [!quote] 출처
-> 퀘벡 정부 교재 **Agir pour interagir** (Stade 1 · Niveaux 1–2)를 보고 공부용으로 정리했어요. 활동지 · 영상은 원본 사이트에 있어요. 저작권은 원저작자에게 있어요. [원본 교재](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/course/view.php?id=4)
+> 퀘벡 정부 교재 **Agir pour interagir** (Stade 1 · Niveaux 1–2)를 보고 공부용으로 정리했어요. 활동지는 원본 사이트에 있어요. 저작권은 원저작자에게 있어요. [원본 교재](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/course/view.php?id=4)
 
-- 원본: [영상](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=131) · [활동지](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=526)
+- 원본: [활동지](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=526)
 
 ## 예습
 | vous (여러분/존댓말) | tu (너) | 뜻 |
@@ -76,9 +76,9 @@ tags: [agir]
 > **A** : 안녕히 계세요. 내일 봬요.
 > **B** : 잘 가요. 내일 봐요.
 
-**📚 단어 (43)**
+**📚 단어 (44)**
 
-> [!example]- 인사 (8)
+> [!example]- 인사 (9)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[bonjour]] | [🔊 bɔ̃ʒuʁ](Media/bonjour-f02368.m4a) | 안녕하세요 (낮 인사) |
@@ -89,6 +89,7 @@ tags: [agir]
 > | [[merci]] | [🔊 mɛʁsi](Media/merci-8e105c.m4a) | 고마워요 |
 > | [[s'asseoir]] | [🔊 saswaʁ](Media/s-asseoir-01e58a.m4a) | 앉다 |
 > | [[pardon]] | [🔊 paʁdɔ̃](Media/pardon-7717fd.m4a) | 죄송해요, 뭐라고요? · *pardon* |
+> | [[au revoir]] | [🔊 o ʁəvwaʁ](Media/au-revoir-9f1c99.m4a) | 안녕히 가세요, 안녕히 계세요 |
 
 > [!example]- 숫자 (1)
 > | 단어 | 발음 | 뜻 |

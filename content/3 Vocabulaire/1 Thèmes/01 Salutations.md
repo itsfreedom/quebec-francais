@@ -9,6 +9,7 @@ aliases: [인사]
 |---|---|---|
 | [[accueillir]] | [🔊 akœjiʁ](Media/accueillir-43d7a6.m4a) | 맞이하다, 맞아들이다 |
 | [[allo]] | [🔊 alo](Media/allo-ce92c2.m4a) | 여보세요, 안녕 (퀘벡 일상 인사) |
+| [[au revoir]] | [🔊 o ʁəvwaʁ](Media/au-revoir-9f1c99.m4a) | 안녕히 가세요, 안녕히 계세요 |
 | [[autre]] | [🔊 otʁ](Media/autre-c8f538.m4a) | 다른 |
 | [[bien]] | [🔊 bjɛ̃](Media/bien-67d6c2.m4a) | 잘, 좋게 |
 | [[bien sûr]] | [🔊 bjɛ̃ syʁ](Media/bien-sur-5793f5.m4a) | 물론이죠 |
