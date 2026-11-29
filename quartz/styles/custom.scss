@@ -157,3 +157,8 @@ a.internal {
   --border: var(--lightgray);
   --bg: rgba(255, 255, 255, 0.03);
 }
+
+// 접는 상자 기본 아이콘 숨김: 제목 이모지와 아이콘 두 개가 겹쳐 보여서 (2026-11-29)
+.callout > .callout-title > .callout-icon {
+  display: none;
+}
