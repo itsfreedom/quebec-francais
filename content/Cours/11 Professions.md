@@ -1,15 +1,20 @@
 ---
-title: "mer. 25 nov."
-tags: [수업]
+title: "Professions"
+type: theme-cours
+tags: [francisation, cours]
 ---
-> [!summary] 오늘 한눈에
-> 🎯 직업 이름을 남성 · 여성 · 복수로 말하기
-> 📐 [[02 Féminin des métiers|직업 남성 → 여성 (끝 모양 6가지)]]
-> 🎧 [복습 듣기](Media/20261125_복습.m4a) (약 5분 · 뜻 → 불어 → 따라 말하기)
+직업 (남성 · 여성 · 복수)
+
+## 핵심 정리
+
+- 직업을 말할 때는 관사 없이: Je suis infirmière.
+- 여성형은 끝 모양으로: -eur → -euse, -ien → -ienne, -er → -ère …
 
 📎 **수업 자료**: [[20261125_YiLing_Professions.pdf|📄 Professions.pdf]]
 
-## 👩‍⚕️ Les professions · 직업 (남성 · 여성 · 복수)
+## 연습
+
+### 👩‍⚕️ Les professions · 직업 (남성 · 여성 · 복수)
 
 > [!important] 끝 모양을 보면 여성형이 보여요: **-er → -ère** · **-e → 그대로** · **+e** · **-eur → -euse** · **-teur → -trice** · 복수는 **+s**
 
@@ -49,10 +54,7 @@ tags: [수업]
 > **Je suis infirmière.** → 나는 간호사예요. (Je suis + 직업, 관사 없이)
 > **Il est médecin.** → 그는 의사예요.
 
-> [!info]- 직업 이름의 남성 · 여성
-> ![[02 Féminin des métiers]]
-
-## 🖼 Vocabulaire · Les métiers (1) · 그림으로 보는 직업
+### 🖼 Vocabulaire · Les métiers (1) · 그림으로 보는 직업
 
 | 남성 | 여성 |
 |---|---|
@@ -79,7 +81,7 @@ tags: [수업]
 > - une ~~chirureienne~~ → une **chirurgienne**
 > - ~~compable~~ → **comptable** (p를 쓰지만 읽지 않아요 [kɔ̃tabl])
 
-## ➕ Un peu plus · 조금 더 (필기)
+### ➕ Un peu plus · 조금 더 (필기)
 
 **더 적어 둔 직업**: [[dactylo|un/une dactylo]] (타자수) · [[épicier|un épicier / une épicière]] · [[gestionnaire|un/une gestionnaire]] (사진 끝이 잘려서 gestionnaire로 읽었어요)
 
@@ -93,9 +95,9 @@ tags: [수업]
 > - ~~méchanicien~~ → **mécanicien** (h 없음, 영어 mechanic과 달라요)
 > - 소리는 -ien [jɛ̃] (비모음) → -ienne [jɛn]. 국적과 같은 규칙이에요 (canadien → canadienne)
 
-## 📚 오늘 새 단어 (43)
+## 단어 (50)
 
-> [!example]- 직업 (39)
+> [!example]- 직업 (43)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[profession\|une profession]] | [🔊 yn pʁɔfɛsjɔ̃](Media/une-profession-606863.m4a) | 직업 · *profession* |
@@ -116,6 +118,9 @@ tags: [수업]
 > | [[facteur\|un facteur / une factrice]] | [🔊 œ̃ faktœʁ](Media/un-facteur-f24d89.m4a) | 우편집배원 |
 > | [[acteur\|un acteur / une actrice]] | [🔊 œ̃n‿aktœʁ](Media/un-acteur-91dad0.m4a) | 배우 · *actor* |
 > | [[médecin\|un médecin]] | [🔊 œ̃ mɛdsɛ̃](Media/un-medecin-15034d.m4a) | 의사 |
+> | [[dentiste\|un/une dentiste]] | [🔊 œ̃ dɑ̃tist](Media/un-dentiste-ce74b3.m4a) | 치과의사 · *dentist* |
+> | [[secrétaire\|un/une secrétaire]] | [🔊 œ̃ səkʁetɛʁ](Media/un-secretaire-973b77.m4a) | 비서, 사무 직원 · *secretary* |
+> | [[professeur\|un(e) professeur(e)]] | [🔊 œ̃ pʁɔfesœʁ](Media/un-professeur-87a7e0.m4a) | 선생님, 교수 · *professor* |
 > | [[métier\|un métier]] | [🔊 œ̃ metje](Media/un-metier-27bcc9.m4a) | 직업, 일 |
 > | [[hôte de l'air\|un hôte de l'air / une hôtesse de l'air]] | [🔊 œ̃n‿ot də lɛʁ](Media/un-hote-de-l-air-da9007.m4a) | (비행기) 승무원 |
 > | [[agent immobilier\|un agent immobilier / une agente immobilière]] | [🔊 œ̃n‿aʒɑ̃ imɔbilje](Media/un-agent-immobilier-91bc00.m4a) | 부동산 중개인 |
@@ -131,6 +136,7 @@ tags: [수업]
 > | [[comptable\|un/une comptable]] | [🔊 œ̃ kɔ̃tabl](Media/un-comptable-a3a9f6.m4a) | 회계사 |
 > | [[livreur\|un livreur / une livreuse]] | [🔊 œ̃ livʁœʁ](Media/un-livreur-7ea673.m4a) | 배달원 |
 > | [[réalisateur\|un réalisateur / une réalisatrice]] | [🔊 œ̃ ʁealizatœʁ](Media/un-realisateur-fe78e1.m4a) | (영화) 감독 |
+> | [[ingénieur\|un(e) ingénieur(e)]] | [🔊 œ̃n‿ɛ̃ʒenjœʁ](Media/un-ingenieur-52b320.m4a) | 엔지니어 · *engineer* |
 > | [[dactylo\|un/une dactylo]] | [🔊 œ̃ daktilo](Media/un-dactylo-72fe5e.m4a) | 타자수 (옛 직업) |
 > | [[gestionnaire\|un/une gestionnaire]] | [🔊 œ̃ ʒɛstjɔnɛʁ](Media/un-gestionnaire-321bd2.m4a) | 관리자, 매니저 |
 > | [[créateur\|un créateur / une créatrice]] | [🔊 œ̃ kʁeatœʁ](Media/un-createur-eb8beb.m4a) | 창작자, 디자이너 · *creator* |
@@ -138,14 +144,26 @@ tags: [수업]
 > | [[mécanicien\|un(e) mécanicien(ne)]] | [🔊 œ̃ mekanisjɛ̃](Media/un-mecanicien-de7a43.m4a) | 정비사 · *mechanic* |
 > | [[technicien\|un(e) technicien(ne)]] | [🔊 œ̃ tɛknisjɛ̃](Media/un-technicien-6c502b.m4a) | 기술자 · *technician* |
 
-> [!example]- 명사 (3)
+> [!example]- 명사 (4)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[terminaison\|une terminaison]] | [🔊 yn tɛʁminɛzɔ̃](Media/une-terminaison-983764.m4a) | (단어의) 끝 모양, 어미 |
 > | [[pluriel\|un pluriel]] | [🔊 œ̃ plyʁjɛl](Media/un-pluriel-4615f3.m4a) | 복수 · *plural* |
 > | [[changement\|un changement]] | [🔊 œ̃ ʃɑ̃ʒmɑ̃](Media/un-changement-14782e.m4a) | 변화, 바뀜 · *change* |
+> | [[site\|un site]] | [🔊 œ̃ sit](Media/un-site-cd9073.m4a) | 사이트, 장소 · *site* |
+
+> [!example]- 형용사 (2)
+> | 단어 | 발음 | 뜻 |
+> |---|---|---|
+> | [[masculin\|masculin(e)]] | [🔊 maskylɛ̃](Media/masculin-2eb8b6.m4a) | 남성의 · *masculine* |
+> | [[féminin\|féminin(e)]] | [🔊 feminɛ̃](Media/feminin-a31d54.m4a) | 여성의 · *feminine* |
 
 > [!example]- 그 밖 (부사 · 대명사 · 전치사 …) (1)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[seulement]] | [🔊 sœlmɑ̃](Media/seulement-946f82.m4a) | ~만, 오직 |
+
+## 문법
+
+> [!info]- 직업 이름의 남성 · 여성
+> ![[02 Féminin des métiers]]

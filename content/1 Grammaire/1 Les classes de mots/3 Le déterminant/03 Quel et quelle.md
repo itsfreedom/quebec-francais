@@ -19,7 +19,7 @@ aliases: [Quel et quelle, Adjectifs interrogatifs, 의문형용사, quel quelle]
 
 발음은 둘 다 [kɛl]로 같아요. 쓸 때만 달라요.
 
-## 복수: quels · quelles (11/26 [[2026-11-26|이링]])
+## 복수: quels · quelles (11/26 이링)
 | | 단수 | 복수 |
 |---|---|---|
 | 남성 | quel | **quels** |

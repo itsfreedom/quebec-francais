@@ -1,19 +1,22 @@
 ---
-title: "jeu. 19 nov."
-tags: [수업]
+title: "Identité"
+type: theme-cours
+tags: [francisation, cours]
 ---
-> [!summary] 오늘 한눈에
-> 🎯 개인 정보를 묻는 질문 이해하고 내 정보 말하기 (어학원 등록)
-> 📐 [[03 Quel et quelle|quel · quelle]] · [[02 Tu et vous|tu · vous]] · [[02 Verbe avoir|나이는 avoir]]
-> 🗣 [[02 Au secrétariat|Au secrétariat]]
-> 🎧 [복습 듣기](Media/20261119_복습.m4a) (약 12분 · 뜻 → 불어 → 따라 말하기)
-> 🎯 이름 철자 말하기, 인사 · 안부 · 작별 인사 (존댓말 · 반말)
-> 📐 [[01 Alphabet|알파벳]] · [[02 Tu et vous|tu · vous]]
-> 💬 [[3 Vocabulaire/2 Expressions/01 Saluer et prendre congé/index|인사와 작별 인사 표현]]
+이름 · 주소 · 개인 정보 묻고 답하기 · 등록 신청서
 
-📎 **수업 자료**: [[20261119_Isabelle_FIA330-1_Inscription_cahier.pdf|📄 FIA330-1_Inscription_cahier.pdf]] · [[20261119_YiLing_Seance2.pptx|📄 Seance2.pptx]] · [[20261119_YiLing_Seance2.pdf|📄 Seance2.pdf]]
+## 핵심 정리
 
-## Mise en situation · 상황
+- 개인 정보 질문은 quel / quelle: Quel est votre nom ? Quelle est votre adresse ?
+- 이름은 철자로 말해요 (épeler): K-I-M.
+- 서류에서는 존댓말 vous.
+
+📎 **수업 자료**: [[20261119_Isabelle_FIA330-1_Inscription_cahier.pdf|📄 FIA330-1_Inscription_cahier.pdf]] · [[20261120_Isabelle_FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf|📄 FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf]] · [[20261118_Isabelle_digne_dattention_1_p8-12.pdf|📄 digne_dattention_1_p8-12.pdf]]
+
+## 연습
+
+### Mise en situation · 상황
+
 > **Vous souhaitez vous inscrire à un cours de langue.** [🔊](Media/vous-souhaitez-vous-inscrire-a-un-cours--94dafb.m4a)
 > **Vous répondez aux questions de la secrétaire.** [🔊](Media/vous-repondez-aux-questions-de-la-secret-b300cb.m4a)
 
@@ -21,7 +24,7 @@ tags: [수업]
 > **Vous souhaitez vous inscrire à un cours de langue.** → 당신은 어학 수업에 등록하고 싶어요.
 > **Vous répondez aux questions de la secrétaire.** → 당신은 비서의 질문에 대답해요.
 
-## Découvrir · 알아보기
+### Découvrir · 알아보기
 
 **1-**
 > **Écoutez la vidéo au sujet de la famille Mizaoui.** [🔊](Media/ecoutez-la-video-au-sujet-de-la-famille--b6098c.m4a)
@@ -51,7 +54,7 @@ tags: [수업]
 
 LANGUE · NOM · SEXE · ÂGE · PAYS
 
-## Explorer · 살펴보기
+### Explorer · 살펴보기
 
 **3-**
 > **Écoutez la vidéo une deuxième fois et remplissez la fiche d'identité de Hiba.** [🔊](Media/ecoutez-la-video-une-deuxieme-fois-et-re-5299f6.m4a)
@@ -238,7 +241,8 @@ LANGUE · NOM · SEXE · ÂGE · PAYS
 > **7. Quelle langue parlez-vous ?** → 어떤 언어를 하세요?
 > **8. Votre nom et votre pays, s'il vous plaît ?** → 이름과 나라를 말씀해 주세요.
 
-## À votre tour · 내 차례
+### À votre tour · 내 차례
+
 > **À votre tour.** [🔊](Media/a-votre-tour-e61329.m4a)
 
 > [!abstract]- 번역
@@ -318,7 +322,229 @@ LANGUE · NOM · SEXE · ÂGE · PAYS
 > [!abstract]- 번역
 > 등록하러 어학원에 왔어요. 비서의 질문을 듣고 대답하세요.
 
-### 🗣 L'inscription
+### ✏️ Reliez : les mots du formulaire · 서류 단어
+
+> **Reliez les mots identiques par une flèche.** [🔊](Media/reliez-les-mots-identiques-par-une-flech-dc6168.m4a)
+
+> [!abstract]- 번역
+> 같은 단어끼리 화살표로 이으세요.
+
+| MAJUSCULES | minuscules | *cursive* |
+|---|---|---|
+| NOM | rue | *sexe* |
+| SEXE | adresse | *nom* |
+| SIGNATURE | nom | *pays* |
+| RUE | pays | *ville* |
+| ADRESSE | signature | *signature* |
+| VILLE | sexe | *adresse* |
+| PAYS | ville | *rue* |
+
+### Pour se préparer · 준비하기
+
+> **Regardez cette capsule vidéo.** [🔊](Media/regardez-cette-capsule-video-aba7d4.m4a)
+> **Écrivez les mots sur le thème de l'identité dans les bulles.** [🔊](Media/ecrivez-les-mots-sur-le-theme-de-l-ident-a0d8cf.m4a)
+
+> [!abstract]- 번역
+> **Regardez cette capsule vidéo.** → 이 짧은 영상을 보세요.
+> **Écrivez les mots sur le thème de l'identité dans les bulles.** → 신상(정체성)에 관한 단어를 말풍선에 쓰세요.
+
+```
+            (      )   (      )   (      )
+   (      )        \     |     /        (      )
+          ———— 🔵 Mon identité ————
+   (      )        /     |     \        (      )
+                 (      )   (      )
+```
+
+### Les renseignements personnels · 개인 정보
+
+> **Écoutez.** [🔊](Media/ecoutez-8cd793.m4a)
+> **Répondez aux questions.** [🔊](Media/repondez-aux-questions-d37243.m4a)
+
+> [!abstract]- 번역
+> **Écoutez.** → 들으세요. (소리 필요)
+> **Répondez aux questions.** → 질문에 대답하세요.
+
+> Canadienne – Montréal – Pascale – 45 ans – Ste-Catherine – Morin – H2T 2V4 – 22 rue Ste-Catherine
+
+| | |
+|---|---|
+| NOM | |
+| PRÉNOM | |
+| NATIONALITÉ | |
+| ADRESSE | |
+| CODE POSTAL | |
+| ÂGE | |
+| DATE DE NAISSANCE | |
+| VILLE | |
+
+> [!note] Ste-Catherine = **Sainte-Catherine** [sɛ̃t katʁin]. Ste = Sainte(여성 성인), St = Saint(남성 성인)의 줄임말이에요.
+
+#### Formulaire · 서식
+> **Complétez votre fiche d'identité personnelle.** [🔊](Media/completez-votre-fiche-d-identite-personn-e33cf8.m4a)
+
+> [!abstract]- 번역
+> 나의 신상 카드를 채우세요.
+
+| | |
+|---|---|
+| NOM | |
+| PRÉNOM | |
+| DATE DE NAISSANCE | |
+| NATIONALITÉ | |
+| ADRESSE | |
+| CODE POSTAL | |
+| VILLE | |
+| PAYS | |
+| LANGUE | |
+
+### Le dialogue formel et informel · 존댓말 · 반말 대화
+
+> **Visionnez la vidéo.** [🔊](Media/visionnez-la-video-947753.m4a)
+
+> [!abstract]- 번역
+> 영상을 보세요.
+
+🎬 [영상 보기](https://www.youtube.com/watch?v=xkj3khNw8Dw)
+> **Êtes-vous capable de faire la différence entre un dialogue formel et informel ?** [🔊](Media/etes-vous-capable-de-faire-la-difference-9232d6.m4a)
+> **Surlignez les questions formelles en jaune.** [🔊](Media/surlignez-les-questions-formelles-en-jau-2278f8.m4a)
+
+> [!abstract]- 번역
+> **Êtes-vous capable de faire la différence entre un dialogue formel et informel ?** → 격식 있는 대화와 편한 대화를 구분할 수 있나요?
+> **Surlignez les questions formelles en jaune.** → 격식 있는 질문을 노란색으로 칠하세요.
+
+### 1. Nom · 이름
+
+| 질문 | 발음 | 뜻 |
+|---|---|---|
+| Quel est ton nom ? [🔊](Media/quel-est-ton-nom-3f3e99.m4a) | [kɛl ɛ tɔ̃ nɔ̃] | 이름이 뭐야? |
+| Quel est votre nom ? [🔊](Media/quel-est-votre-nom-f6fa8f.m4a) | [kɛl ɛ vɔtʁ nɔ̃] | 이름이 어떻게 되세요? |
+| C'est quoi ton nom ? [🔊](Media/c-est-quoi-ton-nom-7c6801.m4a) | [sɛ kwa tɔ̃ nɔ̃] | 이름이 뭐야? (구어) |
+| C'est quoi votre nom ? [🔊](Media/c-est-quoi-votre-nom-751111.m4a) | [sɛ kwa vɔtʁ nɔ̃] | 이름이 뭐예요? (구어) |
+
+| 대답 | 발음 | 뜻 |
+|---|---|---|
+| Je m'appelle … [🔊](Media/je-m-appelle-38ab6c.m4a) | [ʒə mapɛl] | 내 이름은 …예요 |
+| Mon nom est … [🔊](Media/mon-nom-est-972bd5.m4a) | [mɔ̃ nɔ̃ ɛ] | 내 이름은 …예요 |
+| Mon nom de famille est … [🔊](Media/mon-nom-de-famille-est-5a6dc2.m4a) | [mɔ̃ nɔ̃ də famij ɛ] | 내 성은 …예요 |
+| Mon prénom est … [🔊](Media/mon-prenom-est-de4a53.m4a) | [mɔ̃ pʁenɔ̃ ɛ] | 내 이름(성 빼고)은 …예요 |
+| Enchanté. [🔊](Media/enchante-0dc0d2.m4a) | [ɑ̃ʃɑ̃te] | 만나서 반가워요 |
+
+### Le formulaire d'inscription · 등록 신청서
+
+> **Écoutez cette capsule vidéo.** [🔊](Media/ecoutez-cette-capsule-video-acbac1.m4a)
+
+> [!abstract]- 번역
+> 이 짧은 영상을 들으세요.
+
+🎬 [영상 보기](https://www.youtube.com/watch?v=dfnS2tKVWsM)
+> **Selon vous, qu'est-ce que la dame souhaite faire ?** [🔊](Media/selon-vous-qu-est-ce-que-la-dame-souhait-5e564e.m4a)
+
+> [!abstract]- 번역
+> 여자는 무엇을 하고 싶어 할까요?
+
+> **Écoutez une deuxième fois la capsule. Portez attention à la prononciation.** [🔊](Media/ecoutez-une-deuxieme-fois-la-capsule-por-3f2dcb.m4a)
+
+> [!abstract]- 번역
+> 영상을 한 번 더 들으세요. 발음에 주의하세요.
+
+#### À vous ! · 내 차례
+> **En équipe de deux, pratiquez le dialogue.** [🔊](Media/en-equipe-de-deux-pratiquez-le-dialogue-023353.m4a)
+> **Pour aller plus loin, demandez à votre partenaire :** [🔊](Media/pour-aller-plus-loin-demandez-a-votre-pa-76d4cf.m4a)
+
+> [!abstract]- 번역
+> **En équipe de deux, pratiquez le dialogue.** → 두 명씩 짝지어 대화를 연습하세요.
+> **Pour aller plus loin, demandez à votre partenaire :** → 더 나아가, 짝에게 물어보세요:
+
+| 질문 (vous) | 발음 | 물어볼 것 |
+|---|---|---|
+| Quel est votre nom ? [🔊](Media/quel-est-votre-nom-f6fa8f.m4a) | [kɛl ɛ vɔtʁ nɔ̃] | son nom (이름) |
+| Quelle est votre adresse ? [🔊](Media/quelle-est-votre-adresse-8b7de9.m4a) | [kɛl ɛ vɔtʁ adʁɛs] | son adresse (주소) |
+| Quel est votre numéro de téléphone ? [🔊](Media/quel-est-votre-numero-de-telephone-0c4a4c.m4a) | [kɛl ɛ vɔtʁ nymeʁo də telefɔn] | son numéro de téléphone (전화번호) |
+| Quelle est votre date de naissance ? [🔊](Media/quelle-est-votre-date-de-naissance-9c4d4a.m4a) | [kɛl ɛ vɔtʁ dat də nɛsɑ̃s] | sa date de naissance (생년월일) |
+| Quel est votre courriel ? [🔊](Media/quel-est-votre-courriel-4f5ffd.m4a) | [kɛl ɛ vɔtʁ kuʁjɛl] | son courriel (이메일) |
+
+> [!tip] son / sa = 그 사람의 (son + 남성 명사, sa + 여성 명사. 모음 앞 여성 명사는 son: son adresse) → [[02 Adjectifs possessifs|Adjectifs possessifs]]
+> 이메일 주소의 **@** = arobas [aʁɔba], **.** = point [pwɛ̃]
+
+#### Fiche d'inscription · 신청서 쓰기
+> **Remplissez le formulaire avec les informations ci-dessous.** [🔊](Media/remplissez-le-formulaire-avec-les-inform-3b0460.m4a)
+
+> [!abstract]- 번역
+> 아래 정보로 신청서를 채우세요.
+
+> P2T 4M0 – Laval – Philippe – (450) 824-6511 – Caron – 1980-01-31 – p.caron@gmail.com – 245, rue des Bégonias, app. 10 – 32 ans
+
+**FICHE D'INSCRIPTION CENTRE SPORTIF DE LAVAL**
+
+| Nom de famille | Prénom |
+|---|---|
+| | |
+
+| Numéro | Rue | Appartement | Ville | Code postal |
+|---|---|---|---|---|
+| | | | | |
+
+| | |
+|---|---|
+| Numéro de téléphone (domicile) | (   )    - |
+| Numéro de téléphone (cellulaire) | (   )    - |
+| Date de naissance (Année / Mois / Jour) | |
+| Sexe | ☐ F ☐ M |
+| Âge | ___ |
+| Courriel | |
+
+> **Maintenant, remplissez le formulaire avec vos informations personnelles.** [🔊](Media/maintenant-remplissez-le-formulaire-avec-1a119f.m4a)
+
+> [!abstract]- 번역
+> 이제 당신의 정보로 신청서를 채우세요.
+
+### Évaluer · 확인하기
+
+> **Cochez la case qui correspond le mieux à ce que vous êtes capable de faire.** [🔊](Media/cochez-la-case-qui-correspond-le-mieux-a-a71e5e.m4a)
+
+> [!abstract]- 번역
+> 할 수 있는 정도에 가장 맞는 칸에 체크하세요.
+
+| | OUI! | UN PEU | NON |
+|---|---|---|---|
+| Je peux comprendre les questions sur mon identité. | ☐ | ☐ | ☐ |
+| Je peux répondre aux questions sur mon identité. | ☐ | ☐ | ☐ |
+
+> **Je peux comprendre les questions sur mon identité.** [🔊](Media/je-peux-comprendre-les-questions-sur-mon-9acd54.m4a)
+> **Je peux répondre aux questions sur mon identité.** [🔊](Media/je-peux-repondre-aux-questions-sur-mon-i-9ea8e4.m4a)
+
+> [!abstract]- 번역
+> **Je peux comprendre les questions sur mon identité.** → 내 신상에 대한 질문을 이해할 수 있어요.
+> **Je peux répondre aux questions sur mon identité.** → 내 신상에 대한 질문에 대답할 수 있어요.
+
+### Auto-évaluation · 스스로 확인
+
+| | 😀 | 😐 | 🙁 |
+|---|---|---|---|
+| Je comprends une demande de renseignements personnels. | ☐ | ☐ | ☐ |
+| Je suis capable de donner des informations personnelles. | ☐ | ☐ | ☐ |
+| Je suis capable de lire un formulaire. | ☐ | ☐ | ☐ |
+| Je suis capable de transcrire des informations dans un formulaire. | ☐ | ☐ | ☐ |
+
+> **Je comprends une demande de renseignements personnels.** [🔊](Media/je-comprends-une-demande-de-renseignemen-38cc6f.m4a)
+> **Je suis capable de donner des informations personnelles.** [🔊](Media/je-suis-capable-de-donner-des-informatio-e1071f.m4a)
+> **Je suis capable de lire un formulaire.** [🔊](Media/je-suis-capable-de-lire-un-formulaire-2539e2.m4a)
+> **Je suis capable de transcrire des informations dans un formulaire.** [🔊](Media/je-suis-capable-de-transcrire-des-inform-e1bef6.m4a)
+
+> [!abstract]- 번역
+> **Je comprends une demande de renseignements personnels.** → 개인 정보를 묻는 질문을 이해해요.
+> **Je suis capable de donner des informations personnelles.** → 개인 정보를 말할 수 있어요.
+> **Je suis capable de lire un formulaire.** → 신청서를 읽을 수 있어요.
+> **Je suis capable de transcrire des informations dans un formulaire.** → 신청서에 정보를 옮겨 적을 수 있어요.
+
+> 📤 Envoyez votre travail à votre professeur. — 과제를 선생님께 보내세요.
+
+## 대화
+
+### 🗣 Au secrétariat · 사무실에서
+
+#### 🗣 L'inscription
  · 대화문 노트: [[02 Au secrétariat|Au secrétariat]]
 
 > **La secrétaire** : Bonjour, c'est pour l'inscription ? [🔊](Media/bonjour-c-est-pour-l-inscription-c181e1.m4a)
@@ -349,150 +575,44 @@ LANGUE · NOM · SEXE · ÂGE · PAYS
 > **La secrétaire** : 전화번호가 어떻게 되세요?
 > **Moi** : 514-___-____예요.
 
-## Évaluer · 확인하기
-> **Cochez la case qui correspond le mieux à ce que vous êtes capable de faire.** [🔊](Media/cochez-la-case-qui-correspond-le-mieux-a-a71e5e.m4a)
+### 🗣 Au centre sportif
+
+[▶ 이어서 듣기 (문장 사이 3초)](Media/dialogue-au-centre-sportif-ac1478.m4a) · 대화문 노트: [[03 Au centre sportif|Au centre sportif]]
+
+> **La dame** : Bonjour, monsieur, j'aimerais m'abonner au gym, s'il vous plaît. [🔊](Media/bonjour-monsieur-j-aimerais-m-abonner-au-f1818b.m4a)
+> **L'employé** : Mais bien sûr ! Voulez-vous un abonnement annuel ou mensuel ? [🔊](Media/mais-bien-sur-voulez-vous-un-abonnement--dd7bc5.m4a)
+> **La dame** : J'aimerais m'abonner pour un an, c'est combien ? [🔊](Media/j-aimerais-m-abonner-pour-un-an-c-est-co-dfa046.m4a)
+> **L'employé** : C'est 25 dollars par mois ou 250 dollars pour un an. [🔊](Media/c-est-25-dollars-par-mois-ou-250-dollars-971d19.m4a)
+> 🔢 C'est vingt-cinq dollars par mois ou deux cent cinquante dollars pour un an.
+> **La dame** : 250 dollars pour un an ? Ça veut dire que j'ai deux mois gratuits ? [🔊](Media/250-dollars-pour-un-an-ca-veut-dire-que--3a59c7.m4a)
+> 🔢 deux cent cinquante dollars pour un an ? Ça veut dire que j'ai deux mois gratuits ?
+> **L'employé** : Oui, exactement. [🔊](Media/oui-exactement-61699a.m4a)
+> **La dame** : C'est bon ! Est-ce que je peux avoir le formulaire d'inscription ? [🔊](Media/c-est-bon-est-ce-que-je-peux-avoir-le-fo-4df1bd.m4a)
+> **L'employé** : Avec plaisir, madame. [🔊](Media/avec-plaisir-madame-dda709.m4a)
+> **La dame** : Merci, monsieur ! [🔊](Media/merci-monsieur-a96740.m4a)
 
 > [!abstract]- 번역
-> 할 수 있는 정도에 가장 맞는 칸에 체크하세요.
+> **La dame** : 안녕하세요, 헬스장에 가입하고 싶어요.
+> **L'employé** : 물론이죠! 연간 회원권을 원하세요, 월간 회원권을 원하세요?
+> **La dame** : 1년 가입하고 싶어요, 얼마예요?
+> **L'employé** : 한 달에 25달러, 1년에 250달러예요.
+> **La dame** : 1년에 250달러요? 그럼 두 달이 무료라는 뜻이에요?
+> **L'employé** : 네, 맞아요.
+> **La dame** : 좋아요! 등록 신청서를 받을 수 있을까요?
+> **L'employé** : 기꺼이요, 부인.
+> **La dame** : 고맙습니다!
 
-| | OUI! | UN PEU | NON |
-|---|---|---|---|
-| Je peux comprendre les questions sur mon identité. | ☐ | ☐ | ☐ |
-| Je peux répondre aux questions sur mon identité. | ☐ | ☐ | ☐ |
+## 단어 (90)
 
-> **Je peux comprendre les questions sur mon identité.** [🔊](Media/je-peux-comprendre-les-questions-sur-mon-9acd54.m4a)
-> **Je peux répondre aux questions sur mon identité.** [🔊](Media/je-peux-repondre-aux-questions-sur-mon-i-9ea8e4.m4a)
-
-> [!abstract]- 번역
-> **Je peux comprendre les questions sur mon identité.** → 내 신상에 대한 질문을 이해할 수 있어요.
-> **Je peux répondre aux questions sur mon identité.** → 내 신상에 대한 질문에 대답할 수 있어요.
-
-## Révision : alphabet · 알파벳 복습
-![[01 Alphabet]]
-![[02 Accents]]
-
-## Écoutez et associez · 듣고 짝짓기
-> **1. Écoutez et associez.** [🔊](Media/ecoutez-et-associez-8a428d.m4a)
-
-> [!abstract]- 번역
-> 듣고 짝지으세요. (소리 필요)
-
-a. Marie-Claude · b. Stéphane · c. Félix · d. Christiane · e. Sarah · f. Daniel · g. Annie · h. André
-
-> **2. Écoutez et notez.** [🔊](Media/ecoutez-et-notez-7dd808.m4a)
-> **Exemple : Je m'appelle Didier. D-I-D-I-E-R.** [🔊](Media/exemple-je-m-appelle-didier-d-i-d-i-e-r-86f22f.m4a)
-
-> [!abstract]- 번역
-> **2. Écoutez et notez.** → 듣고 받아 적으세요. (소리 필요)
-> **Exemple : Je m'appelle Didier. D-I-D-I-E-R.** → 예: 내 이름은 디디에예요. D-I-D-I-E-R.
-
-| | | | |
-|---|---|---|---|
-| a. I _ _ _ _ _ _ e | b. _ _ n _ _ _ _ | c. _ l _ _ _ _ _ _ _ | d. _ _ p _ _ _ |
-| e. _ _ _ _ | f. _ _ _ | g. _ _ _ _ _ _ _ | h. _ _ _ _ _ _ |
-
-> **3. À vous ! Dites et épelez votre nom.** [🔊](Media/a-vous-dites-et-epelez-votre-nom-fa924a.m4a)
-> **Bonjour ! Je m'appelle Marie. M-A-R-I-E.** [🔊](Media/bonjour-je-m-appelle-marie-m-a-r-i-e-e903b5.m4a)
-> **Allo ! Mon nom est Samuel. S-A-M-U-E-L.** [🔊](Media/allo-mon-nom-est-samuel-s-a-m-u-e-l-17044b.m4a)
-
-> [!abstract]- 번역
-> **3. À vous ! Dites et épelez votre nom.** → 당신 차례예요! 이름을 말하고 철자를 불러 보세요.
-> **Bonjour ! Je m'appelle Marie. M-A-R-I-E.** → 안녕하세요! 내 이름은 마리예요. M-A-R-I-E.
-> **Allo ! Mon nom est Samuel. S-A-M-U-E-L.** → 안녕! 내 이름은 사뮈엘이에요. S-A-M-U-E-L.
-
-> [!example]- 아는 단어
-> 아는 단어: [[écouter]] · [[s'appeler]] · [[épeler]] · [[nom|un nom]] · [[allo]]
-
-## Bonjour ! Au revoir ! · 만날 때 · 헤어질 때
-`Bonjour !` · ~~`Au revoir !`~~ · `Allo !` · `Bye !` · `Salut !` · `À bientôt !` · `Salut !`
-
-| | 발음 | 뜻 |
-|---|---|---|
-| **Bonjour !** [🔊](Media/bonjour-ab5579.m4a) | [bɔ̃ʒuʁ] | 안녕하세요 (만날 때) |
-| **Au revoir !** [🔊](Media/au-revoir-46fab5.m4a) | [o ʁəvwaʁ] | 안녕히 가세요 / 계세요 |
-| **Allo !** [🔊](Media/allo-187983.m4a) | [alo] | 안녕 (퀘벡, 반말) |
-| **Bye !** [🔊](Media/bye-2e326a.m4a) | [baj] | 안녕 (헤어질 때, 반말) |
-| **Salut !** [🔊](Media/salut-f36161.m4a) | [saly] | 안녕 (만날 때 · 헤어질 때, 반말) |
-| **À bientôt !** [🔊](Media/a-bientot-bf476e.m4a) | [a bjɛ̃to] | 곧 봐요 |
-
-## Écoutez et reliez · 듣고 연결하기
-> **Écoutez et reliez.** [🔊](Media/ecoutez-et-reliez-0b8d13.m4a)
-
-> [!abstract]- 번역
-> 듣고 연결하세요. (소리 필요)
-
-| 질문 | 발음 | 뜻 |
-|---|---|---|
-| **Comment ça va ?** [🔊](Media/comment-ca-va-0b1616.m4a) | [kɔmɑ̃ sa va] | 어떻게 지내? |
-| **Ça va ?** [🔊](Media/ca-va-a0b5e6.m4a) | [sa va] | 잘 지내? |
-| **Comment vas-tu ?** [🔊](Media/comment-vas-tu-f8ca96.m4a) | [kɔmɑ̃ va ty] | 어떻게 지내? (반말) |
-| **Comment allez-vous ?** [🔊](Media/comment-allez-vous-f63146.m4a) | [kɔmɑ̃t‿ale vu] | 어떻게 지내세요? (존댓말) |
-
-| 대답 | 발음 | 뜻 |
-|---|---|---|
-| **Bien ! Toi ?** [🔊](Media/bien-toi-b3e083.m4a) | [bjɛ̃ twa] | 잘 지내! 너는? |
-| **Pas pire, toi ?** [🔊](Media/pas-pire-toi-bfb47c.m4a) | [pa piʁ twa] | 나쁘지 않아(괜찮아), 너는? 🍁 |
-| **Ça va très bien, merci ! Et vous ?** [🔊](Media/ca-va-tres-bien-merci-et-vous-a18de9.m4a) | [sa va tʁɛ bjɛ̃ mɛʁsi e vu] | 아주 잘 지내요, 고마워요! 당신은요? |
-| **Très bien, et toi ?** [🔊](Media/tres-bien-et-toi-589469.m4a) | [tʁɛ bjɛ̃ e twa] | 아주 잘 지내, 너는? |
-
-## Mémo · 정리
-| | Situation informelle | Situation formelle |
-|---|---|---|
-| **Saluer à l'arrivée** (만날 때) | Allo ! · Salut ! | Bonjour ! |
-| **Demander comment ça va** (안부) | Ça va ? · Comment ça va ? | Comment allez-vous ? · Vous allez bien ? |
-| **Saluer au départ** (헤어질 때) | Salut ! · Bye ! | Au revoir ! · À bientôt ! |
-
-## Les salutations formelles (+) et informelles (–) · 존댓말 · 반말 인사
-
-| Formelles (+) | 발음 | 뜻 |
-|---|---|---|
-| **Bonjour madame !** [🔊](Media/bonjour-madame-1f91f0.m4a) | [bɔ̃ʒuʁ madam] | 안녕하세요 (여성에게) |
-| **Bonjour mademoiselle !** [🔊](Media/bonjour-mademoiselle-e8d7b0.m4a) | [bɔ̃ʒuʁ madmwazɛl] | 안녕하세요 (젊은 여성에게) |
-| **Bonsoir monsieur !** [🔊](Media/bonsoir-monsieur-18fe38.m4a) | [bɔ̃swaʁ məsjø] | 안녕하세요 (저녁, 남성에게) |
-| **Comment allez-vous ?** [🔊](Media/comment-allez-vous-f63146.m4a) | [kɔmɑ̃t‿ale vu] | 어떻게 지내세요? |
-| **Vous allez bien ?** [🔊](Media/vous-allez-bien-0cb789.m4a) | [vuz‿ale bjɛ̃] | 잘 지내세요? |
-| **Et vous ?** [🔊](Media/et-vous-0a5731.m4a) | [e vu] | 당신은요? |
-
-| Informelles (–) | 발음 | 뜻 |
-|---|---|---|
-| **Bonjour ! Bonsoir !** [🔊](Media/bonjour-bonsoir-2bd425.m4a) | [bɔ̃ʒuʁ bɔ̃swaʁ] | 안녕! (낮 / 저녁) |
-| **Salut !** [🔊](Media/salut-f36161.m4a) | [saly] | 안녕! |
-| **Coucou !** [🔊](Media/coucou-cc820c.m4a) | [kuku] | 안녕! (아주 친한 사이) |
-| **Ça va ? · Ça va bien ?** [🔊](Media/ca-va-ca-va-bien-f87c85.m4a) | [sa va · sa va bjɛ̃] · 싸 바 비앙 | 잘 지내? |
-| **Comment ça va ?** [🔊](Media/comment-ca-va-0b1616.m4a) | [kɔmɑ̃ sa va] | 어떻게 지내? |
-| **Comment vas-tu ?** [🔊](Media/comment-vas-tu-f8ca96.m4a) | [kɔmɑ̃ va ty] | 어떻게 지내? |
-| **Tu vas bien ? Et toi ?** [🔊](Media/tu-vas-bien-et-toi-d8828c.m4a) | [ty va bjɛ̃ e twa] | 잘 지내? 너는? |
-
-## Prendre congé (작별 인사)
-
-| | 발음 | 뜻 |
-|---|---|---|
-| **Au revoir !** [🔊](Media/au-revoir-46fab5.m4a) | [o ʁəvwaʁ] | 안녕히 가세요 / 계세요 |
-| **À bientôt !** [🔊](Media/a-bientot-bf476e.m4a) | [a bjɛ̃to] | 곧 봐요 |
-| **À plus tard !** [🔊](Media/a-plus-tard-8bf46e.m4a) | [a ply taʁ] | 나중에 봐요 |
-| **À toute à l'heure !** [🔊](Media/a-toute-a-l-heure-2a2be2.m4a) | [a tut‿a lœʁ] | 조금 이따 봐요 |
-| **À demain !** [🔊](Media/a-demain-6c94cd.m4a) | [a dəmɛ̃] | 내일 봐요 |
-| **À lundi ! · À mardi !** [🔊](Media/a-lundi-a-mardi-5fc207.m4a) | [a lœ̃di · a maʁdi] · 아 마흐디 | 월요일에 봐요 · 화요일에 봐요 |
-| **Bonne journée !** [🔊](Media/bonne-journee-616c24.m4a) | [bɔn ʒuʁne] | 좋은 하루 보내세요 |
-| **Bonne soirée !** [🔊](Media/bonne-soiree-3264b6.m4a) | [bɔn swaʁe] | 좋은 저녁 보내세요 |
-| **Bon week-end !** [🔊](Media/bon-week-end-2154f1.m4a) | [bɔ̃ wikɛnd] | 주말 잘 보내세요 |
-| **À la prochaine !** [🔊](Media/a-la-prochaine-cbc8b0.m4a) | [a la pʁɔʃɛn] | 다음에 봐요 |
-| **À plus ! (–)** [🔊](Media/a-plus-988fce.m4a) | [a plys] | 이따 봐! (반말) |
-| **Salut ! (–)** | [🔊 saly](Media/salut-f36161.m4a) | 안녕! (반말) |
-| **À ce soir !** [🔊](Media/a-ce-soir-3c3bb2.m4a) | [a sə swaʁ] | 오늘 저녁에 봐요 |
-
-## 📚 오늘 새 단어 (42)
-
-> [!example]- 인사 (7)
+> [!example]- 인사 (6)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[oui]] | [🔊 wi](Media/oui-b2a5ab.m4a) | 네 |
 > | [[s'il vous plaît]] | [🔊 sil vu plɛ](Media/s-il-vous-plait-d3aa36.m4a) | 부탁합니다, ~해 주세요 |
-> | [[toi]] | [🔊 twa](Media/toi-501446.m4a) | 너 (강조) |
+> | [[monsieur]] | [🔊 məsjø](Media/monsieur-d8187c.m4a) | ~씨, 선생님 (남성 존칭) |
+> | [[madame]] | [🔊 madam](Media/madame-43ee1d.m4a) | ~씨, 부인 (여성 존칭) · *madam* |
 > | [[mademoiselle]] | [🔊 madmwazɛl](Media/mademoiselle-b7d84e.m4a) | 아가씨 (젊은 여성 존칭) |
-> | [[coucou]] | [🔊 kuku](Media/coucou-721a9b.m4a) | 안녕! (아주 친한 사이) |
-> | [[journée\|une journée]] | [🔊 yn ʒuʁne](Media/une-journee-430ef4.m4a) | 하루, 낮 |
-> | [[soirée\|une soirée]] | [🔊 yn swaʁe](Media/une-soiree-e2a3cf.m4a) | 저녁 (시간) |
+> | [[bien sûr]] | [🔊 bjɛ̃ syʁ](Media/bien-sur-5793f5.m4a) | 물론이죠 |
 
 > [!example]- 숫자 (3)
 > | 단어 | 발음 | 뜻 |
@@ -501,20 +621,23 @@ a. Marie-Claude · b. Stéphane · c. Félix · d. Christiane · e. Sarah · f. 
 > | [[zéro]] | [🔊 zeʁo](Media/zero-9b9a02.m4a) | 0 · *zero* |
 > | [[nombre\|un nombre]] | [🔊 œ̃ nɔ̃bʁ](Media/un-nombre-cb0865.m4a) | 수 |
 
-> [!example]- 나라 · 언어 (4)
+> [!example]- 나라 · 언어 (7)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[Chili\|le Chili]] | [🔊 lə ʃili](Media/le-chili-2e73e8.m4a) | 칠레 · *Chile* |
 > | [[espagnol\|l'espagnol]] (m.) | [🔊 lɛspaɲɔl](Media/l-espagnol-5a3fcd.m4a) | 스페인어 |
+> | [[pays\|un pays]] | [🔊 œ̃ pei](Media/un-pays-0a3c21.m4a) | 나라 |
 > | [[Maroc\|le Maroc]] | [🔊 lə maʁɔk](Media/le-maroc-7f9802.m4a) | 모로코 |
 > | [[arabe\|l'arabe]] (m.) | [🔊 laʁab](Media/l-arabe-2d4c68.m4a) | 아랍어 · *Arabic* |
+> | [[Inde\|l'Inde]] (f.) | [🔊 lɛ̃d](Media/l-inde-5bbe79.m4a) | 인도 |
+> | [[canadien\|canadien(ne)]] | [🔊 kanadjɛ̃](Media/canadien-0e2c27.m4a) | 캐나다 사람, 캐나다의 · *Canadian* |
 
 > [!example]- 직업 (1)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[secrétaire\|un/une secrétaire]] | [🔊 œ̃ səkʁetɛʁ](Media/un-secretaire-973b77.m4a) | 비서, 사무 직원 · *secretary* |
 
-> [!example]- 명사 (15)
+> [!example]- 명사 (43)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[langue\|une langue]] | [🔊 yn lɑ̃ɡ](Media/une-langue-882f02.m4a) | 언어 · *language* |
@@ -525,15 +648,43 @@ a. Marie-Claude · b. Stéphane · c. Félix · d. Christiane · e. Sarah · f. 
 > | [[âge\|l'âge]] (m.) | [🔊 lɑʒ](Media/l-age-88a520.m4a) | 나이 · *age* |
 > | [[an\|un an]] | [🔊 œ̃n‿ɑ̃](Media/un-an-4e5605.m4a) | 해, 살 (나이) |
 > | [[origine\|l'origine]] (f.) | [🔊 lɔʁiʒin](Media/l-origine-39dc38.m4a) | 출신 · *origin* |
+> | [[nom\|un nom]] | [🔊 œ̃ nɔ̃](Media/un-nom-3fe218.m4a) | 이름 |
+> | [[sexe\|le sexe]] | [🔊 lə sɛks](Media/le-sexe-cf145e.m4a) | 성별 · *sex* |
+> | [[fille\|une fille]] | [🔊 yn fij](Media/une-fille-c7829a.m4a) | 딸, 소녀 |
 > | [[prénom\|un prénom]] | [🔊 œ̃ pʁenɔ̃](Media/un-prenom-a205eb.m4a) | 이름 (성을 뺀 이름) |
 > | [[réponse\|une réponse]] | [🔊 yn ʁepɔ̃s](Media/une-reponse-d891ae.m4a) | 대답 |
 > | [[sport\|le sport]] | [🔊 lə spɔʁ](Media/le-sport-c199f5.m4a) | 운동, 스포츠 · *sport* |
 > | [[numéro\|un numéro]] | [🔊 œ̃ nymeʁo](Media/un-numero-51f314.m4a) | 번호 |
 > | [[téléphone\|un téléphone]] | [🔊 œ̃ telefɔn](Media/un-telephone-bdd741.m4a) | 전화 · *telephone* |
+> | [[adresse\|une adresse]] | [🔊 ynadʁɛs](Media/une-adresse-9f738b.m4a) | 주소 · *address* |
+> | [[rue\|une rue]] | [🔊 yn ʁy](Media/une-rue-ae1aaa.m4a) | 길, 거리 |
 > | [[école\|une école]] | [🔊 ynekɔl](Media/une-ecole-761192.m4a) | 학교 · *school* |
 > | [[inscription\|une inscription]] | [🔊 ynɛ̃skʁipsjɔ̃](Media/une-inscription-47da0d.m4a) | 등록 · *inscription* |
+> | [[signature\|une signature]] | [🔊 yn siɲatyʁ](Media/une-signature-10e468.m4a) | 서명 · *signature* |
+> | [[ville\|une ville]] | [🔊 yn vil](Media/une-ville-5b2815.m4a) | 도시 |
+> | [[mot\|un mot]] | [🔊 œ̃ mo](Media/un-mot-2a774c.m4a) | 단어, 낱말 |
+> | [[nationalité\|une nationalité]] | [🔊 yn nasjɔnalite](Media/une-nationalite-6da5ef.m4a) | 국적 · *nationality* |
+> | [[code postal\|un code postal]] | [🔊 œ̃ kɔd pɔstal](Media/un-code-postal-cc1d22.m4a) | 우편번호 |
+> | [[date\|une date]] | [🔊 yn dat](Media/une-date-ff5be7.m4a) | 날짜 · *date* |
+> | [[naissance\|la naissance]] | [🔊 la nɛsɑ̃s](Media/la-naissance-8493f9.m4a) | 출생, 탄생 |
+> | [[dialogue\|un dialogue]] | [🔊 œ̃ djalɔɡ](Media/un-dialogue-e8ebdb.m4a) | 대화, 대화문 · *dialogue* |
+> | [[équipe\|une équipe]] | [🔊 ynekip](Media/une-equipe-8d6334.m4a) | 팀, 조 |
+> | [[partenaire\|un/une partenaire]] | [🔊 œ̃ paʁtənɛʁ](Media/un-partenaire-f4c7ab.m4a) | 짝, 파트너 |
+> | [[courriel\|un courriel]] | [🔊 œ̃ kuʁjɛl](Media/un-courriel-72d3b9.m4a) | 이메일 |
+> | [[appartement\|un appartement]] | [🔊 œ̃n‿apaʁtəmɑ̃](Media/un-appartement-464654.m4a) | 아파트 (한 세대), 집 호수 · *apartment* |
+> | [[domicile\|le domicile]] | [🔊 lə dɔmisil](Media/le-domicile-6fe644.m4a) | 집, 주거지 |
+> | [[cellulaire\|un cellulaire]] | [🔊 œ̃ selylɛʁ](Media/un-cellulaire-cbbe76.m4a) | 휴대전화 |
+> | [[avenue\|une avenue]] | [🔊 ynavny](Media/une-avenue-6dc1b6.m4a) | 대로, ~가(街) · *avenue* |
+> | [[boulevard\|un boulevard]] | [🔊 œ̃ bulvaʁ](Media/un-boulevard-ab4bb8.m4a) | 대로, 큰길 · *boulevard* |
+> | [[dame\|une dame]] | [🔊 yn dam](Media/une-dame-807bfc.m4a) | 부인, 여성 (공손한 말) |
+> | [[abonnement\|un abonnement]] | [🔊 œ̃n‿abɔnmɑ̃](Media/un-abonnement-64f5f5.m4a) | 정기 회원권, 구독 |
+> | [[formulaire\|un formulaire]] | [🔊 œ̃ fɔʁmylɛʁ](Media/un-formulaire-21b53a.m4a) | 서식, 신청서 |
+> | [[plaisir\|le plaisir]] | [🔊 lə plɛziʁ](Media/le-plaisir-a31afe.m4a) | 기쁨 |
+> | [[gym\|le gym]] | [🔊 lə dʒim](Media/le-gym-c3b734.m4a) | 헬스장 · *gym* |
+> | [[dollar\|un dollar]] | [🔊 œ̃ dɔlaʁ](Media/un-dollar-aa01a2.m4a) | 달러 · *dollar* |
+> | [[mois\|un mois]] | [🔊 œ̃ mwa](Media/un-mois-8376b3.m4a) | 달, 월 |
 
-> [!example]- 동사 (12)
+> [!example]- 동사 (19)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[s'inscrire]] | [🔊 sɛ̃skʁiʁ](Media/s-inscrire-2acd87.m4a) | 등록하다 |
@@ -543,8 +694,42 @@ a. Marie-Claude · b. Stéphane · c. Félix · d. Christiane · e. Sarah · f. 
 > | [[remplir]] | [🔊 ʁɑ̃pliʁ](Media/remplir-8235c8.m4a) | 채우다, 작성하다 |
 > | [[placer]] | [🔊 plase](Media/placer-379b73.m4a) | 놓다, 배치하다 · *place* |
 > | [[aimer]] | [🔊 eme](Media/aimer-712fb4.m4a) | 좋아하다, 사랑하다 |
+> | [[avoir]] | [🔊 avwaʁ](Media/avoir-f6d928.m4a) | 가지다, 있다 |
+> | [[parler]] | [🔊 paʁle](Media/parler-4cecc2.m4a) | 말하다 |
 > | [[surligner]] | [🔊 syʁliɲe](Media/surligner-926a31.m4a) | 형광펜으로 칠하다 |
 > | [[répéter]] | [🔊 ʁepete](Media/repeter-2544d0.m4a) | 따라 하다, 반복하다 · *repeat* |
 > | [[épeler]] | [🔊 eple](Media/epeler-3c02b8.m4a) | 철자를 말하다 |
+> | [[relier]] | [🔊 ʁəlje](Media/relier-e557a0.m4a) | 잇다, 연결하다 |
+> | [[regarder]] | [🔊 ʁəɡaʁde](Media/regarder-d9ea0d.m4a) | 보다 |
+> | [[compléter]] | [🔊 kɔ̃plete](Media/completer-211691.m4a) | 채우다, 완성하다 · *complete* |
+> | [[visionner]] | [🔊 vizjɔne](Media/visionner-d24736.m4a) | (영상을) 보다 |
+> | [[pratiquer]] | [🔊 pʁatike](Media/pratiquer-dece4b.m4a) | 연습하다 · *practise* |
 > | [[comprendre]] | [🔊 kɔ̃pʁɑ̃dʁ](Media/comprendre-8f8f74.m4a) | 이해하다 · *comprehend* |
-> | [[cliquer]] | [🔊 klike](Media/cliquer-46e9de.m4a) | 클릭하다 · *click* |
+> | [[s'abonner]] | [🔊 sabɔne](Media/s-abonner-72e617.m4a) | 회원 가입하다, 구독하다 |
+
+> [!example]- 형용사 (7)
+> | 단어 | 발음 | 뜻 |
+> |---|---|---|
+> | [[français\|français(e)]] | [🔊 fʁɑ̃sɛ](Media/francais-616e89.m4a) | 프랑스어, 프랑스의 |
+> | [[formel\|formel(le)]] | [🔊 fɔʁmɛl](Media/formel-c2cfe0.m4a) | 격식 있는 (존댓말) · *formal* |
+> | [[informel\|informel(le)]] | [🔊 ɛ̃fɔʁmɛl](Media/informel-f116ba.m4a) | 편한 (반말) · *informal* |
+> | [[actuel\|actuel(le)]] | [🔊 aktɥɛl](Media/actuel-d04fe4.m4a) | 현재의 |
+> | [[annuel\|annuel(le)]] | [🔊 anɥɛl](Media/annuel-0f9e41.m4a) | 매년의, 연간 · *annual* |
+> | [[mensuel\|mensuel(le)]] | [🔊 mɑ̃sɥɛl](Media/mensuel-7e7565.m4a) | 매달의, 월간 |
+> | [[gratuit\|gratuit(e)]] | [🔊 ɡʁatɥi](Media/gratuit-59a8c7.m4a) | 무료의 |
+
+> [!example]- 그 밖 (부사 · 대명사 · 전치사 …) (4)
+> | 단어 | 발음 | 뜻 |
+> |---|---|---|
+> | [[quel\|quel(le)]] | [🔊 kɛl](Media/quel-4e1555.m4a) | 어느, 무슨 |
+> | [[combien]] | [🔊 kɔ̃bjɛ̃](Media/combien-71d769.m4a) | 얼마, 몇 |
+> | [[par]] | [🔊 paʁ](Media/par-d01826.m4a) | ~마다, ~으로 |
+> | [[exactement]] | [🔊 ɛɡzaktəmɑ̃](Media/exactement-38e584.m4a) | 정확히, 맞아요 · *exactly* |
+
+## 문법
+
+> [!info]- tu와 vous
+> ![[02 Tu et vous]]
+
+> [!info]- quel · quelle
+> ![[03 Quel et quelle]]

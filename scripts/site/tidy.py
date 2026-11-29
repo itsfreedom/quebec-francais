@@ -120,7 +120,7 @@ for p in glob.glob(f'{Q}/**/*.md',recursive=True):
     body=re.sub(r'(?m)^.*`3 Mots/.*\n?','',body)
     body=re.sub(r'(?m)^(#+ )\d+부?\s*·\s*',r'\1',body)
     body=re.sub(r'(?m)^#+ .*\(자동\)\s*$\n?','',body)
-    body=re.sub(r'(?m)^(#+ .*)\n+(?=#+ |\Z)','',body)       # 내용 없는 제목
+    body=re.sub(r'(?m)^(#+) .*\n+(?=(#+) |\Z)',lambda m:'' if (m.group(2) is None or len(m.group(2))<=len(m.group(1))) else m.group(0),body)   # 내용 없는 제목 (바로 밑에 하위 제목이 오면 남겨요)
     body=re.sub(r'\n+---\s*\Z','\n',body.rstrip()+'\n')    # 끝에 남은 구분선
     t=fm+body.lstrip('\n')
     t=re.sub(r'\n{3,}','\n\n',t)
