@@ -76,6 +76,12 @@ IRR = {'etre': "suis es est sommes êtes sont été était étais c'était sera 
        'aller': "vais vas va allons allez vont", 'venir': "viens vient venons venez viennent",
        'pouvoir': "peux peut pouvons pouvez peuvent", 'vouloir': "veux veut voulons voulez veulent voudrais voudriez",
        'faire': "fais fait faisons faites font", 'savoir': "sais sait savons savez savent", 'aimer': "aimerais aimerait"}
+# 영상 스크립트에 나오는 활용형 · 복수형 (2026-11-29)
+IRR.update({'aller': IRR['aller'] + " allais allait", 'pouvoir': IRR['pouvoir'] + " pourrais pourrait", 'etre': IRR['etre'] + " étaient étions",
+            'voir': "vois voit voyons voyez voient vu", 'attendre': "attends attend attendons attendez", 'sasseoir': "asseyez assieds assois",
+            'se-rappeler': "rappelle rappelles rappelez", 'se-souvenir': "souviens souvient souvenez", 'se-terminer': "termine terminent",
+            'mettre': "mets met mettons mettez mis", 'naitre': "né née nés", 'vivre': "vis vit vivons vivez vécu", 'devoir': "dois doit devons devez doivent",
+            'animal': "animaux", 'un': "une"})
 for sid, fs in IRR.items():
     if sid in WORDS:
         for f in fs.split(): put(f, sid)
@@ -180,11 +186,18 @@ def words(text, hints=()):
         else: res.append(seg)
     return ''.join(res)
 
+NOLINK = {'se', 'classe'}   # 단어 노트가 없거나 엉뚱한 노트로 가는 것
 def words_plain(text, hints=()):
-    """문장 → [단어](<단어 노트> "뜻") … 소리 없이 (마우스 올리면 뜻 · 누르면 단어 노트)"""
+    """문장 → [단어](<단어 노트> "뜻") … 소리 없이 (마우스 올리면 뜻 · 누르면 단어 노트)
+    말하는 사람 표시(**A** :)와 이름 철자(L-I-L-I-A-N-A, B comme …)의 알파벳은 링크 안 함"""
     if NAME.search(text): return text
+    sp = re.match(r'^(\*\*[^*\n]+\*\* ?: ?)', text)
+    if sp: return sp.group(1) + words_plain(text[sp.end():], hints)
+    chain = re.search(r'\b[A-Z](?:-[A-Z])+\b', text)
+    if chain: return words_plain(text[:chain.start()], hints) + chain.group(0) + words_plain(text[chain.end():], hints)
     res = []
     for seg, sid, f in segments(text, hints):
+        if sid and (norm(seg) in NOLINK or re.fullmatch(r'[A-Z]', seg)): sid = None
         if sid:
             t = tip(sid, seg).replace('"', '”').replace('|', '/').replace(']', ')').replace('[', '(')
             res.append(f'[{seg}](<{WORDS[sid]["path"]}> "{t}")')
