@@ -148,3 +148,12 @@ a.internal {
 }
 .explorer .folder-container > div { min-width: 0; flex: 1; }
 .explorer .folder-button { display: block; max-width: 100%; }
+
+// 접는 상자 색: 보라(example) · 하늘(abstract) 대신 사이트 글자색 그대로 (어두운 배경에서 잘 보이게, 2026-11-29)
+.callout[data-callout="example"],
+.callout[data-callout="abstract"],
+.callout[data-callout="quote"] {
+  --color: var(--darkgray);
+  --border: var(--lightgray);
+  --bg: rgba(255, 255, 255, 0.03);
+}
