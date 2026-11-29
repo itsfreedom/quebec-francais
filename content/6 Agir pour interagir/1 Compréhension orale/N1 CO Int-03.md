@@ -1,7 +1,9 @@
 ---
-title: "N1 Int-03 — 교실 지시문 (Consignes de classe)"
+title: "N1-03 · Consignes"
 tags: [agir]
 ---
+**N1 · Int-03** · 교실 지시문 (Consignes de classe)
+
 > [!quote] 출처
 > 퀘벡 정부 교재 **Agir pour interagir** (Stade 1 · Niveaux 1–2)를 보고 공부용으로 정리했어요. 활동지 · 영상은 원본 사이트에 있어요. 저작권은 원저작자에게 있어요. [원본 교재](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/course/view.php?id=4)
 

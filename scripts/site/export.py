@@ -50,6 +50,8 @@ def run():
         r=f'{V}/Media/{k}_복습.m4a'   # 복습 오디오도 볼트 Media/ 에 있어요
         if os.path.exists(r) and k not in daypage.NOREVIEW: os.makedirs(f'{Q}/Media',exist_ok=True); shutil.copy(r,f'{Q}/Media/')
     for f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)),'img','*.png')): shutil.copy(f,f'{Q}/수업/자료/')   # 자료에서 잘라 온 그림
+    # 수업 폴더 첫 화면: 메뉴 이름은 불어로 짧게 (주소 수업/… 는 그대로)
+    open(f'{Q}/수업/index.md','w').write('---\ntitle: Cours\n---\n\n수업 날짜별 정리예요.\n\n'+''.join(f'- [[{d}|{t}]]\n' for d,t in sorted(days,reverse=True)))
     idx='---\ntitle: 퀘벡 불어 노트\n---\n\n몬트리올에서 정부 불어 과정(Francisation)을 들으며 매일 정리하는 노트예요. 🔊 발음기호를 누르면 캐나다 프랑스어 음성으로 들을 수 있어요.\n\n## 📅 수업\n'
     for d,t in sorted(days,reverse=True): idx+=f'- [[{d}|{t}]]\n'
     idx+='\n## 📚 책\n1. [[00 Grammaire|📐 문법]]\n2. [[00 Dialogues|🗣 대화]]\n3. [[00 Vocabulaire|📚 단어 · 표현]]\n4. [[00 Phonétique|🔤 발음]]\n5. [[00 Agir pour interagir|📖 Agir pour interagir 교재]]\n'

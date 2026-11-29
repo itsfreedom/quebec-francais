@@ -1,7 +1,7 @@
 """사이트용 정리: 번호 없는 제목, 색인 노트(00 …)를 폴더 첫 화면(index.md)으로, 링크 갱신"""
 import os,re,glob,sys
 Q=sys.argv[1] if len(sys.argv)>1 else __import__('paths').OUT
-NUM=re.compile(r'^\d+\s+')
+NUM=re.compile(r'^\d{1,2}\s+')   # 정렬용 번호 (01 · 1). '250 dollars …' 같은 문장 숫자는 남겨요
 def strip(n): return NUM.sub('',n)
 FM=re.compile(r'^---\n(.*?)\n---\n',re.S)
 def set_title(t,title):

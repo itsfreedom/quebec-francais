@@ -1,5 +1,5 @@
 ---
-title: "dollars pour un an Ça veut dire que j'ai deux mois gratuits"
+title: "250 dollars pour un an Ça veut dire que j'ai deux mois gratuits"
 type: sentence
 id: "deux-mois-gratuits"
 lang: "fr"
