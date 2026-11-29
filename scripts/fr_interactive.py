@@ -180,6 +180,17 @@ def words(text, hints=()):
         else: res.append(seg)
     return ''.join(res)
 
+def words_plain(text, hints=()):
+    """문장 → [단어](<단어 노트> "뜻") … 소리 없이 (마우스 올리면 뜻 · 누르면 단어 노트)"""
+    if NAME.search(text): return text
+    res = []
+    for seg, sid, f in segments(text, hints):
+        if sid:
+            t = tip(sid, seg).replace('"', '”').replace('|', '/').replace(']', ')').replace('[', '(')
+            res.append(f'[{seg}](<{WORDS[sid]["path"]}> "{t}")')
+        else: res.append(seg)
+    return ''.join(res)
+
 PLAIN = r"[^\[\]\n|*`]+?"
 LINK = r"\(Media/([^)\s]+\.m4a)\)"
 def is_sentence(t):
@@ -291,6 +302,14 @@ def transform(t):
         if not cands or m.group(3) + '.m4a' in cands: return m.group(0)
         return f'[{m.group(1)}](<{m.group(2)}#snd-{cands[0][:-4]}> "{m.group(4)}")'
     body = re.sub(r'\[([^\[\]\n]+)\]\(<([^>#]+\.md)#snd-([^>]+)> "([^"]*)"\)', up, body)
+    # 10) 영상 스크립트 (불어): 단어마다 단어 노트 링크 (소리 없음, 영상으로 들으니까) — 2026-11-29
+    def script_block(m):
+        def line(l):
+            mm = re.match(r'^(> (?:— |- )?)(.*)$', l)
+            if not mm or '[' in mm.group(2) or not re.search('[A-Za-zÀ-ÿ]', mm.group(2)): return l
+            return mm.group(1) + words_plain(mm.group(2), hints)
+        return m.group(1) + '\n'.join(line(l) for l in m.group(2).split('\n'))
+    body = re.sub(r'(?m)^(> \[!quote\][-+]? 스크립트[^\n]*\n)((?:>[^\n]*(?:\n|$))+)', script_block, body)
     # 9) 수업·대화의 단어 표를 품사별로 묶기 (명사 → 대명사 → 동사 …)
     if fval(fm, 'type') == 'dialogue':   # 대화 노트만 (수업 페이지는 볼트에서 주제·품사별로 묶여 옴)
         body = re.sub(r'(?m)^((?:> )?)\| 단어 \| 발음 \| 뜻 \|\n(?:> )?\|---\|---\|---\|\n((?:(?:> )?\|.*\|[ \t]*(?:\n|$))+)', pos_group, body)
