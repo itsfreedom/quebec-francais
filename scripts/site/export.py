@@ -58,6 +58,10 @@ def run():
         m=re.search(r'(?m)^title:\s*"?(.*?)"?\s*$',t)
         if not os.path.basename(p).startswith('00 '): themes.append((os.path.basename(p)[:-3],m.group(1) if m else os.path.basename(p)[3:-3]))
     for f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)),'img','*.png')): shutil.copy(f,f'{Q}/Cours/자료/')   # 자료에서 잘라 온 그림
+    # 수업 PDF 사본에서 선생님 · 학생 이름 가리기 (볼트 원본은 그대로) — redact.py (PyMuPDF)
+    import subprocess
+    pdfs=sorted(glob.glob(f'{Q}/Cours/자료/*.pdf'))
+    if pdfs: subprocess.run(['uv','run','-q','--no-project','--python','>=3.12','--with','pymupdf','python3',os.path.join(os.path.dirname(os.path.abspath(__file__)),'redact.py')]+pdfs,check=True)
     idx='---\ntitle: 퀘벡 불어 노트\n---\n\n몬트리올에서 정부 불어 과정(Francisation)을 들으며 매일 정리하는 노트예요. 🔊 발음기호를 누르면 캐나다 프랑스어 음성으로 들을 수 있어요.\n\n## 📅 수업 (주제별)\n'
     for f,t in themes: idx+=f'- [[{f}|{t}]]\n'
     idx+='\n## 📚 책\n1. [[00 Grammaire|📐 문법]]\n2. [[00 Vocabulaire|📚 단어 · 표현]]\n3. [[00 Phonétique|🔤 발음]]\n4. [[00 Agir pour interagir|📖 Agir pour interagir 교재]]\n'
