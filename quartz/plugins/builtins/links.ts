@@ -142,8 +142,11 @@ export const Links: QuartzTransformerPlugin<LinksConfig> = (userOpts) => {
                 }
                 node.properties.className = classes
 
-                if (isExternal && opts.openLinksInNewTab) {
+                // 활동지 · 수업 자료(PDF)도 새 탭으로: 보면서 공부할 수 있게 (2026-11-29)
+                const isPdf = /\.pdf($|[#?])/i.test(dest)
+                if ((isExternal || isPdf) && opts.openLinksInNewTab) {
                   node.properties.target = "_blank"
+                  node.properties.rel = "noopener"
                 }
 
                 const isInternal = !(isExternal || dest.startsWith("#"))

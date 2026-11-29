@@ -41,6 +41,7 @@ configuration:
         textHighlight: "#e8c65a55"
   links:
     markdownLinkResolution: shortest
+    openLinksInNewTab: true
   contentIndex:
     enableSiteMap: true
     enableRSS: true
