@@ -6,7 +6,9 @@ import re, os, glob
 import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paths import VAULT as V
 C = f'{V}/5 Cours/2026-11'
-TITLE = {}   # 비어 있으면 'N일차'
+TITLE = {}   # 비어 있으면 요일 + 날짜 'mer. 18 nov.' (메뉴에 짧게 · 불어, 2026-11-29)
+JOURS = ['lun.','mar.','mer.','jeu.','ven.','sam.','dim.']
+MOIS = ['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.']
 # 칸 제목(앞부분) → 자료에서 잘라 온 그림 (_Tools/site/img → 사이트 수업/자료)
 IMAGES = {('20261118', 'Les voyelles orales'): 'voyelles-orales.png',
           ('20261118', 'Les voyelles nasales'): 'voyelles-nasales.png',
@@ -124,7 +126,9 @@ def build(day):
     if more: out.append('## ➕ Un peu plus · 조금 더 (필기)\n\n' + '\n\n'.join(more) + '\n')
     if words: out.append(merge_words(words))
     n = days().index(day) + 1
-    return TITLE.get(day, f'{n}일차'), dedupe_embeds(clean('\n'.join(x for x in out if x)))
+    import datetime
+    wd = JOURS[datetime.date(int(day[:4]), int(day[4:6]), int(day[6:])).weekday()]
+    return TITLE.get(day, f'{wd} {int(day[6:])} {MOIS[int(day[4:6]) - 1]}'), dedupe_embeds(clean('\n'.join(x for x in out if x)))
 
 def days():
     return sorted(os.path.basename(d) for d in glob.glob(f'{C}/2026*') if os.path.isdir(d))

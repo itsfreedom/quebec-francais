@@ -1,7 +1,9 @@
 ---
-title: "N2 S-01 — 안내 데스크에 묻기 (운영 시간·위치)"
+title: "N2-01 · À l'accueil"
 tags: [agir]
 ---
+**N2 · S-01** · 안내 데스크에 묻기 (운영 시간·위치)
+
 > [!quote] 출처
 > 퀘벡 정부 교재 **Agir pour interagir** (Stade 1 · Niveaux 1–2)를 보고 공부용으로 정리했어요. 활동지 · 영상은 원본 사이트에 있어요. 저작권은 원저작자에게 있어요. [원본 교재](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/course/view.php?id=4)
 
