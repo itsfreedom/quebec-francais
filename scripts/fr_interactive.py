@@ -186,6 +186,37 @@ def words(text, hints=()):
         else: res.append(seg)
     return ''.join(res)
 
+# 영상 스크립트 숫자 → 불어 글자 (숫자) : 눈에 익히게 (2026-11-29) — 19 h 30 → dix-neuf heures trente (19 h 30)
+U = 'zéro un deux trois quatre cinq six sept huit neuf dix onze douze treize quatorze quinze seize dix-sept dix-huit dix-neuf'.split()
+T = {2: 'vingt', 3: 'trente', 4: 'quarante', 5: 'cinquante', 6: 'soixante'}
+def fr_num(n, fem=False):
+    if n == 1 and fem: return 'une'
+    if n < 20: return U[n]
+    if n < 70:
+        d, u = divmod(n, 10)
+        return T[d] + ('' if u == 0 else ' et un' if u == 1 else '-' + U[u])
+    if n < 80: return 'soixante et onze' if n == 71 else 'soixante-' + U[n - 60]
+    if n < 100: return 'quatre-vingts' if n == 80 else 'quatre-vingt-' + U[n - 80]
+    if n < 1000:
+        c, r = divmod(n, 100)
+        head = 'cent' if c == 1 else U[c] + ('-cents' if r == 0 else '-cent')
+        return head if r == 0 else head + '-' + fr_num(r)
+    m, r = divmod(n, 1000)
+    head = 'mille' if m == 1 else fr_num(m) + '-mille'
+    return head if r == 0 else head + '-' + fr_num(r)
+FEM_AFTER = r'heures?|minutes?|semaines?|fois|personnes?'
+def spell_numbers(t):
+    def hm(m):
+        h = int(m.group(1)); w = fr_num(h, fem=True) + (' heure' if h <= 1 else ' heures')
+        if m.group(2): w += ' ' + fr_num(int(m.group(2)))
+        return f'{w} ({m.group(0)})'
+    t = re.sub(r'\b(\d{1,2}) h(?: (\d{2}))?\b', hm, t)
+    t = re.sub(r'\b(\d) m (\d{2})\b', lambda m: f'{fr_num(int(m.group(1)))} mètre {fr_num(int(m.group(2)))} ({m.group(0)})', t)
+    t = re.sub(r"\b([Dd])e une heure", r"\1'une heure", t)
+    t = re.sub(r'\b1er\b', 'premier (1er)', t)
+    t = re.sub(r'(?<![\d(])\b(\d{1,4})\b(?![\d)]| \()(?=( (?:' + FEM_AFTER + r')\b)?)',
+               lambda m: f'{fr_num(int(m.group(1)), fem=bool(m.group(2)))} ({m.group(1)})', t)
+    return t
 NOLINK = {'se', 'classe'}   # 단어 노트가 없거나 엉뚱한 노트로 가는 것
 def words_plain(text, hints=()):
     """문장 → [단어](<단어 노트> "뜻") … 소리 없이 (마우스 올리면 뜻 · 누르면 단어 노트)
@@ -320,7 +351,7 @@ def transform(t):
         def line(l):
             mm = re.match(r'^(> (?:— |- )?)(.*)$', l)
             if not mm or '[' in mm.group(2) or not re.search('[A-Za-zÀ-ÿ]', mm.group(2)): return l
-            return mm.group(1) + words_plain(mm.group(2), hints)
+            return mm.group(1) + words_plain(spell_numbers(mm.group(2)), hints)
         return m.group(1) + '\n'.join(line(l) for l in m.group(2).split('\n'))
     body = re.sub(r'(?m)^(> \[!quote\][-+]? 스크립트[^\n]*\n)((?:>[^\n]*(?:\n|$))+)', script_block, body)
     # 9) 수업·대화의 단어 표를 품사별로 묶기 (명사 → 대명사 → 동사 …)
