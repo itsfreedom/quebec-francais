@@ -34,26 +34,27 @@ def run():
             rel=os.path.relpath(p,V); out=f'{Q}/{rel}'
             os.makedirs(os.path.dirname(out),exist_ok=True)
             open(out,'w').write(fix_common(open(p).read()))
-    # 날짜 페이지 = 볼트 수업 노트 모양 그대로 (daypage.py) + 수업 자료 내려받기
+    # 수업 = 주제별 페이지 (볼트 5 Cours/Thèmes, theme.py가 만듦) → 사이트 Cours/ (2026-11-29)
+    # 날짜별 수업 노트는 볼트에만 두고 사이트로 안 보내요 (내용이 여러 날 되풀이돼서 헷갈려요)
     sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
     import daypage
     from blogmake import NAME
-    os.makedirs(f'{Q}/수업/자료',exist_ok=True)
-    days=[]
-    for k in daypage.days():
-        if k not in DAY: DAY[k]=f'{k[:4]}-{k[4:6]}-{k[6:]}'
-        d=DAY[k]; title,md=daypage.build(k); days.append((d,title))
-        for a,b in NAME: md=md.replace(a,b)
-        open(f'{Q}/수업/{d}.md','w').write(f'---\ntitle: "{title}"\ndate: {d}\ntags: [수업]\n---\n\n'+fix_common(md))
-        for f in glob.glob(f'{V}/5 Cours/*/{k}/*'):
-            if f.lower().endswith(('.pdf','.pptx')): shutil.copy(f,f'{Q}/수업/자료/')
-        r=f'{V}/Media/{k}_복습.m4a'   # 복습 오디오도 볼트 Media/ 에 있어요
-        if os.path.exists(r) and k not in daypage.NOREVIEW: os.makedirs(f'{Q}/Media',exist_ok=True); shutil.copy(r,f'{Q}/Media/')
-    for f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)),'img','*.png')): shutil.copy(f,f'{Q}/수업/자료/')   # 자료에서 잘라 온 그림
-    # 수업 폴더 첫 화면: 메뉴 이름은 불어로 짧게 (주소 수업/… 는 그대로)
-    open(f'{Q}/수업/index.md','w').write('---\ntitle: Cours\n---\n\n수업 날짜별 정리예요.\n\n'+''.join(f'- [[{d}|{t}]]\n' for d,t in sorted(days,reverse=True)))
-    idx='---\ntitle: 퀘벡 불어 노트\n---\n\n몬트리올에서 정부 불어 과정(Francisation)을 들으며 매일 정리하는 노트예요. 🔊 발음기호를 누르면 캐나다 프랑스어 음성으로 들을 수 있어요.\n\n## 📅 수업\n'
-    for d,t in sorted(days,reverse=True): idx+=f'- [[{d}|{t}]]\n'
+    os.makedirs(f'{Q}/Cours/자료',exist_ok=True)
+    themes=[]
+    for p in sorted(glob.glob(f'{V}/5 Cours/Thèmes/*.md')):
+        t=open(p).read()
+        for a_,b_ in NAME: t=t.replace(a_,b_)
+        t=daypage.clean(t)
+        for (d_,k_),img in daypage.IMAGES.items():   # 자료에서 잘라 온 그림 (칸 제목 밑)
+            t=re.sub(r'(?m)^(### [^\n]*'+re.escape(k_)+r'[^\n]*\n)',lambda m,img=img:m.group(1)+f'\n![[{img}]]\n',t,count=1)
+        for pdf in re.findall(r'\[\[([^\]|]+\.(?:pdf|pptx))',t):
+            for f in glob.glob(f'{V}/5 Cours/*/*/{glob.escape(pdf)}'): shutil.copy(f,f'{Q}/Cours/자료/')
+        open(f'{Q}/Cours/{os.path.basename(p)}','w').write(fix_common(t))
+        m=re.search(r'(?m)^title:\s*"?(.*?)"?\s*$',t)
+        if not os.path.basename(p).startswith('00 '): themes.append((os.path.basename(p)[:-3],m.group(1) if m else os.path.basename(p)[3:-3]))
+    for f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)),'img','*.png')): shutil.copy(f,f'{Q}/Cours/자료/')   # 자료에서 잘라 온 그림
+    idx='---\ntitle: 퀘벡 불어 노트\n---\n\n몬트리올에서 정부 불어 과정(Francisation)을 들으며 매일 정리하는 노트예요. 🔊 발음기호를 누르면 캐나다 프랑스어 음성으로 들을 수 있어요.\n\n## 📅 수업 (주제별)\n'
+    for f,t in themes: idx+=f'- [[{f}|{t}]]\n'
     idx+='\n## 📚 책\n1. [[00 Grammaire|📐 문법]]\n2. [[00 Dialogues|🗣 대화]]\n3. [[00 Vocabulaire|📚 단어 · 표현]]\n4. [[00 Phonétique|🔤 발음]]\n5. [[00 Agir pour interagir|📖 Agir pour interagir 교재]]\n'
     open(f'{Q}/index.md','w').write(idx)
     # audio
@@ -74,3 +75,9 @@ if __name__=='__main__':
     run()
     # 사이트용 정리 (번호·날짜·안내 상자·중복 빼기, 색인 노트 → 폴더 첫 화면)
     import subprocess; subprocess.run([sys.executable,os.path.join(os.path.dirname(os.path.abspath(__file__)),'tidy.py'),Q],check=True)
+    # 날짜 페이지는 안 올려요 → 남은 날짜 링크는 글자만 (2026-11-29)
+    for p in glob.glob(f'{Q}/**/*.md',recursive=True):
+        t=open(p).read()
+        n=re.sub(r'\[\[\d{4}-\d\d-\d\d(?:#[^\]|]*)?\\?\|([^\]]+)\]\]',r'\1',t)
+        n=re.sub(r'\[\[\d{4}-(\d\d)-(\d\d)(?:#[^\]|]*)?\]\]',r'\1/\2',n)
+        if n!=t: open(p,'w').write(n)

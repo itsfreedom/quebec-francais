@@ -25,6 +25,8 @@ tags: [agir]
 
 **주의**: 프랑스어 `premier étage`는 한국식 **2층**이에요. 지상층은 `rez-de-chaussée`(RC)예요.
 
+## 영상
+
 ### 부분 1
 
 <video controls preload="metadata" playsinline width="100%" src="https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/pluginfile.php/286/mod_resource/content/1/N2_CO_Int-02_E1.mp4"></video>
