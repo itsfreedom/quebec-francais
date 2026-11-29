@@ -10,8 +10,6 @@ mon · ma · mes … (나의 · 너의 · 그의)
 - 가진 것(뒤 명사)의 성 · 수에 맞춰요.
 - 모음 앞 여성 명사는 mon: mon amie.
 
-🎧 [복습 듣기](Media/20261126_복습.m4a) (11/26 수업 · 뜻 → 불어 → 따라 말하기)
-
 📎 **수업 자료**: [[20261126_Pronom-interrogatif.pdf|📄 Pronom-interrogatif.pdf]]
 
 ## 연습

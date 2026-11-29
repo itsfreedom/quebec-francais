@@ -10,8 +10,6 @@ tags: [francisation, cours]
 - 직업을 말할 때는 관사 없이: Je suis infirmière.
 - 여성형은 끝 모양으로: -eur → -euse, -ien → -ienne, -er → -ère …
 
-🎧 [복습 듣기](Media/20261125_복습.m4a) (11/25 수업 · 뜻 → 불어 → 따라 말하기)
-
 📎 **수업 자료**: [[20261125_Professions.pdf|📄 Professions.pdf]]
 
 ## 연습

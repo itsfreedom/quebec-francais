@@ -71,11 +71,11 @@ def run():
     # audio
     os.makedirs(f'{Q}/Media',exist_ok=True)
     for a in glob.glob(f'{V}/Media/*.m4a'):
-        if os.path.basename(a) not in BADF: shutil.copy(a,f'{Q}/Media/')
+        if os.path.basename(a) not in BADF and not a.endswith('_복습.m4a'): shutil.copy(a,f'{Q}/Media/')   # 날마다 복습 오디오는 사이트에 안 올려요 (2026-11-29)
     # keep audio already published in the site repo
     for a in glob.glob(f'{REPO}/content/Media/*.m4a'):
         b=os.path.basename(a)
-        if b not in BADF and not os.path.exists(f'{Q}/Media/{b}'): shutil.copy(a,f'{Q}/Media/')
+        if b not in BADF and not b.endswith('_복습.m4a') and not os.path.exists(f'{Q}/Media/{b}'): shutil.copy(a,f'{Q}/Media/')
     used=set()
     for p in glob.glob(f'{Q}/**/*.md',recursive=True): used|=set(re.findall(r'Media/([^)\s]+\.m4a)',open(p).read()))
     have={os.path.basename(a) for a in glob.glob(f'{Q}/Media/*.m4a')}
