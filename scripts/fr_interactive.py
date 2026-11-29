@@ -359,6 +359,18 @@ def transform(t):
     # 9) 수업·대화의 단어 표를 품사별로 묶기 (명사 → 대명사 → 동사 …)
     if fval(fm, 'type') == 'dialogue':   # 대화 노트만 (수업 페이지는 볼트에서 주제·품사별로 묶여 옴)
         body = re.sub(r'(?m)^((?:> )?)\| 단어 \| 발음 \| 뜻 \|\n(?:> )?\|---\|---\|---\|\n((?:(?:> )?\|.*\|[ \t]*(?:\n|$))+)', pos_group, body)
+    # 11) 표 앞에 빈 줄: 굵은 글씨 · 글줄 바로 밑 표는 표로 안 나오고 ___ 빈칸도 사라져서 (2026-11-29)
+    def table_gap(b):
+        L = b.split('\n'); out = []
+        for i, cur in enumerate(L):
+            if i > 0 and i + 1 < len(L) and re.match(r'^(?:> ?)*\|.*\|\s*$', cur) and re.match(r'^(?:> ?)*\|[\s:|-]+\|\s*$', L[i + 1]):
+                pre = re.match(r'^((?:> ?)*)', cur).group(1)
+                prev = out[-1]; pb = prev[len(re.match(r'^((?:> ?)*)', prev).group(1)):].strip()
+                if pb and not pb.startswith('|') and not pb.startswith('[!'):
+                    out.append(pre.rstrip())
+            out.append(cur)
+        return '\n'.join(out)
+    body = table_gap(body)
     # 8) 한글 발음 표기 빼기 (소리로 들으니까 · 발음기호는 그대로)
     body = strip_hangul(body)
     return head + body
