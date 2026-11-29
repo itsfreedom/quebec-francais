@@ -1,5 +1,5 @@
 ---
-title: "Langues"
+title: "06 · Langues"
 type: theme-cours
 tags: [francisation, cours]
 ---

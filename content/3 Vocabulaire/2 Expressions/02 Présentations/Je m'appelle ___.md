@@ -18,4 +18,4 @@ aliases: ["je-mappelle"]
 **단어**: [[je]] · [[s'appeler]]
 
 ---
-💬 상황: [[3 Vocabulaire/2 Expressions/02 Présentations/index|Présentations]] · 🗣 대화문: [[15 Se présenter|Se présenter]]
+💬 상황: [[3 Vocabulaire/2 Expressions/02 Présentations/index|Présentations]] · 🗣 대화문: [[03 Se présenter|Se présenter]]

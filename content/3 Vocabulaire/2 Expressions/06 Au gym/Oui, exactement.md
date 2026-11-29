@@ -18,4 +18,4 @@ aliases: ["oui-exactement"]
 **단어**: [[oui]] · [[exactement]]
 
 ---
-💬 상황: [[3 Vocabulaire/2 Expressions/06 Au gym/index|Au gym]] · 🗣 대화문: [[07 Identité|Au centre sportif]]
+💬 상황: [[3 Vocabulaire/2 Expressions/06 Au gym/index|Au gym]] · 🗣 대화문: [[04 Identité|Au centre sportif]]

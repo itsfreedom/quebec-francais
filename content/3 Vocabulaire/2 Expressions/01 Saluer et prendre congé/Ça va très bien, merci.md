@@ -18,4 +18,4 @@ aliases: ["ca-va-tres-bien-merci"]
 **단어**: [[ça]] · [[aller]] · [[très]] · [[bien]] · [[merci]]
 
 ---
-💬 상황: [[3 Vocabulaire/2 Expressions/01 Saluer et prendre congé/index|Saluer et prendre congé]] · 🗣 대화문: [[15 Se présenter|Se présenter]]
+💬 상황: [[3 Vocabulaire/2 Expressions/01 Saluer et prendre congé/index|Saluer et prendre congé]] · 🗣 대화문: [[03 Se présenter|Se présenter]]

@@ -1,5 +1,5 @@
 ---
-title: "Salutations"
+title: "02 · Salutations"
 type: theme-cours
 tags: [francisation, cours]
 ---
