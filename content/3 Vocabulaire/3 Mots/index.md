@@ -5,7 +5,7 @@ section: vocabulaire
 tags: [francisation, vocabulaire, moc]
 aliases: [사전, 단어 색인, 알파벳순]
 ---
-[[#A]] · [[#B]] · [[#C]] · [[#D]] · [[#E]] · [[#F]] · [[#G]] · [[#H]] · [[#I]] · [[#J]] · [[#K]] · [[#L]] · [[#M]] · [[#N]] · [[#O]] · [[#P]] · [[#Q]] · [[#R]] · [[#S]] · [[#T]] · [[#U]] · [[#V]] · [[#Z]]
+[[#A]] · [[#B]] · [[#C]] · [[#D]] · [[#E]] · [[#F]] · [[#G]] · [[#H]] · [[#I]] · [[#J]] · [[#K]] · [[#L]] · [[#M]] · [[#N]] · [[#O]] · [[#P]] · [[#Q]] · [[#R]] · [[#S]] · [[#T]] · [[#U]] · [[#V]] · [[#Y]] · [[#Z]]
 
 ## A
 - [[à]] — ~에, ~에서, ~로
@@ -54,6 +54,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[associer]] — 연결하다, 짝짓다
 - [[attendre]] — 기다리다
 - [[au moins]] — 적어도, 최소한
+- [[au revoir]] — 안녕히 가세요, 안녕히 계세요
 - [[aujourd'hui]] — 오늘
 - [[aussi]] — ~도, 또한
 - [[Australie|l'Australie]] — 호주
@@ -130,6 +131,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[cinq]] — 5
 - [[cinquante]] — 50
 - [[citoyenneté|la citoyenneté]] — 시민권
+- [[classe|la classe]] — 반, 교실, 수업
 - [[classer]] — 분류하다, 나누다
 - [[cliquer]] — 클릭하다
 - [[cocher]] — 체크 표시하다 (✓)
@@ -344,9 +346,11 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[juillet]] — 7월
 - [[juin]] — 6월
 - [[jusqu'à]] — ~까지
+- [[jusque]] — ~까지 (모음 앞 jusqu')
 - [[juste]] — 그냥, 딱, 바로
 
 ## K
+- [[karaté|le karaté]] — 가라테
 - [[kenyan]] — 케냐 사람
 
 ## L
@@ -395,6 +399,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[maternel]] — 어머니의
 - [[mathématiques|les mathématiques]] — 수학
 - [[matin|le matin]] — 아침
+- [[me]] — 나를, 나에게 (모음 앞 m')
 - [[mécanicien|le mécanicien]] — 정비사
 - [[médecin|le médecin]] — 의사
 - [[même]] — 같은, ~ 자신 (Très bien, vous-même ? 잘 지내요, 당신은요?)
@@ -406,6 +411,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[mes]] — 나의 (복수 명사 앞)
 - [[mesurer]] — (키가) ~이다, 재다
 - [[métier|le métier]] — 직업, 일
+- [[mètre|le mètre]] — 미터 (1 m 69 = un mètre soixante-neuf)
 - [[mettre]] — 놓다, 두다
 - [[midi|le midi]] — 정오, 낮 12시
 - [[mille]] — 1000
@@ -494,7 +500,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[photographe|le/la photographe]] — 사진작가
 - [[pianiste|le/la pianiste]] — 피아니스트
 - [[pied|le pied]] — 발 · 피트 (길이)
-- [[pile|la pile]] — 건전지, 더미
+- [[pile|la pile]] — 건전지, 더미, 정각에 (19 h pile: 7시 정각)
 - [[pire]] — 더 나쁜
 - [[placer]] — 놓다, 배치하다
 - [[plaire]] — 마음에 들다
@@ -596,6 +602,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[sans]] — ~없이
 - [[santé|la santé]] — 건강, 건배! (Santé !)
 - [[savoir]] — 알다
+- [[se]] — 자기를, 자기에게 (모음 앞 s')
 - [[se débrouiller]] — (그럭저럭) 해내다, 꽤 하다
 - [[se joindre]] — 합류하다, 함께하다
 - [[se présenter]] — 자기소개하다
@@ -649,6 +656,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[taille|la taille]] — 키, 크기
 - [[tamoul|le tamoul]] — 타밀어
 - [[tard]] — 늦게
+- [[te]] — 너를, 너에게 (모음 앞 t')
 - [[technicien|le technicien]] — 기술자
 - [[téléphone|le téléphone]] — 전화
 - [[téléphoner]] — 전화하다
@@ -680,7 +688,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 
 ## U
 - [[Ukraine|l'Ukraine]] — 우크라이나
-- [[un]] — 1
+- [[un]] — 1, 한, 하나 (부정관사)
 - [[union|l'union]] — 결합
 - [[Uruguay|l'Uruguay]] — 우루과이
 
@@ -714,6 +722,9 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[voyelle|la voyelle]] — 모음
 - [[vraiment]] — 정말
 - [[vue|la vue]] — 시야, 경치
+
+## Y
+- [[y]] — 거기에, 그것에 (Allons-y ! 가자!)
 
 ## Z
 - [[zéro]] — 0

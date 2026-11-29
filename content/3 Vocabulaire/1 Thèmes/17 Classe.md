@@ -13,6 +13,7 @@ aliases: [수업 용어]
 | [[activité\|une activité]] | [🔊 ynaktivite](Media/une-activite-868613.m4a) | 활동 · *activity* |
 | [[bac\|un bac]] | [🔊 œ̃ bak](Media/un-bac-f7672f.m4a) | 🍁 학사 과정 (대학) |
 | [[changement\|un changement]] | [🔊 œ̃ ʃɑ̃ʒmɑ̃](Media/un-changement-14782e.m4a) | 변화, 바뀜 · *change* |
+| [[classe\|une classe]] | [🔊 yn klas](Media/une-classe-89da80.m4a) | 반, 교실, 수업 · *class* |
 | [[concours\|un concours]] | [🔊 œ̃ kɔ̃kuʁ](Media/un-concours-905fe7.m4a) | (선발) 시험, 대회 |
 | [[consonne\|une consonne]] | [🔊 yn kɔ̃sɔn](Media/une-consonne-74f671.m4a) | 자음 · *consonant* |
 | [[cours\|un cours]] | [🔊 œ̃ kuʁ](Media/un-cours-031b13.m4a) | 수업, 강의 |
@@ -22,6 +23,7 @@ aliases: [수업 용어]
 | [[féminin\|féminin(e)]] | [🔊 feminɛ̃](Media/feminin-a31d54.m4a) | 여성의 · *feminine* |
 | [[fonctionnement\|le fonctionnement]] | [🔊 lə fɔ̃ksjɔnmɑ̃](Media/le-fonctionnement-086fa3.m4a) | 운영 방식, 돌아가는 방식 |
 | [[groupe\|un groupe]] | [🔊 œ̃ ɡʁup](Media/un-groupe-8866f9.m4a) | 그룹, 무리 · *group* |
+| [[karaté\|le karaté]] | [🔊 lə kaʁate](Media/le-karate-8183eb.m4a) | 가라테 · *karate* |
 | [[lettre\|une lettre]] | [🔊 yn lɛtʁ](Media/une-lettre-708d48.m4a) | 글자, 편지 · *letter* |
 | [[maîtrise\|une maîtrise]] | [🔊 yn mɛtʁiz](Media/une-maitrise-3ca5b7.m4a) | 능숙함, 숙달 |
 | [[masculin\|masculin(e)]] | [🔊 maskylɛ̃](Media/masculin-2eb8b6.m4a) | 남성의 · *masculine* |

@@ -6,6 +6,7 @@ title: "T"
 - [[3 Vocabulaire/3 Mots/T/taille|taille]]
 - [[3 Vocabulaire/3 Mots/T/tamoul|tamoul]]
 - [[3 Vocabulaire/3 Mots/T/tard|tard]]
+- [[3 Vocabulaire/3 Mots/T/te|te]]
 - [[3 Vocabulaire/3 Mots/T/technicien|technicien]]
 - [[3 Vocabulaire/3 Mots/T/temps|temps]]
 - [[3 Vocabulaire/3 Mots/T/terminaison|terminaison]]

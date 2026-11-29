@@ -49,7 +49,7 @@ aliases: [장소·물건]
 | [[parking\|un parking]] | [🔊 œ̃ paʁkiŋ](Media/un-parking-9f38cb.m4a) | 주차장 · *parking lot* |
 | [[pharmacie\|une pharmacie]] | [🔊 yn faʁmasi](Media/une-pharmacie-5fddf1.m4a) | 약국 · *pharmacy* |
 | [[photo\|une photo]] | [🔊 yn fɔto](Media/une-photo-d0aa8c.m4a) | 사진 · *photo* |
-| [[pile\|une pile]] | [🔊 yn pil](Media/une-pile-0b9ed0.m4a) | 건전지, 더미 |
+| [[pile\|une pile]] | [🔊 yn pil](Media/une-pile-0b9ed0.m4a) | 건전지, 더미, 정각에 (19 h pile: 7시 정각) |
 | [[pointure\|une pointure]] | [🔊 yn pwɛ̃tyʁ](Media/une-pointure-8999fa.m4a) | 신발 사이즈 |
 | [[portefeuille\|un portefeuille]] | [🔊 œ̃ pɔʁtəfœj](Media/un-portefeuille-0d4d93.m4a) | 지갑 |
 | [[produit\|un produit]] | [🔊 œ̃ pʁɔdɥi](Media/un-produit-36e6c5.m4a) | 제품 · *product* |

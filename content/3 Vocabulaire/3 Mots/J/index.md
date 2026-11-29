@@ -14,4 +14,5 @@ title: "J"
 - [[3 Vocabulaire/3 Mots/J/juillet|juillet]]
 - [[3 Vocabulaire/3 Mots/J/juin|juin]]
 - [[3 Vocabulaire/3 Mots/J/jusqu'à|jusqu'à]]
+- [[3 Vocabulaire/3 Mots/J/jusque|jusque]]
 - [[3 Vocabulaire/3 Mots/J/juste|juste]]

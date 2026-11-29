@@ -5,9 +5,9 @@ tags: [agir]
 **N2 · Int-04** · 동네 길 찾기 (Pourriez-vous me dire où?)
 
 > [!quote] 출처
-> 퀘벡 정부 교재 **Agir pour interagir** (Stade 1 · Niveaux 1–2)를 보고 공부용으로 정리했어요. 활동지 · 영상은 원본 사이트에 있어요. 저작권은 원저작자에게 있어요. [원본 교재](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/course/view.php?id=4)
+> 퀘벡 정부 교재 **Agir pour interagir** (Stade 1 · Niveaux 1–2)를 보고 공부용으로 정리했어요. 활동지는 원본 사이트에 있어요. 저작권은 원저작자에게 있어요. [원본 교재](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/course/view.php?id=4)
 
-- 원본: [영상](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=141) · [부분 1](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=207) · [활동지](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=533)
+- 원본: [활동지](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=533)
 - 상황: 여자가 지나가는 사람에게 길을 물어요. 몬트리올 거리(Papineau, Ontario, Logan…)가 나와요.
 
 ## 예습
@@ -60,12 +60,13 @@ tags: [agir]
 > **B** : 천만에요. 안녕히 가세요. 좋은 하루 보내요.
 > **A** : 고마워요.
 
-**📚 단어 (27)**
+**📚 단어 (28)**
 
-> [!example]- 인사 (3)
+> [!example]- 인사 (4)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[monsieur]] | [🔊 məsjø](Media/monsieur-d8187c.m4a) | ~씨, 선생님 (남성 존칭) |
+> | [[au revoir]] | [🔊 o ʁəvwaʁ](Media/au-revoir-9f1c99.m4a) | 안녕히 가세요, 안녕히 계세요 |
 > | [[journée\|une journée]] | [🔊 yn ʒuʁne](Media/une-journee-430ef4.m4a) | 하루, 낮 |
 > | [[merci]] | [🔊 mɛʁsi](Media/merci-8e105c.m4a) | 고마워요 |
 

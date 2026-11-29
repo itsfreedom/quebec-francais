@@ -5,9 +5,9 @@ tags: [agir]
 **N1 · Int-05** · 신상 질문에 대한 대답 (Sarah et Angélique)
 
 > [!quote] 출처
-> 퀘벡 정부 교재 **Agir pour interagir** (Stade 1 · Niveaux 1–2)를 보고 공부용으로 정리했어요. 활동지 · 영상은 원본 사이트에 있어요. 저작권은 원저작자에게 있어요. [원본 교재](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/course/view.php?id=4)
+> 퀘벡 정부 교재 **Agir pour interagir** (Stade 1 · Niveaux 1–2)를 보고 공부용으로 정리했어요. 활동지는 원본 사이트에 있어요. 저작권은 원저작자에게 있어요. [원본 교재](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/course/view.php?id=4)
 
-- 원본: [Sarah](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=135) · [Angélique](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=134) · [활동지](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=528)
+- 원본: [활동지](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=528)
 
 ## 예습
 | 프랑스어 | 뜻 |
@@ -177,7 +177,7 @@ tags: [agir]
 > 반려동물? 네, 10개월 된 암컷 래브라도가 있어요.
 > 신발 사이즈? 40이나 41이요, 신발에 따라 달라요.
 
-**📚 단어 (43)**
+**📚 단어 (44)**
 
 > [!example]- 인사 (1)
 > | 단어 | 발음 | 뜻 |
@@ -188,6 +188,11 @@ tags: [agir]
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[janvier]] | [🔊 ʒɑ̃vje](Media/janvier-76951e.m4a) | 1월 · *January* |
+
+> [!example]- 숫자 (1)
+> | 단어 | 발음 | 뜻 |
+> |---|---|---|
+> | [[mètre\|un mètre]] | [🔊 œ̃ mɛtʁ](Media/un-metre-ab5d8e.m4a) | 미터 (1 m 69 = un mètre soixante-neuf) · *metre* |
 
 > [!example]- 직업 (1)
 > | 단어 | 발음 | 뜻 |

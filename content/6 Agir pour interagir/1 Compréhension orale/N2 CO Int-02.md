@@ -5,9 +5,9 @@ tags: [agir]
 **N2 · Int-02** · 건물 안 길 찾기 (Savez-vous où est?)
 
 > [!quote] 출처
-> 퀘벡 정부 교재 **Agir pour interagir** (Stade 1 · Niveaux 1–2)를 보고 공부용으로 정리했어요. 활동지 · 영상은 원본 사이트에 있어요. 저작권은 원저작자에게 있어요. [원본 교재](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/course/view.php?id=4)
+> 퀘벡 정부 교재 **Agir pour interagir** (Stade 1 · Niveaux 1–2)를 보고 공부용으로 정리했어요. 활동지는 원본 사이트에 있어요. 저작권은 원저작자에게 있어요. [원본 교재](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/course/view.php?id=4)
 
-- 원본: [부분 1](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=205) · [부분 2](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=206) · [활동지](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=531)
+- 원본: [활동지](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=531)
 
 ## 예습
 | 프랑스어 | 뜻 |
@@ -100,12 +100,13 @@ tags: [agir]
 > **A** : 감사합니다.
 > **B** : 천만에요. 안녕히 가세요.
 
-**📚 단어 (16)**
+**📚 단어 (17)**
 
-> [!example]- 인사 (1)
+> [!example]- 인사 (2)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[monsieur]] | [🔊 məsjø](Media/monsieur-d8187c.m4a) | ~씨, 선생님 (남성 존칭) |
+> | [[au revoir]] | [🔊 o ʁəvwaʁ](Media/au-revoir-9f1c99.m4a) | 안녕히 가세요, 안녕히 계세요 |
 
 > [!example]- 숫자 (1)
 > | 단어 | 발음 | 뜻 |

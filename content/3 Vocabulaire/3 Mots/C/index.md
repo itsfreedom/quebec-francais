@@ -33,6 +33,7 @@ title: "C"
 - [[3 Vocabulaire/3 Mots/C/cinq|cinq]]
 - [[3 Vocabulaire/3 Mots/C/cinquante|cinquante]]
 - [[3 Vocabulaire/3 Mots/C/citoyenneté|citoyenneté]]
+- [[3 Vocabulaire/3 Mots/C/classe|classe]]
 - [[3 Vocabulaire/3 Mots/C/classer|classer]]
 - [[3 Vocabulaire/3 Mots/C/cliquer|cliquer]]
 - [[3 Vocabulaire/3 Mots/C/cocher|cocher]]

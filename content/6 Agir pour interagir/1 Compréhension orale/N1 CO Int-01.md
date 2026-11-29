@@ -5,9 +5,9 @@ tags: [agir]
 **N1 · Int-01** · 개인 정보 묻기 (J'adopte un pays)
 
 > [!quote] 출처
-> 퀘벡 정부 교재 **Agir pour interagir** (Stade 1 · Niveaux 1–2)를 보고 공부용으로 정리했어요. 활동지 · 영상은 원본 사이트에 있어요. 저작권은 원저작자에게 있어요. [원본 교재](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/course/view.php?id=4)
+> 퀘벡 정부 교재 **Agir pour interagir** (Stade 1 · Niveaux 1–2)를 보고 공부용으로 정리했어요. 활동지는 원본 사이트에 있어요. 저작권은 원저작자에게 있어요. [원본 교재](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/course/view.php?id=4)
 
-- 원본: [영상](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=129) · [활동지](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=524)
+- 원본: [활동지](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=524)
 
 ## 예습
 | 프랑스어 | 뜻 |
@@ -83,7 +83,7 @@ tags: [agir]
 > — 아랍어로 인사해 줄래?
 > — 앗살라무 알라이쿰. (아랍어 인사)
 
-**📚 단어 (38)**
+**📚 단어 (39)**
 
 > [!example]- 인사 (2)
 > | 단어 | 발음 | 뜻 |
@@ -103,13 +103,14 @@ tags: [agir]
 > |---|---|---|
 > | [[ingénieur\|un(e) ingénieur(e)]] | [🔊 œ̃n‿ɛ̃ʒenjœʁ](Media/un-ingenieur-52b320.m4a) | 엔지니어 · *engineer* |
 
-> [!example]- 명사 (8)
+> [!example]- 명사 (9)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[route\|une route]] | [🔊 yn ʁut](Media/une-route-89b952.m4a) | 도로, 길 · *route* |
 > | [[mathématiques\|des mathématiques]] (f.) | [🔊 de matematik](Media/des-mathematiques-92d0dd.m4a) | 수학 · *mathematics* |
 > | [[âge\|l'âge]] (m.) | [🔊 lɑʒ](Media/l-age-88a520.m4a) | 나이 · *age* |
 > | [[an\|un an]] | [🔊 œ̃n‿ɑ̃](Media/un-an-4e5605.m4a) | 해, 살 (나이) |
+> | [[karaté\|le karaté]] | [🔊 lə kaʁate](Media/le-karate-8183eb.m4a) | 가라테 · *karate* |
 > | [[question\|une question]] | [🔊 yn kɛstjɔ̃](Media/une-question-672704.m4a) | 질문 · *question* |
 > | [[nom\|un nom]] | [🔊 œ̃ nɔ̃](Media/un-nom-3fe218.m4a) | 이름 |
 > | [[école\|une école]] | [🔊 ynekɔl](Media/une-ecole-761192.m4a) | 학교 · *school* |

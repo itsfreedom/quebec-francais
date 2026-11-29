@@ -1,5 +1,5 @@
 ---
-title: "Au revoir"
+title: "Au revoir !"
 type: sentence
 id: "au-revoir"
 lang: "fr"

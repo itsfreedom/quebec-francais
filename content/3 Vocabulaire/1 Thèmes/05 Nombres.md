@@ -11,7 +11,7 @@ aliases: [숫자]
 | 단어 | 발음 | 뜻 |
 |---|---|---|
 | [[zéro]] | [🔊 zeʁo](Media/zero-9b9a02.m4a) | 0 · *zero* |
-| [[un]] | [🔊 œ̃](Media/un-067427.m4a) | 1 |
+| [[un]] | [🔊 œ̃](Media/un-067427.m4a) | 1, 한, 하나 (부정관사) |
 | [[deux]] | [🔊 dø](Media/deux-f83815.m4a) | 2 |
 | [[trois]] | [🔊 tʁwa](Media/trois-df8091.m4a) | 3 |
 | [[quatre]] | [🔊 katʁ](Media/quatre-2c862e.m4a) | 4 |
@@ -41,6 +41,7 @@ aliases: [숫자]
 | [[chiffre\|un chiffre]] | [🔊 œ̃ ʃifʁ](Media/un-chiffre-982cbb.m4a) | 숫자 (0~9 한 자리) |
 | [[dernier\|dernier / dernière]] | [🔊 dɛʁnje](Media/dernier-048c5f.m4a) | 마지막의 |
 | [[deuxième]] | [🔊 døzjɛm](Media/deuxieme-0d69c6.m4a) | 두 번째의 |
+| [[mètre\|un mètre]] | [🔊 œ̃ mɛtʁ](Media/un-metre-ab5d8e.m4a) | 미터 (1 m 69 = un mètre soixante-neuf) · *metre* |
 | [[nombre\|un nombre]] | [🔊 œ̃ nɔ̃bʁ](Media/un-nombre-cb0865.m4a) | 수 |
 | [[premier\|premier / première]] | [🔊 pʁəmje](Media/premier-7168f8.m4a) | 첫 번째의 |
 | [[quatrième]] | [🔊 katʁijɛm](Media/quatrieme-4519c5.m4a) | 네 번째의 |

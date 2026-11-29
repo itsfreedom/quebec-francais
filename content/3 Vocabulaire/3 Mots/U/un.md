@@ -11,7 +11,7 @@ pos: "number"
 feminine: ""
 ipa: "œ̃"
 pron_native: "앙"
-meaning: ["1"]
+meaning: ["1", "한, 하나 (부정관사)"]
 display: "un"
 display_ipa: "œ̃"
 display_say: "un"
@@ -31,6 +31,7 @@ aliases: []
 
 ## 뜻
 1. 1
+2. 한, 하나 (부정관사)
 
 **English** · one
 

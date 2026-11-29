@@ -26,7 +26,7 @@ aliases: [인사와 작별 인사]
 ## 헤어질 때 (Prendre congé)
 | 언제 다시 봐요? | 표현 |
 |---|---|
-| 언제든 | [[Au revoir\|Au revoir !]] · [[À bientôt\|À bientôt !]] · [[À la prochaine\|À la prochaine !]] |
+| 언제든 | [[Au revoir !\|Au revoir !]] · [[À bientôt\|À bientôt !]] · [[À la prochaine\|À la prochaine !]] |
 | 오늘 조금 이따 | [[À toute à l'heure\|À toute à l'heure !]] · [[À plus tard\|À plus tard !]] · [[À ce soir\|À ce soir !]] |
 | 정해진 날 | [[À demain\|À demain !]] · [[À lundi\|À lundi !]] |
 | 좋은 시간 보내요 | [[Bonne journée\|Bonne journée !]] · [[Bonne soirée\|Bonne soirée !]] · [[Bon week-end\|Bon week-end !]] |
@@ -59,7 +59,7 @@ aliases: [인사와 작별 인사]
 | [[À demain\|À demain !]] [🔊](Media/a-demain-6c94cd.m4a) | 내일 봐요! |
 | [[À lundi\|À lundi !]] [🔊](Media/a-lundi-f626be.m4a) | 월요일에 봐요! |
 | [[À ce soir\|À ce soir !]] [🔊](Media/a-ce-soir-3c3bb2.m4a) | 오늘 저녁에 봐요! |
-| [[Au revoir\|Au revoir !]] [🔊](Media/au-revoir-46fab5.m4a) | 안녕히 가세요 / 안녕히 계세요 |
+| [[Au revoir !\|Au revoir !]] [🔊](Media/au-revoir-46fab5.m4a) | 안녕히 가세요 / 안녕히 계세요 |
 | [[À bientôt\|À bientôt !]] [🔊](Media/a-bientot-bf476e.m4a) | 곧 봐요! |
 | [[Bye\|Bye !]] [🔊](Media/bye-2e326a.m4a) | 안녕! (헤어질 때, 구어) |
 | [[Bonjour, madame\|Bonjour, madame !]] [🔊](Media/bonjour-madame-303851.m4a) | 안녕하세요 (여성에게) |
