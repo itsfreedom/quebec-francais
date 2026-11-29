@@ -11,7 +11,7 @@ tags: [francisation, cours]
 - 70 · 80 · 90은 특별해요: soixante-dix, quatre-vingts, quatre-vingt-dix.
 - 전화번호는 세 자리 · 세 자리 · 네 자리로 끊어 읽어요.
 
-📎 **수업 자료**: [[20261120_YiLing_Nombres.pdf|📄 Nombres.pdf]] · [[20261118_YiLing_Phonetique.pdf|📄 Phonetique.pdf]]
+📎 **수업 자료**: [[20261120_Nombres.pdf|📄 Nombres.pdf]] · [[20261118_Phonetique.pdf|📄 Phonetique.pdf]]
 
 ## 연습
 

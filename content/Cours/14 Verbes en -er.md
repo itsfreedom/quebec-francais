@@ -10,7 +10,7 @@ tags: [francisation, cours]
 - -er를 떼고 -e · -es · -e · -ons · -ez · -ent.
 - 소리 나는 어미는 -ons, -ez 둘뿐이에요.
 
-📎 **수업 자료**: [[20261126_YiLing_Pronom-interrogatif.pdf|📄 Pronom-interrogatif.pdf]]
+📎 **수업 자료**: [[20261126_Pronom-interrogatif.pdf|📄 Pronom-interrogatif.pdf]]
 
 ## 연습
 

@@ -18,4 +18,4 @@ aliases: ["de-quel-pays-tu-viens"]
 **단어**: [[de]] · [[quel]] · [[pays|le pays]] · [[tu]] · [[venir]]
 
 ---
-💬 상황: [[3 Vocabulaire/2 Expressions/02 Présentations/index|Présentations]] · 🗣 대화문: [[01 Se présenter|Se présenter]]
+💬 상황: [[3 Vocabulaire/2 Expressions/02 Présentations/index|Présentations]] · 🗣 대화문: [[15 Se présenter|Se présenter]]

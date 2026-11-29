@@ -10,7 +10,7 @@ tags: [francisation, cours]
 - Je suis célibataire / marié(e) / divorcé(e) / séparé(e) / veuf (veuve).
 - 🍁 퀘벡에는 사실혼(union de fait)도 많아요.
 
-📎 **수업 자료**: [[20261124_YiLing_Nationalites.pdf|📄 Nationalites.pdf]]
+📎 **수업 자료**: [[20261124_Nationalites.pdf|📄 Nationalites.pdf]]
 
 ## 연습
 

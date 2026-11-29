@@ -18,4 +18,4 @@ aliases: ["jaimerais-mabonner-pour-un-an"]
 **단어**: [[aimer]] · [[s'abonner]] · [[un]] · [[an|l'an]] · [[combien]]
 
 ---
-💬 상황: [[3 Vocabulaire/2 Expressions/06 Au gym/index|Au gym]] · 🗣 대화문: [[03 Au centre sportif|Au centre sportif]]
+💬 상황: [[3 Vocabulaire/2 Expressions/06 Au gym/index|Au gym]] · 🗣 대화문: [[07 Identité|Au centre sportif]]

@@ -18,4 +18,4 @@ aliases: ["je-viens-de-la-coree"]
 **단어**: [[je]] · [[venir]] · [[de]] · [[Corée|la Corée]]
 
 ---
-💬 상황: [[3 Vocabulaire/2 Expressions/02 Présentations/index|Présentations]] · 🗣 대화문: [[01 Se présenter|Se présenter]]
+💬 상황: [[3 Vocabulaire/2 Expressions/02 Présentations/index|Présentations]] · 🗣 대화문: [[15 Se présenter|Se présenter]]

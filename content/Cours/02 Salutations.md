@@ -11,37 +11,11 @@ tags: [francisation, cours]
 - 헤어질 때: Au revoir · À bientôt · Bonne journée …
 - 🍁 퀘벡에서는 Allo, Bye도 자주 써요.
 
-📎 **수업 자료**: [[20261119_YiLing_Seance2.pdf|📄 Seance2.pdf]] · [[20261123_YiLing_Salutations.pdf|📄 Salutations.pdf]]
+🎧 [복습 듣기](Media/20261123_복습.m4a) (11/23 수업 · 뜻 → 불어 → 따라 말하기)
+
+📎 **수업 자료**: [[20261119_Seance2.pdf|📄 Seance2.pdf]] · [[20261123_Salutations.pdf|📄 Salutations.pdf]]
 
 ## 연습
-
-### 👋 인사와 자기소개
-
-##### 🗣 Se présenter
- · 대화문 노트: [[01 Se présenter|Se présenter]]
-
-> **A** : Bonjour ! [🔊](Media/bonjour-ab5579.m4a)
-> **B** : Bonjour ! [🔊](Media/bonjour-5bf65f.m4a)
-> **A** : Comment ça va ? [🔊](Media/comment-ca-va-0b1616.m4a)
-> **B** : Ça va bien, merci. Et vous ? [🔊](Media/ca-va-bien-merci-et-vous-ed642c.m4a)
-> **A** : Ça va très bien, merci. Comment tu t'appelles ? [🔊](Media/ca-va-tres-bien-merci-comment-tu-t-appel-9cb4f6.m4a)
-> **B** : Je m'appelle Minsu. 🔊
-> **A** : Enchanté ! [🔊](Media/enchante-b7da9c.m4a)
-> **B** : Enchanté ! [🔊](Media/enchante-7a4d06.m4a)
-> **A** : De quel pays tu viens ? [🔊](Media/de-quel-pays-tu-viens-c6511e.m4a)
-> **B** : Je viens de la Corée. [🔊](Media/je-viens-de-la-coree-ca05a0.m4a)
-
-> [!abstract]- 번역
-> **A** : 안녕하세요!
-> **B** : 안녕하세요!
-> **A** : 어떻게 지내요?
-> **B** : 잘 지내요, 고마워요. 당신은요?
-> **A** : 아주 잘 지내요, 고마워요. 이름이 뭐야?
-> **B** : 내 이름은 민수예요.
-> **A** : 만나서 반가워요!
-> **B** : 만나서 반가워요!
-> **A** : 어느 나라에서 왔어?
-> **B** : 나는 한국에서 왔어요.
 
 ### 👫 남성 · 여성 (존칭)
 
@@ -273,20 +247,18 @@ a. Marie-Claude · b. Stéphane · c. Félix · d. Christiane · e. Sarah · f. 
 
 프린트의 무대 지시(괄호): *vers la première invitée* 첫 번째 손님 쪽으로 · *Voici Camille qui se joint au party* 카미유가 파티에 합류해요 · *vers les autres invités* 다른 손님들 쪽으로 · *indique le deuxième invité* 두 번째 손님을 가리켜요 · *Et finalement, c'est Charles qui sonne à son tour* 마지막으로 샤를이 초인종을 눌러요
 
-## 단어 (54)
+## 단어 (49)
 
 > [!example]- 인사 (27)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
-> | [[bonjour]] | [🔊 bɔ̃ʒuʁ](Media/bonjour-f02368.m4a) | 안녕하세요 (낮 인사) |
-> | [[comment]] | [🔊 kɔmɑ̃](Media/comment-06d4cd.m4a) | 어떻게 |
-> | [[bien]] | [🔊 bjɛ̃](Media/bien-67d6c2.m4a) | 잘, 좋게 |
-> | [[merci]] | [🔊 mɛʁsi](Media/merci-8e105c.m4a) | 고마워요 |
-> | [[enchanté\|enchanté(e)]] | [🔊 ɑ̃ʃɑ̃te](Media/enchante-fd4027.m4a) | 만나서 반가워요 |
 > | [[monsieur]] | [🔊 məsjø](Media/monsieur-d8187c.m4a) | ~씨, 선생님 (남성 존칭) |
 > | [[madame]] | [🔊 madam](Media/madame-43ee1d.m4a) | ~씨, 부인 (여성 존칭) · *madam* |
 > | [[allo]] | [🔊 alo](Media/allo-ce92c2.m4a) | 여보세요, 안녕 (퀘벡 일상 인사) |
 > | [[toi]] | [🔊 twa](Media/toi-501446.m4a) | 너 (강조) |
+> | [[comment]] | [🔊 kɔmɑ̃](Media/comment-06d4cd.m4a) | 어떻게 |
+> | [[bien]] | [🔊 bjɛ̃](Media/bien-67d6c2.m4a) | 잘, 좋게 |
+> | [[merci]] | [🔊 mɛʁsi](Media/merci-8e105c.m4a) | 고마워요 |
 > | [[mademoiselle]] | [🔊 madmwazɛl](Media/mademoiselle-b7d84e.m4a) | 아가씨 (젊은 여성 존칭) |
 > | [[coucou]] | [🔊 kuku](Media/coucou-721a9b.m4a) | 안녕! (아주 친한 사이) |
 > | [[bonsoir]] | [🔊 bɔ̃swaʁ](Media/bonsoir-b9a6d0.m4a) | 안녕하세요 (저녁 인사) |
@@ -305,6 +277,8 @@ a. Marie-Claude · b. Stéphane · c. Félix · d. Christiane · e. Sarah · f. 
 > | [[vers]] | [🔊 vɛʁ](Media/vers-3bae61.m4a) | ~ 쪽으로, ~에게 |
 > | [[autre]] | [🔊 otʁ](Media/autre-c8f538.m4a) | 다른 |
 > | [[tout le monde]] | [🔊 tu lə mɔ̃d](Media/tout-le-monde-74288c.m4a) | 모두, 모든 사람 |
+> | [[bonjour]] | [🔊 bɔ̃ʒuʁ](Media/bonjour-f02368.m4a) | 안녕하세요 (낮 인사) |
+> | [[enchanté\|enchanté(e)]] | [🔊 ɑ̃ʃɑ̃te](Media/enchante-fd4027.m4a) | 만나서 반가워요 |
 
 > [!example]- 요일 (2)
 > | 단어 | 발음 | 뜻 |
@@ -321,23 +295,16 @@ a. Marie-Claude · b. Stéphane · c. Félix · d. Christiane · e. Sarah · f. 
 > | [[quatrième]] | [🔊 katʁijɛm](Media/quatrieme-4519c5.m4a) | 네 번째의 |
 > | [[dernier\|dernier / dernière]] | [🔊 dɛʁnje](Media/dernier-048c5f.m4a) | 마지막의 |
 
-> [!example]- 나라 · 언어 (2)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[Corée\|la Corée]] | [🔊 la kɔʁe](Media/la-coree-6b5d33.m4a) | 한국 |
-> | [[pays\|un pays]] | [🔊 œ̃ pei](Media/un-pays-0a3c21.m4a) | 나라 |
-
 > [!example]- 명사 (1)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[nom\|un nom]] | [🔊 œ̃ nɔ̃](Media/un-nom-3fe218.m4a) | 이름 |
 
-> [!example]- 동사 (5)
+> [!example]- 동사 (4)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
-> | [[s'appeler]] | [🔊 saple](Media/s-appeler-c5a4b3.m4a) | 이름이 ~이다 |
-> | [[venir]] | [🔊 vəniʁ](Media/venir-2108a7.m4a) | 오다 |
 > | [[écouter]] | [🔊 ekute](Media/ecouter-170290.m4a) | 듣다 |
+> | [[s'appeler]] | [🔊 saple](Media/s-appeler-c5a4b3.m4a) | 이름이 ~이다 |
 > | [[épeler]] | [🔊 eple](Media/epeler-3c02b8.m4a) | 철자를 말하다 |
 > | [[aller]] | [🔊 ale](Media/aller-299d26.m4a) | 가다 |
 
@@ -349,16 +316,14 @@ a. Marie-Claude · b. Stéphane · c. Félix · d. Christiane · e. Sarah · f. 
 > | [[féminin\|féminin(e)]] | [🔊 feminɛ̃](Media/feminin-a31d54.m4a) | 여성의 · *feminine* |
 > | [[bon\|bon(ne)]] | [🔊 bɔ̃](Media/bon-c7f86e.m4a) | 좋은, 맛있는 |
 
-> [!example]- 그 밖 (부사 · 대명사 · 전치사 …) (8)
+> [!example]- 그 밖 (부사 · 대명사 · 전치사 …) (6)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[ça]] | [🔊 sa](Media/ca-25596d.m4a) | 그것, 이것 |
-> | [[et]] | [🔊 e](Media/et-4de1b7.m4a) | 그리고 |
+> | [[tu]] | [🔊 ty](Media/tu-b6b4ce.m4a) | 너는 |
 > | [[vous]] | [🔊 vu](Media/vous-593ffa.m4a) | 당신 (존댓말), 너희 |
 > | [[très]] | [🔊 tʁɛ](Media/tres-9a2a96.m4a) | 매우, 아주 |
-> | [[de]] | [🔊 də](Media/de-5f02f0.m4a) | ~에서 (출신), ~의 |
-> | [[quel\|quel(le)]] | [🔊 kɛl](Media/quel-4e1555.m4a) | 어느, 무슨 |
-> | [[tu]] | [🔊 ty](Media/tu-b6b4ce.m4a) | 너는 |
+> | [[et]] | [🔊 e](Media/et-4de1b7.m4a) | 그리고 |
 > | [[demain]] | [🔊 dəmɛ̃](Media/demain-2fdb30.m4a) | 내일 |
 
 ## 문법

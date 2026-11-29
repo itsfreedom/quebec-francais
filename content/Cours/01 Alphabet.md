@@ -11,7 +11,7 @@ tags: [francisation, cours]
 - 모음은 입 모음 · 콧소리 모음 · 반자음으로 나눠요.
 - 악센트 기호(é è ê ç …)는 소리와 뜻을 바꿔요.
 
-📎 **수업 자료**: [[20261118_YiLing_Phonetique.pdf|📄 Phonetique.pdf]] · [[20261118_Isabelle_digne_dattention_1_p8-12.pdf|📄 digne_dattention_1_p8-12.pdf]] · [[20261119_YiLing_Seance2.pdf|📄 Seance2.pdf]]
+📎 **수업 자료**: [[20261118_Phonetique.pdf|📄 Phonetique.pdf]] · [[20261118_digne_dattention_1_p8-12.pdf|📄 digne_dattention_1_p8-12.pdf]] · [[20261119_Seance2.pdf|📄 Seance2.pdf]]
 
 ## 연습
 

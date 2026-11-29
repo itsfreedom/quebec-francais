@@ -10,7 +10,7 @@ tags: [francisation, cours]
 - Je m'appelle … · Je viens de … · Je suis … · J'habite à …
 - 남을 소개할 때: Voici … / Je vous présente …
 
-📎 **수업 자료**: [[20261123_YiLing_Salutations.pdf|📄 Salutations.pdf]] · [[20261126_YiLing_Pronom-interrogatif.pdf|📄 Pronom-interrogatif.pdf]]
+📎 **수업 자료**: [[20261123_Salutations.pdf|📄 Salutations.pdf]] · [[20261126_Pronom-interrogatif.pdf|📄 Pronom-interrogatif.pdf]]
 
 ## 연습
 
@@ -88,6 +88,31 @@ tags: [francisation, cours]
 
 ## 대화
 
+### 🗣 Se présenter
+
+> **A** : Bonjour ! [🔊](Media/bonjour-ab5579.m4a)
+> **B** : Bonjour ! [🔊](Media/bonjour-5bf65f.m4a)
+> **A** : Comment ça va ? [🔊](Media/comment-ca-va-0b1616.m4a)
+> **B** : Ça va bien, merci. Et vous ? [🔊](Media/ca-va-bien-merci-et-vous-ed642c.m4a)
+> **A** : Ça va très bien, merci. Comment tu t'appelles ? [🔊](Media/ca-va-tres-bien-merci-comment-tu-t-appel-9cb4f6.m4a)
+> **B** : Je m'appelle Minsu. 🔊
+> **A** : Enchanté ! [🔊](Media/enchante-b7da9c.m4a)
+> **B** : Enchanté ! [🔊](Media/enchante-7a4d06.m4a)
+> **A** : De quel pays tu viens ? [🔊](Media/de-quel-pays-tu-viens-c6511e.m4a)
+> **B** : Je viens de la Corée. [🔊](Media/je-viens-de-la-coree-ca05a0.m4a)
+
+> [!abstract]- 번역
+> **A** : 안녕하세요!
+> **B** : 안녕하세요!
+> **A** : 어떻게 지내요?
+> **B** : 잘 지내요, 고마워요. 당신은요?
+> **A** : 아주 잘 지내요, 고마워요. 이름이 뭐야?
+> **B** : 내 이름은 민수예요.
+> **A** : 만나서 반가워요!
+> **B** : 만나서 반가워요!
+> **A** : 어느 나라에서 왔어?
+> **B** : 나는 한국에서 왔어요.
+
 ### 🗣 Présentations · 동료 소개하기
 
 > **Mon premier collègue s'appelle… / Ma première collègue s'appelle…** [🔊](Media/mon-premier-collegue-s-appelle-ma-premie-5a302b.m4a)
@@ -102,9 +127,9 @@ tags: [francisation, cours]
 > [!tip] 소개할 때는 **je → il / elle**로 바꿔요: Je suis → Il est · Je parle → Elle parle · J'habite → Il habite
 > collègue는 남녀 모양이 같아서 **mon / ma**로 구분해요 (mon collègue · ma collègue)
 
-## 단어 (30)
+## 단어 (42)
 
-> [!example]- 인사 (11)
+> [!example]- 인사 (14)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[rôle\|un rôle]] | [🔊 œ̃ ʁol](Media/un-role-48b228.m4a) | 역할 · *role* |
@@ -118,6 +143,9 @@ tags: [francisation, cours]
 > | [[merci]] | [🔊 mɛʁsi](Media/merci-8e105c.m4a) | 고마워요 |
 > | [[comment]] | [🔊 kɔmɑ̃](Media/comment-06d4cd.m4a) | 어떻게 |
 > | [[s'asseoir]] | [🔊 saswaʁ](Media/s-asseoir-01e58a.m4a) | 앉다 |
+> | [[bonjour]] | [🔊 bɔ̃ʒuʁ](Media/bonjour-f02368.m4a) | 안녕하세요 (낮 인사) |
+> | [[bien]] | [🔊 bjɛ̃](Media/bien-67d6c2.m4a) | 잘, 좋게 |
+> | [[enchanté\|enchanté(e)]] | [🔊 ɑ̃ʃɑ̃te](Media/enchante-fd4027.m4a) | 만나서 반가워요 |
 
 > [!example]- 숫자 (4)
 > | 단어 | 발음 | 뜻 |
@@ -126,6 +154,12 @@ tags: [francisation, cours]
 > | [[deuxième]] | [🔊 døzjɛm](Media/deuxieme-0d69c6.m4a) | 두 번째의 |
 > | [[troisième]] | [🔊 tʁwazjɛm](Media/troisieme-659349.m4a) | 세 번째의 |
 > | [[quatrième]] | [🔊 katʁijɛm](Media/quatrieme-4519c5.m4a) | 네 번째의 |
+
+> [!example]- 나라 · 언어 (2)
+> | 단어 | 발음 | 뜻 |
+> |---|---|---|
+> | [[Corée\|la Corée]] | [🔊 la kɔʁe](Media/la-coree-6b5d33.m4a) | 한국 |
+> | [[pays\|un pays]] | [🔊 œ̃ pei](Media/un-pays-0a3c21.m4a) | 나라 |
 
 > [!example]- 명사 (8)
 > | 단어 | 발음 | 뜻 |
@@ -139,18 +173,25 @@ tags: [francisation, cours]
 > | [[ville\|une ville]] | [🔊 yn vil](Media/une-ville-5b2815.m4a) | 도시 |
 > | [[rue\|une rue]] | [🔊 yn ʁy](Media/une-rue-ae1aaa.m4a) | 길, 거리 |
 
-> [!example]- 동사 (5)
+> [!example]- 동사 (6)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[épeler]] | [🔊 eple](Media/epeler-3c02b8.m4a) | 철자를 말하다 |
 > | [[écrire]] | [🔊 ekʁiʁ](Media/ecrire-91ceb2.m4a) | 쓰다 |
+> | [[s'appeler]] | [🔊 saple](Media/s-appeler-c5a4b3.m4a) | 이름이 ~이다 |
+> | [[venir]] | [🔊 vəniʁ](Media/venir-2108a7.m4a) | 오다 |
 > | [[poser]] | [🔊 poze](Media/poser-f7370f.m4a) | (질문을) 하다, 놓다 |
 > | [[remplir]] | [🔊 ʁɑ̃pliʁ](Media/remplir-8235c8.m4a) | 채우다, 작성하다 |
-> | [[s'appeler]] | [🔊 saple](Media/s-appeler-c5a4b3.m4a) | 이름이 ~이다 |
 
-> [!example]- 그 밖 (부사 · 대명사 · 전치사 …) (2)
+> [!example]- 그 밖 (부사 · 대명사 · 전치사 …) (8)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
+> | [[ça]] | [🔊 sa](Media/ca-25596d.m4a) | 그것, 이것 |
+> | [[et]] | [🔊 e](Media/et-4de1b7.m4a) | 그리고 |
+> | [[vous]] | [🔊 vu](Media/vous-593ffa.m4a) | 당신 (존댓말), 너희 |
+> | [[très]] | [🔊 tʁɛ](Media/tres-9a2a96.m4a) | 매우, 아주 |
+> | [[de]] | [🔊 də](Media/de-5f02f0.m4a) | ~에서 (출신), ~의 |
+> | [[quel\|quel(le)]] | [🔊 kɛl](Media/quel-4e1555.m4a) | 어느, 무슨 |
 > | [[au moins]] | [🔊 o mwɛ̃](Media/au-moins-0e6297.m4a) | 적어도, 최소한 |
 > | [[où]] | [🔊 u](Media/ou-5ac527.m4a) | 어디 |
 

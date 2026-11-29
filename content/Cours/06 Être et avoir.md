@@ -10,7 +10,7 @@ tags: [francisation, cours]
 - 국적 · 직업 · 상태는 être: Je suis coréen.
 - 나이 · 배고픔 · 추위는 avoir: J'ai 45 ans. J'ai faim.
 
-📎 **수업 자료**: [[20261120_Isabelle_FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf|📄 FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf]]
+📎 **수업 자료**: [[20261120_FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf|📄 FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf]]
 
 ## 연습
 

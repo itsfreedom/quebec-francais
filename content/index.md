@@ -22,7 +22,6 @@ title: "퀘벡 불어 노트"
 
 ## 📚 책
 1. [[1 Grammaire/index|📐 문법]]
-2. [[2 Dialogues/index|🗣 대화]]
-3. [[3 Vocabulaire/index|📚 단어 · 표현]]
-4. [[4 Phonétique/index|🔤 발음]]
-5. [[6 Agir pour interagir/index|📖 Agir pour interagir 교재]]
+2. [[3 Vocabulaire/index|📚 단어 · 표현]]
+3. [[4 Phonétique/index|🔤 발음]]
+4. [[6 Agir pour interagir/index|📖 Agir pour interagir 교재]]

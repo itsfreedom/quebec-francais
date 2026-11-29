@@ -11,7 +11,9 @@ tags: [francisation, cours]
 - 이름은 철자로 말해요 (épeler): K-I-M.
 - 서류에서는 존댓말 vous.
 
-📎 **수업 자료**: [[20261119_Isabelle_FIA330-1_Inscription_cahier.pdf|📄 FIA330-1_Inscription_cahier.pdf]] · [[20261120_Isabelle_FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf|📄 FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf]] · [[20261118_Isabelle_digne_dattention_1_p8-12.pdf|📄 digne_dattention_1_p8-12.pdf]]
+🎧 [복습 듣기](Media/20261119_복습.m4a) (11/19 수업 · 뜻 → 불어 → 따라 말하기)
+
+📎 **수업 자료**: [[20261119_FIA330-1_Inscription_cahier.pdf|📄 FIA330-1_Inscription_cahier.pdf]] · [[20261120_FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf|📄 FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf]] · [[20261118_digne_dattention_1_p8-12.pdf|📄 digne_dattention_1_p8-12.pdf]]
 
 ## 연습
 
@@ -545,7 +547,6 @@ LANGUE · NOM · SEXE · ÂGE · PAYS
 ### 🗣 Au secrétariat · 사무실에서
 
 #### 🗣 L'inscription
- · 대화문 노트: [[02 Au secrétariat|Au secrétariat]]
 
 > **La secrétaire** : Bonjour, c'est pour l'inscription ? [🔊](Media/bonjour-c-est-pour-l-inscription-c181e1.m4a)
 > **Moi** : Oui. [🔊](Media/oui-057db2.m4a)
@@ -577,7 +578,7 @@ LANGUE · NOM · SEXE · ÂGE · PAYS
 
 ### 🗣 Au centre sportif
 
-[▶ 이어서 듣기 (문장 사이 3초)](Media/dialogue-au-centre-sportif-ac1478.m4a) · 대화문 노트: [[03 Au centre sportif|Au centre sportif]]
+[▶ 이어서 듣기 (문장 사이 3초)](Media/dialogue-au-centre-sportif-ac1478.m4a)
 
 > **La dame** : Bonjour, monsieur, j'aimerais m'abonner au gym, s'il vous plaît. [🔊](Media/bonjour-monsieur-j-aimerais-m-abonner-au-f1818b.m4a)
 > **L'employé** : Mais bien sûr ! Voulez-vous un abonnement annuel ou mensuel ? [🔊](Media/mais-bien-sur-voulez-vous-un-abonnement--dd7bc5.m4a)
