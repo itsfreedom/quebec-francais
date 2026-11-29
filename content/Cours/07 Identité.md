@@ -17,6 +17,39 @@ tags: [francisation, cours]
 
 ## 연습
 
+### 📝 Questions d'identité · 신상 질문 (프린트)
+
+**Donner son nom au complet : Prénom Nom.** · 이름 전체 말하기 (이름 + 성)
+
+> Je m'appelle ______. [🔊](Media/je-m-appelle-68073a.m4a)
+
+**Donner son lieu de naissance et son pays d'origine.** · 태어난 곳 · 출신 나라 말하기
+
+> Je viens de ______. [🔊](Media/je-viens-de-c76e51.m4a)
+
+**Donner sa nationalité et sa profession.** · 국적 · 직업 말하기
+
+> Je suis éthiopienne et je suis informaticienne. [🔊](Media/je-suis-ethiopienne-et-je-suis-informati-50386b.m4a)
+> Je suis iranienne et je suis cheffe cuisinière et secrétaire. [🔊](Media/je-suis-iranienne-et-je-suis-cheffe-cuis-385c25.m4a)
+> Je suis coréen et je suis chef cuisinier. [🔊](Media/je-suis-coreen-et-je-suis-chef-cuisinier-860436.m4a)
+> Je suis ukrainien et je suis cinéaste. [🔊](Media/je-suis-ukrainien-et-je-suis-cineaste-5713f5.m4a)
+
+**Donner son état civil et sa situation familiale.** · 결혼 상태 · 가족 말하기
+
+> Je suis marié(e). [🔊](Media/je-suis-marie-e-4aa954.m4a)
+> Je suis célibataire. [🔊](Media/je-suis-celibataire-9d1f98.m4a)
+
+**Donner sa langue maternelle et ses langues parlées.** · 모국어 · 할 줄 아는 언어 말하기
+
+> Ma langue maternelle est le persan et je parle bien l'anglais et un peu le français. [🔊](Media/ma-langue-maternelle-est-le-persan-et-je-bb2b0e.m4a)
+> Ma langue maternelle est le mandarin et je parle bien l'anglais et un peu le français. [🔊](Media/ma-langue-maternelle-est-le-mandarin-et--2b0d38.m4a)
+
+**Donner sa ville de résidence et son adresse.** · 사는 도시 · 주소 말하기 (예시 주소)
+
+> Mon adresse est le 1234, rue Exemple, appartement 5, Montréal (MTL), Québec (QC), Canada, H0H 0H0. [🔊](Media/mon-adresse-est-le-1234-rue-exemple-appa-9975c7.m4a)
+
+Abréviations : Chemin (**ch.**), Boulevard (**boul.**), Rue — 주소 줄임말
+
 ### Mise en situation · 상황
 
 > **Vous souhaitez vous inscrire à un cours de langue.** [🔊](Media/vous-souhaitez-vous-inscrire-a-un-cours--94dafb.m4a)
