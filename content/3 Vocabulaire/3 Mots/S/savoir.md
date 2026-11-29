@@ -41,6 +41,7 @@ aliases: []
 **English** · to know
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | je sais | [🔊 ʒə sɛ](Media/je-sais-f248ea.m4a) | 나는 안다 |

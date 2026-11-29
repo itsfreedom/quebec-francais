@@ -39,6 +39,7 @@ aliases: []
 **English** · to choose
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | choisissez | [🔊 ʃwazise](Media/choisissez-ee66de.m4a) | 고르세요 |

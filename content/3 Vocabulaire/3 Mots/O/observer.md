@@ -40,6 +40,7 @@ aliases: []
 **English** · to observe · ≈ *observe* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | observez | [🔊 ɔpsɛʁve](Media/observez-534a81.m4a) | 잘 보세요 |

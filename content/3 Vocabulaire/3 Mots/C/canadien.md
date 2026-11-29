@@ -40,6 +40,7 @@ aliases: []
 **English** · Canadian · ≈ *Canadian* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | canadienne | [🔊 kanadjɛn](Media/canadienne-60d8c8.m4a) | 여성형 |

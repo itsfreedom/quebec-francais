@@ -42,6 +42,7 @@ un facteur [🔊 œ̃ faktœʁ](Media/un-facteur-f24d89.m4a) · les facteurs [�
 > 영어 factor(요인)가 아니라 **우편집배원**. (요인이라는 뜻도 있지만 수업에서는 직업)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | factrice | [🔊 faktʁis](Media/factrice-9782ee.m4a) | 여성형 |

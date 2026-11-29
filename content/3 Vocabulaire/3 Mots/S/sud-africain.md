@@ -39,6 +39,7 @@ aliases: []
 **English** · South African · ≈ *South African* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | sud-africaine | [🔊 sydafʁikɛn](Media/sud-africaine-a6dfbc.m4a) | 여성형 |

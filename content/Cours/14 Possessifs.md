@@ -28,7 +28,7 @@ mon · ma · mes … (나의 · 너의 · 그의)
 | Vous | [[votre]] | [[vos]] |
 | Ils / Elles | [[leur]] | [[leurs]] |
 
-> **Mon père · Ma mère · Mes parents** [🔊](Media/mon-pere-ma-mere-mes-parents-39b617.m4a)
+> **[Mon](<3 Vocabulaire/3 Mots/M/mon.md#snd-mon-197639> "나의 (남성 명사 앞)") [père](<3 Vocabulaire/3 Mots/P/père.md#snd-pere-9a0dcf> "아버지") · [Ma](<3 Vocabulaire/3 Mots/M/mon.md#snd-ma-b74df3> "나의 (남성 명사 앞)") [mère](<3 Vocabulaire/3 Mots/M/mère.md#snd-mere-de5c03> "어머니") · [Mes](<3 Vocabulaire/3 Mots/M/mes.md#snd-mes-d2db8a> "나의 (복수 명사 앞)") [parents](<3 Vocabulaire/3 Mots/P/parent.md#snd-parents-c68ad9> "un parent · 부모 (한 사람)")** [🔊](Media/mon-pere-ma-mere-mes-parents-39b617.m4a)
 
 > [!abstract]- 번역
 > 내 아버지 · 내 어머니 · 내 부모님
@@ -36,7 +36,7 @@ mon · ma · mes … (나의 · 너의 · 그의)
 > [!warning] Exceptions · 모음이나 h로 시작하는 여성 명사
 > une amie → ~~ma amie~~ → **mon amie** · une horloge → ~~ma horloge~~ → **mon horloge**
 
-> **mon amie · mon horloge** [🔊](Media/mon-amie-mon-horloge-a1b312.m4a)
+> **[mon](<3 Vocabulaire/3 Mots/M/mon.md#snd-mon-197639> "나의 (남성 명사 앞)") [amie](<3 Vocabulaire/3 Mots/A/ami.md#snd-amie-e6a437> "친구") · [mon](<3 Vocabulaire/3 Mots/M/mon.md#snd-mon-197639> "나의 (남성 명사 앞)") [horloge](<3 Vocabulaire/3 Mots/H/horloge.md#snd-horloge-6279f0> "(벽)시계")** [🔊](Media/mon-amie-mon-horloge-a1b312.m4a)
 
 > [!abstract]- 번역
 > 내 (여자) 친구 · 내 시계 (n을 이어서 읽어요)

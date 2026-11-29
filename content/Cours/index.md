@@ -2,7 +2,7 @@
 title: "Cours"
 type: moc
 ---
-수업 내용을 주제별로 모았어요. 날짜별 수업 노트는 `5 Cours/2026-11/`에 있어요.
+수업 내용을 주제별로 모았어요. 날짜별 수업 노트는 `5 Cours/_Archive/2026-11/`에 보관해요.
 
 - [[01 Alphabet|01 · Alphabet]] — 알파벳 · 모음 · 자음 · 악센트 기호
 - [[02 Salutations|02 · Salutations]] — 만날 때 · 헤어질 때 인사 (존댓말 · 반말)

@@ -39,6 +39,7 @@ aliases: ["guineen"]
 **English** · Guinean · ≈ *Guinean* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | guinéenne | [🔊 ɡineɛn](Media/guineenne-d4fbcd.m4a) | 여성형 |

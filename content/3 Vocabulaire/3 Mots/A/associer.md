@@ -40,6 +40,7 @@ aliases: []
 **English** · to associate, to match · ≈ *associate* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | associez | [🔊 asosje](Media/associez-a0615c.m4a) | 연결하세요 (명령) |

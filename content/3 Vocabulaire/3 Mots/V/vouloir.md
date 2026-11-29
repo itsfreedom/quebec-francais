@@ -43,6 +43,7 @@ aliases: []
 **English** · to want
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | vous voulez | [🔊 vu vule](Media/vous-voulez-b0699e.m4a) | 당신은 원한다 |

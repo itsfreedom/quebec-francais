@@ -39,6 +39,7 @@ l'ouvrier [🔊 luvʁije](Media/l-ouvrier-69ca6d.m4a) · un ouvrier [🔊 œ̃n�
 **English** · (factory) worker
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | ouvrière | [🔊 uvʁijɛʁ](Media/ouvriere-2526e4.m4a) | 여성형 |

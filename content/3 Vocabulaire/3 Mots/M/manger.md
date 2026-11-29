@@ -39,6 +39,7 @@ aliases: []
 **English** · to eat
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | nous mangeons | [🔊 nu mɑ̃ʒɔ̃](Media/nous-mangeons-710539.m4a) | 우리는 먹어요 |

@@ -47,6 +47,7 @@ aliases: ["sasseoir"]
 **English** · to sit down
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | assieds-toi | [🔊 asje twa](Media/assieds-toi-ea89b1.m4a) | 명령 (tu) |

@@ -43,6 +43,7 @@ l'invité [🔊 lɛ̃vite](Media/l-invite-61cc09.m4a) · un invité [🔊 œ̃n�
 **English** · guest
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | invitée | [🔊 ɛ̃vite](Media/invitee-46642b.m4a) | 여성형 |

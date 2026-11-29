@@ -39,6 +39,7 @@ l'informaticien [🔊 lɛ̃fɔʁmatisjɛ̃](Media/l-informaticien-b13c64.m4a) ·
 **English** · IT specialist
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | informaticienne | [🔊 ɛ̃fɔʁmatisjɛn](Media/informaticienne-679d6b.m4a) | 여성형 |

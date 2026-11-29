@@ -47,8 +47,8 @@ tags: [francisation, cours]
 
 직업을 말할 때는 관사를 빼요.
 
-> **Je suis infirmière.** [🔊](Media/je-suis-infirmiere-fad2fd.m4a)
-> **Il est médecin.** [🔊](Media/il-est-medecin-f1d99e.m4a)
+> **[Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [infirmière](<3 Vocabulaire/3 Mots/I/infirmier.md#snd-infirmiere-edea64> "간호사").** [🔊](Media/je-suis-infirmiere-fad2fd.m4a)
+> **[Il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [médecin](<3 Vocabulaire/3 Mots/M/médecin.md#snd-medecin-cfda88> "의사").** [🔊](Media/il-est-medecin-f1d99e.m4a)
 
 > [!abstract]- 번역
 > **Je suis infirmière.** → 나는 간호사예요. (Je suis + 직업, 관사 없이)

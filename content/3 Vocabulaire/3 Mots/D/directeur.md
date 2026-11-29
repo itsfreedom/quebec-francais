@@ -39,6 +39,7 @@ un directeur [🔊 œ̃ diʁɛktœʁ](Media/un-directeur-75446e.m4a) · les dire
 **English** · director, manager · ≈ *director* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | directrice | [🔊 diʁɛktʁis](Media/directrice-e9f25b.m4a) | 여성형 |

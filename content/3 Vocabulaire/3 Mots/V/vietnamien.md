@@ -40,6 +40,7 @@ aliases: []
 **English** · Vietnamese · ≈ *Vietnamese* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | vietnamienne | [🔊 vjɛtnamjɛn](Media/vietnamienne-f6292d.m4a) | 여성형 |

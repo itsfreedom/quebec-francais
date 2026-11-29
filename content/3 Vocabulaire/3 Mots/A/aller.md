@@ -51,6 +51,7 @@ aliases: []
 **English** · to go
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | il va | [🔊 il va](Media/il-va-1b1316.m4a) | 그가 가다 |

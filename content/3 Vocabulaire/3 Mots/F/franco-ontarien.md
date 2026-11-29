@@ -39,6 +39,7 @@ aliases: []
 **English** · Franco-Ontarian · ≈ *Franco-Ontarian* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | franco-ontarienne | [🔊 fʁɑ̃ko ɔ̃taʁjɛn](Media/franco-ontarienne-44166e.m4a) | 여성형 |

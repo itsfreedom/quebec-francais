@@ -39,6 +39,7 @@ aliases: []
 **English** · Filipino
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | philippine | [🔊 filipin](Media/philippine-9ab9d8.m4a) | 여성형 |

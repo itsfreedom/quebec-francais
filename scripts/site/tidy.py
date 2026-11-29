@@ -51,13 +51,13 @@ for p in glob.glob(f'{Q}/**/*.md',recursive=True):
 print('index notes',len(IDX))
 # 3) 사이트에 필요 없는 안내 상자·날짜 빼기
 DROPCALL=re.compile(r'^> \[!(info|example)\] |^> \[!tip\] 양방향 카드')   # 접지 않는 안내 상자만 (접는 상자 ]- 는 내용)
-def clean(t):
+def clean(t,keep=False):
     out=[]; skip=False
     for l in t.split('\n'):
         if skip:
             if l.startswith('>'): continue
             skip=False
-        if DROPCALL.match(l): skip=True; continue
+        if DROPCALL.match(l) and not keep: skip=True; continue   # Cours 주제 노트의 상자(Faits d'ici · 연습 듣기 …)는 내용이라 남겨요 (볼트와 같게)
         if l.startswith('📅'): continue  # 날짜
         l=re.sub(r'\s*·?\s*(처음 나온 수업|수업):(\s*\[\[\d{4}-\d{2}-\d{2}[^\]]*\]\])+','',l)
         l=re.sub(r'\s*\(\[\[\d{4}-\d{2}-\d{2}[^\]]*\]\]\)','',l)
@@ -66,7 +66,7 @@ def clean(t):
     # 표에서 '처음 나온 수업' 열 빼기
     def table(block):
         rows=block.split('\n'); head=[c.strip() for c in rows[0].strip('|').split('|')]
-        drop=[i for i,h in enumerate(head) if h in ('처음 나온 수업','#')]
+        drop=[i for i,h in enumerate(head) if h=='처음 나온 수업' or (h=='#' and not keep)]   # 연습 문제 번호 칸(#)은 Cours에서 남겨요
         if not drop: return block
         def cut(r):
             cells=re.split(r'(?<!\\)\|',r.strip().strip('|'))
@@ -76,7 +76,7 @@ def clean(t):
     t=re.sub(r'(?m)(^\|.*\|[ \t]*\n?)+',lambda m:table(m.group(0).rstrip('\n'))+('\n' if m.group(0).endswith('\n') else ''),t)
     return re.sub(r'\n{3,}','\n\n',t)
 for p in glob.glob(f'{Q}/**/*.md',recursive=True):
-    t=open(p).read(); n=clean(t)
+    t=open(p).read(); n=clean(t,keep=os.path.relpath(p,Q).startswith('Cours'+os.sep) and not p.endswith('index.md'))
     if n!=t: open(p,'w').write(n)
 # 4) 목차·중복 정리
 H1=re.compile(r'(?m)^# (.+)\n+')

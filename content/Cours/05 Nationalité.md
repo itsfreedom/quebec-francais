@@ -26,7 +26,7 @@ tags: [francisation, cours]
 
 ### 🌍 La nationalité et le pays d'origine · 국적과 출신 나라
 
-> **Je suis canadien. / Je suis canadienne.** [🔊](Media/je-suis-canadien-je-suis-canadienne-5a4d1a.m4a)
+> **[Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [canadien](<3 Vocabulaire/3 Mots/C/canadien.md#snd-canadien-0e2c27> "캐나다 사람, 캐나다의"). / [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [canadienne](<3 Vocabulaire/3 Mots/C/canadien.md#snd-canadienne-60d8c8> "캐나다 사람, 캐나다의").** [🔊](Media/je-suis-canadien-je-suis-canadienne-5a4d1a.m4a)
 
 > [!abstract]- 번역
 > 나는 캐나다 사람이에요. (남자 / 여자)
@@ -51,7 +51,7 @@ tags: [francisation, cours]
 
 ### ✏️ 9. Écoutez et cochez la bonne nationalité · 맞는 국적에 체크
 
-> **Écoutez et cochez la bonne nationalité.** [🔊](Media/ecoutez-et-cochez-la-bonne-nationalite-da874d.m4a)
+> **[Écoutez](<3 Vocabulaire/3 Mots/E/écouter.md#snd-ecoutez-1ae2e7> "écouter · 듣다") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [cochez](<3 Vocabulaire/3 Mots/C/cocher.md#snd-cochez-652b77> "cocher · 체크 표시하다 (✓)") [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") [bonne](<3 Vocabulaire/3 Mots/B/bon.md#snd-bonne-2faefd> "좋은, 맛있는") [nationalité](<3 Vocabulaire/3 Mots/N/nationalité.md#snd-nationalite-17e35e> "국적").** [🔊](Media/ecoutez-et-cochez-la-bonne-nationalite-da874d.m4a)
 
 > [!abstract]- 번역
 > 듣고 맞는 국적에 체크하세요.
@@ -73,7 +73,7 @@ tags: [francisation, cours]
 
 ### ✏️ 10. Écoutez et classez les noms de pays · 나라 이름 분류
 
-> **Je viens de Jordanie.** [🔊](Media/je-viens-de-jordanie-eaef90.m4a)
+> **[Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [viens](<3 Vocabulaire/3 Mots/V/venir.md#snd-viens-13c031> "venir · 오다") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [Jordanie](<3 Vocabulaire/3 Mots/J/Jordanie.md#snd-jordanie-0c1536> "요르단").** [🔊](Media/je-viens-de-jordanie-eaef90.m4a)
 
 > [!abstract]- 번역
 > 나는 요르단에서 왔어요.
@@ -93,9 +93,9 @@ tags: [francisation, cours]
 
 | 질문 | 발음 | 뜻 |
 |---|---|---|
-| Quelle est ta nationalité ? [🔊](Media/quelle-est-ta-nationalite-d8cdec.m4a) | [kɛl ɛ ta nasjɔnalite] | 국적이 뭐야? |
-| Quelle est votre nationalité ? [🔊](Media/quelle-est-votre-nationalite-de52fa.m4a) | [kɛl ɛ vɔtʁ nasjɔnalite] | 국적이 어떻게 되세요? |
-| C'est quoi ta nationalité ? [🔊](Media/c-est-quoi-ta-nationalite-13b64b.m4a) | [sɛ kwa ta nasjɔnalite] | 국적이 뭐야? (구어) |
+| [Quelle](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quelle-0cd04b> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [ta](<3 Vocabulaire/3 Mots/T/ton.md#snd-ta-fec8f2> "너의") [nationalité](<3 Vocabulaire/3 Mots/N/nationalité.md#snd-nationalite-17e35e> "국적") ? [🔊](Media/quelle-est-ta-nationalite-d8cdec.m4a) | [kɛl ɛ ta nasjɔnalite] | 국적이 뭐야? |
+| [Quelle](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quelle-0cd04b> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [votre](<3 Vocabulaire/3 Mots/V/votre.md#snd-votre-8982fd> "당신의") [nationalité](<3 Vocabulaire/3 Mots/N/nationalité.md#snd-nationalite-17e35e> "국적") ? [🔊](Media/quelle-est-votre-nationalite-de52fa.m4a) | [kɛl ɛ vɔtʁ nasjɔnalite] | 국적이 어떻게 되세요? |
+| [C'](<3 Vocabulaire/3 Mots/C/ce.md#snd-ce-9b5394> "ce · 이것, 그것")[est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [quoi](<3 Vocabulaire/3 Mots/Q/quoi.md#snd-quoi-6f6b9c> "무엇") [ta](<3 Vocabulaire/3 Mots/T/ton.md#snd-ta-fec8f2> "너의") [nationalité](<3 Vocabulaire/3 Mots/N/nationalité.md#snd-nationalite-17e35e> "국적") ? [🔊](Media/c-est-quoi-ta-nationalite-13b64b.m4a) | [sɛ kwa ta nasjɔnalite] | 국적이 뭐야? (구어) |
 
 | 대답: Je suis … | 발음 | 뜻 |
 |---|---|---|
@@ -118,21 +118,21 @@ tags: [francisation, cours]
 
 | 질문 | 발음 | 뜻 |
 |---|---|---|
-| Quel est ton pays d'origine ? [🔊](Media/quel-est-ton-pays-d-origine-529912.m4a) | [kɛl ɛ tɔ̃ pei dɔʁiʒin] | 출신 나라가 어디야? |
-| Quel est votre pays d'origine ? [🔊](Media/quel-est-votre-pays-d-origine-938d5d.m4a) | [kɛl ɛ vɔtʁ pei dɔʁiʒin] | 출신 나라가 어디세요? |
-| C'est quoi ton pays ? [🔊](Media/c-est-quoi-ton-pays-eb5357.m4a) | [sɛ kwa tɔ̃ pei] | 어느 나라 사람이야? (구어) |
-| De quel pays viens-tu ? [🔊](Media/de-quel-pays-viens-tu-cc5fc3.m4a) | [də kɛl pei vjɛ̃ ty] | 어느 나라에서 왔어? |
-| De quel pays tu viens ? [🔊](Media/de-quel-pays-tu-viens-c6511e.m4a) | [də kɛl pei ty vjɛ̃] | 어느 나라에서 왔어? (구어) |
-| De quel pays venez-vous ? [🔊](Media/de-quel-pays-venez-vous-0db8cf.m4a) | [də kɛl pei vəne vu] | 어느 나라에서 오셨어요? |
-| De quel pays vous venez ? [🔊](Media/de-quel-pays-vous-venez-3c8a19.m4a) | [də kɛl pei vu vəne] | 어느 나라에서 오셨어요? (구어) |
+| [Quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [ton](<3 Vocabulaire/3 Mots/T/ton.md#snd-ton-511942> "너의") [pays](<3 Vocabulaire/3 Mots/P/pays.md#snd-pays-97a6d7> "나라") [d'](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "de · ~에서 (출신), ~의")[origine](<3 Vocabulaire/3 Mots/O/origine.md#snd-origine-f9765f> "출신") ? [🔊](Media/quel-est-ton-pays-d-origine-529912.m4a) | [kɛl ɛ tɔ̃ pei dɔʁiʒin] | 출신 나라가 어디야? |
+| [Quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [votre](<3 Vocabulaire/3 Mots/V/votre.md#snd-votre-8982fd> "당신의") [pays](<3 Vocabulaire/3 Mots/P/pays.md#snd-pays-97a6d7> "나라") [d'](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "de · ~에서 (출신), ~의")[origine](<3 Vocabulaire/3 Mots/O/origine.md#snd-origine-f9765f> "출신") ? [🔊](Media/quel-est-votre-pays-d-origine-938d5d.m4a) | [kɛl ɛ vɔtʁ pei dɔʁiʒin] | 출신 나라가 어디세요? |
+| [C'](<3 Vocabulaire/3 Mots/C/ce.md#snd-ce-9b5394> "ce · 이것, 그것")[est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [quoi](<3 Vocabulaire/3 Mots/Q/quoi.md#snd-quoi-6f6b9c> "무엇") [ton](<3 Vocabulaire/3 Mots/T/ton.md#snd-ton-511942> "너의") [pays](<3 Vocabulaire/3 Mots/P/pays.md#snd-pays-97a6d7> "나라") ? [🔊](Media/c-est-quoi-ton-pays-eb5357.m4a) | [sɛ kwa tɔ̃ pei] | 어느 나라 사람이야? (구어) |
+| [De](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [pays](<3 Vocabulaire/3 Mots/P/pays.md#snd-pays-97a6d7> "나라") [viens](<3 Vocabulaire/3 Mots/V/venir.md#snd-viens-13c031> "venir · 오다")-[tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") ? [🔊](Media/de-quel-pays-viens-tu-cc5fc3.m4a) | [də kɛl pei vjɛ̃ ty] | 어느 나라에서 왔어? |
+| [De](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [pays](<3 Vocabulaire/3 Mots/P/pays.md#snd-pays-97a6d7> "나라") [tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") [viens](<3 Vocabulaire/3 Mots/V/venir.md#snd-viens-13c031> "venir · 오다") ? [🔊](Media/de-quel-pays-tu-viens-c6511e.m4a) | [də kɛl pei ty vjɛ̃] | 어느 나라에서 왔어? (구어) |
+| [De](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [pays](<3 Vocabulaire/3 Mots/P/pays.md#snd-pays-97a6d7> "나라") [venez-vous](<3 Vocabulaire/3 Mots/V/venir.md#snd-venez-vous-0a8df5> "venir · 오다") ? [🔊](Media/de-quel-pays-venez-vous-0db8cf.m4a) | [də kɛl pei vəne vu] | 어느 나라에서 오셨어요? |
+| [De](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [pays](<3 Vocabulaire/3 Mots/P/pays.md#snd-pays-97a6d7> "나라") [vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") [venez](<3 Vocabulaire/3 Mots/V/venir.md#snd-venez-0d1dfc> "venir · 오다") ? [🔊](Media/de-quel-pays-vous-venez-3c8a19.m4a) | [də kɛl pei vu vəne] | 어느 나라에서 오셨어요? (구어) |
 
 | 대답 | 발음 | 뜻 |
 |---|---|---|
-| Je viens du Canada. [🔊](Media/je-viens-du-canada-3cff68.m4a) | [ʒə vjɛ̃ dy kanada] | 캐나다에서 왔어요 (le → du) |
-| Je viens de la Chine. [🔊](Media/je-viens-de-la-chine-19de2d.m4a) | [ʒə vjɛ̃ d la ʃin] | 중국에서 왔어요 (la → de la) |
-| Je viens de l'Inde. [🔊](Media/je-viens-de-l-inde-d20e11.m4a) | [ʒə vjɛ̃ d lɛ̃d] | 인도에서 왔어요 (l' → de l') |
-| Je viens des Philippines. [🔊](Media/je-viens-des-philippines-a894fa.m4a) | [ʒə vjɛ̃ de filipin] | 필리핀에서 왔어요 (les → des) |
-| Mon pays d'origine, c'est la Corée. [🔊](Media/mon-pays-d-origine-c-est-la-coree-65379b.m4a) | [mɔ̃ pei dɔʁiʒin sɛ la kɔʁe] | 내 출신 나라는 한국이에요 |
+| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [viens](<3 Vocabulaire/3 Mots/V/venir.md#snd-viens-13c031> "venir · 오다") [du](<3 Vocabulaire/3 Mots/D/du.md#snd-du-13a014> "~의, ~에서 (de + le)") [Canada](<3 Vocabulaire/3 Mots/C/Canada.md#snd-canada-c2aada> "캐나다"). [🔊](Media/je-viens-du-canada-3cff68.m4a) | [ʒə vjɛ̃ dy kanada] | 캐나다에서 왔어요 (le → du) |
+| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [viens](<3 Vocabulaire/3 Mots/V/venir.md#snd-viens-13c031> "venir · 오다") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") [Chine](<3 Vocabulaire/3 Mots/C/Chine.md#snd-chine-4178b6> "중국"). [🔊](Media/je-viens-de-la-chine-19de2d.m4a) | [ʒə vjɛ̃ d la ʃin] | 중국에서 왔어요 (la → de la) |
+| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [viens](<3 Vocabulaire/3 Mots/V/venir.md#snd-viens-13c031> "venir · 오다") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [l'](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (모음 앞 정관사 le · la)")[Inde](<3 Vocabulaire/3 Mots/I/Inde.md#snd-inde-faa320> "인도"). [🔊](Media/je-viens-de-l-inde-d20e11.m4a) | [ʒə vjɛ̃ d lɛ̃d] | 인도에서 왔어요 (l' → de l') |
+| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [viens](<3 Vocabulaire/3 Mots/V/venir.md#snd-viens-13c031> "venir · 오다") [des](<3 Vocabulaire/3 Mots/D/de.md#snd-des-0ecee7> "de · ~에서 (출신), ~의") [Philippines](<3 Vocabulaire/3 Mots/P/Philippines.md#snd-philippines-c894df> "필리핀"). [🔊](Media/je-viens-des-philippines-a894fa.m4a) | [ʒə vjɛ̃ de filipin] | 필리핀에서 왔어요 (les → des) |
+| [Mon](<3 Vocabulaire/3 Mots/M/mon.md#snd-mon-197639> "나의 (남성 명사 앞)") [pays](<3 Vocabulaire/3 Mots/P/pays.md#snd-pays-97a6d7> "나라") [d'](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "de · ~에서 (출신), ~의")[origine](<3 Vocabulaire/3 Mots/O/origine.md#snd-origine-f9765f> "출신"), [c'](<3 Vocabulaire/3 Mots/C/ce.md#snd-ce-9b5394> "ce · 이것, 그것")[est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") [Corée](<3 Vocabulaire/3 Mots/C/Corée.md#snd-coree-c77986> "한국"). [🔊](Media/mon-pays-d-origine-c-est-la-coree-65379b.m4a) | [mɔ̃ pei dɔʁiʒin sɛ la kɔʁe] | 내 출신 나라는 한국이에요 |
 
 ![[01 Pays et prépositions]]
 

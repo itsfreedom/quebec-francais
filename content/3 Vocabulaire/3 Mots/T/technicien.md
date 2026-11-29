@@ -39,6 +39,7 @@ un technicien [🔊 œ̃ tɛknisjɛ̃](Media/un-technicien-6c502b.m4a) · les te
 **English** · technician · ≈ *technician* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | technicienne | [🔊 tɛknisjɛn](Media/technicienne-e5eab9.m4a) | 여성형 |

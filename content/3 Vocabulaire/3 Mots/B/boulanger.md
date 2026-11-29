@@ -39,6 +39,7 @@ un boulanger [🔊 œ̃ bulɑ̃ʒe](Media/un-boulanger-2f9354.m4a) · les boulan
 **English** · baker
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | boulangère | [🔊 bulɑ̃ʒɛʁ](Media/boulangere-e7b2c0.m4a) | 여성형 |

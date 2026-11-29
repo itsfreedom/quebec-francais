@@ -40,6 +40,7 @@ aliases: []
 **English** · to do, to make
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | il fait | [🔊 il fɛ](Media/il-fait-a80b3a.m4a) | 그가 하다 |

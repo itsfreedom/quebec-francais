@@ -39,6 +39,7 @@ aliases: []
 **English** · to transcribe · ≈ *transcribe* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | transcrivez | [🔊 tʁɑ̃skʁive](Media/transcrivez-0ef34b.m4a) | 옮겨 적으세요 |

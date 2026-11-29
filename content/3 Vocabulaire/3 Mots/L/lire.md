@@ -39,6 +39,7 @@ aliases: []
 **English** · to read
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | lisez | [🔊 lize](Media/lisez-113019.m4a) | 읽으세요 |

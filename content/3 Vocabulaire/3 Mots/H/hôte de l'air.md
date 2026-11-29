@@ -39,6 +39,7 @@ l'hôte de l'air [🔊 lot də lɛʁ](Media/l-hote-de-l-air-601baa.m4a) · un h�
 **English** · flight attendant
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | hôtesse de l'air | [🔊 otɛs də lɛʁ](Media/hotesse-de-l-air-66b1ad.m4a) | 여성형 |

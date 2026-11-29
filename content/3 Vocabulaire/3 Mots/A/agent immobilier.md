@@ -39,6 +39,7 @@ l'agent immobilier [🔊 laʒɑ̃ imɔbilje](Media/l-agent-immobilier-49473d.m4a
 **English** · real estate agent
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | agente immobilière | [🔊 aʒɑ̃t imɔbiljɛʁ](Media/agente-immobiliere-af32ce.m4a) | 여성형 |

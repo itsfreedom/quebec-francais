@@ -39,6 +39,7 @@ aliases: []
 **English** · to highlight
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | surlignez | [🔊 syʁliɲe](Media/surlignez-937232.m4a) | 칠하세요 |

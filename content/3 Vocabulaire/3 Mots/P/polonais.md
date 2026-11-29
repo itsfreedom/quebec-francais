@@ -40,6 +40,7 @@ aliases: []
 **English** · Polish
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | polonaise | [🔊 pɔlɔnɛz](Media/polonaise-5d6a41.m4a) | 여성형 |

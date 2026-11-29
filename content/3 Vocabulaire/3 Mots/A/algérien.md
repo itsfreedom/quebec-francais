@@ -39,6 +39,7 @@ aliases: ["algerien"]
 **English** · Algerian · ≈ *Algerian* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | algérienne | [🔊 alʒeʁjɛn](Media/algerienne-7e51d0.m4a) | 여성형 |

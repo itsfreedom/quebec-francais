@@ -40,6 +40,7 @@ aliases: []
 **English** · to place · ≈ *place* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | placez | [🔊 plase](Media/placez-a27cfd.m4a) | 놓으세요 |

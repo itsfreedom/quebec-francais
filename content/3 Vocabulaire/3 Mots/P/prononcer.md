@@ -39,6 +39,7 @@ aliases: []
 **English** · to pronounce · ≈ *pronounce* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | prononcez | [🔊 pʁɔnɔ̃se](Media/prononcez-54c0bb.m4a) | 발음하세요 |

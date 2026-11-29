@@ -10,6 +10,7 @@ tags: [agir]
 - 원본: [활동지](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=529)
 
 ## 예습
+
 | 만날 때 | 헤어질 때 | 감사 |
 |---|---|---|
 | Bonjour. · Bonsoir. | Au revoir. · Bonne journée. | Merci. |
@@ -26,8 +27,8 @@ tags: [agir]
 <video controls preload="metadata" playsinline width="100%" src="https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/pluginfile.php/217/mod_resource/content/1/N1_CO_Int-06.mp4"></video>
 
 > [!quote]- 스크립트 (불어)
-> — Merci, madame Bergeron.
-> — Ça fait plaisir.
+> — [Merci](<3 Vocabulaire/3 Mots/M/merci.md> "고마워요"), [madame](<3 Vocabulaire/3 Mots/M/madame.md> "~씨, 부인 (여성 존칭)") Bergeron.
+> — [Ça](<3 Vocabulaire/3 Mots/C/ça.md> "그것, 이것") [fait](<3 Vocabulaire/3 Mots/F/faire.md> "faire · 하다, 만들다") [plaisir](<3 Vocabulaire/3 Mots/P/plaisir.md> "기쁨").
 
 > [!abstract]- 번역
 > — 고맙습니다, 베르주롱 씨.

@@ -39,6 +39,7 @@ aliases: ["repondre"]
 **English** · to answer · ≈ *respond* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | répondez | [🔊 ʁepɔ̃de](Media/repondez-f08112.m4a) | 대답하세요 |

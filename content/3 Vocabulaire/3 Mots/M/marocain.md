@@ -39,6 +39,7 @@ aliases: []
 **English** · Moroccan · ≈ *Moroccan* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | marocaine | [🔊 maʁɔkɛn](Media/marocaine-74ba03.m4a) | 여성형 |

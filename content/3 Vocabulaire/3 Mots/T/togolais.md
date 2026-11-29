@@ -39,6 +39,7 @@ aliases: []
 **English** · Togolese · ≈ *Togolese* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | togolaise | [🔊 tɔɡɔlɛz](Media/togolaise-0bb980.m4a) | 여성형 |

@@ -11,6 +11,7 @@ tags: [agir]
 - 상황: 잡지 *Du lundi au dimanche*를 구독하려고 신청서를 쓰고, 수표를 쓰고, 봉투에 주소를 써서 우편으로 보내요.
 
 ## 예습
+
 | 프랑스어 | 뜻 |
 |---|---|
 | s'abonner à … / un abonnement | 구독하다 / 구독 |

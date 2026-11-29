@@ -51,6 +51,7 @@ aliases: ["se-presenter"]
 **English** · to introduce oneself
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | je me présente | [🔊 ʒə mə pʁezɑ̃t](Media/je-me-presente-6c8d9e.m4a) | 나를 소개할게요 |

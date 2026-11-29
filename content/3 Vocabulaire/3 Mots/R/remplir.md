@@ -40,6 +40,7 @@ aliases: []
 **English** · to fill in
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | remplissez | [🔊 ʁɑ̃plise](Media/remplissez-ee908d.m4a) | 작성하세요 |

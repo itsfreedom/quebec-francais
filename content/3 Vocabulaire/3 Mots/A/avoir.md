@@ -68,6 +68,7 @@ aliases: []
 **English** · to have
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | nous avons | [🔊 nuzavɔ̃](Media/nous-avons-097f11.m4a) | 우리는 가지고 있다 |

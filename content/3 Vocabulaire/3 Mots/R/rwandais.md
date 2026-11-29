@@ -39,6 +39,7 @@ aliases: []
 **English** · Rwandan · ≈ *Rwandan* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | rwandaise | [🔊 ʁwɑ̃dɛz](Media/rwandaise-6a8af9.m4a) | 여성형 |

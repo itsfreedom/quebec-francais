@@ -39,6 +39,7 @@ aliases: []
 **English** · Lebanese
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | libanaise | [🔊 libanɛz](Media/libanaise-bfaf4e.m4a) | 여성형 |

@@ -39,6 +39,7 @@ aliases: []
 **English** · Afghan · ≈ *Afghan* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | afghane | [🔊 afɡan](Media/afghane-6b825c.m4a) | 여성형 |

@@ -39,6 +39,7 @@ aliases: []
 **English** · must, to have to
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | vous devez | [🔊 vu dəve](Media/vous-devez-1ebc48.m4a) | 당신은 ~해야 한다 |

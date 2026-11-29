@@ -39,6 +39,7 @@ aliases: []
 **English** · this, that, it
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | c'est | [🔊 sɛ](Media/c-est-019a81.m4a) | 이것은 ~이다 |

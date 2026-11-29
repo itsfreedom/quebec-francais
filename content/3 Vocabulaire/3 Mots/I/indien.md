@@ -39,6 +39,7 @@ aliases: []
 **English** · Indian · ≈ *Indian* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | indienne | [🔊 ɛ̃djɛn](Media/indienne-53f627.m4a) | 여성형 |

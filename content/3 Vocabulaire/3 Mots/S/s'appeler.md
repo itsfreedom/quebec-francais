@@ -43,6 +43,7 @@ aliases: ["sappeler"]
 **English** · to be called
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | je m'appelle | [🔊 ʒə mapɛl](Media/je-m-appelle-644147.m4a) | 내 이름은 ~이다 |

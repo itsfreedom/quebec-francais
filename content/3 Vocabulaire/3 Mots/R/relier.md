@@ -40,6 +40,7 @@ aliases: []
 **English** · to link, to connect
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | reliez | [🔊 ʁəlje](Media/reliez-017ab5.m4a) | 이으세요 (명령) |

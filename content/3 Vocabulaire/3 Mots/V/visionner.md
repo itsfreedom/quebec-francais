@@ -39,6 +39,7 @@ aliases: []
 **English** · to view, to watch
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | visionnez | [🔊 vizjɔne](Media/visionnez-678ea6.m4a) | (영상을) 보세요 |

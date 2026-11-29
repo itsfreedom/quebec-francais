@@ -39,6 +39,7 @@ l'avocat [🔊 lavɔka](Media/l-avocat-121bfe.m4a) · un avocat [🔊 œ̃n‿av
 **English** · lawyer
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | avocate | [🔊 avɔkat](Media/avocate-5a9666.m4a) | 여성형 |

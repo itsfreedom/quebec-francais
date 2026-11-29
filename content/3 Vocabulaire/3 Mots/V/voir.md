@@ -39,6 +39,7 @@ aliases: []
 **English** · to see
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | vous voyez | [🔊 vu vwaje](Media/vous-voyez-20a5f3.m4a) | 당신이 보다 / 보세요 |

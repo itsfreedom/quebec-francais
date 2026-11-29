@@ -40,6 +40,7 @@ aliases: ["completer"]
 **English** · to complete, to fill in · ≈ *complete* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | complétez | [🔊 kɔ̃plete](Media/completez-338dae.m4a) | 채우세요 |

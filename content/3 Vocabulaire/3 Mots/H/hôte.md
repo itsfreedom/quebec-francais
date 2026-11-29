@@ -41,6 +41,7 @@ l'hôte [🔊 lot](Media/l-hote-67f984.m4a) · un hôte [🔊 œ̃n‿ot](Media/
 **English** · host · ≈ *host* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | hôtesse | [🔊 otɛs](Media/hotesse-c37a08.m4a) | 여성형 |

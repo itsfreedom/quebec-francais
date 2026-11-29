@@ -51,6 +51,7 @@ aliases: []
 **English** · to come
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | je viens | [🔊 ʒə vjɛ̃](Media/je-viens-2c61d6.m4a) | 나는 온다 |

@@ -40,6 +40,7 @@ aliases: []
 **English** · German
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | allemande | [🔊 almɑ̃d](Media/allemande-d29b2f.m4a) | 여성형 |

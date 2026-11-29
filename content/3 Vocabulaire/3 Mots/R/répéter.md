@@ -40,6 +40,7 @@ aliases: ["repeter"]
 **English** · to repeat · ≈ *repeat* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | répétez | [🔊 ʁepete](Media/repetez-ccf1a9.m4a) | 따라 하세요 |

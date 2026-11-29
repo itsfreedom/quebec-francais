@@ -26,6 +26,7 @@ aliases: [Consonnes, 자음]
 > - **[ɲ] gn** = "뉴" (agneau ≈ 아뇨)
 
 ## c와 g는 뒤 글자에 따라 소리가 바뀌어요
+
 | | + a, o, u | + e, i, y |
 |---|---|---|
 | **c** | [k] [[calme]], [[comment]] | [s] [[cinq]], [[merci]] |
@@ -36,6 +37,7 @@ aliases: [Consonnes, 자음]
 - **ge** + a, o = [ʒ]: [[manger|mangeons]]
 
 ## 자주 나오는 자음 묶음
+
 | 철자 | 소리 | 예시 |
 |---|---|---|
 | **ch** | [ʃ] | [[chocolat]] |

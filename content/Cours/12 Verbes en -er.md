@@ -25,9 +25,9 @@ tags: [francisation, cours]
 | vous | êtes | avez | parl**ez** |
 | ils / elles | sont | ont | parl**ent** |
 
-> **Je parle français.** [🔊](Media/je-parle-francais-c6faec.m4a)
-> **Tu parles anglais.** [🔊](Media/tu-parles-anglais-e65414.m4a)
-> **Il parle espagnol.** [🔊](Media/il-parle-espagnol-43d13d.m4a)
+> **[Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [parle](<3 Vocabulaire/3 Mots/P/parler.md#snd-parle-dd0c3a> "parler · 말하다") [français](<3 Vocabulaire/3 Mots/F/français.md#snd-francais-616e89> "프랑스어, 프랑스의").** [🔊](Media/je-parle-francais-c6faec.m4a)
+> **[Tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") [parles](<3 Vocabulaire/3 Mots/P/parler.md#snd-parles-cf4e43> "parler · 말하다") [anglais](<3 Vocabulaire/3 Mots/A/anglais.md#snd-anglais-fb4edd> "영어, 영국 사람").** [🔊](Media/tu-parles-anglais-e65414.m4a)
+> **[Il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") [parle](<3 Vocabulaire/3 Mots/P/parler.md#snd-parle-dd0c3a> "parler · 말하다") [espagnol](<3 Vocabulaire/3 Mots/E/espagnol.md#snd-espagnol-9c3696> "스페인어").** [🔊](Media/il-parle-espagnol-43d13d.m4a)
 
 > [!abstract]- 번역
 > **Je parle français.** → 나는 프랑스어를 해요.

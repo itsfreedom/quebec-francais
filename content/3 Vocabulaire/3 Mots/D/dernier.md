@@ -41,6 +41,7 @@ aliases: []
 **English** · last
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | dernière | [🔊 dɛʁnjɛʁ](Media/derniere-1c0a97.m4a) | 여성형 |

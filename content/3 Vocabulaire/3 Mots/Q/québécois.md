@@ -40,6 +40,7 @@ aliases: ["quebecois"]
 **English** · Quebecer, Québécois · ≈ *Quebecer* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | québécoise | [🔊 kebekwaz](Media/quebecoise-c9ee24.m4a) | 여성형 |

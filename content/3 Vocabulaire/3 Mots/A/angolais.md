@@ -39,6 +39,7 @@ aliases: []
 **English** · Angolan · ≈ *Angolan* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | angolaise | [🔊 ɑ̃ɡɔlɛz](Media/angolaise-56c863.m4a) | 여성형 |
