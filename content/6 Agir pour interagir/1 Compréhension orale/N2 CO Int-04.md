@@ -62,7 +62,7 @@ tags: [agir]
 
 **📚 단어 (27)**
 
-> [!example]- 👋 인사 (3)
+> [!example]- 인사 (3)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[monsieur]] | [🔊 məsjø](Media/monsieur-d8187c.m4a) | ~씨, 선생님 (남성 존칭) |

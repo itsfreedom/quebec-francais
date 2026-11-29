@@ -43,13 +43,13 @@ tags: [agir]
 
 **📚 단어 (21)**
 
-> [!example]- 👋 인사 (2)
+> [!example]- 인사 (2)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[monsieur]] | [🔊 məsjø](Media/monsieur-d8187c.m4a) | ~씨, 선생님 (남성 존칭) |
 > | [[oui]] | [🔊 wi](Media/oui-b2a5ab.m4a) | 네 |
 
-> [!example]- 🔢 숫자 (1)
+> [!example]- 숫자 (1)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[premier\|premier / première]] | [🔊 pʁəmje](Media/premier-7168f8.m4a) | 첫 번째의 |
@@ -102,12 +102,12 @@ tags: [agir]
 
 **📚 단어 (16)**
 
-> [!example]- 👋 인사 (1)
+> [!example]- 인사 (1)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[monsieur]] | [🔊 məsjø](Media/monsieur-d8187c.m4a) | ~씨, 선생님 (남성 존칭) |
 
-> [!example]- 🔢 숫자 (1)
+> [!example]- 숫자 (1)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[premier\|premier / première]] | [🔊 pʁəmje](Media/premier-7168f8.m4a) | 첫 번째의 |

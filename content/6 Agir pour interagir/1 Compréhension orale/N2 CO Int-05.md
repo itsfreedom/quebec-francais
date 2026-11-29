@@ -62,7 +62,7 @@ tags: [agir]
 
 **📚 단어 (30)**
 
-> [!example]- 👋 인사 (2)
+> [!example]- 인사 (2)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[s'il te plaît]] | [🔊 sil tə plɛ](Media/s-il-te-plait-e7699a.m4a) | 부탁해 (tu에게) |

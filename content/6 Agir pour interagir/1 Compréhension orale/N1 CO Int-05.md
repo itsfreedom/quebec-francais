@@ -63,18 +63,18 @@ tags: [agir]
 
 **📚 단어 (48)**
 
-> [!example]- 🗓 달 (1)
+> [!example]- 달 (1)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[mars]] | [🔊 maʁs](Media/mars-68834f.m4a) | 3월 · *March* |
 
-> [!example]- 🔢 숫자 (2)
+> [!example]- 숫자 (2)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[troisième]] | [🔊 tʁwazjɛm](Media/troisieme-659349.m4a) | 세 번째의 |
 > | [[trois]] | [🔊 tʁwa](Media/trois-df8091.m4a) | 3 |
 
-> [!example]- 🌍 나라 · 언어 (3)
+> [!example]- 나라 · 언어 (3)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[irlandais\|irlandais(e)]] | [🔊 iʁlɑ̃dɛ](Media/irlandais-094765.m4a) | 아일랜드의, 아일랜드 사람 |
@@ -179,17 +179,17 @@ tags: [agir]
 
 **📚 단어 (43)**
 
-> [!example]- 👋 인사 (1)
+> [!example]- 인사 (1)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[coucou]] | [🔊 kuku](Media/coucou-721a9b.m4a) | 안녕! (아주 친한 사이) |
 
-> [!example]- 🗓 달 (1)
+> [!example]- 달 (1)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[janvier]] | [🔊 ʒɑ̃vje](Media/janvier-76951e.m4a) | 1월 · *January* |
 
-> [!example]- 💼 직업 (1)
+> [!example]- 직업 (1)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[infirmier\|un infirmier / une infirmière]] | [🔊 œ̃n‿ɛ̃fiʁmje](Media/un-infirmier-31436f.m4a) | 간호사 |

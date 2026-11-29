@@ -78,7 +78,7 @@ tags: [agir]
 
 **📚 단어 (43)**
 
-> [!example]- 👋 인사 (8)
+> [!example]- 인사 (8)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[bonjour]] | [🔊 bɔ̃ʒuʁ](Media/bonjour-f02368.m4a) | 안녕하세요 (낮 인사) |
@@ -90,12 +90,12 @@ tags: [agir]
 > | [[s'asseoir]] | [🔊 saswaʁ](Media/s-asseoir-01e58a.m4a) | 앉다 |
 > | [[pardon]] | [🔊 paʁdɔ̃](Media/pardon-7717fd.m4a) | 죄송해요, 뭐라고요? · *pardon* |
 
-> [!example]- 🔢 숫자 (1)
+> [!example]- 숫자 (1)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[dernier\|dernier / dernière]] | [🔊 dɛʁnje](Media/dernier-048c5f.m4a) | 마지막의 |
 
-> [!example]- 💼 직업 (1)
+> [!example]- 직업 (1)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[professeur\|un(e) professeur(e)]] | [🔊 œ̃ pʁɔfesœʁ](Media/un-professeur-87a7e0.m4a) | 선생님, 교수 · *professor* |

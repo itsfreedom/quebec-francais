@@ -44,13 +44,13 @@ tags: [agir]
 
 **📚 단어 (20)**
 
-> [!example]- 📅 요일 (2)
+> [!example]- 요일 (2)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[lundi\|le lundi]] | [🔊 lə lœ̃di](Media/le-lundi-7499e0.m4a) | 월요일 |
 > | [[mercredi\|le mercredi]] | [🔊 lə mɛʁkʁədi](Media/le-mercredi-22b9ba.m4a) | 수요일 |
 
-> [!example]- 🔢 숫자 (1)
+> [!example]- 숫자 (1)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[deux]] | [🔊 dø](Media/deux-f83815.m4a) | 2 |

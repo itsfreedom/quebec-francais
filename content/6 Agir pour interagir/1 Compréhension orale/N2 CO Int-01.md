@@ -62,26 +62,26 @@ tags: [agir]
 
 **📚 단어 (30)**
 
-> [!example]- 👋 인사 (3)
+> [!example]- 인사 (3)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[bonjour]] | [🔊 bɔ̃ʒuʁ](Media/bonjour-f02368.m4a) | 안녕하세요 (낮 인사) |
 > | [[comment]] | [🔊 kɔmɑ̃](Media/comment-06d4cd.m4a) | 어떻게 |
 > | [[merci]] | [🔊 mɛʁsi](Media/merci-8e105c.m4a) | 고마워요 |
 
-> [!example]- 📅 요일 (3)
+> [!example]- 요일 (3)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[lundi\|le lundi]] | [🔊 lə lœ̃di](Media/le-lundi-7499e0.m4a) | 월요일 |
 > | [[jeudi\|le jeudi]] | [🔊 lə ʒødi](Media/le-jeudi-602d7a.m4a) | 목요일 |
 > | [[vendredi\|le vendredi]] | [🔊 lə vɑ̃dʁədi](Media/le-vendredi-a8ed86.m4a) | 금요일 |
 
-> [!example]- 🗓 달 (1)
+> [!example]- 달 (1)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[août]] | [🔊 u](Media/aout-3daa4c.m4a) | 8월 · *August* |
 
-> [!example]- 🌍 나라 · 언어 (1)
+> [!example]- 나라 · 언어 (1)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[espagnol\|l'espagnol]] (m.) | [🔊 lɛspaɲɔl](Media/l-espagnol-5a3fcd.m4a) | 스페인어 |
