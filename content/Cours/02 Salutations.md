@@ -11,8 +11,6 @@ tags: [francisation, cours]
 - 헤어질 때: Au revoir · À bientôt · Bonne journée …
 - 🍁 퀘벡에서는 Allo, Bye도 자주 써요.
 
-🎧 [복습 듣기](Media/20261123_복습.m4a) (11/23 수업 · 뜻 → 불어 → 따라 말하기)
-
 📎 **수업 자료**: [[20261119_Seance2.pdf|📄 Seance2.pdf]] · [[20261123_Salutations.pdf|📄 Salutations.pdf]]
 
 ## 연습
