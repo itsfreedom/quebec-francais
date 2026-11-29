@@ -18,4 +18,4 @@ aliases: ["jaimerais-mabonner-au-gym"]
 **단어**: [[bonjour]] · [[monsieur]] · [[aimer]] · [[s'abonner]] · [[gym|le gym]] · [[s'il vous plaît]]
 
 ---
-💬 상황: [[3 Vocabulaire/2 Expressions/06 Au gym/index|Au gym]] · 🗣 대화문: [[03 Au centre sportif|Au centre sportif]]
+💬 상황: [[3 Vocabulaire/2 Expressions/06 Au gym/index|Au gym]] · 🗣 대화문: [[07 Identité|Au centre sportif]]

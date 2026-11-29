@@ -9,7 +9,7 @@ quel · quelle · quels · quelles (무슨, 어느)
 
 - 뒤 명사의 성 · 수에 맞춰요. 소리는 넷 다 [kɛl].
 
-📎 **수업 자료**: [[20261126_YiLing_Pronom-interrogatif.pdf|📄 Pronom-interrogatif.pdf]]
+📎 **수업 자료**: [[20261126_Pronom-interrogatif.pdf|📄 Pronom-interrogatif.pdf]]
 
 ## 연습
 

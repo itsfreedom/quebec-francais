@@ -18,4 +18,4 @@ aliases: ["comment-ca-va"]
 **단어**: [[comment]] · [[ça]] · [[aller]]
 
 ---
-💬 상황: [[3 Vocabulaire/2 Expressions/01 Saluer et prendre congé/index|Saluer et prendre congé]] · 🗣 대화문: [[01 Se présenter|Se présenter]]
+💬 상황: [[3 Vocabulaire/2 Expressions/01 Saluer et prendre congé/index|Saluer et prendre congé]] · 🗣 대화문: [[15 Se présenter|Se présenter]]

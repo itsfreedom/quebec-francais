@@ -18,4 +18,4 @@ aliases: ["voulez-vous-un-abonnement-annuel"]
 **단어**: [[bien sûr]] · [[vouloir]] · [[vous]] · [[abonnement|l'abonnement]] · [[annuel]] · [[mensuel]]
 
 ---
-💬 상황: [[3 Vocabulaire/2 Expressions/06 Au gym/index|Au gym]] · 🗣 대화문: [[03 Au centre sportif|Au centre sportif]]
+💬 상황: [[3 Vocabulaire/2 Expressions/06 Au gym/index|Au gym]] · 🗣 대화문: [[07 Identité|Au centre sportif]]

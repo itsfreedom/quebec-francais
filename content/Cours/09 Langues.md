@@ -10,7 +10,7 @@ tags: [francisation, cours]
 - Je parle français. · Je parle un peu anglais.
 - 수준: couramment > bien > un peu > pas du tout
 
-📎 **수업 자료**: [[20261124_YiLing_Nationalites.pdf|📄 Nationalites.pdf]]
+📎 **수업 자료**: [[20261124_Nationalites.pdf|📄 Nationalites.pdf]]
 
 ## 연습
 

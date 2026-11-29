@@ -25,11 +25,15 @@ def fix_common(t):
         t=re.sub(r'\[\['+k+r'(?:_[A-Za-z]+)?(?:#[^\]|]*)?\|([^\]]+)\]\]',lambda m,d=d:f'[[{d}|{m.group(1)}]]',t)
         t=re.sub(r'\[\['+k+r'(?:_[A-Za-z]+)?\]\]',f'[[{d}]]',t)
     t=re.sub(r'<!--SR:.*?-->','',t)
+    for a_,b_ in DLG.items():   # 대화 노트 → 그 대화가 있는 Cours 주제 페이지
+        t=re.sub(r'\[\['+re.escape(a_)+r'(?:#[^\]|]*)?(\\?\|[^\]]*)?\]\]',lambda m,b_=b_,a_=a_:f'[[{b_}{m.group(1) or "|"+a_[3:]}]]' if b_ else (m.group(1) or '|'+a_[3:])[1:].lstrip('|'),t)
     t=re.sub(r'(?m)^- 묶음 PDF:.*\n','',t)   # 볼트에만 있는 교재 묶음 PDF 링크
     return site_audio(t)
+DLG={'01 Se présenter':'15 Se présenter','02 Au secrétariat':'07 Identité','03 Au centre sportif':'07 Identité','00 Dialogues':''}
+TEACHER=re.compile(r'(\d{8})_(?:Isabelle|YiLing)_')   # 수업 자료 파일 이름의 선생님 이름
 def run():
     shutil.rmtree(Q,ignore_errors=True); os.makedirs(Q)
-    for folder in ['1 Grammaire','2 Dialogues','3 Vocabulaire','4 Phonétique','6 Agir pour interagir']:   # 6: 교재 정리 (md만, 묶음 PDF는 안 올려요)
+    for folder in ['1 Grammaire','3 Vocabulaire','4 Phonétique','6 Agir pour interagir']:   # 2 Dialogues는 안 보내요: 대화는 Cours 주제 페이지 대화 칸에 (2026-11-29)   # 6: 교재 정리 (md만, 묶음 PDF는 안 올려요)
         for p in glob.glob(f'{V}/{folder}/**/*.md',recursive=True):
             rel=os.path.relpath(p,V); out=f'{Q}/{rel}'
             os.makedirs(os.path.dirname(out),exist_ok=True)
@@ -44,18 +48,19 @@ def run():
     for p in sorted(glob.glob(f'{V}/5 Cours/Thèmes/*.md')):
         t=open(p).read()
         for a_,b_ in NAME: t=t.replace(a_,b_)
-        t=daypage.clean(t)
+        t=re.sub(r'(?m)^.*\[\[[^\]]*_정답[^\]]*\]\].*\n?','',t)   # 정답 링크 줄
         for (d_,k_),img in daypage.IMAGES.items():   # 자료에서 잘라 온 그림 (칸 제목 밑)
             t=re.sub(r'(?m)^(### [^\n]*'+re.escape(k_)+r'[^\n]*\n)',lambda m,img=img:m.group(1)+f'\n![[{img}]]\n',t,count=1)
-        for pdf in re.findall(r'\[\[([^\]|]+\.(?:pdf|pptx))',t):
-            for f in glob.glob(f'{V}/5 Cours/*/*/{glob.escape(pdf)}'): shutil.copy(f,f'{Q}/Cours/자료/')
+        for pdf in re.findall(r'\[\[([^\]|]+\.(?:pdf|pptx))',t):   # 선생님 이름 없는 파일 이름으로 올려요: 20261124_YiLing_X.pdf → 20261124_X.pdf
+            for f in glob.glob(f'{V}/5 Cours/*/*/{glob.escape(pdf)}'): shutil.copy(f,f'{Q}/Cours/자료/'+TEACHER.sub(r'\1_',pdf))
+        t=TEACHER.sub(r'\1_',t)
         open(f'{Q}/Cours/{os.path.basename(p)}','w').write(fix_common(t))
         m=re.search(r'(?m)^title:\s*"?(.*?)"?\s*$',t)
         if not os.path.basename(p).startswith('00 '): themes.append((os.path.basename(p)[:-3],m.group(1) if m else os.path.basename(p)[3:-3]))
     for f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)),'img','*.png')): shutil.copy(f,f'{Q}/Cours/자료/')   # 자료에서 잘라 온 그림
     idx='---\ntitle: 퀘벡 불어 노트\n---\n\n몬트리올에서 정부 불어 과정(Francisation)을 들으며 매일 정리하는 노트예요. 🔊 발음기호를 누르면 캐나다 프랑스어 음성으로 들을 수 있어요.\n\n## 📅 수업 (주제별)\n'
     for f,t in themes: idx+=f'- [[{f}|{t}]]\n'
-    idx+='\n## 📚 책\n1. [[00 Grammaire|📐 문법]]\n2. [[00 Dialogues|🗣 대화]]\n3. [[00 Vocabulaire|📚 단어 · 표현]]\n4. [[00 Phonétique|🔤 발음]]\n5. [[00 Agir pour interagir|📖 Agir pour interagir 교재]]\n'
+    idx+='\n## 📚 책\n1. [[00 Grammaire|📐 문법]]\n2. [[00 Vocabulaire|📚 단어 · 표현]]\n3. [[00 Phonétique|🔤 발음]]\n4. [[00 Agir pour interagir|📖 Agir pour interagir 교재]]\n'
     open(f'{Q}/index.md','w').write(idx)
     # audio
     os.makedirs(f'{Q}/Media',exist_ok=True)

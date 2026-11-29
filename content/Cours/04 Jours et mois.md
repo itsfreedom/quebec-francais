@@ -11,7 +11,7 @@ tags: [francisation, cours]
 - 날짜: le + 숫자 + 달 (le 18 novembre). 1일만 le premier.
 - 생년월일: 말할 때 일 · 월 · 연도, 서류에는 연도-월-일.
 
-📎 **수업 자료**: [[20261118_Isabelle_digne_dattention_1_p8-12.pdf|📄 digne_dattention_1_p8-12.pdf]] · [[20261120_Isabelle_FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf|📄 FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf]]
+📎 **수업 자료**: [[20261118_digne_dattention_1_p8-12.pdf|📄 digne_dattention_1_p8-12.pdf]] · [[20261120_FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf|📄 FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf]]
 
 ## 연습
 

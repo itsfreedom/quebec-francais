@@ -10,7 +10,9 @@ tags: [francisation, cours]
 - 국적은 남성 · 여성 모양이 달라요: coréen → coréenne.
 - 출신: Je viens du Canada / de la Corée / d'Haïti / des États-Unis.
 
-📎 **수업 자료**: [[20261124_YiLing_Nationalites.pdf|📄 Nationalites.pdf]] · [[20261120_Isabelle_FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf|📄 FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf]]
+🎧 [복습 듣기](Media/20261124_복습.m4a) (11/24 수업 · 뜻 → 불어 → 따라 말하기)
+
+📎 **수업 자료**: [[20261124_Nationalites.pdf|📄 Nationalites.pdf]] · [[20261120_FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf|📄 FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf]]
 
 ## 연습
 
