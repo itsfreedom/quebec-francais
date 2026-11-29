@@ -10,6 +10,7 @@ tags: [agir]
 - 원본: [활동지](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=524)
 
 ## 예습
+
 | 프랑스어 | 뜻 |
 |---|---|
 | Comment tu t'appelles? / Je m'appelle … | 이름이 뭐야? / 내 이름은 … |
@@ -26,32 +27,32 @@ tags: [agir]
 <video controls preload="metadata" playsinline width="100%" src="https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/pluginfile.php/210/mod_resource/content/2/N1_CO_Int-01.mp4"></video>
 
 > [!quote]- 스크립트 (불어)
-> — Quand je serai grande, je serai ingénieure de la route.
-> — Et pourquoi ingénieure de la route?
-> — Parce que j'aime les mathématiques.
-> — Quel âge as-tu?
-> — J'ai 7 ans.
-> — D'où viens-tu?
-> — Je viens du Maroc.
-> — Très bien.
-> — J'ai pratiqué le karaté.
-> — J'ai des questions à te poser. Est-ce que tu veux parler un petit peu avec moi, s'il te plaît?
-> — Oui.
-> — Bonjour. Ça va bien?
-> — Ça va bien.
-> — Quel est ton nom?
+> — [Quand](<3 Vocabulaire/3 Mots/Q/quand.md> "언제") [je](<3 Vocabulaire/3 Mots/J/je.md> "나는") [serai](<3 Vocabulaire/3 Mots/E/être.md> "être · ~이다, 있다") [grande](<3 Vocabulaire/3 Mots/G/grand.md> "큰, (키가) 큰 (Quand je serai grande: 내가 크면)"), [je](<3 Vocabulaire/3 Mots/J/je.md> "나는") [serai](<3 Vocabulaire/3 Mots/E/être.md> "être · ~이다, 있다") [ingénieure](<3 Vocabulaire/3 Mots/I/ingénieur.md> "엔지니어") [de](<3 Vocabulaire/3 Mots/D/de.md> "~에서 (출신), ~의") [la](<3 Vocabulaire/3 Mots/L/le.md> "그 (여성 정관사)") [route](<3 Vocabulaire/3 Mots/R/route.md> "도로, 길").
+> — [Et](<3 Vocabulaire/3 Mots/E/et.md> "그리고") [pourquoi](<3 Vocabulaire/3 Mots/P/pourquoi.md> "왜") [ingénieure](<3 Vocabulaire/3 Mots/I/ingénieur.md> "엔지니어") [de](<3 Vocabulaire/3 Mots/D/de.md> "~에서 (출신), ~의") [la](<3 Vocabulaire/3 Mots/L/le.md> "그 (여성 정관사)") [route](<3 Vocabulaire/3 Mots/R/route.md> "도로, 길")?
+> — [Parce que](<3 Vocabulaire/3 Mots/P/parce que.md> "왜냐하면, ~니까") [j'](<3 Vocabulaire/3 Mots/J/je.md> "je · 나는")[aime](<3 Vocabulaire/3 Mots/A/aimer.md> "aimer · 좋아하다, 사랑하다") [les](<3 Vocabulaire/3 Mots/L/les.md> "그 (복수 정관사)") [mathématiques](<3 Vocabulaire/3 Mots/M/mathématiques.md> "수학").
+> — [Quel](<3 Vocabulaire/3 Mots/Q/quel.md> "어느, 무슨") [âge](<3 Vocabulaire/3 Mots/A/âge.md> "나이") [as](<3 Vocabulaire/3 Mots/A/avoir.md> "avoir · 가지다, 있다")-[tu](<3 Vocabulaire/3 Mots/T/tu.md> "너는")?
+> — [J'](<3 Vocabulaire/3 Mots/J/je.md> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md> "avoir · 가지다, 있다") [sept](<3 Vocabulaire/3 Mots/S/sept.md> "7") (7) [ans](<3 Vocabulaire/3 Mots/A/an.md> "un an · 해, 살 (나이)").
+> — [D'](<3 Vocabulaire/3 Mots/D/de.md> "de · ~에서 (출신), ~의")[où](<3 Vocabulaire/3 Mots/O/où.md> "어디") [viens](<3 Vocabulaire/3 Mots/V/venir.md> "venir · 오다")-[tu](<3 Vocabulaire/3 Mots/T/tu.md> "너는")?
+> — [Je](<3 Vocabulaire/3 Mots/J/je.md> "나는") [viens](<3 Vocabulaire/3 Mots/V/venir.md> "venir · 오다") [du](<3 Vocabulaire/3 Mots/D/du.md> "~의, ~에서 (de + le)") [Maroc](<3 Vocabulaire/3 Mots/M/Maroc.md> "모로코").
+> — [Très](<3 Vocabulaire/3 Mots/T/très.md> "매우, 아주") [bien](<3 Vocabulaire/3 Mots/B/bien.md> "잘, 좋게").
+> — [J'](<3 Vocabulaire/3 Mots/J/je.md> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md> "avoir · 가지다, 있다") [pratiqué](<3 Vocabulaire/3 Mots/P/pratiquer.md> "pratiquer · 연습하다") [le](<3 Vocabulaire/3 Mots/L/le.md> "그 (남성 정관사)") [karaté](<3 Vocabulaire/3 Mots/K/karaté.md> "가라테").
+> — [J'](<3 Vocabulaire/3 Mots/J/je.md> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md> "avoir · 가지다, 있다") [des](<3 Vocabulaire/3 Mots/D/de.md> "de · ~에서 (출신), ~의") [questions](<3 Vocabulaire/3 Mots/Q/question.md> "une question · 질문") [à](<3 Vocabulaire/3 Mots/A/à.md> "~에, ~에서, ~로") [te](<3 Vocabulaire/3 Mots/T/te.md> "너를, 너에게 (모음 앞 t')") [poser](<3 Vocabulaire/3 Mots/P/poser.md> "(질문을) 하다, 놓다"). [Est](<3 Vocabulaire/3 Mots/E/être.md> "être · ~이다, 있다")-[ce](<3 Vocabulaire/3 Mots/C/ce.md> "이것, 그것") [que](<3 Vocabulaire/3 Mots/Q/que.md> "~라는 것, 무엇") [tu](<3 Vocabulaire/3 Mots/T/tu.md> "너는") [veux](<3 Vocabulaire/3 Mots/V/vouloir.md> "vouloir · 원하다") [parler](<3 Vocabulaire/3 Mots/P/parler.md> "말하다") [un](<3 Vocabulaire/3 Mots/U/un.md> "1, 한, 하나 (부정관사)") [petit](<3 Vocabulaire/3 Mots/P/petit.md> "작은") [peu](<3 Vocabulaire/3 Mots/P/peu.md> "조금, 별로") [avec](<3 Vocabulaire/3 Mots/A/avec.md> "~와 함께") [moi](<3 Vocabulaire/3 Mots/M/moi.md> "나 (강조할 때)"), [s'il te plaît](<3 Vocabulaire/3 Mots/S/s'il te plaît.md> "부탁해 (tu에게)")?
+> — [Oui](<3 Vocabulaire/3 Mots/O/oui.md> "네").
+> — [Bonjour](<3 Vocabulaire/3 Mots/B/bonjour.md> "안녕하세요 (낮 인사)"). [Ça](<3 Vocabulaire/3 Mots/C/ça.md> "그것, 이것") [va](<3 Vocabulaire/3 Mots/A/aller.md> "aller · 가다") [bien](<3 Vocabulaire/3 Mots/B/bien.md> "잘, 좋게")?
+> — [Ça](<3 Vocabulaire/3 Mots/C/ça.md> "그것, 이것") [va](<3 Vocabulaire/3 Mots/A/aller.md> "aller · 가다") [bien](<3 Vocabulaire/3 Mots/B/bien.md> "잘, 좋게").
+> — [Quel](<3 Vocabulaire/3 Mots/Q/quel.md> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md> "être · ~이다, 있다") [ton](<3 Vocabulaire/3 Mots/T/ton.md> "너의") [nom](<3 Vocabulaire/3 Mots/N/nom.md> "이름")?
 > — (…)
-> — Quel âge as-tu?
-> — J'ai 7 ans.
-> — De quel pays viens-tu?
-> — Du Maroc.
-> — Où as-tu appris le français? À l'école où tu allais, est-ce qu'on t'enseignait le français?
-> — Oui.
-> — Donc, tu sais lire et écrire en français?
-> — Oui.
-> — Est-ce qu'on parle arabe à la maison?
-> — Oui, on parle arabe.
-> — Tu pourrais me dire bonjour en arabe?
+> — [Quel](<3 Vocabulaire/3 Mots/Q/quel.md> "어느, 무슨") [âge](<3 Vocabulaire/3 Mots/A/âge.md> "나이") [as](<3 Vocabulaire/3 Mots/A/avoir.md> "avoir · 가지다, 있다")-[tu](<3 Vocabulaire/3 Mots/T/tu.md> "너는")?
+> — [J'](<3 Vocabulaire/3 Mots/J/je.md> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md> "avoir · 가지다, 있다") [sept](<3 Vocabulaire/3 Mots/S/sept.md> "7") (7) [ans](<3 Vocabulaire/3 Mots/A/an.md> "un an · 해, 살 (나이)").
+> — [De](<3 Vocabulaire/3 Mots/D/de.md> "~에서 (출신), ~의") [quel](<3 Vocabulaire/3 Mots/Q/quel.md> "어느, 무슨") [pays](<3 Vocabulaire/3 Mots/P/pays.md> "나라") [viens](<3 Vocabulaire/3 Mots/V/venir.md> "venir · 오다")-[tu](<3 Vocabulaire/3 Mots/T/tu.md> "너는")?
+> — [Du](<3 Vocabulaire/3 Mots/D/du.md> "~의, ~에서 (de + le)") [Maroc](<3 Vocabulaire/3 Mots/M/Maroc.md> "모로코").
+> — [Où](<3 Vocabulaire/3 Mots/O/où.md> "어디") [as](<3 Vocabulaire/3 Mots/A/avoir.md> "avoir · 가지다, 있다")-[tu](<3 Vocabulaire/3 Mots/T/tu.md> "너는") [appris](<3 Vocabulaire/3 Mots/A/apprendre.md> "apprendre · 배우다") [le](<3 Vocabulaire/3 Mots/L/le.md> "그 (남성 정관사)") [français](<3 Vocabulaire/3 Mots/F/français.md> "프랑스어, 프랑스의")? [À](<3 Vocabulaire/3 Mots/A/à.md> "~에, ~에서, ~로") [l'](<3 Vocabulaire/3 Mots/L/le.md> "그 (모음 앞 정관사 le · la)")[école](<3 Vocabulaire/3 Mots/E/école.md> "학교") [où](<3 Vocabulaire/3 Mots/O/où.md> "어디") [tu](<3 Vocabulaire/3 Mots/T/tu.md> "너는") [allais](<3 Vocabulaire/3 Mots/A/aller.md> "aller · 가다"), [est](<3 Vocabulaire/3 Mots/E/être.md> "être · ~이다, 있다")-[ce](<3 Vocabulaire/3 Mots/C/ce.md> "이것, 그것") [qu'](<3 Vocabulaire/3 Mots/Q/que.md> "que · ~라는 것, 무엇")[on](<3 Vocabulaire/3 Mots/O/on.md> "우리는 (말할 때), 사람들은") [t'](<3 Vocabulaire/3 Mots/T/te.md> "te · 너를, 너에게 (모음 앞 t')")[enseignait](<3 Vocabulaire/3 Mots/E/enseigner.md> "enseigner · 가르치다") [le](<3 Vocabulaire/3 Mots/L/le.md> "그 (남성 정관사)") [français](<3 Vocabulaire/3 Mots/F/français.md> "프랑스어, 프랑스의")?
+> — [Oui](<3 Vocabulaire/3 Mots/O/oui.md> "네").
+> — [Donc](<3 Vocabulaire/3 Mots/D/donc.md> "그러니까, 그래서"), [tu](<3 Vocabulaire/3 Mots/T/tu.md> "너는") [sais](<3 Vocabulaire/3 Mots/S/savoir.md> "savoir · 알다") [lire](<3 Vocabulaire/3 Mots/L/lire.md> "읽다") [et](<3 Vocabulaire/3 Mots/E/et.md> "그리고") [écrire](<3 Vocabulaire/3 Mots/E/écrire.md> "쓰다") [en](<3 Vocabulaire/3 Mots/E/en.md> "~에(서), ~로 (언어 · 달)") [français](<3 Vocabulaire/3 Mots/F/français.md> "프랑스어, 프랑스의")?
+> — [Oui](<3 Vocabulaire/3 Mots/O/oui.md> "네").
+> — [Est](<3 Vocabulaire/3 Mots/E/être.md> "être · ~이다, 있다")-[ce](<3 Vocabulaire/3 Mots/C/ce.md> "이것, 그것") [qu'](<3 Vocabulaire/3 Mots/Q/que.md> "que · ~라는 것, 무엇")[on](<3 Vocabulaire/3 Mots/O/on.md> "우리는 (말할 때), 사람들은") [parle](<3 Vocabulaire/3 Mots/P/parler.md> "parler · 말하다") [arabe](<3 Vocabulaire/3 Mots/A/arabe.md> "아랍어") [à](<3 Vocabulaire/3 Mots/A/à.md> "~에, ~에서, ~로") [la](<3 Vocabulaire/3 Mots/L/le.md> "그 (여성 정관사)") [maison](<3 Vocabulaire/3 Mots/M/maison.md> "집")?
+> — [Oui](<3 Vocabulaire/3 Mots/O/oui.md> "네"), [on](<3 Vocabulaire/3 Mots/O/on.md> "우리는 (말할 때), 사람들은") [parle](<3 Vocabulaire/3 Mots/P/parler.md> "parler · 말하다") [arabe](<3 Vocabulaire/3 Mots/A/arabe.md> "아랍어").
+> — [Tu](<3 Vocabulaire/3 Mots/T/tu.md> "너는") [pourrais](<3 Vocabulaire/3 Mots/P/pouvoir.md> "pouvoir · ~할 수 있다") [me](<3 Vocabulaire/3 Mots/M/me.md> "나를, 나에게 (모음 앞 m')") [dire](<3 Vocabulaire/3 Mots/D/dire.md> "말하다") [bonjour](<3 Vocabulaire/3 Mots/B/bonjour.md> "안녕하세요 (낮 인사)") [en](<3 Vocabulaire/3 Mots/E/en.md> "~에(서), ~로 (언어 · 달)") [arabe](<3 Vocabulaire/3 Mots/A/arabe.md> "아랍어")?
 > — Assalamu alaykum.
 
 > [!abstract]- 번역

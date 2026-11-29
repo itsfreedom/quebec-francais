@@ -40,6 +40,7 @@ aliases: []
 **English** · to classify, to sort · ≈ *classify* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | classez | [🔊 klase](Media/classez-71cafc.m4a) | 분류하세요 (명령) |

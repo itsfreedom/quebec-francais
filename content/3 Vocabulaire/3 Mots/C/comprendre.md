@@ -41,6 +41,7 @@ aliases: []
 **English** · to understand · ≈ *comprehend* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | je ne comprends pas | [🔊 ʒə nə kɔ̃pʁɑ̃ pa](Media/je-ne-comprends-pas-966cc1.m4a) | 이해가 안 돼요 |

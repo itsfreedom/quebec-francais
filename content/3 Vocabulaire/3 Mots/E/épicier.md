@@ -39,6 +39,7 @@ l'épicier [🔊 lepisje](Media/l-epicier-4bfe57.m4a) · un épicier [🔊 œ̃n
 **English** · grocer
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | épicière | [🔊 episjɛʁ](Media/epiciere-437c98.m4a) | 여성형 |

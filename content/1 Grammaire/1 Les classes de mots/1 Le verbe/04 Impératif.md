@@ -19,6 +19,7 @@ aliases: [Imperatif, Impératif, 명령법]
 수업에서 선생님이 자주 쓰는 말: Écoutez, Répétez, Regardez (보세요)
 
 ## Agir 듣기에 나온 명령형
+
 | 대상 | 예 | 뜻 |
 |---|---|---|
 | vous | **Entrez**, entrez. · **Fermez** la porte. · **Asseyez-vous.** | 들어오세요 · 문을 닫으세요 · 앉으세요 |

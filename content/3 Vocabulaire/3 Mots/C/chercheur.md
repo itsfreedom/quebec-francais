@@ -39,6 +39,7 @@ un chercheur [🔊 œ̃ ʃɛʁʃœʁ](Media/un-chercheur-378a51.m4a) · les cher
 **English** · researcher
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | chercheuse | [🔊 ʃɛʁʃøz](Media/chercheuse-e5d990.m4a) | 여성형 |

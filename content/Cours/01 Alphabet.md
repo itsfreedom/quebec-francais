@@ -50,7 +50,7 @@ tags: [francisation, cours]
 
 ### ✏️ Classez les consonnes · 자음 분류
 
-> **Classez les consonnes selon leur prononciation.** [🔊](Media/classez-les-consonnes-selon-leur-prononc-b5501a.m4a)
+> **[Classez](<3 Vocabulaire/3 Mots/C/classer.md#snd-classez-71cafc> "classer · 분류하다, 나누다") [les](<3 Vocabulaire/3 Mots/L/les.md#snd-les-3f816a> "그 (복수 정관사)") [consonnes](<3 Vocabulaire/3 Mots/C/consonne.md#snd-consonnes-2b9061> "une consonne · 자음") [selon](<3 Vocabulaire/3 Mots/S/selon.md#snd-selon-b0a95e> "~에 따라") [leur](<3 Vocabulaire/3 Mots/L/leur.md#snd-leur-5b3ed4> "그들의") [prononciation](<3 Vocabulaire/3 Mots/P/prononciation.md#snd-prononciation-382ee6> "발음").** [🔊](Media/classez-les-consonnes-selon-leur-prononc-b5501a.m4a)
 
 > [!abstract]- 번역
 > 자음을 발음에 따라 분류하세요.

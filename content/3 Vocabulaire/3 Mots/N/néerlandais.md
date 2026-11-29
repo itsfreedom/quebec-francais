@@ -40,6 +40,7 @@ aliases: ["neerlandais"]
 **English** · Dutch
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | néerlandaise | [🔊 neɛʁlɑ̃dɛz](Media/neerlandaise-f700a2.m4a) | 여성형 |

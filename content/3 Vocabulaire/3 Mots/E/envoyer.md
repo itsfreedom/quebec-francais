@@ -39,6 +39,7 @@ aliases: []
 **English** · to send
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | envoyez | [🔊 ɑ̃vwaje](Media/envoyez-43d373.m4a) | 보내세요 |

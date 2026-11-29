@@ -40,6 +40,7 @@ aliases: []
 **English** · to record, to save
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | enregistrez | [🔊 ɑ̃ʁəʒistʁe](Media/enregistrez-cc4312.m4a) | 녹음하세요 |

@@ -43,6 +43,7 @@ aliases: []
 **English** · can, to be able to
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | je peux | [🔊 ʒə pø](Media/je-peux-755f76.m4a) | 나는 할 수 있다 |

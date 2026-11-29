@@ -41,6 +41,7 @@ aliases: ["se-debrouiller"]
 **English** · to manage, to get by
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | je me débrouille | [🔊 ʒə mə debʁuj](Media/je-me-debrouille-12e00f.m4a) | 나는 꽤 해요 |

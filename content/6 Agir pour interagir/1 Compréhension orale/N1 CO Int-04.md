@@ -10,6 +10,7 @@ tags: [agir]
 - 원본: [활동지](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=527) (영상 파일 없음)
 
 ## 예습
+
 | 프랑스어 | 뜻 |
 |---|---|
 | la taille | 키 |

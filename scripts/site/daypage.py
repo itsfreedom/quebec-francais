@@ -5,7 +5,7 @@
 import re, os, glob
 import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paths import VAULT as V
-C = f'{V}/5 Cours/2026-11'
+C = f'{V}/5 Cours/_Archive/2026-11'   # 2026-11-29 날짜 노트는 보관 폴더
 TITLE = {}   # 비어 있으면 요일 + 날짜 'mer. 18 nov.' (메뉴에 짧게 · 불어, 2026-11-29)
 JOURS = ['lun.','mar.','mer.','jeu.','ven.','sam.','dim.']
 MOIS = ['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.']

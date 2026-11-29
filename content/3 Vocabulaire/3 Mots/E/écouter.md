@@ -39,6 +39,7 @@ aliases: ["ecouter"]
 **English** · to listen
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | écoutez | [🔊 ekute](Media/ecoutez-1ae2e7.m4a) | 들으세요 |

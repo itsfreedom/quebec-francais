@@ -11,6 +11,7 @@ tags: [agir]
 - 상황: 남자가 대학 학부 행정실에 스페인어 수업을 물으러 가요.
 
 ## 예습
+
 | 프랑스어 | 뜻 |
 |---|---|
 | Comment puis-je vous aider? | 무엇을 도와드릴까요? |
@@ -33,18 +34,18 @@ tags: [agir]
 <video controls preload="metadata" playsinline width="100%" src="https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/pluginfile.php/218/mod_resource/content/1/N2_CO_Int-01.mp4"></video>
 
 > [!quote]- 스크립트 (불어)
-> **A** : Bonjour.
-> **B** : Bonjour. Comment allez-vous?
-> **A** : Très bien, vous-même?
-> **B** : Très bien. Comment puis-je vous aider?
-> **A** : J'aimerais avoir les dates d'inscription pour les cours d'espagnol, si vous les savez.
-> **B** : La période d'inscription pour les cours d'espagnol est du 1er au 24 août, inclusivement.
-> **A** : Merci. Et quels sont les horaires du secrétariat de la faculté?
-> **B** : Le secrétariat est ouvert du lundi au jeudi de 9 h à 17 h, et le vendredi de 9 h à midi.
-> **A** : Merci beaucoup. Au fait, où sont les toilettes?
-> **B** : Les toilettes sont au fond, à votre droite.
-> **A** : Merci, au revoir.
-> **B** : Au revoir.
+> **A** : [Bonjour](<3 Vocabulaire/3 Mots/B/bonjour.md> "안녕하세요 (낮 인사)").
+> **B** : [Bonjour](<3 Vocabulaire/3 Mots/B/bonjour.md> "안녕하세요 (낮 인사)"). [Comment](<3 Vocabulaire/3 Mots/C/comment.md> "어떻게") [allez](<3 Vocabulaire/3 Mots/A/aller.md> "aller · 가다")-[vous](<3 Vocabulaire/3 Mots/V/vous.md> "당신 (존댓말), 너희")?
+> **A** : [Très](<3 Vocabulaire/3 Mots/T/très.md> "매우, 아주") [bien](<3 Vocabulaire/3 Mots/B/bien.md> "잘, 좋게"), [vous](<3 Vocabulaire/3 Mots/V/vous.md> "당신 (존댓말), 너희")-[même](<3 Vocabulaire/3 Mots/M/même.md> "같은, ~ 자신 (Très bien, vous-même ? 잘 지내요, 당신은요?)")?
+> **B** : [Très](<3 Vocabulaire/3 Mots/T/très.md> "매우, 아주") [bien](<3 Vocabulaire/3 Mots/B/bien.md> "잘, 좋게"). [Comment](<3 Vocabulaire/3 Mots/C/comment.md> "어떻게") [puis](<3 Vocabulaire/3 Mots/P/puis.md> "그 다음에")-[je](<3 Vocabulaire/3 Mots/J/je.md> "나는") [vous](<3 Vocabulaire/3 Mots/V/vous.md> "당신 (존댓말), 너희") [aider](<3 Vocabulaire/3 Mots/A/aider.md> "돕다")?
+> **A** : [J'](<3 Vocabulaire/3 Mots/J/je.md> "je · 나는")[aimerais](<3 Vocabulaire/3 Mots/A/aimer.md> "aimer · 좋아하다, 사랑하다") [avoir](<3 Vocabulaire/3 Mots/A/avoir.md> "가지다, 있다") [les](<3 Vocabulaire/3 Mots/L/les.md> "그 (복수 정관사)") [dates](<3 Vocabulaire/3 Mots/D/date.md> "une date · 날짜") [d'](<3 Vocabulaire/3 Mots/D/de.md> "de · ~에서 (출신), ~의")[inscription](<3 Vocabulaire/3 Mots/I/inscription.md> "등록") [pour](<3 Vocabulaire/3 Mots/P/pour.md> "~을 위해, ~동안, ~로") [les](<3 Vocabulaire/3 Mots/L/les.md> "그 (복수 정관사)") [cours](<3 Vocabulaire/3 Mots/C/cours.md> "수업, 강의") [d'](<3 Vocabulaire/3 Mots/D/de.md> "de · ~에서 (출신), ~의")[espagnol](<3 Vocabulaire/3 Mots/E/espagnol.md> "스페인어"), [si](<3 Vocabulaire/3 Mots/S/si.md> "만약 ~면") [vous](<3 Vocabulaire/3 Mots/V/vous.md> "당신 (존댓말), 너희") [les](<3 Vocabulaire/3 Mots/L/les.md> "그 (복수 정관사)") [savez](<3 Vocabulaire/3 Mots/S/savoir.md> "savoir · 알다").
+> **B** : [La](<3 Vocabulaire/3 Mots/L/le.md> "그 (여성 정관사)") [période](<3 Vocabulaire/3 Mots/P/période.md> "기간") [d'](<3 Vocabulaire/3 Mots/D/de.md> "de · ~에서 (출신), ~의")[inscription](<3 Vocabulaire/3 Mots/I/inscription.md> "등록") [pour](<3 Vocabulaire/3 Mots/P/pour.md> "~을 위해, ~동안, ~로") [les](<3 Vocabulaire/3 Mots/L/les.md> "그 (복수 정관사)") [cours](<3 Vocabulaire/3 Mots/C/cours.md> "수업, 강의") [d'](<3 Vocabulaire/3 Mots/D/de.md> "de · ~에서 (출신), ~의")[espagnol](<3 Vocabulaire/3 Mots/E/espagnol.md> "스페인어") [est](<3 Vocabulaire/3 Mots/E/être.md> "être · ~이다, 있다") [du](<3 Vocabulaire/3 Mots/D/du.md> "~의, ~에서 (de + le)") [premier](<3 Vocabulaire/3 Mots/P/premier.md> "첫 번째의") (1er) [au](<3 Vocabulaire/3 Mots/A/à.md> "à · ~에, ~에서, ~로") [vingt](<3 Vocabulaire/3 Mots/V/vingt.md> "20")-[quatre](<3 Vocabulaire/3 Mots/Q/quatre.md> "4") (24) [août](<3 Vocabulaire/3 Mots/A/août.md> "8월"), [inclusivement](<3 Vocabulaire/3 Mots/I/inclusivement.md> "(끝 날짜까지) 포함해서").
+> **A** : [Merci](<3 Vocabulaire/3 Mots/M/merci.md> "고마워요"). [Et](<3 Vocabulaire/3 Mots/E/et.md> "그리고") [quels](<3 Vocabulaire/3 Mots/Q/quel.md> "quel(le) · 어느, 무슨") [sont](<3 Vocabulaire/3 Mots/E/être.md> "être · ~이다, 있다") [les](<3 Vocabulaire/3 Mots/L/les.md> "그 (복수 정관사)") [horaires](<3 Vocabulaire/3 Mots/H/horaire.md> "un horaire · 시간표, (문 여는) 시간") [du](<3 Vocabulaire/3 Mots/D/du.md> "~의, ~에서 (de + le)") [secrétariat](<3 Vocabulaire/3 Mots/S/secrétariat.md> "사무실 (학교 · 기관), 교무실") [de](<3 Vocabulaire/3 Mots/D/de.md> "~에서 (출신), ~의") [la](<3 Vocabulaire/3 Mots/L/le.md> "그 (여성 정관사)") [faculté](<3 Vocabulaire/3 Mots/F/faculté.md> "(대학) 단과대학, 학부")?
+> **B** : [Le](<3 Vocabulaire/3 Mots/L/le.md> "그 (남성 정관사)") [secrétariat](<3 Vocabulaire/3 Mots/S/secrétariat.md> "사무실 (학교 · 기관), 교무실") [est](<3 Vocabulaire/3 Mots/E/être.md> "être · ~이다, 있다") [ouvert](<3 Vocabulaire/3 Mots/O/ouvert.md> "열린, 문을 연") [du](<3 Vocabulaire/3 Mots/D/du.md> "~의, ~에서 (de + le)") [lundi](<3 Vocabulaire/3 Mots/L/lundi.md> "월요일") [au](<3 Vocabulaire/3 Mots/A/à.md> "à · ~에, ~에서, ~로") [jeudi](<3 Vocabulaire/3 Mots/J/jeudi.md> "목요일") [de](<3 Vocabulaire/3 Mots/D/de.md> "~에서 (출신), ~의") [neuf](<3 Vocabulaire/3 Mots/N/neuf.md> "9") [heures](<3 Vocabulaire/3 Mots/H/heure.md> "une heure · 시간, ~시") (9 h) [à](<3 Vocabulaire/3 Mots/A/à.md> "~에, ~에서, ~로") [dix](<3 Vocabulaire/3 Mots/D/dix.md> "10")-[sept](<3 Vocabulaire/3 Mots/S/sept.md> "7") [heures](<3 Vocabulaire/3 Mots/H/heure.md> "une heure · 시간, ~시") (17 h), [et](<3 Vocabulaire/3 Mots/E/et.md> "그리고") [le](<3 Vocabulaire/3 Mots/L/le.md> "그 (남성 정관사)") [vendredi](<3 Vocabulaire/3 Mots/V/vendredi.md> "금요일") [de](<3 Vocabulaire/3 Mots/D/de.md> "~에서 (출신), ~의") [neuf](<3 Vocabulaire/3 Mots/N/neuf.md> "9") [heures](<3 Vocabulaire/3 Mots/H/heure.md> "une heure · 시간, ~시") (9 h) [à](<3 Vocabulaire/3 Mots/A/à.md> "~에, ~에서, ~로") [midi](<3 Vocabulaire/3 Mots/M/midi.md> "정오, 낮 12시").
+> **A** : [Merci](<3 Vocabulaire/3 Mots/M/merci.md> "고마워요") [beaucoup](<3 Vocabulaire/3 Mots/B/beaucoup.md> "많이"). [Au](<3 Vocabulaire/3 Mots/A/à.md> "à · ~에, ~에서, ~로") [fait](<3 Vocabulaire/3 Mots/F/faire.md> "faire · 하다, 만들다"), [où](<3 Vocabulaire/3 Mots/O/où.md> "어디") [sont](<3 Vocabulaire/3 Mots/E/être.md> "être · ~이다, 있다") [les](<3 Vocabulaire/3 Mots/L/les.md> "그 (복수 정관사)") [toilettes](<3 Vocabulaire/3 Mots/T/toilettes.md> "화장실")?
+> **B** : [Les](<3 Vocabulaire/3 Mots/L/les.md> "그 (복수 정관사)") [toilettes](<3 Vocabulaire/3 Mots/T/toilettes.md> "화장실") [sont](<3 Vocabulaire/3 Mots/E/être.md> "être · ~이다, 있다") [au](<3 Vocabulaire/3 Mots/A/à.md> "à · ~에, ~에서, ~로") [fond](<3 Vocabulaire/3 Mots/F/fond.md> "바닥, 깊은 곳"), [à](<3 Vocabulaire/3 Mots/A/à.md> "~에, ~에서, ~로") [votre](<3 Vocabulaire/3 Mots/V/votre.md> "당신의") [droite](<3 Vocabulaire/3 Mots/D/droite.md> "오른쪽 (à droite: 오른쪽에)").
+> **A** : [Merci](<3 Vocabulaire/3 Mots/M/merci.md> "고마워요"), [au revoir](<3 Vocabulaire/3 Mots/A/au revoir.md> "안녕히 가세요, 안녕히 계세요").
+> **B** : [Au revoir](<3 Vocabulaire/3 Mots/A/au revoir.md> "안녕히 가세요, 안녕히 계세요").
 
 > [!abstract]- 번역
 > **A** : 안녕하세요.

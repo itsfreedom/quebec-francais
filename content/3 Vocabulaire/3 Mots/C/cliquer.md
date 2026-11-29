@@ -39,6 +39,7 @@ aliases: []
 **English** · to click · ≈ *click* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | cliquez ici | [🔊 klike isi](Media/cliquez-ici-72b24e.m4a) | 여기를 클릭하세요 |

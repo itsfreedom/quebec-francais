@@ -39,6 +39,7 @@ un cuisinier [🔊 œ̃ kɥizinje](Media/un-cuisinier-f6f355.m4a) · les cuisini
 **English** · cook
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | cuisinière | [🔊 kɥizinjɛʁ](Media/cuisiniere-3ea4cf.m4a) | 여성형 |

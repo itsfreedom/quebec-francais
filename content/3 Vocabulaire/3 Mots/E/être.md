@@ -64,6 +64,7 @@ aliases: ["etre"]
 **English** · to be
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | je suis | [🔊 ʒə sɥi](Media/je-suis-950155.m4a) | 나는 ~이다 |

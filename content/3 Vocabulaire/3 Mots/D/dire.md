@@ -45,6 +45,7 @@ aliases: []
 **English** · to say
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | on dit | [🔊 ɔ̃ di](Media/on-dit-eea9e1.m4a) | (사람들이) ~라고 말한다 |

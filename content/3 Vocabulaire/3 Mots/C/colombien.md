@@ -39,6 +39,7 @@ aliases: []
 **English** · Colombian · ≈ *Colombian* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | colombienne | [🔊 kɔlɔ̃bjɛn](Media/colombienne-48c299.m4a) | 여성형 |

@@ -39,6 +39,7 @@ aliases: []
 **English** · Syrian · ≈ *Syrian* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | syrienne | [🔊 siʁjɛn](Media/syrienne-13ee41.m4a) | 여성형 |

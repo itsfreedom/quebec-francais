@@ -39,6 +39,7 @@ l'écrivain [🔊 lekʁivɛ̃](Media/l-ecrivain-74e5c2.m4a) · un écrivain [�
 **English** · writer
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | écrivaine | [🔊 ekʁivɛn](Media/ecrivaine-0023ec.m4a) | 여성형 |

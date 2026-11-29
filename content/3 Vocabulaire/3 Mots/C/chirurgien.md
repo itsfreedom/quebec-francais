@@ -39,6 +39,7 @@ un chirurgien [🔊 œ̃ ʃiʁyʁʒjɛ̃](Media/un-chirurgien-96c0cb.m4a) · les
 **English** · surgeon · ≈ *surgeon* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | chirurgienne | [🔊 ʃiʁyʁʒjɛn](Media/chirurgienne-c68104.m4a) | 여성형 |

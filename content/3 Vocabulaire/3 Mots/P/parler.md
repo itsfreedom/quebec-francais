@@ -47,6 +47,7 @@ aliases: []
 **English** · to speak
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | vous parlez | [🔊 vu paʁle](Media/vous-parlez-b9aa94.m4a) | 당신이 말하다 / 말하세요 |

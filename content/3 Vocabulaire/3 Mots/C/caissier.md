@@ -39,6 +39,7 @@ un caissier [🔊 œ̃ kesje](Media/un-caissier-73dbf8.m4a) · les caissiers [�
 **English** · cashier · ≈ *cashier* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | caissière | [🔊 kesjɛʁ](Media/caissiere-50ed9f.m4a) | 여성형 |

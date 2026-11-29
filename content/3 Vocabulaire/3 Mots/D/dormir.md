@@ -39,6 +39,7 @@ aliases: []
 **English** · to sleep
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | il dort | [🔊 il dɔʁ](Media/il-dort-1258f0.m4a) | 그가 자다 |

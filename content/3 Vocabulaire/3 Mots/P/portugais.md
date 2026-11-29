@@ -40,6 +40,7 @@ aliases: []
 **English** · Portuguese · ≈ *Portuguese* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | portugaise | [🔊 pɔʁtyɡɛz](Media/portugaise-2f3c4a.m4a) | 여성형 |

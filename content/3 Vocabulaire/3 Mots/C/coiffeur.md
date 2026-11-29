@@ -39,6 +39,7 @@ un coiffeur [🔊 œ̃ kwafœʁ](Media/un-coiffeur-8ce852.m4a) · les coiffeurs 
 **English** · hairdresser
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | coiffeuse | [🔊 kwaføz](Media/coiffeuse-0084e8.m4a) | 여성형 |

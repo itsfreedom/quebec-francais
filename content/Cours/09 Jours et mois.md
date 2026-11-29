@@ -19,26 +19,26 @@ tags: [francisation, cours]
 
 **Donner les jours de la semaine.** · 요일 말하기
 
-> Il y a sept jours dans la semaine : lundi, mardi, mercredi, jeudi, vendredi, samedi et dimanche. [🔊](Media/il-y-a-sept-jours-dans-la-semaine-lundi--a43aab.m4a)
+> [Il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") [y](<3 Vocabulaire/3 Mots/Y/y.md#snd-y-415290> "거기에, 그것에 (Allons-y ! 가자!)") [a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다") [sept](<3 Vocabulaire/3 Mots/S/sept.md#snd-sept-abd0df> "7") [jours](<3 Vocabulaire/3 Mots/J/jour.md#snd-jours-5f1fe4> "un jour · 날, 일") [dans](<3 Vocabulaire/3 Mots/D/dans.md#snd-dans-ef8691> "~안에, ~에") [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") [semaine](<3 Vocabulaire/3 Mots/S/semaine.md#snd-semaine-cce1e6> "주, 일주일") : [lundi](<3 Vocabulaire/3 Mots/L/lundi.md#snd-lundi-84191b> "월요일"), [mardi](<3 Vocabulaire/3 Mots/M/mardi.md#snd-mardi-a06ab0> "화요일"), [mercredi](<3 Vocabulaire/3 Mots/M/mercredi.md#snd-mercredi-91ceae> "수요일"), [jeudi](<3 Vocabulaire/3 Mots/J/jeudi.md#snd-jeudi-fe3cfe> "목요일"), [vendredi](<3 Vocabulaire/3 Mots/V/vendredi.md#snd-vendredi-c74495> "금요일"), [samedi](<3 Vocabulaire/3 Mots/S/samedi.md#snd-samedi-1813d2> "토요일") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [dimanche](<3 Vocabulaire/3 Mots/D/dimanche.md#snd-dimanche-47b958> "일요일"). [🔊](Media/il-y-a-sept-jours-dans-la-semaine-lundi--a43aab.m4a)
 
 **Donner les mois de l'année.** · 달 말하기
 
-> Il y a douze mois dans l'année : janvier, février, mars, avril, mai, juin, juillet, août, septembre, octobre, novembre et décembre. [🔊](Media/il-y-a-douze-mois-dans-l-annee-janvier-f-f9cd69.m4a)
+> [Il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") [y](<3 Vocabulaire/3 Mots/Y/y.md#snd-y-415290> "거기에, 그것에 (Allons-y ! 가자!)") [a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다") [douze](<3 Vocabulaire/3 Mots/D/douze.md#snd-douze-e3ca7f> "12") [mois](<3 Vocabulaire/3 Mots/M/mois.md#snd-mois-a3d51f> "달, 월") [dans](<3 Vocabulaire/3 Mots/D/dans.md#snd-dans-ef8691> "~안에, ~에") [l'](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (모음 앞 정관사 le · la)")[année](<3 Vocabulaire/3 Mots/A/année.md#snd-annee-c63b2d> "해, 년") : [janvier](<3 Vocabulaire/3 Mots/J/janvier.md#snd-janvier-76951e> "1월"), [février](<3 Vocabulaire/3 Mots/F/février.md#snd-fevrier-c83e04> "2월"), [mars](<3 Vocabulaire/3 Mots/M/mars.md#snd-mars-68834f> "3월"), [avril](<3 Vocabulaire/3 Mots/A/avril.md#snd-avril-c7e55c> "4월"), [mai](<3 Vocabulaire/3 Mots/M/mai.md#snd-mai-2b2858> "5월"), [juin](<3 Vocabulaire/3 Mots/J/juin.md#snd-juin-2bc13d> "6월"), [juillet](<3 Vocabulaire/3 Mots/J/juillet.md#snd-juillet-40df84> "7월"), [août](<3 Vocabulaire/3 Mots/A/août.md#snd-aout-3daa4c> "8월"), [septembre](<3 Vocabulaire/3 Mots/S/septembre.md#snd-septembre-b18a3a> "9월"), [octobre](<3 Vocabulaire/3 Mots/O/octobre.md#snd-octobre-e13b12> "10월"), [novembre](<3 Vocabulaire/3 Mots/N/novembre.md#snd-novembre-732cad> "11월") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [décembre](<3 Vocabulaire/3 Mots/D/décembre.md#snd-decembre-6a671d> "12월"). [🔊](Media/il-y-a-douze-mois-dans-l-annee-janvier-f-f9cd69.m4a)
 
 **Nommer les saisons.** · 계절 말하기
 
-> Il y a quatre saisons : automne, hiver, printemps et été. [🔊](Media/il-y-a-quatre-saisons-automne-hiver-prin-7d6296.m4a)
+> [Il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") [y](<3 Vocabulaire/3 Mots/Y/y.md#snd-y-415290> "거기에, 그것에 (Allons-y ! 가자!)") [a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다") [quatre](<3 Vocabulaire/3 Mots/Q/quatre.md#snd-quatre-2c862e> "4") saisons : automne, hiver, printemps [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [été](<3 Vocabulaire/3 Mots/E/être.md#snd-ete-deaf6a> "être · ~이다, 있다"). [🔊](Media/il-y-a-quatre-saisons-automne-hiver-prin-7d6296.m4a)
 
 | 계절 | 기간 |
 |---|---|
-| l'automne [🔊](Media/l-automne-ac8aad.m4a) 가을 | du 21 septembre au 20 décembre |
-| l'hiver [🔊](Media/l-hiver-41129d.m4a) 겨울 | du 21 décembre au 20 mars |
-| le printemps [🔊](Media/le-printemps-ad4c3a.m4a) 봄 | du 21 mars au 20 juin |
-| l'été [🔊](Media/l-ete-4d30ac.m4a) 여름 | du 21 juin au 20 septembre |
+| [l'](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (모음 앞 정관사 le · la)")automne [🔊](Media/l-automne-ac8aad.m4a) 가을 | du 21 septembre au 20 décembre |
+| [l'](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (모음 앞 정관사 le · la)")hiver [🔊](Media/l-hiver-41129d.m4a) 겨울 | du 21 décembre au 20 mars |
+| [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") printemps [🔊](Media/le-printemps-ad4c3a.m4a) 봄 | du 21 mars au 20 juin |
+| [l'](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (모음 앞 정관사 le · la)")[été](<3 Vocabulaire/3 Mots/E/être.md#snd-ete-deaf6a> "être · ~이다, 있다") [🔊](Media/l-ete-4d30ac.m4a) 여름 | du 21 juin au 20 septembre |
 
 ### ✏️ Associez : les jours · 요일
 
-> **Associez à l'aide d'une flèche les mots identiques.** [🔊](Media/associez-a-l-aide-d-une-fleche-les-mots--c5bab7.m4a)
+> **[Associez](<3 Vocabulaire/3 Mots/A/associer.md#snd-associez-a0615c> "associer · 연결하다, 짝짓다") [à](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [l'](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (모음 앞 정관사 le · la)")[aide](<3 Vocabulaire/3 Mots/A/aide.md#snd-aide-87a4f8> "도움") [d'](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "de · ~에서 (출신), ~의")[une](<3 Vocabulaire/3 Mots/U/un.md#snd-une-92df19> "un · 1, 한, 하나 (부정관사)") [flèche](<3 Vocabulaire/3 Mots/F/flèche.md#snd-fleche-baaf2c> "화살표") [les](<3 Vocabulaire/3 Mots/L/les.md#snd-les-3f816a> "그 (복수 정관사)") [mots](<3 Vocabulaire/3 Mots/M/mot.md#snd-mots-70d28e> "un mot · 단어, 낱말") [identiques](<3 Vocabulaire/3 Mots/I/identique.md#snd-identiques-428102> "identique · 똑같은").** [🔊](Media/associez-a-l-aide-d-une-fleche-les-mots--c5bab7.m4a)
 
 > [!abstract]- 번역
 > 화살표로 같은 단어끼리 연결하세요.
@@ -68,11 +68,11 @@ tags: [francisation, cours]
 
 ### 📅 Quel jour sommes-nous ? · 오늘 무슨 요일이에요?
 
-> **mercredi 18 novembre 2026** [🔊](Media/mercredi-18-novembre-2026-b400ec.m4a)
+> **[mercredi](<3 Vocabulaire/3 Mots/M/mercredi.md#snd-mercredi-91ceae> "수요일") 18 [novembre](<3 Vocabulaire/3 Mots/N/novembre.md#snd-novembre-732cad> "11월") 2026** [🔊](Media/mercredi-18-novembre-2026-b400ec.m4a)
 > 🔢 mercredi dix-huit novembre deux mille vingt-six
-> **Aujourd'hui, nous sommes mercredi.** [🔊](Media/aujourd-hui-nous-sommes-mercredi-cd23a6.m4a)
-> **Hier, nous avons été mardi.** [🔊](Media/hier-nous-avons-ete-mardi-d93891.m4a)
-> **Demain, nous allons être jeudi.** [🔊](Media/demain-nous-allons-etre-jeudi-8432f1.m4a)
+> **[Aujourd'hui](<3 Vocabulaire/3 Mots/A/aujourd'hui.md#snd-aujourd-hui-874ced> "오늘"), [nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") [sommes](<3 Vocabulaire/3 Mots/E/être.md#snd-sommes-ff5480> "être · ~이다, 있다") [mercredi](<3 Vocabulaire/3 Mots/M/mercredi.md#snd-mercredi-91ceae> "수요일").** [🔊](Media/aujourd-hui-nous-sommes-mercredi-cd23a6.m4a)
+> **[Hier](<3 Vocabulaire/3 Mots/H/hier.md#snd-hier-240723> "어제"), [nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") [avons](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avons-e5aac0> "avoir · 가지다, 있다") [été](<3 Vocabulaire/3 Mots/E/être.md#snd-ete-deaf6a> "être · ~이다, 있다") [mardi](<3 Vocabulaire/3 Mots/M/mardi.md#snd-mardi-a06ab0> "화요일").** [🔊](Media/hier-nous-avons-ete-mardi-d93891.m4a)
+> **[Demain](<3 Vocabulaire/3 Mots/D/demain.md#snd-demain-2fdb30> "내일"), [nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") [allons](<3 Vocabulaire/3 Mots/A/aller.md#snd-allons-0f753e> "aller · 가다") [être](<3 Vocabulaire/3 Mots/E/être.md#snd-etre-1e529d> "~이다, 있다") [jeudi](<3 Vocabulaire/3 Mots/J/jeudi.md#snd-jeudi-fe3cfe> "목요일").** [🔊](Media/demain-nous-allons-etre-jeudi-8432f1.m4a)
 
 > [!abstract]- 번역
 > **mercredi 18 novembre 2026** → 2026년 11월 18일 수요일
@@ -84,12 +84,12 @@ tags: [francisation, cours]
 
 ### Attention ! La date de naissance · 생년월일
 
-> **On dit le jour, le mois, l'année : le 11 mai 2020.** [🔊](Media/on-dit-le-jour-le-mois-l-annee-le-11-mai-f70170.m4a)
+> **[On](<3 Vocabulaire/3 Mots/O/on.md#snd-on-ed2b5c> "우리는 (말할 때), 사람들은") [dit](<3 Vocabulaire/3 Mots/D/dire.md#snd-dit-1ea8cf> "dire · 말하다") [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [jour](<3 Vocabulaire/3 Mots/J/jour.md#snd-jour-7751a4> "날, 일"), [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [mois](<3 Vocabulaire/3 Mots/M/mois.md#snd-mois-a3d51f> "달, 월"), [l'](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (모음 앞 정관사 le · la)")[année](<3 Vocabulaire/3 Mots/A/année.md#snd-annee-c63b2d> "해, 년") : [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") 11 [mai](<3 Vocabulaire/3 Mots/M/mai.md#snd-mai-2b2858> "5월") 2020.** [🔊](Media/on-dit-le-jour-le-mois-l-annee-le-11-mai-f70170.m4a)
 > 🔢 On dit le jour, le mois, l'année : le onze mai deux mille vingt.
-> **On écrit l'année, le mois et le jour : AAAA-MM-JJ.** [🔊](Media/on-ecrit-l-annee-le-mois-et-le-jour-aaaa-b1ab59.m4a)
-> **Je suis né le 27 novembre 1974 = 1974-11-27.** [🔊](Media/je-suis-ne-le-27-novembre-1974-1974-11-2-680a44.m4a)
+> **[On](<3 Vocabulaire/3 Mots/O/on.md#snd-on-ed2b5c> "우리는 (말할 때), 사람들은") [écrit](<3 Vocabulaire/3 Mots/E/écrire.md#snd-ecrit-35792a> "écrire · 쓰다") [l'](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (모음 앞 정관사 le · la)")[année](<3 Vocabulaire/3 Mots/A/année.md#snd-annee-c63b2d> "해, 년"), [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [mois](<3 Vocabulaire/3 Mots/M/mois.md#snd-mois-a3d51f> "달, 월") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [jour](<3 Vocabulaire/3 Mots/J/jour.md#snd-jour-7751a4> "날, 일") : AAAA-MM-JJ.** [🔊](Media/on-ecrit-l-annee-le-mois-et-le-jour-aaaa-b1ab59.m4a)
+> **[Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [né](<3 Vocabulaire/3 Mots/N/naître.md#snd-naitre-34e8d8> "naître · 태어나다") [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") 27 [novembre](<3 Vocabulaire/3 Mots/N/novembre.md#snd-novembre-732cad> "11월") 1974 = 1974-11-27.** [🔊](Media/je-suis-ne-le-27-novembre-1974-1974-11-2-680a44.m4a)
 > 🔢 Je suis né le vingt-sept novembre mille neuf cent soixante-quatorze = mille neuf cent soixante-quatorze, onze, vingt-sept.
-> **J'ai 45 ans.** [🔊](Media/j-ai-45-ans-4014e3.m4a)
+> **[J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") 45 [ans](<3 Vocabulaire/3 Mots/A/an.md#snd-ans-1298cb> "un an · 해, 살 (나이)").** [🔊](Media/j-ai-45-ans-4014e3.m4a)
 > 🔢 J'ai quarante-cinq ans.
 
 > [!abstract]- 번역
@@ -100,8 +100,8 @@ tags: [francisation, cours]
 
 ![[06 Temps et jours#생년월일 (la date de naissance)]]
 
-> **À voix haute, dites la date de naissance et l'âge de vos enfants, vos parents, vos frères et vos sœurs.** [🔊](Media/a-voix-haute-dites-la-date-de-naissance--393c7c.m4a)
-> **Écrivez leurs dates de naissance ici.** [🔊](Media/ecrivez-leurs-dates-de-naissance-ici-977926.m4a)
+> **[À](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [voix](<3 Vocabulaire/3 Mots/V/voix.md#snd-voix-7068f3> "목소리") haute, [dites](<3 Vocabulaire/3 Mots/D/dire.md#snd-dites-1158a2> "dire · 말하다") [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") [date](<3 Vocabulaire/3 Mots/D/date.md#snd-date-5fc732> "날짜") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [naissance](<3 Vocabulaire/3 Mots/N/naissance.md#snd-naissance-d932cb> "출생, 탄생") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [l'](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (모음 앞 정관사 le · la)")[âge](<3 Vocabulaire/3 Mots/A/âge.md#snd-age-bfb7c7> "나이") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [vos](<3 Vocabulaire/3 Mots/V/vos.md#snd-vos-aa3807> "당신의, 너희의 (복수 명사 앞)") [enfants](<3 Vocabulaire/3 Mots/E/enfant.md#snd-enfants-e28501> "un/une enfant · 아이, 자녀"), [vos](<3 Vocabulaire/3 Mots/V/vos.md#snd-vos-aa3807> "당신의, 너희의 (복수 명사 앞)") [parents](<3 Vocabulaire/3 Mots/P/parent.md#snd-parents-c68ad9> "un parent · 부모 (한 사람)"), [vos](<3 Vocabulaire/3 Mots/V/vos.md#snd-vos-aa3807> "당신의, 너희의 (복수 명사 앞)") [frères](<3 Vocabulaire/3 Mots/F/frère.md#snd-freres-151a11> "un frère · 형제 (형·오빠·남동생)") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [vos](<3 Vocabulaire/3 Mots/V/vos.md#snd-vos-aa3807> "당신의, 너희의 (복수 명사 앞)") [sœurs](<3 Vocabulaire/3 Mots/S/sœur.md#snd-surs-536125> "une sœur · 자매 (언니·누나·여동생)").** [🔊](Media/a-voix-haute-dites-la-date-de-naissance--393c7c.m4a)
+> **[Écrivez](<3 Vocabulaire/3 Mots/E/écrire.md#snd-ecrivez-2a1e9b> "écrire · 쓰다") [leurs](<3 Vocabulaire/3 Mots/L/leurs.md#snd-leurs-388fcf> "그들의 (복수 명사 앞)") [dates](<3 Vocabulaire/3 Mots/D/date.md#snd-dates-7877ad> "une date · 날짜") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [naissance](<3 Vocabulaire/3 Mots/N/naissance.md#snd-naissance-d932cb> "출생, 탄생") [ici](<3 Vocabulaire/3 Mots/I/ici.md#snd-ici-9ee592> "여기").** [🔊](Media/ecrivez-leurs-dates-de-naissance-ici-977926.m4a)
 
 > [!abstract]- 번역
 > **À voix haute, dites la date de naissance et l'âge de vos enfants, vos parents, vos frères et vos sœurs.** → 자녀, 부모님, 형제자매의 생년월일과 나이를 소리 내어 말하세요.

@@ -6,12 +6,14 @@ tags: [francisation, vocabulaire, situation]
 aliases: [인사와 작별 인사]
 ---
 ## 만날 때
+
 | 존댓말 (formel +) | 반말 (informel –) |
 |---|---|
 | Bonjour madame / monsieur ! | [[salut\|Salut !]] · [[allo\|Allo !]] 🍁 |
 | [[Bonsoir monsieur\|Bonsoir monsieur !]] | [[coucou\|Coucou !]] (아주 친한 사이) |
 
 ## 안부 묻기
+
 | 존댓말 | 반말 |
 |---|---|
 | [[Comment allez-vous\|Comment allez-vous ?]] | [[Comment vas-tu\|Comment vas-tu ?]] · Comment ça va ? · Ça va ? |
@@ -24,6 +26,7 @@ aliases: [인사와 작별 인사]
 - 질문이 tu면 대답도 **toi**, 질문이 vous면 대답도 **vous**로 되물어요.
 
 ## 헤어질 때 (Prendre congé)
+
 | 언제 다시 봐요? | 표현 |
 |---|---|
 | 언제든 | [[Au revoir !\|Au revoir !]] · [[À bientôt\|À bientôt !]] · [[À la prochaine\|À la prochaine !]] |
@@ -38,6 +41,7 @@ aliases: [인사와 작별 인사]
 - [[Je m'appelle Didier. D-I-D-I-E-R|Je m'appelle Didier. D-I-D-I-E-R.]] → [[s'appeler|s'appeler]] · [[épeler|épeler]]
 
 ## 문장 목록
+
 | 문장 | 뜻 |
 |---|---|
 | [[Comment vas-tu\|Comment vas-tu ?]] [🔊](Media/comment-vas-tu-f8ca96.m4a) | 어떻게 지내? (반말) |

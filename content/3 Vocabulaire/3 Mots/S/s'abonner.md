@@ -42,6 +42,7 @@ aliases: ["sabonner"]
 **English** · to subscribe, to sign up
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | je m'abonne | [🔊 ʒə mabɔn](Media/je-m-abonne-c09aad.m4a) | 나는 가입한다 |

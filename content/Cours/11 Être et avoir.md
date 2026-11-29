@@ -32,46 +32,46 @@ tags: [francisation, cours]
 > [!example]- être 예문 (19)
 > | 문장 | 쓰임 |
 > |---|---|
-> | Je suis chinoise. [🔊](Media/je-suis-chinoise-6909d8.m4a) | identité · 정체 |
-> | Je suis iranien. [🔊](Media/je-suis-iranien-d457e6.m4a) | identité · 정체 |
-> | Je suis étudiante. [🔊](Media/je-suis-etudiante-a68c4d.m4a) | identité · 정체 |
-> | Je suis érythréenne. [🔊](Media/je-suis-erythreenne-9b731c.m4a) | identité · 정체 |
-> | Nous sommes le 25 novembre aujourd'hui. [🔊](Media/nous-sommes-le-25-novembre-aujourd-hui-db7006.m4a) | situation · 상황 · 장소 |
-> | Je suis une femme. [🔊](Media/je-suis-une-femme-29df61.m4a) | identité · 정체 |
-> | Nous sommes de bons amis. [🔊](Media/nous-sommes-de-bons-amis-2b9551.m4a) | état · 상태 |
-> | Elle est célibataire. [🔊](Media/elle-est-celibataire-babe52.m4a) | état · 상태 |
-> | Ils sont à Montréal. [🔊](Media/ils-sont-a-montreal-56ab3c.m4a) | situation · 상황 · 장소 |
-> | Je suis marié(e). [🔊](Media/je-suis-marie-e-4aa954.m4a) | état · 상태 |
-> | Je suis malade. [🔊](Media/je-suis-malade-94918b.m4a) | état · 상태 |
-> | Tu es très belle. [🔊](Media/tu-es-tres-belle-115efc.m4a) | description · 묘사 |
-> | Je suis peintre. [🔊](Media/je-suis-peintre-3345ef.m4a) | identité · 정체 |
-> | Elle est au travail. [🔊](Media/elle-est-au-travail-19a9e3.m4a) | situation · 상황 · 장소 |
-> | Je suis physiothérapeute. [🔊](Media/je-suis-physiotherapeute-0cb613.m4a) | identité · 정체 |
-> | Nous sommes étudiants. [🔊](Media/nous-sommes-etudiants-5a15a9.m4a) | identité · 정체 |
-> | Je suis cheffe cuisinière. [🔊](Media/je-suis-cheffe-cuisiniere-a65909.m4a) | identité · 정체 |
-> | Nous sommes voisins. [🔊](Media/nous-sommes-voisins-d90f60.m4a) | situation · 상황 · 장소 |
-> | Je suis contente. [🔊](Media/je-suis-contente-1602b2.m4a) | état · 상태 |
+> | [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [chinoise](<3 Vocabulaire/3 Mots/C/chinois.md#snd-chinoise-a81bd6> "중국 사람, 중국어"). [🔊](Media/je-suis-chinoise-6909d8.m4a) | identité · 정체 |
+> | [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [iranien](<3 Vocabulaire/3 Mots/I/iranien.md#snd-iranien-add134> "이란 사람"). [🔊](Media/je-suis-iranien-d457e6.m4a) | identité · 정체 |
+> | [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [étudiante](<3 Vocabulaire/3 Mots/E/étudiant.md#snd-etudiante-cb87b8> "학생 (대학생)"). [🔊](Media/je-suis-etudiante-a68c4d.m4a) | identité · 정체 |
+> | [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") érythréenne. [🔊](Media/je-suis-erythreenne-9b731c.m4a) | identité · 정체 |
+> | [Nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") [sommes](<3 Vocabulaire/3 Mots/E/être.md#snd-sommes-ff5480> "être · ~이다, 있다") [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") 25 [novembre](<3 Vocabulaire/3 Mots/N/novembre.md#snd-novembre-732cad> "11월") [aujourd'hui](<3 Vocabulaire/3 Mots/A/aujourd'hui.md#snd-aujourd-hui-874ced> "오늘"). [🔊](Media/nous-sommes-le-25-novembre-aujourd-hui-db7006.m4a) | situation · 상황 · 장소 |
+> | [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [une](<3 Vocabulaire/3 Mots/U/un.md#snd-une-92df19> "un · 1, 한, 하나 (부정관사)") [femme](<3 Vocabulaire/3 Mots/F/femme.md#snd-femme-9c2918> "여자, 아내"). [🔊](Media/je-suis-une-femme-29df61.m4a) | identité · 정체 |
+> | [Nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") [sommes](<3 Vocabulaire/3 Mots/E/être.md#snd-sommes-ff5480> "être · ~이다, 있다") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [bons](<3 Vocabulaire/3 Mots/B/bon.md#snd-bons-1ccb09> "bon(ne) · 좋은, 맛있는") [amis](<3 Vocabulaire/3 Mots/A/ami.md#snd-amis-5ffc23> "un(e) ami(e) · 친구"). [🔊](Media/nous-sommes-de-bons-amis-2b9551.m4a) | état · 상태 |
+> | [Elle](<3 Vocabulaire/3 Mots/E/elle.md#snd-elle-1aec34> "그녀는") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [célibataire](<3 Vocabulaire/3 Mots/C/célibataire.md#snd-celibataire-f1bc64> "미혼의, 싱글"). [🔊](Media/elle-est-celibataire-babe52.m4a) | état · 상태 |
+> | [Ils](<3 Vocabulaire/3 Mots/I/ils.md#snd-ils-f86d49> "그들은") [sont](<3 Vocabulaire/3 Mots/E/être.md#snd-sont-2a9d03> "être · ~이다, 있다") [à](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [Montréal](<3 Vocabulaire/3 Mots/M/Montréal.md#snd-montreal-e1dfd1> "몬트리올 (도시)"). [🔊](Media/ils-sont-a-montreal-56ab3c.m4a) | situation · 상황 · 장소 |
+> | [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [marié](<3 Vocabulaire/3 Mots/M/marié.md#snd-marie-e49c65> "결혼한 (기혼)")(e). [🔊](Media/je-suis-marie-e-4aa954.m4a) | état · 상태 |
+> | [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") malade. [🔊](Media/je-suis-malade-94918b.m4a) | état · 상태 |
+> | [Tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") [es](<3 Vocabulaire/3 Mots/E/être.md#snd-es-12470f> "être · ~이다, 있다") [très](<3 Vocabulaire/3 Mots/T/très.md#snd-tres-9a2a96> "매우, 아주") [belle](<3 Vocabulaire/3 Mots/B/beau.md#snd-belle-3feb2d> "아름다운, 멋진"). [🔊](Media/tu-es-tres-belle-115efc.m4a) | description · 묘사 |
+> | [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") peintre. [🔊](Media/je-suis-peintre-3345ef.m4a) | identité · 정체 |
+> | [Elle](<3 Vocabulaire/3 Mots/E/elle.md#snd-elle-1aec34> "그녀는") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [au](<3 Vocabulaire/3 Mots/A/à.md#snd-au-8bcc25> "à · ~에, ~에서, ~로") travail. [🔊](Media/elle-est-au-travail-19a9e3.m4a) | situation · 상황 · 장소 |
+> | [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") physiothérapeute. [🔊](Media/je-suis-physiotherapeute-0cb613.m4a) | identité · 정체 |
+> | [Nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") [sommes](<3 Vocabulaire/3 Mots/E/être.md#snd-sommes-ff5480> "être · ~이다, 있다") [étudiants](<3 Vocabulaire/3 Mots/E/étudiant.md#snd-etudiants-3a1439> "un(e) étudiant(e) · 학생 (대학생)"). [🔊](Media/nous-sommes-etudiants-5a15a9.m4a) | identité · 정체 |
+> | [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") cheffe [cuisinière](<3 Vocabulaire/3 Mots/C/cuisinier.md#snd-cuisiniere-3ea4cf> "요리사"). [🔊](Media/je-suis-cheffe-cuisiniere-a65909.m4a) | identité · 정체 |
+> | [Nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") [sommes](<3 Vocabulaire/3 Mots/E/être.md#snd-sommes-ff5480> "être · ~이다, 있다") voisins. [🔊](Media/nous-sommes-voisins-d90f60.m4a) | situation · 상황 · 장소 |
+> | [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") contente. [🔊](Media/je-suis-contente-1602b2.m4a) | état · 상태 |
 
 > [!example]- avoir 예문 (17)
 > | 문장 | 쓰임 |
 > |---|---|
-> | J'ai un livre. [🔊](Media/j-ai-un-livre-69aa01.m4a) | possession · 소유 |
-> | J'ai sommeil. [🔊](Media/j-ai-sommeil-783f9a.m4a) | sensation · 느낌 |
-> | Nous avons faim. [🔊](Media/nous-avons-faim-c5c219.m4a) | sensation · 느낌 |
-> | J'ai une bouteille orange. [🔊](Media/j-ai-une-bouteille-orange-51cc91.m4a) | possession · 소유 |
-> | J'ai un stylo. [🔊](Media/j-ai-un-stylo-dec749.m4a) | possession · 소유 |
-> | Il a cinq ans. [🔊](Media/il-a-cinq-ans-1b6447.m4a) | âge · 나이 |
-> | J'ai mal à la gorge. [🔊](Media/j-ai-mal-a-la-gorge-4b78c2.m4a) | sensation · 느낌 |
-> | Tu as une belle maison. [🔊](Media/tu-as-une-belle-maison-c13a37.m4a) | possession · 소유 |
-> | J'ai soixante-douze ans. [🔊](Media/j-ai-soixante-douze-ans-fae034.m4a) | âge · 나이 |
-> | J'ai soif. [🔊](Media/j-ai-soif-b96874.m4a) | sensation · 느낌 |
-> | Elle a une voiture. [🔊](Media/elle-a-une-voiture-be7b3f.m4a) | possession · 소유 |
-> | J'ai un cellulaire. [🔊](Media/j-ai-un-cellulaire-f41f10.m4a) | possession · 소유 |
-> | J'ai une bouteille d'eau. [🔊](Media/j-ai-une-bouteille-d-eau-51cb44.m4a) | possession · 소유 |
-> | J'ai deux guitares. [🔊](Media/j-ai-deux-guitares-999d22.m4a) | possession · 소유 |
-> | J'ai un chapeau. [🔊](Media/j-ai-un-chapeau-4f16af.m4a) | possession · 소유 |
-> | Elle a un chien. [🔊](Media/elle-a-un-chien-2a37e1.m4a) | possession · 소유 |
-> | J'ai un chat. [🔊](Media/j-ai-un-chat-be4620.m4a) | possession · 소유 |
+> | [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") livre. [🔊](Media/j-ai-un-livre-69aa01.m4a) | possession · 소유 |
+> | [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") sommeil. [🔊](Media/j-ai-sommeil-783f9a.m4a) | sensation · 느낌 |
+> | [Nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") [avons](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avons-e5aac0> "avoir · 가지다, 있다") [faim](<3 Vocabulaire/3 Mots/F/faim.md#snd-faim-23b2dd> "배고픔"). [🔊](Media/nous-avons-faim-c5c219.m4a) | sensation · 느낌 |
+> | [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [une](<3 Vocabulaire/3 Mots/U/un.md#snd-une-92df19> "un · 1, 한, 하나 (부정관사)") bouteille orange. [🔊](Media/j-ai-une-bouteille-orange-51cc91.m4a) | possession · 소유 |
+> | [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") stylo. [🔊](Media/j-ai-un-stylo-dec749.m4a) | possession · 소유 |
+> | [Il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") [a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다") [cinq](<3 Vocabulaire/3 Mots/C/cinq.md#snd-cinq-bfe30f> "5") [ans](<3 Vocabulaire/3 Mots/A/an.md#snd-ans-1298cb> "un an · 해, 살 (나이)"). [🔊](Media/il-a-cinq-ans-1b6447.m4a) | âge · 나이 |
+> | [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") mal [à](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") gorge. [🔊](Media/j-ai-mal-a-la-gorge-4b78c2.m4a) | sensation · 느낌 |
+> | [Tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") [as](<3 Vocabulaire/3 Mots/A/avoir.md#snd-as-f970e2> "avoir · 가지다, 있다") [une](<3 Vocabulaire/3 Mots/U/un.md#snd-une-92df19> "un · 1, 한, 하나 (부정관사)") [belle](<3 Vocabulaire/3 Mots/B/beau.md#snd-belle-3feb2d> "아름다운, 멋진") [maison](<3 Vocabulaire/3 Mots/M/maison.md#snd-maison-1f2e01> "집"). [🔊](Media/tu-as-une-belle-maison-c13a37.m4a) | possession · 소유 |
+> | [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [soixante](<3 Vocabulaire/3 Mots/S/soixante.md#snd-soixante-101866> "60")-[douze](<3 Vocabulaire/3 Mots/D/douze.md#snd-douze-e3ca7f> "12") [ans](<3 Vocabulaire/3 Mots/A/an.md#snd-ans-1298cb> "un an · 해, 살 (나이)"). [🔊](Media/j-ai-soixante-douze-ans-fae034.m4a) | âge · 나이 |
+> | [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [soif](<3 Vocabulaire/3 Mots/S/soif.md#snd-soif-7d4fc7> "목마름"). [🔊](Media/j-ai-soif-b96874.m4a) | sensation · 느낌 |
+> | [Elle](<3 Vocabulaire/3 Mots/E/elle.md#snd-elle-1aec34> "그녀는") [a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다") [une](<3 Vocabulaire/3 Mots/U/un.md#snd-une-92df19> "un · 1, 한, 하나 (부정관사)") voiture. [🔊](Media/elle-a-une-voiture-be7b3f.m4a) | possession · 소유 |
+> | [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [cellulaire](<3 Vocabulaire/3 Mots/C/cellulaire.md#snd-cellulaire-805d08> "휴대전화"). [🔊](Media/j-ai-un-cellulaire-f41f10.m4a) | possession · 소유 |
+> | [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [une](<3 Vocabulaire/3 Mots/U/un.md#snd-une-92df19> "un · 1, 한, 하나 (부정관사)") bouteille [d'](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "de · ~에서 (출신), ~의")[eau](<3 Vocabulaire/3 Mots/E/eau.md#snd-eau-d7ebc8> "물"). [🔊](Media/j-ai-une-bouteille-d-eau-51cb44.m4a) | possession · 소유 |
+> | [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [deux](<3 Vocabulaire/3 Mots/D/deux.md#snd-deux-f83815> "2") [guitares](<3 Vocabulaire/3 Mots/G/guitare.md#snd-guitares-54720d> "une guitare · 기타 (악기)"). [🔊](Media/j-ai-deux-guitares-999d22.m4a) | possession · 소유 |
+> | [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") chapeau. [🔊](Media/j-ai-un-chapeau-4f16af.m4a) | possession · 소유 |
+> | [Elle](<3 Vocabulaire/3 Mots/E/elle.md#snd-elle-1aec34> "그녀는") [a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") chien. [🔊](Media/elle-a-un-chien-2a37e1.m4a) | possession · 소유 |
+> | [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") chat. [🔊](Media/j-ai-un-chat-be4620.m4a) | possession · 소유 |
 
 ### Capsule grammaticale · être와 avoir
 
@@ -90,12 +90,13 @@ elle · on은 il과 같은 모양, elles는 ils와 같은 모양이에요.
 
 ### Être ou avoir ? · être냐 avoir냐
 
-> **Choisissez le bon verbe au présent : être ou avoir ?** [🔊](Media/choisissez-le-bon-verbe-au-present-etre--404c35.m4a)
+> **[Choisissez](<3 Vocabulaire/3 Mots/C/choisir.md#snd-choisissez-ee66de> "choisir · 고르다") [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [bon](<3 Vocabulaire/3 Mots/B/bon.md#snd-bon-c7f86e> "좋은, 맛있는") [verbe](<3 Vocabulaire/3 Mots/V/verbe.md#snd-verbe-4d1352> "동사") [au](<3 Vocabulaire/3 Mots/A/à.md#snd-au-8bcc25> "à · ~에, ~에서, ~로") [présent](<3 Vocabulaire/3 Mots/P/présent.md#snd-present-ac6660> "출석한, 있는, 현재의") : [être](<3 Vocabulaire/3 Mots/E/être.md#snd-etre-1e529d> "~이다, 있다") [ou](<3 Vocabulaire/3 Mots/O/ou.md#snd-ou-583eb7> "또는, 아니면") [avoir](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avoir-f6d928> "가지다, 있다") ?** [🔊](Media/choisissez-le-bon-verbe-au-present-etre--404c35.m4a)
 
 > [!abstract]- 번역
 > 현재형으로 알맞은 동사를 고르세요: être일까요, avoir일까요?
 
 **J'ai / Je suis**
+
 | 문장 | 뜻 |
 |---|---|
 | 1. ___ Québécois. | 나는 퀘벡 사람이에요. |
@@ -105,6 +106,7 @@ elle · on은 il과 같은 모양, elles는 ils와 같은 모양이에요.
 | 5. ___ peur. | 나는 무서워요. |
 
 **Il a / Il est**
+
 | 문장 | 뜻 |
 |---|---|
 | 1. ___ 35 ans. | 그는 35살이에요. |
@@ -114,6 +116,7 @@ elle · on은 il과 같은 모양, elles는 ils와 같은 모양이에요.
 | 5. ___ deux filles. | 그는 딸이 둘 있어요. |
 
 **Tu as / Tu es**
+
 | 문장 | 뜻 |
 |---|---|
 | 1. ___ Chinoise. | 너는 중국 사람(여)이야. |
@@ -123,6 +126,7 @@ elle · on은 il과 같은 모양, elles는 ils와 같은 모양이에요.
 | 5. ___ froid. | 너는 추워. |
 
 **Vous avez / Vous êtes**
+
 | 문장 | 뜻 |
 |---|---|
 | 1. ___ un ordinateur. | 당신은 컴퓨터가 있어요. |
@@ -133,7 +137,7 @@ elle · on은 il과 같은 모양, elles는 ils와 같은 모양이에요.
 
 ### Complétez les phrases · 문장 완성
 
-> **Complétez les phrases avec les mots suivants.** [🔊](Media/completez-les-phrases-avec-les-mots-suiv-d7621d.m4a)
+> **[Complétez](<3 Vocabulaire/3 Mots/C/compléter.md#snd-completez-338dae> "compléter · 채우다, 완성하다") [les](<3 Vocabulaire/3 Mots/L/les.md#snd-les-3f816a> "그 (복수 정관사)") phrases [avec](<3 Vocabulaire/3 Mots/A/avec.md#snd-avec-ba36fe> "~와 함께") [les](<3 Vocabulaire/3 Mots/L/les.md#snd-les-3f816a> "그 (복수 정관사)") [mots](<3 Vocabulaire/3 Mots/M/mot.md#snd-mots-70d28e> "un mot · 단어, 낱말") suivants.** [🔊](Media/completez-les-phrases-avec-les-mots-suiv-d7621d.m4a)
 
 > [!abstract]- 번역
 > 다음 단어로 문장을 완성하세요.

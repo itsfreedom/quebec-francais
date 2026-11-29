@@ -40,6 +40,7 @@ aliases: []
 **English** · Japanese
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | japonaise | [🔊 ʒapɔnɛz](Media/japonaise-4281b8.m4a) | 여성형 |

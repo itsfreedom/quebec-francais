@@ -39,6 +39,7 @@ un vendeur [🔊 œ̃ vɑ̃dœʁ](Media/un-vendeur-c25849.m4a) · les vendeurs [
 **English** · salesperson
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | vendeuse | [🔊 vɑ̃døz](Media/vendeuse-59b07e.m4a) | 여성형 |

@@ -39,6 +39,7 @@ aliases: []
 **English** · Irish
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | irlandaise | [🔊 iʁlɑ̃dɛz](Media/irlandaise-cfca03.m4a) | 여성형 |

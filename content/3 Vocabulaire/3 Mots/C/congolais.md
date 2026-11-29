@@ -39,6 +39,7 @@ aliases: []
 **English** · Congolese · ≈ *Congolese* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | congolaise | [🔊 kɔ̃ɡɔlɛz](Media/congolaise-0c0b46.m4a) | 여성형 |

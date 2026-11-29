@@ -39,6 +39,7 @@ un chanteur [🔊 œ̃ ʃɑ̃tœʁ](Media/un-chanteur-b6f39c.m4a) · les chanteu
 **English** · singer
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | chanteuse | [🔊 ʃɑ̃tøz](Media/chanteuse-4fbe04.m4a) | 여성형 |

@@ -13,6 +13,7 @@ aliases: [Tu et vous, tu vous, 반말 존댓말, informel formel]
 - 관공서나 학교 사무실에서는 항상 **vous**를 써요.
 
 ## 같은 질문, 두 가지 말투
+
 | tu (반말) | vous (존댓말) | 뜻 |
 |---|---|---|
 | Quel est **ton** nom ? | Quel est **votre** nom ? | 이름이 뭐예요? |

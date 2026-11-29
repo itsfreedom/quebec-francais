@@ -41,6 +41,7 @@ aliases: []
 **English** · first
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | première | [🔊 pʁəmjɛʁ](Media/premiere-818bbb.m4a) | 여성형 |

@@ -39,6 +39,7 @@ un réalisateur [🔊 œ̃ ʁealizatœʁ](Media/un-realisateur-fe78e1.m4a) · le
 **English** · film director
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | réalisatrice | [🔊 ʁealizatʁis](Media/realisatrice-fd8bcd.m4a) | 여성형 |

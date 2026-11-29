@@ -37,8 +37,8 @@ tags: [francisation, cours]
 
 **앉으라고 할 때**: [[s'asseoir]]
 
-> **Assieds-toi !** [🔊](Media/assieds-toi-9ac7c6.m4a)
-> **Assois-toi !** [🔊](Media/assois-toi-1bdfd9.m4a)
+> **[Assieds-toi](<3 Vocabulaire/3 Mots/S/s'asseoir.md#snd-assieds-toi-ea89b1> "s'asseoir · 앉다") !** [🔊](Media/assieds-toi-9ac7c6.m4a)
+> **[Assois-toi](<3 Vocabulaire/3 Mots/S/s'asseoir.md#snd-assois-toi-9c6e64> "s'asseoir · 앉다") !** [🔊](Media/assois-toi-1bdfd9.m4a)
 
 > [!abstract]- 번역
 > **Assieds-toi !** → 앉아! (표준)
@@ -46,14 +46,14 @@ tags: [francisation, cours]
 
 **철자 묻기**: [[épeler]] (철자를 말하다)
 
-> **Comment ça s'écrit ?** [🔊](Media/comment-ca-s-ecrit-d513c5.m4a)
+> **[Comment](<3 Vocabulaire/3 Mots/C/comment.md#snd-comment-06d4cd> "어떻게") [ça](<3 Vocabulaire/3 Mots/C/ça.md#snd-ca-25596d> "그것, 이것") [s'écrit](<3 Vocabulaire/3 Mots/E/écrire.md#snd-ecrit-35792a> "écrire · 쓰다") ?** [🔊](Media/comment-ca-s-ecrit-d513c5.m4a)
 
 > [!abstract]- 번역
 > 어떻게 써요? (이름 철자를 물을 때)
 
 ### 📋 Enquête · 동료 4명 인터뷰
 
-> **Posez ces questions à au moins 4 collègues.** [🔊](Media/posez-ces-questions-a-au-moins-4-collegu-2e89c6.m4a)
+> **[Posez](<3 Vocabulaire/3 Mots/P/poser.md#snd-posez-98acbf> "poser · (질문을) 하다, 놓다") [ces](<3 Vocabulaire/3 Mots/C/ces.md#snd-ces-9d89e2> "이, 그 (복수)") [questions](<3 Vocabulaire/3 Mots/Q/question.md#snd-questions-478669> "une question · 질문") [à](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [au moins](<3 Vocabulaire/3 Mots/A/au moins.md#snd-au-moins-0e6297> "적어도, 최소한") 4 [collègues](<3 Vocabulaire/3 Mots/C/collègue.md#snd-collegues-7c261f> "un/une collègue · 동료, 같은 반 친구").** [🔊](Media/posez-ces-questions-a-au-moins-4-collegu-2e89c6.m4a)
 > 🔢 Posez ces questions à au moins quatre collègues.
 
 > [!abstract]- 번역
@@ -65,10 +65,10 @@ tags: [francisation, cours]
 4. Vous parlez **quelles** langues ? — Je parle …
 5. Vous habitez où ? — J'habite **à** + ville / **dans** + arrondissement / **sur** + rue
 
-> **Vous habitez où ?** [🔊](Media/vous-habitez-ou-d53551.m4a)
-> **J'habite à Montréal.** [🔊](Media/j-habite-a-montreal-52d30a.m4a)
-> **J'habite dans l'arrondissement Ville-Marie.** [🔊](Media/j-habite-dans-l-arrondissement-ville-mar-69a45c.m4a)
-> **J'habite sur la rue Sainte-Catherine.** [🔊](Media/j-habite-sur-la-rue-sainte-catherine-cef1ba.m4a)
+> **[Vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") [habitez](<3 Vocabulaire/3 Mots/H/habiter.md#snd-habitez-546627> "habiter · 살다, 거주하다") [où](<3 Vocabulaire/3 Mots/O/où.md#snd-ou-5ac527> "어디") ?** [🔊](Media/vous-habitez-ou-d53551.m4a)
+> **[J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[habite](<3 Vocabulaire/3 Mots/H/habiter.md#snd-habite-d1d111> "habiter · 살다, 거주하다") [à](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [Montréal](<3 Vocabulaire/3 Mots/M/Montréal.md#snd-montreal-e1dfd1> "몬트리올 (도시)").** [🔊](Media/j-habite-a-montreal-52d30a.m4a)
+> **[J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[habite](<3 Vocabulaire/3 Mots/H/habiter.md#snd-habite-d1d111> "habiter · 살다, 거주하다") [dans](<3 Vocabulaire/3 Mots/D/dans.md#snd-dans-ef8691> "~안에, ~에") [l'](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (모음 앞 정관사 le · la)")[arrondissement](<3 Vocabulaire/3 Mots/A/arrondissement.md#snd-arrondissement-98522c> "(도시의) 구, 행정 구역") [Ville](<3 Vocabulaire/3 Mots/V/ville.md#snd-ville-2e8bb9> "도시")-Marie.** [🔊](Media/j-habite-dans-l-arrondissement-ville-mar-69a45c.m4a)
+> **[J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[habite](<3 Vocabulaire/3 Mots/H/habiter.md#snd-habite-d1d111> "habiter · 살다, 거주하다") [sur](<3 Vocabulaire/3 Mots/S/sur.md#snd-sur-a587b1> "~위에, ~에 대해") [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") [rue](<3 Vocabulaire/3 Mots/R/rue.md#snd-rue-a7dc58> "길, 거리") Sainte-Catherine.** [🔊](Media/j-habite-sur-la-rue-sainte-catherine-cef1ba.m4a)
 
 > [!abstract]- 번역
 > **Vous habitez où ?** → 어디 살아요?
@@ -90,16 +90,18 @@ tags: [francisation, cours]
 
 ### 🗣 Se présenter
 
-> **A** : Bonjour ! [🔊](Media/bonjour-ab5579.m4a)
-> **B** : Bonjour ! [🔊](Media/bonjour-5bf65f.m4a)
-> **A** : Comment ça va ? [🔊](Media/comment-ca-va-0b1616.m4a)
-> **B** : Ça va bien, merci. Et vous ? [🔊](Media/ca-va-bien-merci-et-vous-ed642c.m4a)
-> **A** : Ça va très bien, merci. Comment tu t'appelles ? [🔊](Media/ca-va-tres-bien-merci-comment-tu-t-appel-9cb4f6.m4a)
+▶ 따라 해 보기
+
+> **A** : [Bonjour](<3 Vocabulaire/3 Mots/B/bonjour.md#snd-bonjour-f02368> "안녕하세요 (낮 인사)") ! [🔊](Media/bonjour-ab5579.m4a)
+> **B** : [Bonjour](<3 Vocabulaire/3 Mots/B/bonjour.md#snd-bonjour-f02368> "안녕하세요 (낮 인사)") ! [🔊](Media/bonjour-5bf65f.m4a)
+> **A** : [Comment](<3 Vocabulaire/3 Mots/C/comment.md#snd-comment-06d4cd> "어떻게") [ça](<3 Vocabulaire/3 Mots/C/ça.md#snd-ca-25596d> "그것, 이것") [va](<3 Vocabulaire/3 Mots/A/aller.md#snd-va-43b1cc> "aller · 가다") ? [🔊](Media/comment-ca-va-0b1616.m4a)
+> **B** : [Ça](<3 Vocabulaire/3 Mots/C/ça.md#snd-ca-25596d> "그것, 이것") [va](<3 Vocabulaire/3 Mots/A/aller.md#snd-va-43b1cc> "aller · 가다") [bien](<3 Vocabulaire/3 Mots/B/bien.md#snd-bien-67d6c2> "잘, 좋게"), [merci](<3 Vocabulaire/3 Mots/M/merci.md#snd-merci-8e105c> "고마워요"). [Et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") ? [🔊](Media/ca-va-bien-merci-et-vous-ed642c.m4a)
+> **A** : [Ça](<3 Vocabulaire/3 Mots/C/ça.md#snd-ca-25596d> "그것, 이것") [va](<3 Vocabulaire/3 Mots/A/aller.md#snd-va-43b1cc> "aller · 가다") [très](<3 Vocabulaire/3 Mots/T/très.md#snd-tres-9a2a96> "매우, 아주") [bien](<3 Vocabulaire/3 Mots/B/bien.md#snd-bien-67d6c2> "잘, 좋게"), [merci](<3 Vocabulaire/3 Mots/M/merci.md#snd-merci-8e105c> "고마워요"). [Comment](<3 Vocabulaire/3 Mots/C/comment.md#snd-comment-06d4cd> "어떻게") [tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") [t'appelles](<3 Vocabulaire/3 Mots/S/s'appeler.md#snd-t-appelles-c29b40> "s'appeler · 이름이 ~이다") ? [🔊](Media/ca-va-tres-bien-merci-comment-tu-t-appel-9cb4f6.m4a)
 > **B** : Je m'appelle Minsu. 🔊
-> **A** : Enchanté ! [🔊](Media/enchante-b7da9c.m4a)
-> **B** : Enchanté ! [🔊](Media/enchante-7a4d06.m4a)
-> **A** : De quel pays tu viens ? [🔊](Media/de-quel-pays-tu-viens-c6511e.m4a)
-> **B** : Je viens de la Corée. [🔊](Media/je-viens-de-la-coree-ca05a0.m4a)
+> **A** : [Enchanté](<3 Vocabulaire/3 Mots/E/enchanté.md#snd-enchante-fd4027> "만나서 반가워요") ! [🔊](Media/enchante-b7da9c.m4a)
+> **B** : [Enchanté](<3 Vocabulaire/3 Mots/E/enchanté.md#snd-enchante-fd4027> "만나서 반가워요") ! [🔊](Media/enchante-7a4d06.m4a)
+> **A** : [De](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [pays](<3 Vocabulaire/3 Mots/P/pays.md#snd-pays-97a6d7> "나라") [tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") [viens](<3 Vocabulaire/3 Mots/V/venir.md#snd-viens-13c031> "venir · 오다") ? [🔊](Media/de-quel-pays-tu-viens-c6511e.m4a)
+> **B** : [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [viens](<3 Vocabulaire/3 Mots/V/venir.md#snd-viens-13c031> "venir · 오다") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") [Corée](<3 Vocabulaire/3 Mots/C/Corée.md#snd-coree-c77986> "한국"). [🔊](Media/je-viens-de-la-coree-ca05a0.m4a)
 
 > [!abstract]- 번역
 > **A** : 안녕하세요!
@@ -115,9 +117,9 @@ tags: [francisation, cours]
 
 ### 🗣 Présentations · 동료 소개하기
 
-> **Mon premier collègue s'appelle… / Ma première collègue s'appelle…** [🔊](Media/mon-premier-collegue-s-appelle-ma-premie-5a302b.m4a)
-> **Il est… Elle est… Il parle… Elle habite…** [🔊](Media/il-est-elle-est-il-parle-elle-habite-6b06c4.m4a)
-> **Mon deuxième / troisième / quatrième collègue s'appelle…** [🔊](Media/mon-deuxieme-troisieme-quatrieme-collegu-689e3a.m4a)
+> **[Mon](<3 Vocabulaire/3 Mots/M/mon.md#snd-mon-197639> "나의 (남성 명사 앞)") [premier](<3 Vocabulaire/3 Mots/P/premier.md#snd-premier-7168f8> "첫 번째의") [collègue](<3 Vocabulaire/3 Mots/C/collègue.md#snd-collegue-30e6eb> "동료, 같은 반 친구") [s'appelle](<3 Vocabulaire/3 Mots/S/s'appeler.md#snd-s-appelle-2991a9> "s'appeler · 이름이 ~이다")… / [Ma](<3 Vocabulaire/3 Mots/M/mon.md#snd-ma-b74df3> "나의 (남성 명사 앞)") [première](<3 Vocabulaire/3 Mots/P/premier.md#snd-premiere-818bbb> "첫 번째의") [collègue](<3 Vocabulaire/3 Mots/C/collègue.md#snd-collegue-30e6eb> "동료, 같은 반 친구") [s'appelle](<3 Vocabulaire/3 Mots/S/s'appeler.md#snd-s-appelle-2991a9> "s'appeler · 이름이 ~이다")…** [🔊](Media/mon-premier-collegue-s-appelle-ma-premie-5a302b.m4a)
+> **[Il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다")… [Elle](<3 Vocabulaire/3 Mots/E/elle.md#snd-elle-1aec34> "그녀는") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다")… [Il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") [parle](<3 Vocabulaire/3 Mots/P/parler.md#snd-parle-dd0c3a> "parler · 말하다")… [Elle](<3 Vocabulaire/3 Mots/E/elle.md#snd-elle-1aec34> "그녀는") [habite](<3 Vocabulaire/3 Mots/H/habiter.md#snd-habite-d1d111> "habiter · 살다, 거주하다")…** [🔊](Media/il-est-elle-est-il-parle-elle-habite-6b06c4.m4a)
+> **[Mon](<3 Vocabulaire/3 Mots/M/mon.md#snd-mon-197639> "나의 (남성 명사 앞)") [deuxième](<3 Vocabulaire/3 Mots/D/deuxième.md#snd-deuxieme-0d69c6> "두 번째의") / [troisième](<3 Vocabulaire/3 Mots/T/troisième.md#snd-troisieme-659349> "세 번째의") / [quatrième](<3 Vocabulaire/3 Mots/Q/quatrième.md#snd-quatrieme-4519c5> "네 번째의") [collègue](<3 Vocabulaire/3 Mots/C/collègue.md#snd-collegue-30e6eb> "동료, 같은 반 친구") [s'appelle](<3 Vocabulaire/3 Mots/S/s'appeler.md#snd-s-appelle-2991a9> "s'appeler · 이름이 ~이다")…** [🔊](Media/mon-deuxieme-troisieme-quatrieme-collegu-689e3a.m4a)
 
 > [!abstract]- 번역
 > **Mon premier collègue s'appelle… / Ma première collègue s'appelle…** → 내 첫 번째 동료(남 / 여)의 이름은 …예요.

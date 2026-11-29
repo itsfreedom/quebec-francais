@@ -17,6 +17,7 @@ aliases: [Negation, Négation, 부정문, ne pas]
 > Je sais pas. (몰라요) → [[05 Accent québécois|Accent québécois]]
 
 ## 다른 부정 (Agir 듣기)
+
 | 모양 | 뜻 | 예 |
 |---|---|---|
 | ne … **pas** | ~ 않다 | Ce **n'**est **pas** 20 minutes. |

@@ -11,6 +11,7 @@ tags: [agir]
 - A = 학생(나), B = 안내 담당
 
 ## 예습: 운영 시간 묻기
+
 | 질문 (A) | 대답 (B) |
 |---|---|
 | À quelle heure ouvre la coop? | Ça ouvre à 9 h. / Vers 7 h 30. |
@@ -21,6 +22,7 @@ tags: [agir]
 | Quand se termine le cours? | Ça se termine le 15 décembre. |
 
 ## 예습: 위치 묻기
+
 | 질문 (A) | 대답 (B) |
 |---|---|
 | Je cherche la salle d'exercices. | C'est en haut / en bas. |

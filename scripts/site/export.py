@@ -15,7 +15,7 @@ def site_audio(t):
     return t
 def plain_audio(t):
     return AUD.sub(lambda m:f'[{m.group(1)}]',t)
-DAY={os.path.basename(d):f'{os.path.basename(d)[:4]}-{os.path.basename(d)[4:6]}-{os.path.basename(d)[6:]}' for d in glob.glob(f'{V}/5 Cours/*/2026*') if os.path.isdir(d)}   # 수업 날짜 → 사이트 날짜 페이지
+DAY={os.path.basename(d):f'{os.path.basename(d)[:4]}-{os.path.basename(d)[4:6]}-{os.path.basename(d)[6:]}' for d in glob.glob(f'{V}/5 Cours/_Archive/*/2026*') if os.path.isdir(d)}   # 수업 날짜 → 사이트 날짜 페이지
 def fix_common(t):
     t=re.sub(r'```dataview.*?```','',t,flags=re.S)
     t=re.sub(r'(?m)^#flashcards/\S+\s*$','',t)
@@ -38,14 +38,14 @@ def run():
             rel=os.path.relpath(p,V); out=f'{Q}/{rel}'
             os.makedirs(os.path.dirname(out),exist_ok=True)
             open(out,'w').write(fix_common(open(p).read()))
-    # 수업 = 주제별 페이지 (볼트 5 Cours/Thèmes, theme.py가 만듦) → 사이트 Cours/ (2026-11-29)
+    # 수업 = 주제별 페이지 (볼트 5 Cours/NN 이름.md, theme.py가 만듦 · 날짜 노트는 5 Cours/_Archive) → 사이트 Cours/ (2026-11-29)
     # 날짜별 수업 노트는 볼트에만 두고 사이트로 안 보내요 (내용이 여러 날 되풀이돼서 헷갈려요)
     sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
     import daypage
     from blogmake import NAME
     os.makedirs(f'{Q}/Cours/자료',exist_ok=True)
     themes=[]
-    for p in sorted(glob.glob(f'{V}/5 Cours/Thèmes/*.md')):
+    for p in sorted(glob.glob(f'{V}/5 Cours/*.md')):
         t=open(p).read()
         for a_,b_ in NAME: t=t.replace(a_,b_)
         t=re.sub(r'(?m)^.*\[\[[^\]]*_정답[^\]]*\]\].*\n?','',t)   # 정답 링크 줄
@@ -54,7 +54,7 @@ def run():
         for pdf in re.findall(r'\[\[([^\]|]+\.(?:pdf|pptx))',t):   # 선생님 이름 없는 파일 이름으로 올려요: 20261124_YiLing_X.pdf → 20261124_X.pdf
             pn=TEACHER.sub(r'\1_',pdf); rb=f'{V}/5 Cours/자료/pdf/{pn}'   # 사진 PDF는 글자 문서로 다시 만든 것을 올려요 (볼트 _Tools/notes/pdf_rebuild.py)
             if os.path.exists(rb): shutil.copy(rb,f'{Q}/Cours/자료/{pn}'); continue
-            for f in glob.glob(f'{V}/5 Cours/*/*/{glob.escape(pdf)}'): shutil.copy(f,f'{Q}/Cours/자료/'+pn)
+            for f in glob.glob(f'{V}/5 Cours/_Archive/*/*/{glob.escape(pdf)}'): shutil.copy(f,f'{Q}/Cours/자료/'+pn)
         t=TEACHER.sub(r'\1_',t)
         open(f'{Q}/Cours/{os.path.basename(p)}','w').write(fix_common(t))
         m=re.search(r'(?m)^title:\s*"?(.*?)"?\s*$',t)

@@ -22,8 +22,8 @@ tags: [francisation, cours]
 
 ### Le défi · 도전
 
-> **Vous pouvez compter en français ?** [🔊](Media/vous-pouvez-compter-en-francais-acc54d.m4a)
-> **En groupe, trouvez les chiffres et les nombres en français dans la liste !** [🔊](Media/en-groupe-trouvez-les-chiffres-et-les-no-15000e.m4a)
+> **[Vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") [pouvez](<3 Vocabulaire/3 Mots/P/pouvoir.md#snd-pouvez-1eddc5> "pouvoir · ~할 수 있다") [compter](<3 Vocabulaire/3 Mots/C/compter.md#snd-compter-873545> "세다, 숫자를 세다") [en](<3 Vocabulaire/3 Mots/E/en.md#snd-en-9cfefe> "~에(서), ~로 (언어 · 달)") [français](<3 Vocabulaire/3 Mots/F/français.md#snd-francais-616e89> "프랑스어, 프랑스의") ?** [🔊](Media/vous-pouvez-compter-en-francais-acc54d.m4a)
+> **[En](<3 Vocabulaire/3 Mots/E/en.md#snd-en-9cfefe> "~에(서), ~로 (언어 · 달)") [groupe](<3 Vocabulaire/3 Mots/G/groupe.md#snd-groupe-6b0ada> "그룹, 무리"), trouvez [les](<3 Vocabulaire/3 Mots/L/les.md#snd-les-3f816a> "그 (복수 정관사)") [chiffres](<3 Vocabulaire/3 Mots/C/chiffre.md#snd-chiffres-bf2d4c> "un chiffre · 숫자 (0~9 한 자리)") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [les](<3 Vocabulaire/3 Mots/L/les.md#snd-les-3f816a> "그 (복수 정관사)") [nombres](<3 Vocabulaire/3 Mots/N/nombre.md#snd-nombres-b5d904> "un nombre · 수") [en](<3 Vocabulaire/3 Mots/E/en.md#snd-en-9cfefe> "~에(서), ~로 (언어 · 달)") [français](<3 Vocabulaire/3 Mots/F/français.md#snd-francais-616e89> "프랑스어, 프랑스의") [dans](<3 Vocabulaire/3 Mots/D/dans.md#snd-dans-ef8691> "~안에, ~에") [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") liste !** [🔊](Media/en-groupe-trouvez-les-chiffres-et-les-no-15000e.m4a)
 
 > [!abstract]- 번역
 > **Vous pouvez compter en français ?** → 불어로 숫자를 셀 수 있어요?
@@ -36,8 +36,8 @@ tags: [francisation, cours]
 
 ### L'usage · 언제 쓰나
 
-> **On utilise les chiffres et les nombres pour les quantités, les numéros de téléphone, les adresses, les dates, etc.** [🔊](Media/on-utilise-les-chiffres-et-les-nombres-p-1dab86.m4a)
-> **Le nombre 152 (cent cinquante-deux) est composé de trois chiffres : 1, 5 et 2.** [🔊](Media/le-nombre-152-cent-cinquante-deux-est-co-17cd5a.m4a)
+> **[On](<3 Vocabulaire/3 Mots/O/on.md#snd-on-ed2b5c> "우리는 (말할 때), 사람들은") utilise [les](<3 Vocabulaire/3 Mots/L/les.md#snd-les-3f816a> "그 (복수 정관사)") [chiffres](<3 Vocabulaire/3 Mots/C/chiffre.md#snd-chiffres-bf2d4c> "un chiffre · 숫자 (0~9 한 자리)") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [les](<3 Vocabulaire/3 Mots/L/les.md#snd-les-3f816a> "그 (복수 정관사)") [nombres](<3 Vocabulaire/3 Mots/N/nombre.md#snd-nombres-b5d904> "un nombre · 수") [pour](<3 Vocabulaire/3 Mots/P/pour.md#snd-pour-37670f> "~을 위해, ~동안, ~로") [les](<3 Vocabulaire/3 Mots/L/les.md#snd-les-3f816a> "그 (복수 정관사)") quantités, [les](<3 Vocabulaire/3 Mots/L/les.md#snd-les-3f816a> "그 (복수 정관사)") [numéros](<3 Vocabulaire/3 Mots/N/numéro.md#snd-numeros-2001e1> "un numéro · 번호") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [téléphone](<3 Vocabulaire/3 Mots/T/téléphone.md#snd-telephone-210a95> "전화"), [les](<3 Vocabulaire/3 Mots/L/les.md#snd-les-3f816a> "그 (복수 정관사)") [adresses](<3 Vocabulaire/3 Mots/A/adresse.md#snd-adresses-1430d4> "une adresse · 주소"), [les](<3 Vocabulaire/3 Mots/L/les.md#snd-les-3f816a> "그 (복수 정관사)") [dates](<3 Vocabulaire/3 Mots/D/date.md#snd-dates-7877ad> "une date · 날짜"), etc.** [🔊](Media/on-utilise-les-chiffres-et-les-nombres-p-1dab86.m4a)
+> **[Le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [nombre](<3 Vocabulaire/3 Mots/N/nombre.md#snd-nombre-7a6758> "수") 152 ([cent](<3 Vocabulaire/3 Mots/C/cent.md#snd-cent-2d95b1> "100") [cinquante](<3 Vocabulaire/3 Mots/C/cinquante.md#snd-cinquante-f58059> "50")-[deux](<3 Vocabulaire/3 Mots/D/deux.md#snd-deux-f83815> "2")) [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") composé [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [trois](<3 Vocabulaire/3 Mots/T/trois.md#snd-trois-df8091> "3") [chiffres](<3 Vocabulaire/3 Mots/C/chiffre.md#snd-chiffres-bf2d4c> "un chiffre · 숫자 (0~9 한 자리)") : 1, 5 [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") 2.** [🔊](Media/le-nombre-152-cent-cinquante-deux-est-co-17cd5a.m4a)
 > 🔢 Le nombre cent cinquante-deux (cent cinquante-deux) est composé de trois chiffres : un, cinq et deux.
 
 > [!abstract]- 번역
@@ -47,9 +47,9 @@ tags: [francisation, cours]
 > [!tip] chiffre · nombre
 > **chiffre** = 0~9 한 자리 숫자 · **nombre** = 그 숫자들로 만든 수 (152 …)
 
-> **En général, dans un texte, on écrit les nombres de 0 à 10 en lettres.** [🔊](Media/en-general-dans-un-texte-on-ecrit-les-no-1f888d.m4a)
+> **[En](<3 Vocabulaire/3 Mots/E/en.md#snd-en-9cfefe> "~에(서), ~로 (언어 · 달)") général, [dans](<3 Vocabulaire/3 Mots/D/dans.md#snd-dans-ef8691> "~안에, ~에") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") texte, [on](<3 Vocabulaire/3 Mots/O/on.md#snd-on-ed2b5c> "우리는 (말할 때), 사람들은") [écrit](<3 Vocabulaire/3 Mots/E/écrire.md#snd-ecrit-35792a> "écrire · 쓰다") [les](<3 Vocabulaire/3 Mots/L/les.md#snd-les-3f816a> "그 (복수 정관사)") [nombres](<3 Vocabulaire/3 Mots/N/nombre.md#snd-nombres-b5d904> "un nombre · 수") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") 0 [à](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") 10 [en](<3 Vocabulaire/3 Mots/E/en.md#snd-en-9cfefe> "~에(서), ~로 (언어 · 달)") [lettres](<3 Vocabulaire/3 Mots/L/lettre.md#snd-lettres-897483> "une lettre · 글자, 편지").** [🔊](Media/en-general-dans-un-texte-on-ecrit-les-no-1f888d.m4a)
 > 🔢 En général, dans un texte, on écrit les nombres de zéro à dix en lettres.
-> **Mary a neuf ans d'expérience.** [🔊](Media/mary-a-neuf-ans-d-experience-7b3ae8.m4a)
+> **Mary [a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다") [neuf](<3 Vocabulaire/3 Mots/N/neuf.md#snd-neuf-dc0b8b> "9") [ans](<3 Vocabulaire/3 Mots/A/an.md#snd-ans-1298cb> "un an · 해, 살 (나이)") [d'](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "de · ~에서 (출신), ~의")expérience.** [🔊](Media/mary-a-neuf-ans-d-experience-7b3ae8.m4a)
 
 > [!abstract]- 번역
 > **En général, dans un texte, on écrit les nombres de 0 à 10 en lettres.** → 보통 글에서는 0~10을 글자로 써요.
@@ -165,7 +165,7 @@ tags: [francisation, cours]
 
 ### Les nombres · 숫자
 
-> **Écoutez et répétez les nombres à voix haute.** [🔊](Media/ecoutez-et-repetez-les-nombres-a-voix-ha-2fe1ef.m4a)
+> **[Écoutez](<3 Vocabulaire/3 Mots/E/écouter.md#snd-ecoutez-1ae2e7> "écouter · 듣다") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [répétez](<3 Vocabulaire/3 Mots/R/répéter.md#snd-repetez-ccf1a9> "répéter · 따라 하다, 반복하다") [les](<3 Vocabulaire/3 Mots/L/les.md#snd-les-3f816a> "그 (복수 정관사)") [nombres](<3 Vocabulaire/3 Mots/N/nombre.md#snd-nombres-b5d904> "un nombre · 수") [à](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [voix](<3 Vocabulaire/3 Mots/V/voix.md#snd-voix-7068f3> "목소리") haute.** [🔊](Media/ecoutez-et-repetez-les-nombres-a-voix-ha-2fe1ef.m4a)
 
 > [!abstract]- 번역
 > 수를 듣고 소리 내어 따라 하세요.
@@ -186,17 +186,17 @@ tags: [francisation, cours]
 > 70 = 60 + 10 (soixante-dix) · 80 = 4 × 20 (quatre-vingts) · 90 = 4 × 20 + 10 (quatre-vingt-dix)
 > 21, 31, 41 … 71에만 **et**가 들어가요: vingt **et** un, soixante **et** onze
 
-> **Quel est votre âge ?** [🔊](Media/quel-est-votre-age-2f74b5.m4a)
+> **[Quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [votre](<3 Vocabulaire/3 Mots/V/votre.md#snd-votre-8982fd> "당신의") [âge](<3 Vocabulaire/3 Mots/A/âge.md#snd-age-bfb7c7> "나이") ?** [🔊](Media/quel-est-votre-age-2f74b5.m4a)
 
 > [!abstract]- 번역
 > 나이가 어떻게 되세요?
 
 ### Les numéros de téléphone · 전화번호
 
-> **Au Canada, les numéros de téléphone ont 10 chiffres.** [🔊](Media/au-canada-les-numeros-de-telephone-ont-1-aeb36e.m4a)
+> **[Au](<3 Vocabulaire/3 Mots/A/à.md#snd-au-8bcc25> "à · ~에, ~에서, ~로") [Canada](<3 Vocabulaire/3 Mots/C/Canada.md#snd-canada-c2aada> "캐나다"), [les](<3 Vocabulaire/3 Mots/L/les.md#snd-les-3f816a> "그 (복수 정관사)") [numéros](<3 Vocabulaire/3 Mots/N/numéro.md#snd-numeros-2001e1> "un numéro · 번호") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [téléphone](<3 Vocabulaire/3 Mots/T/téléphone.md#snd-telephone-210a95> "전화") [ont](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ont-826371> "avoir · 가지다, 있다") 10 [chiffres](<3 Vocabulaire/3 Mots/C/chiffre.md#snd-chiffres-bf2d4c> "un chiffre · 숫자 (0~9 한 자리)").** [🔊](Media/au-canada-les-numeros-de-telephone-ont-1-aeb36e.m4a)
 > 🔢 Au Canada, les numéros de téléphone ont dix chiffres.
-> **L'indicatif régional est composé de trois chiffres.** [🔊](Media/l-indicatif-regional-est-compose-de-troi-3e2657.m4a)
-> **Il est possible de grouper les quatre derniers chiffres.** [🔊](Media/il-est-possible-de-grouper-les-quatre-de-f18af0.m4a)
+> **[L'](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (모음 앞 정관사 le · la)")[indicatif régional](<3 Vocabulaire/3 Mots/I/indicatif régional.md#snd-indicatif-regional-c688ac> "지역 번호") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") composé [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [trois](<3 Vocabulaire/3 Mots/T/trois.md#snd-trois-df8091> "3") [chiffres](<3 Vocabulaire/3 Mots/C/chiffre.md#snd-chiffres-bf2d4c> "un chiffre · 숫자 (0~9 한 자리)").** [🔊](Media/l-indicatif-regional-est-compose-de-troi-3e2657.m4a)
+> **[Il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") possible [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") grouper [les](<3 Vocabulaire/3 Mots/L/les.md#snd-les-3f816a> "그 (복수 정관사)") [quatre](<3 Vocabulaire/3 Mots/Q/quatre.md#snd-quatre-2c862e> "4") [derniers](<3 Vocabulaire/3 Mots/D/dernier.md#snd-derniers-f41a1f> "dernier / dernière · 마지막의") [chiffres](<3 Vocabulaire/3 Mots/C/chiffre.md#snd-chiffres-bf2d4c> "un chiffre · 숫자 (0~9 한 자리)").** [🔊](Media/il-est-possible-de-grouper-les-quatre-de-f18af0.m4a)
 
 > [!abstract]- 번역
 > **Au Canada, les numéros de téléphone ont 10 chiffres.** → 캐나다 전화번호는 10자리예요.
@@ -204,8 +204,8 @@ tags: [francisation, cours]
 > **Il est possible de grouper les quatre derniers chiffres.** → 마지막 4자리는 두 개씩 묶어 읽어도 돼요.
 
 예: **418 657-2600, poste 119**
-> **quatre un huit, six cinq sept, deux six zéro zéro, poste cent dix-neuf** [🔊](Media/quatre-un-huit-six-cinq-sept-deux-six-ze-8d6980.m4a)
-> **quatre un huit, six cinq sept, vingt-six zéro zéro** [🔊](Media/quatre-un-huit-six-cinq-sept-vingt-six-z-730147.m4a)
+> **[quatre](<3 Vocabulaire/3 Mots/Q/quatre.md#snd-quatre-2c862e> "4") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [huit](<3 Vocabulaire/3 Mots/H/huit.md#snd-huit-0a753c> "8"), [six](<3 Vocabulaire/3 Mots/S/six.md#snd-six-f52b5e> "6") [cinq](<3 Vocabulaire/3 Mots/C/cinq.md#snd-cinq-bfe30f> "5") [sept](<3 Vocabulaire/3 Mots/S/sept.md#snd-sept-abd0df> "7"), [deux](<3 Vocabulaire/3 Mots/D/deux.md#snd-deux-f83815> "2") [six](<3 Vocabulaire/3 Mots/S/six.md#snd-six-f52b5e> "6") [zéro](<3 Vocabulaire/3 Mots/Z/zéro.md#snd-zero-9b9a02> "0") [zéro](<3 Vocabulaire/3 Mots/Z/zéro.md#snd-zero-9b9a02> "0"), [poste](<3 Vocabulaire/3 Mots/P/poste.md#snd-poste-fbf270> "(전화) 내선 번호") [cent](<3 Vocabulaire/3 Mots/C/cent.md#snd-cent-2d95b1> "100") [dix](<3 Vocabulaire/3 Mots/D/dix.md#snd-dix-569c81> "10")-[neuf](<3 Vocabulaire/3 Mots/N/neuf.md#snd-neuf-dc0b8b> "9")** [🔊](Media/quatre-un-huit-six-cinq-sept-deux-six-ze-8d6980.m4a)
+> **[quatre](<3 Vocabulaire/3 Mots/Q/quatre.md#snd-quatre-2c862e> "4") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [huit](<3 Vocabulaire/3 Mots/H/huit.md#snd-huit-0a753c> "8"), [six](<3 Vocabulaire/3 Mots/S/six.md#snd-six-f52b5e> "6") [cinq](<3 Vocabulaire/3 Mots/C/cinq.md#snd-cinq-bfe30f> "5") [sept](<3 Vocabulaire/3 Mots/S/sept.md#snd-sept-abd0df> "7"), [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20")-[six](<3 Vocabulaire/3 Mots/S/six.md#snd-six-f52b5e> "6") [zéro](<3 Vocabulaire/3 Mots/Z/zéro.md#snd-zero-9b9a02> "0") [zéro](<3 Vocabulaire/3 Mots/Z/zéro.md#snd-zero-9b9a02> "0")** [🔊](Media/quatre-un-huit-six-cinq-sept-vingt-six-z-730147.m4a)
 
 > [!abstract]- 번역
 > **quatre un huit, six cinq sept, deux six zéro zéro, poste cent dix-neuf** → 한 자리씩 읽기
@@ -224,17 +224,17 @@ tags: [francisation, cours]
 | 주 | **la province** [🔊](Media/la-province-36b0b6.m4a) |
 | 우편번호 | **le code postal** [🔊](Media/le-code-postal-7b95b7.m4a) |
 
-#### 🏠 une maison [🔊](Media/une-maison-770823.m4a)
+#### 🏠 [une](<3 Vocabulaire/3 Mots/U/un.md#snd-une-92df19> "un · 1, 한, 하나 (부정관사)") [maison](<3 Vocabulaire/3 Mots/M/maison.md#snd-maison-1f2e01> "집") [🔊](Media/une-maison-770823.m4a)
 > 24, promenade Sussex · Ottawa (Ont.) K1M 1M4
 
 번지 24 → **vingt-quatre** [🔊](Media/vingt-quatre-d535ad.m4a)
 
-#### 🏢 un immeuble à logements [🔊](Media/un-immeuble-a-logements-c04dd4.m4a)
+#### 🏢 [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [immeuble](<3 Vocabulaire/3 Mots/I/immeuble.md#snd-immeuble-281a5a> "건물") [à](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [logements](<3 Vocabulaire/3 Mots/L/logement.md#snd-logements-7215a0> "un logement · 집, 주택 (한 세대)") [🔊](Media/un-immeuble-a-logements-c04dd4.m4a)
 > 255, av. Laurier Ouest, app. 3 · Montréal (Qc) H2V 2K1
 
 번지 255 → **deux cinq cinq** [🔊](Media/deux-cinq-cinq-b2ccc0.m4a) 또는 **deux cent cinquante-cinq** [🔊](Media/deux-cent-cinquante-cinq-2124f3.m4a)
 
-#### 🏬 un immeuble de bureaux [🔊](Media/un-immeuble-de-bureaux-35fe58.m4a)
+#### 🏬 [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [immeuble](<3 Vocabulaire/3 Mots/I/immeuble.md#snd-immeuble-281a5a> "건물") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [bureaux](<3 Vocabulaire/3 Mots/B/bureau.md#snd-bureaux-695607> "un bureau · 사무실, 책상") [🔊](Media/un-immeuble-de-bureaux-35fe58.m4a)
 > 1535, ch. Ste-Foy, bureau 330 · Québec (Qc) G1S 2P1
 
 번지 1535 → **quinze, trente-cinq** [🔊](Media/quinze-trente-cinq-4abe92.m4a) 또는 **mille cinq cent trente-cinq** [🔊](Media/mille-cinq-cent-trente-cinq-890591.m4a)

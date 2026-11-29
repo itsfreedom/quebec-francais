@@ -50,6 +50,7 @@ aliases: []
 **English** · to like, to love
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | j'aime | [🔊 ʒɛm](Media/j-aime-fc2b74.m4a) | 나는 좋아한다 |

@@ -39,6 +39,7 @@ aliases: []
 **English** · Somali · ≈ *Somali* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | somalienne | [🔊 sɔmaljɛn](Media/somalienne-b4277f.m4a) | 여성형 |

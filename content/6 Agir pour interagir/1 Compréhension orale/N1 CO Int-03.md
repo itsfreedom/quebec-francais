@@ -10,6 +10,7 @@ tags: [agir]
 - 원본: [활동지](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/mod/resource/view.php?id=526)
 
 ## 예습
+
 | vous (여러분/존댓말) | tu (너) | 뜻 |
 |---|---|---|
 | Écoutez. | Écoute. | 들으세요 |
@@ -31,27 +32,27 @@ tags: [agir]
 <video controls preload="metadata" playsinline width="100%" src="https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/pluginfile.php/212/mod_resource/content/1/N1_CO_Int-03.mp4"></video>
 
 > [!quote]- 스크립트 (불어)
-> **A** : Bonjour, madame.
-> **B** : Bonjour, entrez, entrez. Fermez la porte, s'il vous plaît.
-> **B** : Comment ça va? Ça va bien?
-> **A** : Ça va bien, merci, et vous?
-> **B** : Oui, ça va très bien. Asseyez-vous.
-> **B** : C'est quoi votre nom, déjà?
+> **A** : [Bonjour](<3 Vocabulaire/3 Mots/B/bonjour.md> "안녕하세요 (낮 인사)"), [madame](<3 Vocabulaire/3 Mots/M/madame.md> "~씨, 부인 (여성 존칭)").
+> **B** : [Bonjour](<3 Vocabulaire/3 Mots/B/bonjour.md> "안녕하세요 (낮 인사)"), [entrez](<3 Vocabulaire/3 Mots/E/entrer.md> "entrer · 들어가다, 들어오다"), [entrez](<3 Vocabulaire/3 Mots/E/entrer.md> "entrer · 들어가다, 들어오다"). [Fermez](<3 Vocabulaire/3 Mots/F/fermer.md> "fermer · 닫다, (휴대폰을) 끄다") [la](<3 Vocabulaire/3 Mots/L/le.md> "그 (여성 정관사)") [porte](<3 Vocabulaire/3 Mots/P/porte.md> "문"), [s'il vous plaît](<3 Vocabulaire/3 Mots/S/s'il vous plaît.md> "부탁합니다, ~해 주세요").
+> **B** : [Comment](<3 Vocabulaire/3 Mots/C/comment.md> "어떻게") [ça](<3 Vocabulaire/3 Mots/C/ça.md> "그것, 이것") [va](<3 Vocabulaire/3 Mots/A/aller.md> "aller · 가다")? [Ça](<3 Vocabulaire/3 Mots/C/ça.md> "그것, 이것") [va](<3 Vocabulaire/3 Mots/A/aller.md> "aller · 가다") [bien](<3 Vocabulaire/3 Mots/B/bien.md> "잘, 좋게")?
+> **A** : [Ça](<3 Vocabulaire/3 Mots/C/ça.md> "그것, 이것") [va](<3 Vocabulaire/3 Mots/A/aller.md> "aller · 가다") [bien](<3 Vocabulaire/3 Mots/B/bien.md> "잘, 좋게"), [merci](<3 Vocabulaire/3 Mots/M/merci.md> "고마워요"), [et](<3 Vocabulaire/3 Mots/E/et.md> "그리고") [vous](<3 Vocabulaire/3 Mots/V/vous.md> "당신 (존댓말), 너희")?
+> **B** : [Oui](<3 Vocabulaire/3 Mots/O/oui.md> "네"), [ça](<3 Vocabulaire/3 Mots/C/ça.md> "그것, 이것") [va](<3 Vocabulaire/3 Mots/A/aller.md> "aller · 가다") [très](<3 Vocabulaire/3 Mots/T/très.md> "매우, 아주") [bien](<3 Vocabulaire/3 Mots/B/bien.md> "잘, 좋게"). [Asseyez](<3 Vocabulaire/3 Mots/S/s'asseoir.md> "s'asseoir · 앉다")-[vous](<3 Vocabulaire/3 Mots/V/vous.md> "당신 (존댓말), 너희").
+> **B** : [C'](<3 Vocabulaire/3 Mots/C/ce.md> "ce · 이것, 그것")[est](<3 Vocabulaire/3 Mots/E/être.md> "être · ~이다, 있다") [quoi](<3 Vocabulaire/3 Mots/Q/quoi.md> "무엇") [votre](<3 Vocabulaire/3 Mots/V/votre.md> "당신의") [nom](<3 Vocabulaire/3 Mots/N/nom.md> "이름"), [déjà](<3 Vocabulaire/3 Mots/D/déjà.md> "이미, 벌써 (… déjà? 뭐였더라?)")?
 > **A** : Liliana. Liliana Vargas.
-> **B** : Pardon, répétez, s'il vous plaît.
+> **B** : [Pardon](<3 Vocabulaire/3 Mots/P/pardon.md> "죄송해요, 뭐라고요?"), [répétez](<3 Vocabulaire/3 Mots/R/répéter.md> "répéter · 따라 하다, 반복하다"), [s'il vous plaît](<3 Vocabulaire/3 Mots/S/s'il vous plaît.md> "부탁합니다, ~해 주세요").
 > **A** : Liliana.
-> **B** : Ah oui, oui, je me rappelle, je me souviens. Vous avez une question pour moi?
-> **A** : Oui, je veux savoir : est-ce qu'il est trop tard pour faire l'inscription pour l'activité de (…)?
-> **B** : Ah non, non, non, aujourd'hui, c'est le dernier jour. Attendez. OK. Alors, épelez votre nom, s'il vous plaît.
+> **B** : Ah [oui](<3 Vocabulaire/3 Mots/O/oui.md> "네"), [oui](<3 Vocabulaire/3 Mots/O/oui.md> "네"), [je](<3 Vocabulaire/3 Mots/J/je.md> "나는") [me](<3 Vocabulaire/3 Mots/M/me.md> "나를, 나에게 (모음 앞 m')") [rappelle](<3 Vocabulaire/3 Mots/S/se rappeler.md> "se rappeler · 기억하다"), [je](<3 Vocabulaire/3 Mots/J/je.md> "나는") [me](<3 Vocabulaire/3 Mots/M/me.md> "나를, 나에게 (모음 앞 m')") [souviens](<3 Vocabulaire/3 Mots/S/se souvenir.md> "se souvenir · 기억하다"). [Vous](<3 Vocabulaire/3 Mots/V/vous.md> "당신 (존댓말), 너희") [avez](<3 Vocabulaire/3 Mots/A/avoir.md> "avoir · 가지다, 있다") [une](<3 Vocabulaire/3 Mots/U/un.md> "un · 1, 한, 하나 (부정관사)") [question](<3 Vocabulaire/3 Mots/Q/question.md> "질문") [pour](<3 Vocabulaire/3 Mots/P/pour.md> "~을 위해, ~동안, ~로") [moi](<3 Vocabulaire/3 Mots/M/moi.md> "나 (강조할 때)")?
+> **A** : [Oui](<3 Vocabulaire/3 Mots/O/oui.md> "네"), [je](<3 Vocabulaire/3 Mots/J/je.md> "나는") [veux](<3 Vocabulaire/3 Mots/V/vouloir.md> "vouloir · 원하다") [savoir](<3 Vocabulaire/3 Mots/S/savoir.md> "알다") : [est](<3 Vocabulaire/3 Mots/E/être.md> "être · ~이다, 있다")-[ce](<3 Vocabulaire/3 Mots/C/ce.md> "이것, 그것") [qu'](<3 Vocabulaire/3 Mots/Q/que.md> "que · ~라는 것, 무엇")[il](<3 Vocabulaire/3 Mots/I/il.md> "그는, (날씨 · 시간) 그것은") [est](<3 Vocabulaire/3 Mots/E/être.md> "être · ~이다, 있다") [trop](<3 Vocabulaire/3 Mots/T/trop.md> "너무") [tard](<3 Vocabulaire/3 Mots/T/tard.md> "늦게") [pour](<3 Vocabulaire/3 Mots/P/pour.md> "~을 위해, ~동안, ~로") [faire](<3 Vocabulaire/3 Mots/F/faire.md> "하다, 만들다") [l'](<3 Vocabulaire/3 Mots/L/le.md> "그 (모음 앞 정관사 le · la)")[inscription](<3 Vocabulaire/3 Mots/I/inscription.md> "등록") [pour](<3 Vocabulaire/3 Mots/P/pour.md> "~을 위해, ~동안, ~로") [l'](<3 Vocabulaire/3 Mots/L/le.md> "그 (모음 앞 정관사 le · la)")[activité](<3 Vocabulaire/3 Mots/A/activité.md> "활동") [de](<3 Vocabulaire/3 Mots/D/de.md> "~에서 (출신), ~의") (…)?
+> **B** : Ah [non](<3 Vocabulaire/3 Mots/N/non.md> "아니요"), [non](<3 Vocabulaire/3 Mots/N/non.md> "아니요"), [non](<3 Vocabulaire/3 Mots/N/non.md> "아니요"), [aujourd'hui](<3 Vocabulaire/3 Mots/A/aujourd'hui.md> "오늘"), [c'](<3 Vocabulaire/3 Mots/C/ce.md> "ce · 이것, 그것")[est](<3 Vocabulaire/3 Mots/E/être.md> "être · ~이다, 있다") [le](<3 Vocabulaire/3 Mots/L/le.md> "그 (남성 정관사)") [dernier](<3 Vocabulaire/3 Mots/D/dernier.md> "마지막의") [jour](<3 Vocabulaire/3 Mots/J/jour.md> "날, 일"). [Attendez](<3 Vocabulaire/3 Mots/A/attendre.md> "attendre · 기다리다"). OK. [Alors](<3 Vocabulaire/3 Mots/A/alors.md> "그럼, 자"), [épelez](<3 Vocabulaire/3 Mots/E/épeler.md> "épeler · 철자를 말하다") [votre](<3 Vocabulaire/3 Mots/V/votre.md> "당신의") [nom](<3 Vocabulaire/3 Mots/N/nom.md> "이름"), [s'il vous plaît](<3 Vocabulaire/3 Mots/S/s'il vous plaît.md> "부탁합니다, ~해 주세요").
 > **A** : L-I-L-I-A-N-A, V-A-R-G-A-S.
-> **B** : B comme « bonbon »?
-> **A** : Non, non, non. V comme « Venezuela ».
-> **B** : Ah, OK. Très bien. Donc, l'autobus part à 8 heures devant l'édifice.
-> **B** : Est-ce que c'est bon?
-> **A** : Oui, oui, oui. Merci, professeure.
-> **B** : De rien. Ça fait plaisir.
-> **A** : Au revoir. À demain.
-> **B** : Au revoir. À demain.
+> **B** : B [comme](<3 Vocabulaire/3 Mots/C/comme.md> "~처럼, ~듯이") « [bonbon](<3 Vocabulaire/3 Mots/B/bonbon.md> "사탕") »?
+> **A** : [Non](<3 Vocabulaire/3 Mots/N/non.md> "아니요"), [non](<3 Vocabulaire/3 Mots/N/non.md> "아니요"), [non](<3 Vocabulaire/3 Mots/N/non.md> "아니요"). V [comme](<3 Vocabulaire/3 Mots/C/comme.md> "~처럼, ~듯이") « [Venezuela](<3 Vocabulaire/3 Mots/V/Venezuela.md> "베네수엘라") ».
+> **B** : Ah, OK. [Très](<3 Vocabulaire/3 Mots/T/très.md> "매우, 아주") [bien](<3 Vocabulaire/3 Mots/B/bien.md> "잘, 좋게"). [Donc](<3 Vocabulaire/3 Mots/D/donc.md> "그러니까, 그래서"), [l'](<3 Vocabulaire/3 Mots/L/le.md> "그 (모음 앞 정관사 le · la)")[autobus](<3 Vocabulaire/3 Mots/A/autobus.md> "버스") [part](<3 Vocabulaire/3 Mots/P/partir.md> "partir · 떠나다, 출발하다") [à](<3 Vocabulaire/3 Mots/A/à.md> "~에, ~에서, ~로") [huit](<3 Vocabulaire/3 Mots/H/huit.md> "8") (8) [heures](<3 Vocabulaire/3 Mots/H/heure.md> "une heure · 시간, ~시") [devant](<3 Vocabulaire/3 Mots/D/devant.md> "~ 앞에") [l'](<3 Vocabulaire/3 Mots/L/le.md> "그 (모음 앞 정관사 le · la)")[édifice](<3 Vocabulaire/3 Mots/E/édifice.md> "건물").
+> **B** : [Est](<3 Vocabulaire/3 Mots/E/être.md> "être · ~이다, 있다")-[ce](<3 Vocabulaire/3 Mots/C/ce.md> "이것, 그것") [que](<3 Vocabulaire/3 Mots/Q/que.md> "~라는 것, 무엇") [c'](<3 Vocabulaire/3 Mots/C/ce.md> "ce · 이것, 그것")[est](<3 Vocabulaire/3 Mots/E/être.md> "être · ~이다, 있다") [bon](<3 Vocabulaire/3 Mots/B/bon.md> "좋은, 맛있는")?
+> **A** : [Oui](<3 Vocabulaire/3 Mots/O/oui.md> "네"), [oui](<3 Vocabulaire/3 Mots/O/oui.md> "네"), [oui](<3 Vocabulaire/3 Mots/O/oui.md> "네"). [Merci](<3 Vocabulaire/3 Mots/M/merci.md> "고마워요"), [professeure](<3 Vocabulaire/3 Mots/P/professeur.md> "선생님, 교수").
+> **B** : [De](<3 Vocabulaire/3 Mots/D/de.md> "~에서 (출신), ~의") [rien](<3 Vocabulaire/3 Mots/R/rien.md> "아무것도 (없다)"). [Ça](<3 Vocabulaire/3 Mots/C/ça.md> "그것, 이것") [fait](<3 Vocabulaire/3 Mots/F/faire.md> "faire · 하다, 만들다") [plaisir](<3 Vocabulaire/3 Mots/P/plaisir.md> "기쁨").
+> **A** : [Au revoir](<3 Vocabulaire/3 Mots/A/au revoir.md> "안녕히 가세요, 안녕히 계세요"). [À](<3 Vocabulaire/3 Mots/A/à.md> "~에, ~에서, ~로") [demain](<3 Vocabulaire/3 Mots/D/demain.md> "내일").
+> **B** : [Au revoir](<3 Vocabulaire/3 Mots/A/au revoir.md> "안녕히 가세요, 안녕히 계세요"). [À](<3 Vocabulaire/3 Mots/A/à.md> "~에, ~에서, ~로") [demain](<3 Vocabulaire/3 Mots/D/demain.md> "내일").
 
 > [!abstract]- 번역
 > **A** : 안녕하세요, 선생님.

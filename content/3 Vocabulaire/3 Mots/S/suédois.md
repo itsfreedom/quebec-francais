@@ -40,6 +40,7 @@ aliases: ["suedois"]
 **English** · Swedish
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | suédoise | [🔊 sɥedwaz](Media/suedoise-0f3d72.m4a) | 여성형 |

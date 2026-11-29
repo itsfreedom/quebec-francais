@@ -16,11 +16,11 @@ tags: [francisation, cours]
 
 ### 🗣 Les langues parlées · 할 줄 아는 언어
 
-> **Je ne parle pas français.** [🔊](Media/je-ne-parle-pas-francais-0651a2.m4a)
-> **Je parle un petit peu français.** [🔊](Media/je-parle-un-petit-peu-francais-94b407.m4a)
-> **Je parle bien français.** [🔊](Media/je-parle-bien-francais-5329c0.m4a)
-> **Je parle très bien français.** [🔊](Media/je-parle-tres-bien-francais-265102.m4a)
-> **Le français est ma langue maternelle.** [🔊](Media/le-francais-est-ma-langue-maternelle-5a34c4.m4a)
+> **[Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [ne](<3 Vocabulaire/3 Mots/N/ne.md#snd-ne-d4f917> "(ne … pas) ~아니다") [parle](<3 Vocabulaire/3 Mots/P/parler.md#snd-parle-dd0c3a> "parler · 말하다") [pas](<3 Vocabulaire/3 Mots/P/pas.md#snd-pas-cd0acf> "~아니다 (부정)") [français](<3 Vocabulaire/3 Mots/F/français.md#snd-francais-616e89> "프랑스어, 프랑스의").** [🔊](Media/je-ne-parle-pas-francais-0651a2.m4a)
+> **[Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [parle](<3 Vocabulaire/3 Mots/P/parler.md#snd-parle-dd0c3a> "parler · 말하다") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [petit](<3 Vocabulaire/3 Mots/P/petit.md#snd-petit-e3ab6d> "작은") [peu](<3 Vocabulaire/3 Mots/P/peu.md#snd-peu-a9539d> "조금, 별로") [français](<3 Vocabulaire/3 Mots/F/français.md#snd-francais-616e89> "프랑스어, 프랑스의").** [🔊](Media/je-parle-un-petit-peu-francais-94b407.m4a)
+> **[Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [parle](<3 Vocabulaire/3 Mots/P/parler.md#snd-parle-dd0c3a> "parler · 말하다") [bien](<3 Vocabulaire/3 Mots/B/bien.md#snd-bien-67d6c2> "잘, 좋게") [français](<3 Vocabulaire/3 Mots/F/français.md#snd-francais-616e89> "프랑스어, 프랑스의").** [🔊](Media/je-parle-bien-francais-5329c0.m4a)
+> **[Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [parle](<3 Vocabulaire/3 Mots/P/parler.md#snd-parle-dd0c3a> "parler · 말하다") [très](<3 Vocabulaire/3 Mots/T/très.md#snd-tres-9a2a96> "매우, 아주") [bien](<3 Vocabulaire/3 Mots/B/bien.md#snd-bien-67d6c2> "잘, 좋게") [français](<3 Vocabulaire/3 Mots/F/français.md#snd-francais-616e89> "프랑스어, 프랑스의").** [🔊](Media/je-parle-tres-bien-francais-265102.m4a)
+> **[Le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [français](<3 Vocabulaire/3 Mots/F/français.md#snd-francais-616e89> "프랑스어, 프랑스의") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [ma](<3 Vocabulaire/3 Mots/M/mon.md#snd-ma-b74df3> "나의 (남성 명사 앞)") [langue](<3 Vocabulaire/3 Mots/L/langue.md#snd-langue-092d72> "언어") [maternelle](<3 Vocabulaire/3 Mots/M/maternel.md#snd-maternelle-41849c> "어머니의").** [🔊](Media/le-francais-est-ma-langue-maternelle-5a34c4.m4a)
 
 > [!abstract]- 번역
 > **Je ne parle pas français.** → 프랑스어를 못 해요.
@@ -31,20 +31,20 @@ tags: [francisation, cours]
 
 ### ✏️ 11. Écoutez et classez · 수준별로 나누기
 
-> **Je ne parle pas beaucoup…** [🔊](Media/je-ne-parle-pas-beaucoup-b7e514.m4a)
-> **Je ne parle pas du tout…** [🔊](Media/je-ne-parle-pas-du-tout-b9bc8d.m4a)
-> **Je me débrouille bien en…** [🔊](Media/je-me-debrouille-bien-en-9b8dfd.m4a)
-> **Je ne parle pas très bien…** [🔊](Media/je-ne-parle-pas-tres-bien-b55af4.m4a)
-> **Je parle couramment…** [🔊](Media/je-parle-couramment-1410d6.m4a)
-> **J'ai un très bon niveau de…** [🔊](Media/j-ai-un-tres-bon-niveau-de-0054b8.m4a)
-> **Je ne parle pas un mot de…** [🔊](Media/je-ne-parle-pas-un-mot-de-27cf16.m4a)
-> **Je parle très bien…** [🔊](Media/je-parle-tres-bien-a4f820.m4a)
-> **Je baragouine le…** [🔊](Media/je-baragouine-le-207340.m4a)
-> **Ma langue maternelle est le…** [🔊](Media/ma-langue-maternelle-est-le-b94e38.m4a)
-> **Je parle un peu…** [🔊](Media/je-parle-un-peu-8ff37f.m4a)
-> **J'ai un excellent niveau de…** [🔊](Media/j-ai-un-excellent-niveau-de-bd8f00.m4a)
-> **Je ne parle pas…** [🔊](Media/je-ne-parle-pas-5274b7.m4a)
-> **Je parle bien…** [🔊](Media/je-parle-bien-03da61.m4a)
+> **[Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [ne](<3 Vocabulaire/3 Mots/N/ne.md#snd-ne-d4f917> "(ne … pas) ~아니다") [parle](<3 Vocabulaire/3 Mots/P/parler.md#snd-parle-dd0c3a> "parler · 말하다") [pas](<3 Vocabulaire/3 Mots/P/pas.md#snd-pas-cd0acf> "~아니다 (부정)") [beaucoup](<3 Vocabulaire/3 Mots/B/beaucoup.md#snd-beaucoup-e3aa4b> "많이")…** [🔊](Media/je-ne-parle-pas-beaucoup-b7e514.m4a)
+> **[Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [ne](<3 Vocabulaire/3 Mots/N/ne.md#snd-ne-d4f917> "(ne … pas) ~아니다") [parle](<3 Vocabulaire/3 Mots/P/parler.md#snd-parle-dd0c3a> "parler · 말하다") [pas](<3 Vocabulaire/3 Mots/P/pas.md#snd-pas-cd0acf> "~아니다 (부정)") [du](<3 Vocabulaire/3 Mots/D/du.md#snd-du-13a014> "~의, ~에서 (de + le)") [tout](<3 Vocabulaire/3 Mots/T/tout.md#snd-tout-8fee03> "모두, 전부")…** [🔊](Media/je-ne-parle-pas-du-tout-b9bc8d.m4a)
+> **[Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [me](<3 Vocabulaire/3 Mots/M/me.md#snd-me-ab86a1> "나를, 나에게 (모음 앞 m')") débrouille [bien](<3 Vocabulaire/3 Mots/B/bien.md#snd-bien-67d6c2> "잘, 좋게") [en](<3 Vocabulaire/3 Mots/E/en.md#snd-en-9cfefe> "~에(서), ~로 (언어 · 달)")…** [🔊](Media/je-me-debrouille-bien-en-9b8dfd.m4a)
+> **[Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [ne](<3 Vocabulaire/3 Mots/N/ne.md#snd-ne-d4f917> "(ne … pas) ~아니다") [parle](<3 Vocabulaire/3 Mots/P/parler.md#snd-parle-dd0c3a> "parler · 말하다") [pas](<3 Vocabulaire/3 Mots/P/pas.md#snd-pas-cd0acf> "~아니다 (부정)") [très](<3 Vocabulaire/3 Mots/T/très.md#snd-tres-9a2a96> "매우, 아주") [bien](<3 Vocabulaire/3 Mots/B/bien.md#snd-bien-67d6c2> "잘, 좋게")…** [🔊](Media/je-ne-parle-pas-tres-bien-b55af4.m4a)
+> **[Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [parle](<3 Vocabulaire/3 Mots/P/parler.md#snd-parle-dd0c3a> "parler · 말하다") [couramment](<3 Vocabulaire/3 Mots/C/couramment.md#snd-couramment-d5ccd5> "유창하게")…** [🔊](Media/je-parle-couramment-1410d6.m4a)
+> **[J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [très](<3 Vocabulaire/3 Mots/T/très.md#snd-tres-9a2a96> "매우, 아주") [bon](<3 Vocabulaire/3 Mots/B/bon.md#snd-bon-c7f86e> "좋은, 맛있는") [niveau](<3 Vocabulaire/3 Mots/N/niveau.md#snd-niveau-13febb> "수준, 레벨") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의")…** [🔊](Media/j-ai-un-tres-bon-niveau-de-0054b8.m4a)
+> **[Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [ne](<3 Vocabulaire/3 Mots/N/ne.md#snd-ne-d4f917> "(ne … pas) ~아니다") [parle](<3 Vocabulaire/3 Mots/P/parler.md#snd-parle-dd0c3a> "parler · 말하다") [pas](<3 Vocabulaire/3 Mots/P/pas.md#snd-pas-cd0acf> "~아니다 (부정)") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [mot](<3 Vocabulaire/3 Mots/M/mot.md#snd-mot-de8145> "단어, 낱말") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의")…** [🔊](Media/je-ne-parle-pas-un-mot-de-27cf16.m4a)
+> **[Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [parle](<3 Vocabulaire/3 Mots/P/parler.md#snd-parle-dd0c3a> "parler · 말하다") [très](<3 Vocabulaire/3 Mots/T/très.md#snd-tres-9a2a96> "매우, 아주") [bien](<3 Vocabulaire/3 Mots/B/bien.md#snd-bien-67d6c2> "잘, 좋게")…** [🔊](Media/je-parle-tres-bien-a4f820.m4a)
+> **[Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [baragouine](<3 Vocabulaire/3 Mots/B/baragouiner.md#snd-baragouine-3fe5ca> "baragouiner · (외국어를) 서툴게 하다") [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)")…** [🔊](Media/je-baragouine-le-207340.m4a)
+> **[Ma](<3 Vocabulaire/3 Mots/M/mon.md#snd-ma-b74df3> "나의 (남성 명사 앞)") [langue](<3 Vocabulaire/3 Mots/L/langue.md#snd-langue-092d72> "언어") [maternelle](<3 Vocabulaire/3 Mots/M/maternel.md#snd-maternelle-41849c> "어머니의") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)")…** [🔊](Media/ma-langue-maternelle-est-le-b94e38.m4a)
+> **[Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [parle](<3 Vocabulaire/3 Mots/P/parler.md#snd-parle-dd0c3a> "parler · 말하다") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [peu](<3 Vocabulaire/3 Mots/P/peu.md#snd-peu-a9539d> "조금, 별로")…** [🔊](Media/je-parle-un-peu-8ff37f.m4a)
+> **[J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [excellent](<3 Vocabulaire/3 Mots/E/excellent.md#snd-excellent-7a3af6> "아주 뛰어난") [niveau](<3 Vocabulaire/3 Mots/N/niveau.md#snd-niveau-13febb> "수준, 레벨") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의")…** [🔊](Media/j-ai-un-excellent-niveau-de-bd8f00.m4a)
+> **[Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [ne](<3 Vocabulaire/3 Mots/N/ne.md#snd-ne-d4f917> "(ne … pas) ~아니다") [parle](<3 Vocabulaire/3 Mots/P/parler.md#snd-parle-dd0c3a> "parler · 말하다") [pas](<3 Vocabulaire/3 Mots/P/pas.md#snd-pas-cd0acf> "~아니다 (부정)")…** [🔊](Media/je-ne-parle-pas-5274b7.m4a)
+> **[Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [parle](<3 Vocabulaire/3 Mots/P/parler.md#snd-parle-dd0c3a> "parler · 말하다") [bien](<3 Vocabulaire/3 Mots/B/bien.md#snd-bien-67d6c2> "잘, 좋게")…** [🔊](Media/je-parle-bien-03da61.m4a)
 
 > [!abstract]- 번역
 > **Je ne parle pas beaucoup…** → 많이는 못 해요…
@@ -85,9 +85,9 @@ Pas du tout = 0 · Un peu = 1 · Bien = 2 · Très bien = 3 · Langue maternelle
 
 | 질문 | 발음 | 뜻 |
 |---|---|---|
-| Quelle langue tu parles ? [🔊](Media/quelle-langue-tu-parles-78b27c.m4a) | [kɛl lɑ̃ɡ ty paʁl] | 무슨 언어 해? |
-| Quelle langue vous parlez ? [🔊](Media/quelle-langue-vous-parlez-90f42e.m4a) | [kɛl lɑ̃ɡ vu paʁle] | 무슨 언어를 하세요? |
-| Tu parles une autre langue ? [🔊](Media/tu-parles-une-autre-langue-737b76.m4a) | [ty paʁl yn otʁ lɑ̃ɡ] | 다른 언어도 해? |
+| [Quelle](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quelle-0cd04b> "어느, 무슨") [langue](<3 Vocabulaire/3 Mots/L/langue.md#snd-langue-092d72> "언어") [tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") [parles](<3 Vocabulaire/3 Mots/P/parler.md#snd-parles-cf4e43> "parler · 말하다") ? [🔊](Media/quelle-langue-tu-parles-78b27c.m4a) | [kɛl lɑ̃ɡ ty paʁl] | 무슨 언어 해? |
+| [Quelle](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quelle-0cd04b> "어느, 무슨") [langue](<3 Vocabulaire/3 Mots/L/langue.md#snd-langue-092d72> "언어") [vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") [parlez](<3 Vocabulaire/3 Mots/P/parler.md#snd-parlez-b82891> "parler · 말하다") ? [🔊](Media/quelle-langue-vous-parlez-90f42e.m4a) | [kɛl lɑ̃ɡ vu paʁle] | 무슨 언어를 하세요? |
+| [Tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") [parles](<3 Vocabulaire/3 Mots/P/parler.md#snd-parles-cf4e43> "parler · 말하다") [une](<3 Vocabulaire/3 Mots/U/un.md#snd-une-92df19> "un · 1, 한, 하나 (부정관사)") [autre](<3 Vocabulaire/3 Mots/A/autre.md#snd-autre-c8f538> "다른") [langue](<3 Vocabulaire/3 Mots/L/langue.md#snd-langue-092d72> "언어") ? [🔊](Media/tu-parles-une-autre-langue-737b76.m4a) | [ty paʁl yn otʁ lɑ̃ɡ] | 다른 언어도 해? |
 
 | 대답: Je parle … | 발음 | 뜻 |
 |---|---|---|

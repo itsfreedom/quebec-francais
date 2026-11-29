@@ -39,6 +39,7 @@ aliases: []
 **English** · to look at, to watch
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | regardez | [🔊 ʁəɡaʁde](Media/regardez-79ad3a.m4a) | 보세요 |

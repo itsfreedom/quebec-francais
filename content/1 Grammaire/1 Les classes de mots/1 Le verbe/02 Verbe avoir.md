@@ -25,6 +25,7 @@ aliases: [Verbe avoir, avoir 동사, être ou avoir]
 > - ils **ont** [ilzɔ̃] ≠ ils **sont** [il sɔ̃] (être). z 소리가 있으면 avoir예요.
 
 ## être 일까, avoir 일까?
+
 | être (~이다) | avoir (가지다) |
 |---|---|
 | 국적: Je **suis** Québécois. | 나이: Il **a** 35 ans. |
@@ -33,6 +34,7 @@ aliases: [Verbe avoir, avoir 동사, être ou avoir]
 | 신분: Je **suis** étudiante. | 질문: Il **a** une question. |
 
 ## 한국어로는 "~하다"인데 불어는 avoir
+
 | 불어 | 직역 | 뜻 |
 |---|---|---|
 | avoir [[faim]] | 배고픔을 가지다 | 배고프다 |

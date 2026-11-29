@@ -39,6 +39,7 @@ un danseur [🔊 œ̃ dɑ̃sœʁ](Media/un-danseur-c79421.m4a) · les danseurs [
 **English** · dancer · ≈ *dancer* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | danseuse | [🔊 dɑ̃søz](Media/danseuse-c8497b.m4a) | 여성형 |

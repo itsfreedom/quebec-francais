@@ -39,6 +39,7 @@ l'infirmier [🔊 lɛ̃fiʁmje](Media/l-infirmier-bcaeee.m4a) · un infirmier [�
 **English** · nurse
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | infirmière | [🔊 ɛ̃fiʁmjɛʁ](Media/infirmiere-edea64.m4a) | 여성형 |

@@ -39,6 +39,7 @@ aliases: []
 **English** · Laotian · ≈ *Laotian* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | laotienne | [🔊 laɔsjɛn](Media/laotienne-d1a6fb.m4a) | 여성형 |

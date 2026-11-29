@@ -29,15 +29,15 @@ tags: [francisation, cours]
 
 ### Écoutez et associez · 듣고 짝짓기
 
-> **1. Écoutez et associez.** [🔊](Media/ecoutez-et-associez-8a428d.m4a)
+> **1. [Écoutez](<3 Vocabulaire/3 Mots/E/écouter.md#snd-ecoutez-1ae2e7> "écouter · 듣다") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [associez](<3 Vocabulaire/3 Mots/A/associer.md#snd-associez-a0615c> "associer · 연결하다, 짝짓다").** [🔊](Media/ecoutez-et-associez-8a428d.m4a)
 
 > [!abstract]- 번역
 > 듣고 짝지으세요. (소리 필요)
 
 a. Marie-Claude · b. Stéphane · c. Félix · d. Christiane · e. Sarah · f. Daniel · g. Annie · h. André
 
-> **2. Écoutez et notez.** [🔊](Media/ecoutez-et-notez-7dd808.m4a)
-> **Exemple : Je m'appelle Didier. D-I-D-I-E-R.** [🔊](Media/exemple-je-m-appelle-didier-d-i-d-i-e-r-86f22f.m4a)
+> **2. [Écoutez](<3 Vocabulaire/3 Mots/E/écouter.md#snd-ecoutez-1ae2e7> "écouter · 듣다") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") notez.** [🔊](Media/ecoutez-et-notez-7dd808.m4a)
+> **[Exemple](<3 Vocabulaire/3 Mots/E/exemple.md#snd-exemple-771f59> "예, 보기") : [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [m'appelle](<3 Vocabulaire/3 Mots/S/s'appeler.md#snd-m-appelle-cd571d> "s'appeler · 이름이 ~이다") Didier. D-I-D-I-E-R.** [🔊](Media/exemple-je-m-appelle-didier-d-i-d-i-e-r-86f22f.m4a)
 
 > [!abstract]- 번역
 > **2. Écoutez et notez.** → 듣고 받아 적으세요. (소리 필요)
@@ -48,14 +48,19 @@ a. Marie-Claude · b. Stéphane · c. Félix · d. Christiane · e. Sarah · f. 
 | a. I _ _ _ _ _ _ e | b. _ _ n _ _ _ _ | c. _ l _ _ _ _ _ _ _ | d. _ _ p _ _ _ |
 | e. _ _ _ _ | f. _ _ _ | g. _ _ _ _ _ _ _ | h. _ _ _ _ _ _ |
 
-> **3. À vous ! Dites et épelez votre nom.** [🔊](Media/a-vous-dites-et-epelez-votre-nom-fa924a.m4a)
-> **Bonjour ! Je m'appelle Marie. M-A-R-I-E.** [🔊](Media/bonjour-je-m-appelle-marie-m-a-r-i-e-e903b5.m4a)
-> **Allo ! Mon nom est Samuel. S-A-M-U-E-L.** [🔊](Media/allo-mon-nom-est-samuel-s-a-m-u-e-l-17044b.m4a)
+> **3. [À](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") ! [Dites](<3 Vocabulaire/3 Mots/D/dire.md#snd-dites-1158a2> "dire · 말하다") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [épelez](<3 Vocabulaire/3 Mots/E/épeler.md#snd-epelez-3f384a> "épeler · 철자를 말하다") [votre](<3 Vocabulaire/3 Mots/V/votre.md#snd-votre-8982fd> "당신의") [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름").** [🔊](Media/a-vous-dites-et-epelez-votre-nom-fa924a.m4a)
+> **[Bonjour](<3 Vocabulaire/3 Mots/B/bonjour.md#snd-bonjour-f02368> "안녕하세요 (낮 인사)") ! [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [m'appelle](<3 Vocabulaire/3 Mots/S/s'appeler.md#snd-m-appelle-cd571d> "s'appeler · 이름이 ~이다") Marie. M-[A](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다")-R-I-E.** [🔊](Media/bonjour-je-m-appelle-marie-m-a-r-i-e-e903b5.m4a)
+> **[Allo](<3 Vocabulaire/3 Mots/A/allo.md#snd-allo-ce92c2> "여보세요, 안녕 (퀘벡 일상 인사)") ! [Mon](<3 Vocabulaire/3 Mots/M/mon.md#snd-mon-197639> "나의 (남성 명사 앞)") [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") Samuel. S-[A](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다")-M-U-E-L.** [🔊](Media/allo-mon-nom-est-samuel-s-a-m-u-e-l-17044b.m4a)
 
 > [!abstract]- 번역
 > **3. À vous ! Dites et épelez votre nom.** → 당신 차례예요! 이름을 말하고 철자를 불러 보세요.
 > **Bonjour ! Je m'appelle Marie. M-A-R-I-E.** → 안녕하세요! 내 이름은 마리예요. M-A-R-I-E.
 > **Allo ! Mon nom est Samuel. S-A-M-U-E-L.** → 안녕! 내 이름은 사뮈엘이에요. S-A-M-U-E-L.
+
+> [!info] Faits d'ici · Les 20 prénoms les plus populaires au Québec (1980-2013) [🔊](Media/les-20-prenoms-les-plus-populaires-au-qu-efeac6.m4a)
+> 🔢 Faits d'ici · Les vingt prénoms les plus populaires au Québec (mille neuf cent quatre-vingts à deux mille treize)
+> **Prénoms féminins** (여자 이름): Stéphanie, Catherine, Jessica, Émilie, Audrey, Julie
+> **Prénoms masculins** (남자 이름): Alexandre, Maxime, Samuel, Mathieu, Jonathan, Gabriel
 
 ### Bonjour ! Au revoir ! · 만날 때 · 헤어질 때
 
@@ -63,33 +68,33 @@ a. Marie-Claude · b. Stéphane · c. Félix · d. Christiane · e. Sarah · f. 
 
 | | 발음 | 뜻 |
 |---|---|---|
-| **Bonjour !** [🔊](Media/bonjour-ab5579.m4a) | [bɔ̃ʒuʁ] | 안녕하세요 (만날 때) |
-| **Au revoir !** [🔊](Media/au-revoir-46fab5.m4a) | [o ʁəvwaʁ] | 안녕히 가세요 / 계세요 |
-| **Allo !** [🔊](Media/allo-187983.m4a) | [alo] | 안녕 (퀘벡, 반말) |
+| **[Bonjour](<3 Vocabulaire/3 Mots/B/bonjour.md#snd-bonjour-f02368> "안녕하세요 (낮 인사)") !** [🔊](Media/bonjour-ab5579.m4a) | [bɔ̃ʒuʁ] | 안녕하세요 (만날 때) |
+| **[Au revoir](<3 Vocabulaire/3 Mots/A/au revoir.md#snd-au-revoir-9f1c99> "안녕히 가세요, 안녕히 계세요") !** [🔊](Media/au-revoir-46fab5.m4a) | [o ʁəvwaʁ] | 안녕히 가세요 / 계세요 |
+| **[Allo](<3 Vocabulaire/3 Mots/A/allo.md#snd-allo-ce92c2> "여보세요, 안녕 (퀘벡 일상 인사)") !** [🔊](Media/allo-187983.m4a) | [alo] | 안녕 (퀘벡, 반말) |
 | **Bye !** [🔊](Media/bye-2e326a.m4a) | [baj] | 안녕 (헤어질 때, 반말) |
-| **Salut !** [🔊](Media/salut-f36161.m4a) | [saly] | 안녕 (만날 때 · 헤어질 때, 반말) |
-| **À bientôt !** [🔊](Media/a-bientot-bf476e.m4a) | [a bjɛ̃to] | 곧 봐요 |
+| **[Salut](<3 Vocabulaire/3 Mots/S/salut.md#snd-salut-3ed7dc> "안녕 (친한 사이, 만날 때·헤어질 때)") !** [🔊](Media/salut-f36161.m4a) | [saly] | 안녕 (만날 때 · 헤어질 때, 반말) |
+| **[À](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [bientôt](<3 Vocabulaire/3 Mots/B/bientôt.md#snd-bientot-65232e> "곧") !** [🔊](Media/a-bientot-bf476e.m4a) | [a bjɛ̃to] | 곧 봐요 |
 
 ### Écoutez et reliez · 듣고 연결하기
 
-> **Écoutez et reliez.** [🔊](Media/ecoutez-et-reliez-0b8d13.m4a)
+> **[Écoutez](<3 Vocabulaire/3 Mots/E/écouter.md#snd-ecoutez-1ae2e7> "écouter · 듣다") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [reliez](<3 Vocabulaire/3 Mots/R/relier.md#snd-reliez-017ab5> "relier · 잇다, 연결하다").** [🔊](Media/ecoutez-et-reliez-0b8d13.m4a)
 
 > [!abstract]- 번역
 > 듣고 연결하세요. (소리 필요)
 
 | 질문 | 발음 | 뜻 |
 |---|---|---|
-| **Comment ça va ?** [🔊](Media/comment-ca-va-0b1616.m4a) | [kɔmɑ̃ sa va] | 어떻게 지내? |
-| **Ça va ?** [🔊](Media/ca-va-a0b5e6.m4a) | [sa va] | 잘 지내? |
-| **Comment vas-tu ?** [🔊](Media/comment-vas-tu-f8ca96.m4a) | [kɔmɑ̃ va ty] | 어떻게 지내? (반말) |
-| **Comment allez-vous ?** [🔊](Media/comment-allez-vous-f63146.m4a) | [kɔmɑ̃t‿ale vu] | 어떻게 지내세요? (존댓말) |
+| **[Comment](<3 Vocabulaire/3 Mots/C/comment.md#snd-comment-06d4cd> "어떻게") [ça](<3 Vocabulaire/3 Mots/C/ça.md#snd-ca-25596d> "그것, 이것") [va](<3 Vocabulaire/3 Mots/A/aller.md#snd-va-43b1cc> "aller · 가다") ?** [🔊](Media/comment-ca-va-0b1616.m4a) | [kɔmɑ̃ sa va] | 어떻게 지내? |
+| **[Ça](<3 Vocabulaire/3 Mots/C/ça.md#snd-ca-25596d> "그것, 이것") [va](<3 Vocabulaire/3 Mots/A/aller.md#snd-va-43b1cc> "aller · 가다") ?** [🔊](Media/ca-va-a0b5e6.m4a) | [sa va] | 잘 지내? |
+| **[Comment](<3 Vocabulaire/3 Mots/C/comment.md#snd-comment-06d4cd> "어떻게") [vas](<3 Vocabulaire/3 Mots/A/aller.md#snd-vas-233692> "aller · 가다")-[tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") ?** [🔊](Media/comment-vas-tu-f8ca96.m4a) | [kɔmɑ̃ va ty] | 어떻게 지내? (반말) |
+| **[Comment](<3 Vocabulaire/3 Mots/C/comment.md#snd-comment-06d4cd> "어떻게") [allez](<3 Vocabulaire/3 Mots/A/aller.md#snd-allez-b86f54> "aller · 가다")-[vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") ?** [🔊](Media/comment-allez-vous-f63146.m4a) | [kɔmɑ̃t‿ale vu] | 어떻게 지내세요? (존댓말) |
 
 | 대답 | 발음 | 뜻 |
 |---|---|---|
-| **Bien ! Toi ?** [🔊](Media/bien-toi-b3e083.m4a) | [bjɛ̃ twa] | 잘 지내! 너는? |
-| **Pas pire, toi ?** [🔊](Media/pas-pire-toi-bfb47c.m4a) | [pa piʁ twa] | 나쁘지 않아(괜찮아), 너는? 🍁 |
-| **Ça va très bien, merci ! Et vous ?** [🔊](Media/ca-va-tres-bien-merci-et-vous-a18de9.m4a) | [sa va tʁɛ bjɛ̃ mɛʁsi e vu] | 아주 잘 지내요, 고마워요! 당신은요? |
-| **Très bien, et toi ?** [🔊](Media/tres-bien-et-toi-589469.m4a) | [tʁɛ bjɛ̃ e twa] | 아주 잘 지내, 너는? |
+| **[Bien](<3 Vocabulaire/3 Mots/B/bien.md#snd-bien-67d6c2> "잘, 좋게") ! [Toi](<3 Vocabulaire/3 Mots/T/toi.md#snd-toi-501446> "너 (강조)") ?** [🔊](Media/bien-toi-b3e083.m4a) | [bjɛ̃ twa] | 잘 지내! 너는? |
+| **[Pas](<3 Vocabulaire/3 Mots/P/pas.md#snd-pas-cd0acf> "~아니다 (부정)") [pire](<3 Vocabulaire/3 Mots/P/pire.md#snd-pire-4b0ccf> "더 나쁜"), [toi](<3 Vocabulaire/3 Mots/T/toi.md#snd-toi-501446> "너 (강조)") ?** [🔊](Media/pas-pire-toi-bfb47c.m4a) | [pa piʁ twa] | 나쁘지 않아(괜찮아), 너는? 🍁 |
+| **[Ça](<3 Vocabulaire/3 Mots/C/ça.md#snd-ca-25596d> "그것, 이것") [va](<3 Vocabulaire/3 Mots/A/aller.md#snd-va-43b1cc> "aller · 가다") [très](<3 Vocabulaire/3 Mots/T/très.md#snd-tres-9a2a96> "매우, 아주") [bien](<3 Vocabulaire/3 Mots/B/bien.md#snd-bien-67d6c2> "잘, 좋게"), [merci](<3 Vocabulaire/3 Mots/M/merci.md#snd-merci-8e105c> "고마워요") ! [Et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") ?** [🔊](Media/ca-va-tres-bien-merci-et-vous-a18de9.m4a) | [sa va tʁɛ bjɛ̃ mɛʁsi e vu] | 아주 잘 지내요, 고마워요! 당신은요? |
+| **[Très](<3 Vocabulaire/3 Mots/T/très.md#snd-tres-9a2a96> "매우, 아주") [bien](<3 Vocabulaire/3 Mots/B/bien.md#snd-bien-67d6c2> "잘, 좋게"), [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [toi](<3 Vocabulaire/3 Mots/T/toi.md#snd-toi-501446> "너 (강조)") ?** [🔊](Media/tres-bien-et-toi-589469.m4a) | [tʁɛ bjɛ̃ e twa] | 아주 잘 지내, 너는? |
 
 ### Mémo · 정리
 
@@ -103,40 +108,40 @@ a. Marie-Claude · b. Stéphane · c. Félix · d. Christiane · e. Sarah · f. 
 
 | Formelles (+) | 발음 | 뜻 |
 |---|---|---|
-| **Bonjour madame !** [🔊](Media/bonjour-madame-1f91f0.m4a) | [bɔ̃ʒuʁ madam] | 안녕하세요 (여성에게) |
-| **Bonjour mademoiselle !** [🔊](Media/bonjour-mademoiselle-e8d7b0.m4a) | [bɔ̃ʒuʁ madmwazɛl] | 안녕하세요 (젊은 여성에게) |
-| **Bonsoir monsieur !** [🔊](Media/bonsoir-monsieur-18fe38.m4a) | [bɔ̃swaʁ məsjø] | 안녕하세요 (저녁, 남성에게) |
-| **Comment allez-vous ?** [🔊](Media/comment-allez-vous-f63146.m4a) | [kɔmɑ̃t‿ale vu] | 어떻게 지내세요? |
-| **Vous allez bien ?** [🔊](Media/vous-allez-bien-0cb789.m4a) | [vuz‿ale bjɛ̃] | 잘 지내세요? |
-| **Et vous ?** [🔊](Media/et-vous-0a5731.m4a) | [e vu] | 당신은요? |
+| **[Bonjour](<3 Vocabulaire/3 Mots/B/bonjour.md#snd-bonjour-f02368> "안녕하세요 (낮 인사)") [madame](<3 Vocabulaire/3 Mots/M/madame.md#snd-madame-43ee1d> "~씨, 부인 (여성 존칭)") !** [🔊](Media/bonjour-madame-1f91f0.m4a) | [bɔ̃ʒuʁ madam] | 안녕하세요 (여성에게) |
+| **[Bonjour](<3 Vocabulaire/3 Mots/B/bonjour.md#snd-bonjour-f02368> "안녕하세요 (낮 인사)") [mademoiselle](<3 Vocabulaire/3 Mots/M/mademoiselle.md#snd-mademoiselle-b7d84e> "아가씨 (젊은 여성 존칭)") !** [🔊](Media/bonjour-mademoiselle-e8d7b0.m4a) | [bɔ̃ʒuʁ madmwazɛl] | 안녕하세요 (젊은 여성에게) |
+| **[Bonsoir](<3 Vocabulaire/3 Mots/B/bonsoir.md#snd-bonsoir-b9a6d0> "안녕하세요 (저녁 인사)") [monsieur](<3 Vocabulaire/3 Mots/M/monsieur.md#snd-monsieur-d8187c> "~씨, 선생님 (남성 존칭)") !** [🔊](Media/bonsoir-monsieur-18fe38.m4a) | [bɔ̃swaʁ məsjø] | 안녕하세요 (저녁, 남성에게) |
+| **[Comment](<3 Vocabulaire/3 Mots/C/comment.md#snd-comment-06d4cd> "어떻게") [allez](<3 Vocabulaire/3 Mots/A/aller.md#snd-allez-b86f54> "aller · 가다")-[vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") ?** [🔊](Media/comment-allez-vous-f63146.m4a) | [kɔmɑ̃t‿ale vu] | 어떻게 지내세요? |
+| **[Vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") [allez](<3 Vocabulaire/3 Mots/A/aller.md#snd-allez-b86f54> "aller · 가다") [bien](<3 Vocabulaire/3 Mots/B/bien.md#snd-bien-67d6c2> "잘, 좋게") ?** [🔊](Media/vous-allez-bien-0cb789.m4a) | [vuz‿ale bjɛ̃] | 잘 지내세요? |
+| **[Et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") ?** [🔊](Media/et-vous-0a5731.m4a) | [e vu] | 당신은요? |
 
 | Informelles (–) | 발음 | 뜻 |
 |---|---|---|
-| **Bonjour ! Bonsoir !** [🔊](Media/bonjour-bonsoir-2bd425.m4a) | [bɔ̃ʒuʁ bɔ̃swaʁ] | 안녕! (낮 / 저녁) |
-| **Salut !** [🔊](Media/salut-f36161.m4a) | [saly] | 안녕! |
-| **Coucou !** [🔊](Media/coucou-cc820c.m4a) | [kuku] | 안녕! (아주 친한 사이) |
-| **Ça va ? · Ça va bien ?** [🔊](Media/ca-va-ca-va-bien-f87c85.m4a) | [sa va · sa va bjɛ̃] · 싸 바 비앙 | 잘 지내? |
-| **Comment ça va ?** [🔊](Media/comment-ca-va-0b1616.m4a) | [kɔmɑ̃ sa va] | 어떻게 지내? |
-| **Comment vas-tu ?** [🔊](Media/comment-vas-tu-f8ca96.m4a) | [kɔmɑ̃ va ty] | 어떻게 지내? |
-| **Tu vas bien ? Et toi ?** [🔊](Media/tu-vas-bien-et-toi-d8828c.m4a) | [ty va bjɛ̃ e twa] | 잘 지내? 너는? |
+| **[Bonjour](<3 Vocabulaire/3 Mots/B/bonjour.md#snd-bonjour-f02368> "안녕하세요 (낮 인사)") ! [Bonsoir](<3 Vocabulaire/3 Mots/B/bonsoir.md#snd-bonsoir-b9a6d0> "안녕하세요 (저녁 인사)") !** [🔊](Media/bonjour-bonsoir-2bd425.m4a) | [bɔ̃ʒuʁ bɔ̃swaʁ] | 안녕! (낮 / 저녁) |
+| **[Salut](<3 Vocabulaire/3 Mots/S/salut.md#snd-salut-3ed7dc> "안녕 (친한 사이, 만날 때·헤어질 때)") !** [🔊](Media/salut-f36161.m4a) | [saly] | 안녕! |
+| **[Coucou](<3 Vocabulaire/3 Mots/C/coucou.md#snd-coucou-721a9b> "안녕! (아주 친한 사이)") !** [🔊](Media/coucou-cc820c.m4a) | [kuku] | 안녕! (아주 친한 사이) |
+| **[Ça](<3 Vocabulaire/3 Mots/C/ça.md#snd-ca-25596d> "그것, 이것") [va](<3 Vocabulaire/3 Mots/A/aller.md#snd-va-43b1cc> "aller · 가다") ? · [Ça](<3 Vocabulaire/3 Mots/C/ça.md#snd-ca-25596d> "그것, 이것") [va](<3 Vocabulaire/3 Mots/A/aller.md#snd-va-43b1cc> "aller · 가다") [bien](<3 Vocabulaire/3 Mots/B/bien.md#snd-bien-67d6c2> "잘, 좋게") ?** [🔊](Media/ca-va-ca-va-bien-f87c85.m4a) | [sa va · sa va bjɛ̃] · 싸 바 비앙 | 잘 지내? |
+| **[Comment](<3 Vocabulaire/3 Mots/C/comment.md#snd-comment-06d4cd> "어떻게") [ça](<3 Vocabulaire/3 Mots/C/ça.md#snd-ca-25596d> "그것, 이것") [va](<3 Vocabulaire/3 Mots/A/aller.md#snd-va-43b1cc> "aller · 가다") ?** [🔊](Media/comment-ca-va-0b1616.m4a) | [kɔmɑ̃ sa va] | 어떻게 지내? |
+| **[Comment](<3 Vocabulaire/3 Mots/C/comment.md#snd-comment-06d4cd> "어떻게") [vas](<3 Vocabulaire/3 Mots/A/aller.md#snd-vas-233692> "aller · 가다")-[tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") ?** [🔊](Media/comment-vas-tu-f8ca96.m4a) | [kɔmɑ̃ va ty] | 어떻게 지내? |
+| **[Tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") [vas](<3 Vocabulaire/3 Mots/A/aller.md#snd-vas-233692> "aller · 가다") [bien](<3 Vocabulaire/3 Mots/B/bien.md#snd-bien-67d6c2> "잘, 좋게") ? [Et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [toi](<3 Vocabulaire/3 Mots/T/toi.md#snd-toi-501446> "너 (강조)") ?** [🔊](Media/tu-vas-bien-et-toi-d8828c.m4a) | [ty va bjɛ̃ e twa] | 잘 지내? 너는? |
 
 ### Prendre congé (작별 인사)
 
 | | 발음 | 뜻 |
 |---|---|---|
-| **Au revoir !** [🔊](Media/au-revoir-46fab5.m4a) | [o ʁəvwaʁ] | 안녕히 가세요 / 계세요 |
-| **À bientôt !** [🔊](Media/a-bientot-bf476e.m4a) | [a bjɛ̃to] | 곧 봐요 |
-| **À plus tard !** [🔊](Media/a-plus-tard-8bf46e.m4a) | [a ply taʁ] | 나중에 봐요 |
-| **À toute à l'heure !** [🔊](Media/a-toute-a-l-heure-2a2be2.m4a) | [a tut‿a lœʁ] | 조금 이따 봐요 |
-| **À demain !** [🔊](Media/a-demain-6c94cd.m4a) | [a dəmɛ̃] | 내일 봐요 |
-| **À lundi ! · À mardi !** [🔊](Media/a-lundi-a-mardi-5fc207.m4a) | [a lœ̃di · a maʁdi] · 아 마흐디 | 월요일에 봐요 · 화요일에 봐요 |
-| **Bonne journée !** [🔊](Media/bonne-journee-616c24.m4a) | [bɔn ʒuʁne] | 좋은 하루 보내세요 |
-| **Bonne soirée !** [🔊](Media/bonne-soiree-3264b6.m4a) | [bɔn swaʁe] | 좋은 저녁 보내세요 |
-| **Bon week-end !** [🔊](Media/bon-week-end-2154f1.m4a) | [bɔ̃ wikɛnd] | 주말 잘 보내세요 |
-| **À la prochaine !** [🔊](Media/a-la-prochaine-cbc8b0.m4a) | [a la pʁɔʃɛn] | 다음에 봐요 |
-| **À plus ! (–)** [🔊](Media/a-plus-988fce.m4a) | [a plys] | 이따 봐! (반말) |
+| **[Au revoir](<3 Vocabulaire/3 Mots/A/au revoir.md#snd-au-revoir-9f1c99> "안녕히 가세요, 안녕히 계세요") !** [🔊](Media/au-revoir-46fab5.m4a) | [o ʁəvwaʁ] | 안녕히 가세요 / 계세요 |
+| **[À](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [bientôt](<3 Vocabulaire/3 Mots/B/bientôt.md#snd-bientot-65232e> "곧") !** [🔊](Media/a-bientot-bf476e.m4a) | [a bjɛ̃to] | 곧 봐요 |
+| **[À](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [plus](<3 Vocabulaire/3 Mots/P/plus.md#snd-plus-d7d18c> "(ne … plus) 더 이상 ~않다") [tard](<3 Vocabulaire/3 Mots/T/tard.md#snd-tard-e6dab8> "늦게") !** [🔊](Media/a-plus-tard-8bf46e.m4a) | [a ply taʁ] | 나중에 봐요 |
+| **[À](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [toute](<3 Vocabulaire/3 Mots/T/tout.md#snd-toute-faaaa8> "tout · 모두, 전부") [à](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [l'](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (모음 앞 정관사 le · la)")[heure](<3 Vocabulaire/3 Mots/H/heure.md#snd-heure-265534> "시간, ~시") !** [🔊](Media/a-toute-a-l-heure-2a2be2.m4a) | [a tut‿a lœʁ] | 조금 이따 봐요 |
+| **[À](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [demain](<3 Vocabulaire/3 Mots/D/demain.md#snd-demain-2fdb30> "내일") !** [🔊](Media/a-demain-6c94cd.m4a) | [a dəmɛ̃] | 내일 봐요 |
+| **[À](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [lundi](<3 Vocabulaire/3 Mots/L/lundi.md#snd-lundi-84191b> "월요일") ! · [À](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [mardi](<3 Vocabulaire/3 Mots/M/mardi.md#snd-mardi-a06ab0> "화요일") !** [🔊](Media/a-lundi-a-mardi-5fc207.m4a) | [a lœ̃di · a maʁdi] · 아 마흐디 | 월요일에 봐요 · 화요일에 봐요 |
+| **[Bonne](<3 Vocabulaire/3 Mots/B/bon.md#snd-bonne-2faefd> "좋은, 맛있는") [journée](<3 Vocabulaire/3 Mots/J/journée.md#snd-journee-ec10f3> "하루, 낮") !** [🔊](Media/bonne-journee-616c24.m4a) | [bɔn ʒuʁne] | 좋은 하루 보내세요 |
+| **[Bonne](<3 Vocabulaire/3 Mots/B/bon.md#snd-bonne-2faefd> "좋은, 맛있는") [soirée](<3 Vocabulaire/3 Mots/S/soirée.md#snd-soiree-d84eb8> "저녁 (시간)") !** [🔊](Media/bonne-soiree-3264b6.m4a) | [bɔn swaʁe] | 좋은 저녁 보내세요 |
+| **[Bon](<3 Vocabulaire/3 Mots/B/bon.md#snd-bon-c7f86e> "좋은, 맛있는") week-end !** [🔊](Media/bon-week-end-2154f1.m4a) | [bɔ̃ wikɛnd] | 주말 잘 보내세요 |
+| **[À](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") [prochaine](<3 Vocabulaire/3 Mots/P/prochain.md#snd-prochaine-55b5a5> "다음의") !** [🔊](Media/a-la-prochaine-cbc8b0.m4a) | [a la pʁɔʃɛn] | 다음에 봐요 |
+| **[À](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [plus](<3 Vocabulaire/3 Mots/P/plus.md#snd-plus-d7d18c> "(ne … plus) 더 이상 ~않다") ! (–)** [🔊](Media/a-plus-988fce.m4a) | [a plys] | 이따 봐! (반말) |
 | **Salut ! (–)** | [🔊 saly](Media/salut-f36161.m4a) | 안녕! (반말) |
-| **À ce soir !** [🔊](Media/a-ce-soir-3c3bb2.m4a) | [a sə swaʁ] | 오늘 저녁에 봐요 |
+| **[À](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [ce](<3 Vocabulaire/3 Mots/C/ce.md#snd-ce-9b5394> "이것, 그것") soir !** [🔊](Media/a-ce-soir-3c3bb2.m4a) | [a sə swaʁ] | 오늘 저녁에 봐요 |
 
 ## 대화
 
@@ -156,17 +161,17 @@ a. Marie-Claude · b. Stéphane · c. Félix · d. Christiane · e. Sarah · f. 
 ### 🗣 Transcription · 받아쓰기
 
 #### 🗣 Martin arrive · 마르탱 도착
-[▶ 이어서 듣기 (문장 사이 3초)](Media/dialogue-martin-arrive-9b80f8.m4a)
+[▶ 따라 해 보기](Media/dialogue-martin-arrive-9b80f8.m4a)
 
-> **Invité 2** : Bonjour ! [🔊](Media/bonjour-95b6e9.m4a)
-> **Hôte** : Bonjour ! [🔊](Media/bonjour-5bf65f.m4a)
+> **Invité 2** : [Bonjour](<3 Vocabulaire/3 Mots/B/bonjour.md#snd-bonjour-f02368> "안녕하세요 (낮 인사)") ! [🔊](Media/bonjour-95b6e9.m4a)
+> **Hôte** : [Bonjour](<3 Vocabulaire/3 Mots/B/bonjour.md#snd-bonjour-f02368> "안녕하세요 (낮 인사)") ! [🔊](Media/bonjour-5bf65f.m4a)
 > **Invité 2** : Martin. [🔊](Media/martin-73c7da.m4a)
 > **Hôte** : Francis. [🔊](Media/francis-d4197c.m4a)
-> **Hôte** : Enchanté, Francis. Voici le deuxième invité. [🔊](Media/enchante-francis-voici-le-deuxieme-invit-8de8d1.m4a)
-> **Invité 2** : Bonjour. Francis. [🔊](Media/bonjour-francis-df67ae.m4a)
+> **Hôte** : [Enchanté](<3 Vocabulaire/3 Mots/E/enchanté.md#snd-enchante-fd4027> "만나서 반가워요"), Francis. [Voici](<3 Vocabulaire/3 Mots/V/voici.md#snd-voici-a08a11> "여기 ~이 있어요, 이분이 ~예요") [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [deuxième](<3 Vocabulaire/3 Mots/D/deuxième.md#snd-deuxieme-0d69c6> "두 번째의") [invité](<3 Vocabulaire/3 Mots/I/invité.md#snd-invite-37c19d> "손님, 초대받은 사람"). [🔊](Media/enchante-francis-voici-le-deuxieme-invit-8de8d1.m4a)
+> **Invité 2** : [Bonjour](<3 Vocabulaire/3 Mots/B/bonjour.md#snd-bonjour-f02368> "안녕하세요 (낮 인사)"). Francis. [🔊](Media/bonjour-francis-df67ae.m4a)
 > **Invitée 1** : Joanne. [🔊](Media/joanne-bb8f03.m4a)
-> **Invité 2** : Enchanté Joanne ! [🔊](Media/enchante-joanne-fb161d.m4a)
-> **Invitée 1** : Enchantée ! [🔊](Media/enchantee-84d7dd.m4a)
+> **Invité 2** : [Enchanté](<3 Vocabulaire/3 Mots/E/enchanté.md#snd-enchante-fd4027> "만나서 반가워요") Joanne ! [🔊](Media/enchante-joanne-fb161d.m4a)
+> **Invitée 1** : [Enchantée](<3 Vocabulaire/3 Mots/E/enchanté.md#snd-enchantee-cbbead> "만나서 반가워요") ! [🔊](Media/enchantee-84d7dd.m4a)
 
 > [!abstract]- 번역
 > **Invité 2** : 안녕하세요!
@@ -180,19 +185,19 @@ a. Marie-Claude · b. Stéphane · c. Félix · d. Christiane · e. Sarah · f. 
 > **Invitée 1** : 반가워요!
 
 #### 🗣 Camille arrive · 카미유 도착
-[▶ 이어서 듣기 (문장 사이 3초)](Media/dialogue-camille-arrive-140fe3.m4a)
+[▶ 따라 해 보기](Media/dialogue-camille-arrive-140fe3.m4a)
 
-> **Hôte** : Bonjour. [🔊](Media/bonjour-b7f153.m4a)
-> **Invitée 3** : Bonjour. [🔊](Media/bonjour-7964c1.m4a)
+> **Hôte** : [Bonjour](<3 Vocabulaire/3 Mots/B/bonjour.md#snd-bonjour-f02368> "안녕하세요 (낮 인사)"). [🔊](Media/bonjour-b7f153.m4a)
+> **Invitée 3** : [Bonjour](<3 Vocabulaire/3 Mots/B/bonjour.md#snd-bonjour-f02368> "안녕하세요 (낮 인사)"). [🔊](Media/bonjour-7964c1.m4a)
 > **Hôte** : Francis. [🔊](Media/francis-d4197c.m4a)
 > **Invitée 3** : Camille. [🔊](Media/camille-8b0efb.m4a)
-> **Hôte** : Enchanté ! Bonjour, Camille. Ça va ? [🔊](Media/enchante-bonjour-camille-ca-va-bba150.m4a)
-> **Invitée 3** : Ça va bien. [🔊](Media/ca-va-bien-7440dc.m4a)
-> **Hôte** : La troisième invitée. Camille. Martin. [🔊](Media/la-troisieme-invitee-camille-martin-e55087.m4a)
-> **Invité 2** : Bonjour Camille. [🔊](Media/bonjour-camille-bca779.m4a)
-> **Invitée 3** : Salut, enchantée ! [🔊](Media/salut-enchantee-99b871.m4a)
-> **Invitée 1** : Joanne. Enchantée ! [🔊](Media/joanne-enchantee-0e1e74.m4a)
-> **Invitée 3** : Enchantée ! [🔊](Media/enchantee-290a36.m4a)
+> **Hôte** : [Enchanté](<3 Vocabulaire/3 Mots/E/enchanté.md#snd-enchante-fd4027> "만나서 반가워요") ! [Bonjour](<3 Vocabulaire/3 Mots/B/bonjour.md#snd-bonjour-f02368> "안녕하세요 (낮 인사)"), Camille. [Ça](<3 Vocabulaire/3 Mots/C/ça.md#snd-ca-25596d> "그것, 이것") [va](<3 Vocabulaire/3 Mots/A/aller.md#snd-va-43b1cc> "aller · 가다") ? [🔊](Media/enchante-bonjour-camille-ca-va-bba150.m4a)
+> **Invitée 3** : [Ça](<3 Vocabulaire/3 Mots/C/ça.md#snd-ca-25596d> "그것, 이것") [va](<3 Vocabulaire/3 Mots/A/aller.md#snd-va-43b1cc> "aller · 가다") [bien](<3 Vocabulaire/3 Mots/B/bien.md#snd-bien-67d6c2> "잘, 좋게"). [🔊](Media/ca-va-bien-7440dc.m4a)
+> **Hôte** : [La](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") [troisième](<3 Vocabulaire/3 Mots/T/troisième.md#snd-troisieme-659349> "세 번째의") [invitée](<3 Vocabulaire/3 Mots/I/invité.md#snd-invitee-46642b> "손님, 초대받은 사람"). Camille. Martin. [🔊](Media/la-troisieme-invitee-camille-martin-e55087.m4a)
+> **Invité 2** : [Bonjour](<3 Vocabulaire/3 Mots/B/bonjour.md#snd-bonjour-f02368> "안녕하세요 (낮 인사)") Camille. [🔊](Media/bonjour-camille-bca779.m4a)
+> **Invitée 3** : [Salut](<3 Vocabulaire/3 Mots/S/salut.md#snd-salut-3ed7dc> "안녕 (친한 사이, 만날 때·헤어질 때)"), [enchantée](<3 Vocabulaire/3 Mots/E/enchanté.md#snd-enchantee-cbbead> "만나서 반가워요") ! [🔊](Media/salut-enchantee-99b871.m4a)
+> **Invitée 1** : Joanne. [Enchantée](<3 Vocabulaire/3 Mots/E/enchanté.md#snd-enchantee-cbbead> "만나서 반가워요") ! [🔊](Media/joanne-enchantee-0e1e74.m4a)
+> **Invitée 3** : [Enchantée](<3 Vocabulaire/3 Mots/E/enchanté.md#snd-enchantee-cbbead> "만나서 반가워요") ! [🔊](Media/enchantee-290a36.m4a)
 
 > [!abstract]- 번역
 > **Hôte** : 안녕하세요.
@@ -208,23 +213,23 @@ a. Marie-Claude · b. Stéphane · c. Félix · d. Christiane · e. Sarah · f. 
 > **Invitée 3** : 반가워요!
 
 #### 🗣 Charles arrive · 샤를 도착
-[▶ 이어서 듣기 (문장 사이 3초)](Media/dialogue-charles-arrive-87aafc.m4a)
+[▶ 따라 해 보기](Media/dialogue-charles-arrive-87aafc.m4a)
 
-> **Invité 4** : Allo ! [🔊](Media/allo-962645.m4a)
-> **Hôte** : Bonjour ! Francis. [🔊](Media/bonjour-francis-d68b0c.m4a)
+> **Invité 4** : [Allo](<3 Vocabulaire/3 Mots/A/allo.md#snd-allo-ce92c2> "여보세요, 안녕 (퀘벡 일상 인사)") ! [🔊](Media/allo-962645.m4a)
+> **Hôte** : [Bonjour](<3 Vocabulaire/3 Mots/B/bonjour.md#snd-bonjour-f02368> "안녕하세요 (낮 인사)") ! Francis. [🔊](Media/bonjour-francis-d68b0c.m4a)
 > **Invité 4** : Charles. [🔊](Media/charles-cb918e.m4a)
-> **Hôte** : Allo, Charles, enchanté ! [🔊](Media/allo-charles-enchante-169b38.m4a)
-> **Invité 4** : Enchanté ! [🔊](Media/enchante-7a4d06.m4a)
-> **Hôte** : Le dernier invité : Charles. [🔊](Media/le-dernier-invite-charles-7ddff2.m4a)
-> **Les autres invités** : Bonjour ! [🔊](Media/bonjour-9eecb5.m4a)
+> **Hôte** : [Allo](<3 Vocabulaire/3 Mots/A/allo.md#snd-allo-ce92c2> "여보세요, 안녕 (퀘벡 일상 인사)"), Charles, [enchanté](<3 Vocabulaire/3 Mots/E/enchanté.md#snd-enchante-fd4027> "만나서 반가워요") ! [🔊](Media/allo-charles-enchante-169b38.m4a)
+> **Invité 4** : [Enchanté](<3 Vocabulaire/3 Mots/E/enchanté.md#snd-enchante-fd4027> "만나서 반가워요") ! [🔊](Media/enchante-7a4d06.m4a)
+> **Hôte** : [Le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [dernier](<3 Vocabulaire/3 Mots/D/dernier.md#snd-dernier-048c5f> "마지막의") [invité](<3 Vocabulaire/3 Mots/I/invité.md#snd-invite-37c19d> "손님, 초대받은 사람") : Charles. [🔊](Media/le-dernier-invite-charles-7ddff2.m4a)
+> **Les autres invités** : [Bonjour](<3 Vocabulaire/3 Mots/B/bonjour.md#snd-bonjour-f02368> "안녕하세요 (낮 인사)") ! [🔊](Media/bonjour-9eecb5.m4a)
 > **Hôte** : Camille. [🔊](Media/camille-6887e6.m4a)
-> **Invité 4** : Bonjour. Enchanté. [🔊](Media/bonjour-enchante-35b205.m4a)
+> **Invité 4** : [Bonjour](<3 Vocabulaire/3 Mots/B/bonjour.md#snd-bonjour-f02368> "안녕하세요 (낮 인사)"). [Enchanté](<3 Vocabulaire/3 Mots/E/enchanté.md#snd-enchante-fd4027> "만나서 반가워요"). [🔊](Media/bonjour-enchante-35b205.m4a)
 > **Hôte** : Martin. [🔊](Media/martin-32b7ad.m4a)
-> **Invité 2** : Bonjour, enchanté. [🔊](Media/bonjour-enchante-50b8d0.m4a)
+> **Invité 2** : [Bonjour](<3 Vocabulaire/3 Mots/B/bonjour.md#snd-bonjour-f02368> "안녕하세요 (낮 인사)"), [enchanté](<3 Vocabulaire/3 Mots/E/enchanté.md#snd-enchante-fd4027> "만나서 반가워요"). [🔊](Media/bonjour-enchante-50b8d0.m4a)
 > **Hôte** : Joanne. [🔊](Media/joanne-ac9c8c.m4a)
-> **Invitée 1** : Bonjour, enchantée ! [🔊](Media/bonjour-enchantee-e68448.m4a)
-> **Invité 4** : Bonjour, enchanté ! [🔊](Media/bonjour-enchante-20f05f.m4a)
-> **Tout le monde** : Santé ! [🔊](Media/sante-930721.m4a)
+> **Invitée 1** : [Bonjour](<3 Vocabulaire/3 Mots/B/bonjour.md#snd-bonjour-f02368> "안녕하세요 (낮 인사)"), [enchantée](<3 Vocabulaire/3 Mots/E/enchanté.md#snd-enchantee-cbbead> "만나서 반가워요") ! [🔊](Media/bonjour-enchantee-e68448.m4a)
+> **Invité 4** : [Bonjour](<3 Vocabulaire/3 Mots/B/bonjour.md#snd-bonjour-f02368> "안녕하세요 (낮 인사)"), [enchanté](<3 Vocabulaire/3 Mots/E/enchanté.md#snd-enchante-fd4027> "만나서 반가워요") ! [🔊](Media/bonjour-enchante-20f05f.m4a)
+> **Tout le monde** : [Santé](<3 Vocabulaire/3 Mots/S/santé.md#snd-sante-5eef57> "건강, 건배! (Santé !)") ! [🔊](Media/sante-930721.m4a)
 
 > [!abstract]- 번역
 > **Invité 4** : 안녕!

@@ -17,6 +17,7 @@ aliases: [Interrogation, Phrase interrogative, 의문문, 질문하기, est-ce q
 | 3. 도치 | 동사-주어 (하이픈) | Quel âge **as-tu**? · Comment **puis-je** vous aider? |
 
 ## 의문사 (누가 · 언제 · 어디 …)
+
 | 의문사 | 뜻 | 예 |
 |---|---|---|
 | [[où]] | 어디 | D'où viens-tu? · Où habites-tu? · Où ça? |

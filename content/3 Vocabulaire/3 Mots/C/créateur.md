@@ -39,6 +39,7 @@ un créateur [🔊 œ̃ kʁeatœʁ](Media/un-createur-eb8beb.m4a) · les créate
 **English** · creator, designer · ≈ *creator* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | créatrice | [🔊 kʁeatʁis](Media/creatrice-cf450c.m4a) | 여성형 |

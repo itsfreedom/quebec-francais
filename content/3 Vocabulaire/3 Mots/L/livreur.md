@@ -39,6 +39,7 @@ un livreur [🔊 œ̃ livʁœʁ](Media/un-livreur-7ea673.m4a) · les livreurs [�
 **English** · delivery person
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | livreuse | [🔊 livʁøz](Media/livreuse-85929a.m4a) | 여성형 |

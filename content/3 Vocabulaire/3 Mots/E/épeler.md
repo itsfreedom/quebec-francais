@@ -39,6 +39,7 @@ aliases: ["epeler"]
 **English** · to spell
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | épeler votre prénom | [🔊 eple vɔtʁ pʁenɔ̃](Media/epeler-votre-prenom-318be5.m4a) | 이름 철자 말하기 |

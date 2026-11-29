@@ -39,6 +39,7 @@ l'acteur [🔊 laktœʁ](Media/l-acteur-5b10f3.m4a) · un acteur [🔊 œ̃n‿a
 **English** · actor · ≈ *actor* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | actrice | [🔊 aktʁis](Media/actrice-0fe13c.m4a) | 여성형 |

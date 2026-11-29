@@ -45,6 +45,7 @@ aliases: ["ecrire"]
 **English** · to write
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | écrivez | [🔊 ekʁive](Media/ecrivez-2a1e9b.m4a) | 쓰세요 |

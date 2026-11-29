@@ -40,6 +40,7 @@ aliases: []
 **English** · Chinese
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | chinoise | [🔊 ʃinwaz](Media/chinoise-a81bd6.m4a) | 여성형 |

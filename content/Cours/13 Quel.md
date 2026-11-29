@@ -23,10 +23,10 @@ quel · quelle · quels · quelles (무슨, 어느)
 > [!important] 뒤 명사의 성 · 수에 맞춰요. 소리는 넷 다 [kɛl]
 > le nom → **quel** · la nationalité → **quelle** · les langues (여성 복수) → **quelles**
 
-> **Quel est ton nom ? — Mon nom est…** [🔊](Media/quel-est-ton-nom-mon-nom-est-423ce9.m4a)
-> **Quelle est ta nationalité ? — Je suis…** [🔊](Media/quelle-est-ta-nationalite-je-suis-2da76e.m4a)
-> **Quelle est ta profession ? — Je suis…** [🔊](Media/quelle-est-ta-profession-je-suis-766794.m4a)
-> **Vous parlez quelles langues ? — Je parle…** [🔊](Media/vous-parlez-quelles-langues-je-parle-47a256.m4a)
+> **[Quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [ton](<3 Vocabulaire/3 Mots/T/ton.md#snd-ton-511942> "너의") [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") ? — [Mon](<3 Vocabulaire/3 Mots/M/mon.md#snd-mon-197639> "나의 (남성 명사 앞)") [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다")…** [🔊](Media/quel-est-ton-nom-mon-nom-est-423ce9.m4a)
+> **[Quelle](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quelle-0cd04b> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [ta](<3 Vocabulaire/3 Mots/T/ton.md#snd-ta-fec8f2> "너의") [nationalité](<3 Vocabulaire/3 Mots/N/nationalité.md#snd-nationalite-17e35e> "국적") ? — [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다")…** [🔊](Media/quelle-est-ta-nationalite-je-suis-2da76e.m4a)
+> **[Quelle](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quelle-0cd04b> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [ta](<3 Vocabulaire/3 Mots/T/ton.md#snd-ta-fec8f2> "너의") [profession](<3 Vocabulaire/3 Mots/P/profession.md#snd-profession-4ac8c8> "직업") ? — [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다")…** [🔊](Media/quelle-est-ta-profession-je-suis-766794.m4a)
+> **[Vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") [parlez](<3 Vocabulaire/3 Mots/P/parler.md#snd-parlez-b82891> "parler · 말하다") [quelles](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quelles-020e49> "quel(le) · 어느, 무슨") [langues](<3 Vocabulaire/3 Mots/L/langue.md#snd-langues-b200a5> "une langue · 언어") ? — [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [parle](<3 Vocabulaire/3 Mots/P/parler.md#snd-parle-dd0c3a> "parler · 말하다")…** [🔊](Media/vous-parlez-quelles-langues-je-parle-47a256.m4a)
 
 > [!abstract]- 번역
 > **Quel est ton nom ? — Mon nom est…** → 네 이름이 뭐야? — 내 이름은 …야.
