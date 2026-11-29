@@ -9,10 +9,10 @@ tags: [agir]
 > 원본: [Références francisation — Agir pour interagir](https://referencesfrancisation.immigration-quebec.gouv.qc.ca/moodle_ref/course/view.php?id=4) (Ministère de l'Immigration, de la Francisation et de l'Intégration, 로그인 없이 볼 수 있어요)
 
 **쓰는 법**
-- 페이지 순서: **예습** → **영상** → **복습** → 문법 링크.
+- 페이지 순서: **예습** → **영상** → **복습** → **문법** (펼쳐서 봐요).
 - **예습**: 예습 표를 먼저 읽고, 영상을 스크립트 없이 **한 번** 보세요. 들린 단어에 표시만 해요.
 - **영상**: 영상마다 밑에 **스크립트(불어) · 번역 · 단어**가 접혀 있어요. 다시 보면서 스크립트를 따라가고, 모르는 말은 번역 · 단어로 확인해요.
-- **복습**: 영상을 한 번 더 보고 복습 문제를 풀어요. 문법은 맨 아래 링크에서 봐요.
+- **복습**: 영상을 한 번 더 보고 복습 문제를 풀어요. 문법은 맨 아래 상자를 펼쳐서 봐요.
 - 영상은 원본 사이트에서 바로 재생돼요. 안 나오면 원본 링크를 눌러요.
 
 | 단계 | 활동 | 영상 | 주제 |

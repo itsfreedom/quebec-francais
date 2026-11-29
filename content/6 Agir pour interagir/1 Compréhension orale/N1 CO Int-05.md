@@ -260,4 +260,16 @@ tags: [agir]
 2. 퀘벡에서 *C'est ma fête aujourd'hui*는 무슨 뜻이에요?
 3. 영상을 보고, 두 사람의 공통점 하나를 찾아 프랑스어로 써 보세요.
 
-📐 문법: [[01 Négation|부정문]] · [[08 Verbes pronominaux|대명동사]] · [[02 Interrogation|의문문]] · [[03 Temps verbaux|과거 · 미래]]
+## 문법
+
+> [!info]- 부정문
+> ![[01 Négation]]
+
+> [!info]- 대명동사
+> ![[08 Verbes pronominaux]]
+
+> [!info]- 의문문
+> ![[02 Interrogation]]
+
+> [!info]- 과거 · 미래
+> ![[03 Temps verbaux]]

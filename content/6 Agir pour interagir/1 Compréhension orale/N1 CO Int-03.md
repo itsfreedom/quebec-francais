@@ -152,4 +152,16 @@ tags: [agir]
 3. `Levez-vous`의 부정 명령은?
 4. 선생님이 *Encerclez la bonne réponse*라고 하면 무엇을 해요?
 
-📐 문법: [[04 Impératif|명령법]] · [[08 Verbes pronominaux|대명동사]] · [[02 Interrogation|의문문]] · [[02 Tu et vous|tu와 vous]]
+## 문법
+
+> [!info]- 명령법
+> ![[04 Impératif]]
+
+> [!info]- 대명동사
+> ![[08 Verbes pronominaux]]
+
+> [!info]- 의문문
+> ![[02 Interrogation]]
+
+> [!info]- tu와 vous
+> ![[02 Tu et vous]]

@@ -144,4 +144,13 @@ tags: [agir]
 2. "계단으로 내려가서 출구 바로 전이에요"를 프랑스어로?
 3. 영상 속 여자는 어디를 찾고 있었나요?
 
-📐 문법: [[02 Prépositions de lieu|장소 · 길 안내]] · [[02 Interrogation|의문문]] · [[04 Impératif|명령법]]
+## 문법
+
+> [!info]- 장소 · 길 안내
+> ![[02 Prépositions de lieu]]
+
+> [!info]- 의문문
+> ![[02 Interrogation]]
+
+> [!info]- 명령법
+> ![[04 Impératif]]

@@ -158,7 +158,19 @@ tags: [agir]
 3. Maroc, Corée, États-Unis 앞에 맞는 전치사를 넣어 보세요: Je viens ___ .
 4. 영상을 다시 보고, 들린 나라 이름을 2개 적어 보세요.
 
-📐 문법: [[02 Interrogation|의문문]] · [[01 Pays et prépositions|나라와 전치사]] · [[07 Pouvoir vouloir devoir|pouvoir · vouloir + 동사원형]] · [[03 Temps verbaux|시제]]
+## 문법
+
+> [!info]- 의문문
+> ![[02 Interrogation]]
+
+> [!info]- 나라와 전치사
+> ![[01 Pays et prépositions]]
+
+> [!info]- pouvoir · vouloir + 동사원형
+> ![[07 Pouvoir vouloir devoir]]
+
+> [!info]- 시제
+> ![[03 Temps verbaux]]
 
 ---
 [[6 Agir pour interagir/1 Compréhension orale/index|듣기 목록]] · [[N1 CO Int-02|다음]] →

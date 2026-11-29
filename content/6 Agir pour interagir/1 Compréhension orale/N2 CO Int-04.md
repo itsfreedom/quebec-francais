@@ -116,4 +116,13 @@ tags: [agir]
 3. *Tu tournes à gauche*를 tu 명령문으로?
 4. 영상 속 목적지는 건물 안 어디에 있었나요?
 
-📐 문법: [[02 Prépositions de lieu|장소 · 길 안내]] · [[05 Conditionnel de politesse|공손하게 말하기]] · [[02 Tu et vous|tu와 vous]]
+## 문법
+
+> [!info]- 장소 · 길 안내
+> ![[02 Prépositions de lieu]]
+
+> [!info]- 공손하게 말하기
+> ![[05 Conditionnel de politesse]]
+
+> [!info]- tu와 vous
+> ![[02 Tu et vous]]
