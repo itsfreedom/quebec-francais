@@ -15,6 +15,27 @@ tags: [francisation, cours]
 
 ## 연습
 
+### 📝 Jours, mois, saisons · 요일 · 달 · 계절 (프린트)
+
+**Donner les jours de la semaine.** · 요일 말하기
+
+> Il y a sept jours dans la semaine : lundi, mardi, mercredi, jeudi, vendredi, samedi et dimanche. [🔊](Media/il-y-a-sept-jours-dans-la-semaine-lundi--a43aab.m4a)
+
+**Donner les mois de l'année.** · 달 말하기
+
+> Il y a douze mois dans l'année : janvier, février, mars, avril, mai, juin, juillet, août, septembre, octobre, novembre et décembre. [🔊](Media/il-y-a-douze-mois-dans-l-annee-janvier-f-f9cd69.m4a)
+
+**Nommer les saisons.** · 계절 말하기
+
+> Il y a quatre saisons : automne, hiver, printemps et été. [🔊](Media/il-y-a-quatre-saisons-automne-hiver-prin-7d6296.m4a)
+
+| 계절 | 기간 |
+|---|---|
+| l'automne [🔊](Media/l-automne-ac8aad.m4a) 가을 | du 21 septembre au 20 décembre |
+| l'hiver [🔊](Media/l-hiver-41129d.m4a) 겨울 | du 21 décembre au 20 mars |
+| le printemps [🔊](Media/le-printemps-ad4c3a.m4a) 봄 | du 21 mars au 20 juin |
+| l'été [🔊](Media/l-ete-4d30ac.m4a) 여름 | du 21 juin au 20 septembre |
+
 ### ✏️ Associez : les jours · 요일
 
 > **Associez à l'aide d'une flèche les mots identiques.** [🔊](Media/associez-a-l-aide-d-une-fleche-les-mots--c5bab7.m4a)

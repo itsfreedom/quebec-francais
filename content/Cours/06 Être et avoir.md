@@ -7,12 +7,71 @@ tags: [francisation, cours]
 
 ## 핵심 정리
 
-- 국적 · 직업 · 상태는 être: Je suis coréen.
-- 나이 · 배고픔 · 추위는 avoir: J'ai 45 ans. J'ai faim.
+- **ÊTRE** = 무엇인지 · 어떤지 · 어디 있는지 (정체 · 묘사 · 상태 · 장소) → *Qui suis-je ? Comment suis-je ? Où suis-je ?*
+- **AVOIR** = 무엇을 가졌는지 (소유 · 나이 · 필요 · 느낌) → *Qu'est-ce que j'ai ?*
+- 영어 to be와 달리 배고픔 · 목마름 · 추위 · 나이는 **avoir**: J'ai faim. Elle a 30 ans.
+- être 뒤에는 형용사 · 직업 · 국적 (Il est avocat.), avoir 뒤에는 명사 (J'ai une idée.)
+- *ÊTRE = ce que l'on est. AVOIR = ce que l'on a.* (이다 = 나인 것, 가지다 = 내가 가진 것)
+
+> [!example]- 자주 하는 실수 · avoir 표현
+> | ❌ 틀린 말 | ✅ 맞는 말 |
+> |---|---|
+> | ~~Je suis faim~~ | J'ai faim [🔊](Media/j-ai-faim-5a9d42.m4a) |
+> | ~~Elle est 18 ans~~ | Elle a 18 ans [🔊](Media/elle-a-18-ans-2e586e.m4a) |
+> | ~~J'ai fatiguée~~ | Je suis fatiguée [🔊](Media/je-suis-fatiguee-23c4b9.m4a) |
+> | ~~Nous avons contents~~ | Nous sommes contents [🔊](Media/nous-sommes-contents-ea2c50.m4a) |
+>
+> **avoir 표현**: avoir faim (배고프다) · avoir soif (목마르다) · avoir peur (무섭다) · avoir chaud (덥다) · avoir froid (춥다) · avoir sommeil (졸리다) · avoir … ans (… 살이다) · avoir raison (옳다) · avoir tort (틀리다) · avoir de la chance (운이 좋다)
 
 📎 **수업 자료**: [[20261120_FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf|📄 FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf]]
 
 ## 연습
+
+### 📝 Exemples · 예문 (프린트)
+
+> [!example]- être 예문 (19)
+> | 문장 | 쓰임 |
+> |---|---|
+> | Je suis chinoise. [🔊](Media/je-suis-chinoise-6909d8.m4a) | identité · 정체 |
+> | Je suis iranien. [🔊](Media/je-suis-iranien-d457e6.m4a) | identité · 정체 |
+> | Je suis étudiante. [🔊](Media/je-suis-etudiante-a68c4d.m4a) | identité · 정체 |
+> | Je suis érythréenne. [🔊](Media/je-suis-erythreenne-9b731c.m4a) | identité · 정체 |
+> | Nous sommes le 25 novembre aujourd'hui. [🔊](Media/nous-sommes-le-25-novembre-aujourd-hui-db7006.m4a) | situation · 상황 · 장소 |
+> | Je suis une femme. [🔊](Media/je-suis-une-femme-29df61.m4a) | identité · 정체 |
+> | Nous sommes de bons amis. [🔊](Media/nous-sommes-de-bons-amis-2b9551.m4a) | état · 상태 |
+> | Elle est célibataire. [🔊](Media/elle-est-celibataire-babe52.m4a) | état · 상태 |
+> | Ils sont à Montréal. [🔊](Media/ils-sont-a-montreal-56ab3c.m4a) | situation · 상황 · 장소 |
+> | Je suis marié(e). [🔊](Media/je-suis-marie-e-4aa954.m4a) | état · 상태 |
+> | Je suis malade. [🔊](Media/je-suis-malade-94918b.m4a) | état · 상태 |
+> | Tu es très belle. [🔊](Media/tu-es-tres-belle-115efc.m4a) | description · 묘사 |
+> | Je suis peintre. [🔊](Media/je-suis-peintre-3345ef.m4a) | identité · 정체 |
+> | Elle est au travail. [🔊](Media/elle-est-au-travail-19a9e3.m4a) | situation · 상황 · 장소 |
+> | Je suis physiothérapeute. [🔊](Media/je-suis-physiotherapeute-0cb613.m4a) | identité · 정체 |
+> | Nous sommes étudiants. [🔊](Media/nous-sommes-etudiants-5a15a9.m4a) | identité · 정체 |
+> | Je suis cheffe cuisinière. [🔊](Media/je-suis-cheffe-cuisiniere-a65909.m4a) | identité · 정체 |
+> | Nous sommes voisins. [🔊](Media/nous-sommes-voisins-d90f60.m4a) | situation · 상황 · 장소 |
+> | Je suis contente. [🔊](Media/je-suis-contente-1602b2.m4a) | état · 상태 |
+
+> [!example]- avoir 예문 (17)
+> | 문장 | 쓰임 |
+> |---|---|
+> | J'ai un livre. [🔊](Media/j-ai-un-livre-69aa01.m4a) | possession · 소유 |
+> | J'ai sommeil. [🔊](Media/j-ai-sommeil-783f9a.m4a) | sensation · 느낌 |
+> | Nous avons faim. [🔊](Media/nous-avons-faim-c5c219.m4a) | sensation · 느낌 |
+> | J'ai une bouteille orange. [🔊](Media/j-ai-une-bouteille-orange-51cc91.m4a) | possession · 소유 |
+> | J'ai un stylo. [🔊](Media/j-ai-un-stylo-dec749.m4a) | possession · 소유 |
+> | Il a cinq ans. [🔊](Media/il-a-cinq-ans-1b6447.m4a) | âge · 나이 |
+> | J'ai mal à la gorge. [🔊](Media/j-ai-mal-a-la-gorge-4b78c2.m4a) | sensation · 느낌 |
+> | Tu as une belle maison. [🔊](Media/tu-as-une-belle-maison-c13a37.m4a) | possession · 소유 |
+> | J'ai soixante-douze ans. [🔊](Media/j-ai-soixante-douze-ans-fae034.m4a) | âge · 나이 |
+> | J'ai soif. [🔊](Media/j-ai-soif-b96874.m4a) | sensation · 느낌 |
+> | Elle a une voiture. [🔊](Media/elle-a-une-voiture-be7b3f.m4a) | possession · 소유 |
+> | J'ai un cellulaire. [🔊](Media/j-ai-un-cellulaire-f41f10.m4a) | possession · 소유 |
+> | J'ai une bouteille d'eau. [🔊](Media/j-ai-une-bouteille-d-eau-51cb44.m4a) | possession · 소유 |
+> | J'ai deux guitares. [🔊](Media/j-ai-deux-guitares-999d22.m4a) | possession · 소유 |
+> | J'ai un chapeau. [🔊](Media/j-ai-un-chapeau-4f16af.m4a) | possession · 소유 |
+> | Elle a un chien. [🔊](Media/elle-a-un-chien-2a37e1.m4a) | possession · 소유 |
+> | J'ai un chat. [🔊](Media/j-ai-un-chat-be4620.m4a) | possession · 소유 |
 
 ### Capsule grammaticale · être와 avoir
 
