@@ -59,7 +59,7 @@ tags: [agir]
 
 **📚 단어 (41)**
 
-> [!example]- 👋 인사 (4)
+> [!example]- 인사 (4)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[bonjour]] | [🔊 bɔ̃ʒuʁ](Media/bonjour-f02368.m4a) | 안녕하세요 (낮 인사) |
@@ -67,13 +67,13 @@ tags: [agir]
 > | [[autre]] | [🔊 otʁ](Media/autre-c8f538.m4a) | 다른 |
 > | [[madame]] | [🔊 madam](Media/madame-43ee1d.m4a) | ~씨, 부인 (여성 존칭) · *madam* |
 
-> [!example]- 📅 요일 (2)
+> [!example]- 요일 (2)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[lundi\|le lundi]] | [🔊 lə lœ̃di](Media/le-lundi-7499e0.m4a) | 월요일 |
 > | [[vendredi\|le vendredi]] | [🔊 lə vɑ̃dʁədi](Media/le-vendredi-a8ed86.m4a) | 금요일 |
 
-> [!example]- 💼 직업 (2)
+> [!example]- 직업 (2)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[médecin\|un médecin]] | [🔊 œ̃ mɛdsɛ̃](Media/un-medecin-15034d.m4a) | 의사 |

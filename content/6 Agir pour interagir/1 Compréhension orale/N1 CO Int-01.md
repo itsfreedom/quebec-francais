@@ -85,20 +85,20 @@ tags: [agir]
 
 **📚 단어 (38)**
 
-> [!example]- 👋 인사 (2)
+> [!example]- 인사 (2)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[s'il te plaît]] | [🔊 sil tə plɛ](Media/s-il-te-plait-e7699a.m4a) | 부탁해 (tu에게) |
 > | [[bonjour]] | [🔊 bɔ̃ʒuʁ](Media/bonjour-f02368.m4a) | 안녕하세요 (낮 인사) |
 
-> [!example]- 🌍 나라 · 언어 (3)
+> [!example]- 나라 · 언어 (3)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[Maroc\|le Maroc]] | [🔊 lə maʁɔk](Media/le-maroc-7f9802.m4a) | 모로코 |
 > | [[pays\|un pays]] | [🔊 œ̃ pei](Media/un-pays-0a3c21.m4a) | 나라 |
 > | [[arabe\|l'arabe]] (m.) | [🔊 laʁab](Media/l-arabe-2d4c68.m4a) | 아랍어 · *Arabic* |
 
-> [!example]- 💼 직업 (1)
+> [!example]- 직업 (1)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[ingénieur\|un(e) ingénieur(e)]] | [🔊 œ̃n‿ɛ̃ʒenjœʁ](Media/un-ingenieur-52b320.m4a) | 엔지니어 · *engineer* |

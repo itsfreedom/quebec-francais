@@ -16,7 +16,7 @@ IMAGES = {('20261118', 'Les voyelles orales'): 'voyelles-orales.png',
 # 이링 수업 칸을 이사벨 수업의 어느 칸 뒤에 붙일지 (없으면 이사벨 칸 다음에 전부)
 AFTER = {'20261118': "Les lettres de l'alphabet", '20261120': 'Les nombres'}
 NOREVIEW = set()   # 11/20 생년월일은 교재 문장이라 공개 OK (사용자 확인)
-GROUPS = ['👋 인사', '📅 요일', '🗓 달', '🔢 숫자', '🌍 나라 · 언어', '명사', '동사', '형용사', '그 밖']
+GROUPS = ['인사', '요일', '달', '숫자', '나라 · 언어', '직업', '명사', '동사', '형용사', '그 밖']   # 볼트 lib.GROUPS와 같은 이름 (이모지 없음: 상자 아이콘과 겹침)
 
 def split(path):
     t = open(path, encoding='utf-8').read()
@@ -58,7 +58,7 @@ def dedupe_embeds(t):
 
 def nobox(b):
     """칸마다 있는 '📚 단어 (N)' 상자 빼기 (맨 끝 '오늘 새 단어'에 다 있음)"""
-    return re.sub(r'(?m)^> \[!example\][-+]? 📚 단어 \(\d+\)\n(?:>.*\n?)*\n?', '', b)
+    return re.sub(r'(?m)^> \[!example\][-+]? (?:📚 )?단어 \(\d+\)\n(?:>.*\n?)*\n?', '', b)
 
 def merge_words(bodies):
     """여러 '📚 오늘 새 단어' 칸 → 묶음(주제·품사)별 접힌 상자 하나씩"""
