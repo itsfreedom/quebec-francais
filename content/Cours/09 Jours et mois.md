@@ -8,12 +8,43 @@ tags: [francisation, cours]
 ## 핵심 정리
 
 - 요일과 달은 소문자로, 모두 남성 명사예요.
-- 날짜: le + 숫자 + 달 (le 18 novembre). 1일만 le premier.
-- 생년월일: 말할 때 일 · 월 · 연도, 서류에는 연도-월-일.
+- 날짜: le + 요일 + 숫자 + 달 + 연도 (le vendredi 27 novembre 2026). 1일만 le premier.
+- 숫자로 쓰면 일/월/연도 (27/11/2026). 서류의 생년월일은 연도-월-일.
+- 달 앞에는 en: en novembre (= au mois de novembre).
+- le lundi = 월요일마다, lundi = 이번 월요일.
 
-📎 **수업 자료**: [[20261118_digne_dattention_1_p8-12.pdf|📄 digne_dattention_1_p8-12.pdf]] · [[20261120_FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf|📄 FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf]]
+📎 **수업 자료**: [[20261130_Jours-mois-date.pdf|📄 Jours-mois-date.pdf]] · [[20261118_digne_dattention_1_p8-12.pdf|📄 digne_dattention_1_p8-12.pdf]] · [[20261120_FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf|📄 FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf]]
 
 ## 연습
+
+### 📝 Les jours, les mois et la date · 날짜 말하기 (프린트)
+
+> **[Aujourd'hui](<3 Vocabulaire/3 Mots/A/aujourd'hui.md#snd-aujourd-hui-874ced> "오늘"), [c'](<3 Vocabulaire/3 Mots/C/ce.md#snd-ce-9b5394> "ce · 이것, 그것")[est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [vendredi](<3 Vocabulaire/3 Mots/V/vendredi.md#snd-vendredi-c74495> "금요일") 27 [novembre](<3 Vocabulaire/3 Mots/N/novembre.md#snd-novembre-732cad> "11월") 2026. [🔊](Media/aujourd-hui-c-est-le-vendredi-27-novembr-86e893.m4a)**
+> 🔢 Aujourd'hui, c'est le vendredi vingt-sept novembre deux mille vingt-six.
+
+> [!abstract]- 번역
+> 오늘은 2026년 11월 27일 금요일이에요.
+
+| 질문 | 대답 |
+|---|---|
+| [Quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [jour](<3 Vocabulaire/3 Mots/J/jour.md#snd-jour-7751a4> "날, 일") [sommes](<3 Vocabulaire/3 Mots/E/être.md#snd-sommes-ff5480> "être · ~이다, 있다")-[nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") ? [🔊](Media/quel-jour-sommes-nous-08fd46.m4a) | Nous sommes vendredi. [🔊](Media/nous-sommes-vendredi-ee0645.m4a) |
+| [Quelle](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quelle-0cd04b> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") [date](<3 Vocabulaire/3 Mots/D/date.md#snd-date-5fc732> "날짜") [aujourd'hui](<3 Vocabulaire/3 Mots/A/aujourd'hui.md#snd-aujourd-hui-874ced> "오늘") ? [🔊](Media/quelle-est-la-date-aujourd-hui-0dc246.m4a) | C'est le 27 novembre. [🔊](Media/c-est-le-27-novembre-28b2be.m4a) |
+| [C'](<3 Vocabulaire/3 Mots/C/ce.md#snd-ce-9b5394> "ce · 이것, 그것")[est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [quand](<3 Vocabulaire/3 Mots/Q/quand.md#snd-quand-ece202> "언제"), [ton](<3 Vocabulaire/3 Mots/T/ton.md#snd-ton-511942> "너의") [anniversaire](<3 Vocabulaire/3 Mots/A/anniversaire.md#snd-l-anniversaire-44b4ce> "생일") ? [🔊](Media/c-est-quand-ton-anniversaire-d2d1ef.m4a) | C'est le 3 mars. [🔊](Media/c-est-le-3-mars-83ec88.m4a) |
+
+> [!abstract]- 번역
+> 오늘 무슨 요일이에요? → 금요일이에요.
+> 오늘 며칠이에요? → 11월 27일이에요.
+> 네 생일은 언제야? → 3월 3일이야.
+
+**Hier, aujourd'hui, demain** · 그저께 ~ 모레 (오늘이 vendredi 27일 때)
+
+| 말 | 뜻 | 예 |
+|---|---|---|
+| avant-hier [🔊](Media/avant-hier-b20963.m4a) | 그저께 | mercredi 25 |
+| [hier](<3 Vocabulaire/3 Mots/H/hier.md#snd-hier-240723> "어제") [🔊](Media/hier-240723.m4a) | 어제 | jeudi 26 |
+| [aujourd'hui](<3 Vocabulaire/3 Mots/A/aujourd'hui.md#snd-aujourd-hui-874ced> "오늘") [🔊](Media/aujourd-hui-874ced.m4a) | 오늘 | vendredi 27 |
+| [demain](<3 Vocabulaire/3 Mots/D/demain.md#snd-demain-2fdb30> "내일") [🔊](Media/demain-2fdb30.m4a) | 내일 | samedi 28 |
+| après-demain [🔊](Media/apres-demain-d12610.m4a) | 모레 | dimanche 29 |
 
 ### 📝 Jours, mois, saisons · 요일 · 달 · 계절 (프린트)
 
@@ -107,7 +138,7 @@ tags: [francisation, cours]
 > **À voix haute, dites la date de naissance et l'âge de vos enfants, vos parents, vos frères et vos sœurs.** → 자녀, 부모님, 형제자매의 생년월일과 나이를 소리 내어 말하세요.
 > **Écrivez leurs dates de naissance ici.** → 그 사람들의 생년월일을 여기에 쓰세요.
 
-## 단어 (36)
+## 단어 (44)
 
 > [!example]- 요일 (7)
 > | 단어 | 발음 | 뜻 |
@@ -120,19 +151,23 @@ tags: [francisation, cours]
 > | [[samedi\|le samedi]] | [🔊 lə samdi](Media/le-samedi-d88e59.m4a) | 토요일 |
 > | [[dimanche\|le dimanche]] | [🔊 lə dimɑ̃ʃ](Media/le-dimanche-699482.m4a) | 일요일 |
 
-> [!example]- 달 (8)
+> [!example]- 달 (12)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[janvier]] | [🔊 ʒɑ̃vje](Media/janvier-76951e.m4a) | 1월 · *January* |
+> | [[février]] | [🔊 fevʁije](Media/fevrier-c83e04.m4a) | 2월 · *February* |
 > | [[mars]] | [🔊 maʁs](Media/mars-68834f.m4a) | 3월 · *March* |
 > | [[avril]] | [🔊 avʁil](Media/avril-c7e55c.m4a) | 4월 · *April* |
 > | [[mai]] | [🔊 mɛ](Media/mai-2b2858.m4a) | 5월 · *May* |
 > | [[juin]] | [🔊 ʒɥɛ̃](Media/juin-2bc13d.m4a) | 6월 · *June* |
 > | [[juillet]] | [🔊 ʒɥijɛ](Media/juillet-40df84.m4a) | 7월 · *July* |
 > | [[août]] | [🔊 u](Media/aout-3daa4c.m4a) | 8월 · *August* |
+> | [[septembre]] | [🔊 sɛptɑ̃bʁ](Media/septembre-b18a3a.m4a) | 9월 · *September* |
+> | [[octobre]] | [🔊 ɔktɔbʁ](Media/octobre-e13b12.m4a) | 10월 · *October* |
 > | [[novembre]] | [🔊 nɔvɑ̃bʁ](Media/novembre-732cad.m4a) | 11월 · *November* |
+> | [[décembre]] | [🔊 desɑ̃bʁ](Media/decembre-6a671d.m4a) | 12월 · *December* |
 
-> [!example]- 명사 (12)
+> [!example]- 명사 (14)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[aide\|l'aide]] (f.) | [🔊 lɛd](Media/l-aide-a2c282.m4a) | 도움 |
@@ -147,6 +182,8 @@ tags: [francisation, cours]
 > | [[date\|une date]] | [🔊 yn dat](Media/une-date-ff5be7.m4a) | 날짜 · *date* |
 > | [[naissance\|la naissance]] | [🔊 la nɛsɑ̃s](Media/la-naissance-8493f9.m4a) | 출생, 탄생 |
 > | [[sœur\|une sœur]] | [🔊 yn sœʁ](Media/une-sur-f8bb08.m4a) | 자매 (언니·누나·여동생) |
+> | [[anniversaire\|un anniversaire]] | [🔊 œ̃n‿anivɛʁsɛʁ](Media/un-anniversaire-c4f428.m4a) | 생일 |
+> | [[semaine\|une semaine]] | [🔊 yn səmɛn](Media/une-semaine-c5f117.m4a) | 주, 일주일 |
 
 > [!example]- 동사 (5)
 > | 단어 | 발음 | 뜻 |
@@ -162,12 +199,14 @@ tags: [francisation, cours]
 > |---|---|---|
 > | [[identique]] | [🔊 idɑ̃tik](Media/identique-8bfc0d.m4a) | 똑같은 · *identical* |
 
-> [!example]- 그 밖 (부사 · 대명사 · 전치사 …) (3)
+> [!example]- 그 밖 (부사 · 대명사 · 전치사 …) (5)
 > | 단어 | 발음 | 뜻 |
 > |---|---|---|
 > | [[aujourd'hui]] | [🔊 oʒuʁdɥi](Media/aujourd-hui-874ced.m4a) | 오늘 |
 > | [[hier]] | [🔊 jɛʁ](Media/hier-240723.m4a) | 어제 |
 > | [[demain]] | [🔊 dəmɛ̃](Media/demain-2fdb30.m4a) | 내일 |
+> | [[avant-hier]] | [🔊 avɑ̃tjɛʁ](Media/avant-hier-b20963.m4a) | 그저께 |
+> | [[après-demain]] | [🔊 apʁɛdəmɛ̃](Media/apres-demain-d12610.m4a) | 모레 |
 
 ## 문법
 

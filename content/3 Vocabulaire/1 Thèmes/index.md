@@ -10,7 +10,7 @@ aliases: [주제, 주제별 단어]
 3. [[03 Verbes|Verbes]] (동사) · 65개
 4. [[04 Mots-outils|Mots-outils]] (작은 단어) · 72개
 5. [[05 Nombres|Nombres]] (숫자) · 36개
-6. [[06 Temps et jours|Temps et jours]] (시간·날) · 40개
+6. [[06 Temps et jours|Temps et jours]] (시간·날) · 42개
 7. [[07 Personnes|Personnes]] (사람) · 11개
 8. [[08 État civil et famille|État civil et famille]] (결혼 상태·가족·직업) · 21개
 9. [[09 Pays du monde|Pays du monde]] (나라) · 29개

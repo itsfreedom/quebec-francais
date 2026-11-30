@@ -43,6 +43,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[appartement|l'appartement]] — 아파트 (한 세대), 집 호수
 - [[apporter]] — 가져오다
 - [[apprendre]] — 배우다
+- [[après-demain]] — 모레
 - [[après-midi|l'après-midi]] — 오후
 - [[arabe|l'arabe]] — 아랍어
 - [[argentin]] — 아르헨티나 사람
@@ -62,6 +63,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[autobus|l'autobus]] — 버스
 - [[autre]] — 다른
 - [[avant]] — ~ 전에, ~ 앞에
+- [[avant-hier]] — 그저께
 - [[avec]] — ~와 함께
 - [[avenue|l'avenue]] — 대로, ~가(街)
 - [[avocat|l'avocat]] — 변호사

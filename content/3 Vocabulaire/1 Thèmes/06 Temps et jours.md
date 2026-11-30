@@ -35,8 +35,10 @@ aliases: [시간·날, 날짜 말하는 법, Dates et jours, 날짜, 요일, 생
 | [[anniversaire\|un anniversaire]] | [🔊 œ̃n‿anivɛʁsɛʁ](Media/un-anniversaire-c4f428.m4a) | 생일 |
 | [[annuel\|annuel(le)]] | [🔊 anɥɛl](Media/annuel-0f9e41.m4a) | 매년의, 연간 · *annual* |
 | [[août]] | [🔊 u](Media/aout-3daa4c.m4a) | 8월 · *August* |
+| [[après-demain]] | [🔊 apʁɛdəmɛ̃](Media/apres-demain-d12610.m4a) | 모레 |
 | [[après-midi\|un après-midi]] | [🔊 œ̃n‿apʁɛmidi](Media/un-apres-midi-d031bb.m4a) | 오후 |
 | [[aujourd'hui]] | [🔊 oʒuʁdɥi](Media/aujourd-hui-874ced.m4a) | 오늘 |
+| [[avant-hier]] | [🔊 avɑ̃tjɛʁ](Media/avant-hier-b20963.m4a) | 그저께 |
 | [[avril]] | [🔊 avʁil](Media/avril-c7e55c.m4a) | 4월 · *April* |
 | [[décembre]] | [🔊 desɑ̃bʁ](Media/decembre-6a671d.m4a) | 12월 · *December* |
 | [[demain]] | [🔊 dəmɛ̃](Media/demain-2fdb30.m4a) | 내일 |
