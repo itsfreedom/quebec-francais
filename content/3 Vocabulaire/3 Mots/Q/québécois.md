@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["quebecois"]
 ---
-[🔊 kebekwa](_Audio/quebecois-262dba.m4a)
+[🔊 kebekwa](Media/quebecois-262dba.m4a)
 
 **québécois** · *형용사 · 남성* · 여성형 **québécoise**
 
@@ -40,12 +40,14 @@ aliases: ["quebecois"]
 **English** · Quebecer, Québécois · ≈ *Quebecer* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| québécoise | [🔊 kebekwaz](_Audio/quebecoise-c9ee24.m4a) | 여성형 |
+| québécoise | [🔊 kebekwaz](Media/quebecoise-c9ee24.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]
 
 ---
 📂 주제: [[10 Nationalités et langues|Nationalités et langues]] · 🔤 [[3 Vocabulaire/3 Mots/index#Q|사전 Q]]
+🎧 듣기 (Agir): [[N1 CO Int-05]]

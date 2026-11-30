@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 pʁatike](_Audio/pratiquer-dece4b.m4a)
+[🔊 pʁatike](Media/pratiquer-dece4b.m4a)
 
 **pratiquer** · *동사*
 
@@ -39,12 +39,14 @@ aliases: []
 **English** · to practise · ≈ *practise* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| pratiquez | [🔊 pʁatike](_Audio/pratiquez-f94779.m4a) | 연습하세요 |
+| pratiquez | [🔊 pʁatike](Media/pratiquez-f94779.m4a) | 연습하세요 |
 
 ## 발음 · 쓰임
 명령형 → [[04 Impératif|Impératif]]
 
 ---
 📂 주제: [[18 Consignes|Consignes]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]
+🎧 듣기 (Agir): [[N1 CO Int-01]]

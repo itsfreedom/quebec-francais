@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 zyt](_Audio/zut-a8cd54.m4a)
+[🔊 zyt](Media/zut-a8cd54.m4a)
 
 **zut** · *감탄사*
 

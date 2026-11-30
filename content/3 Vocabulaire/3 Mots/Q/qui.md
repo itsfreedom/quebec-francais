@@ -25,7 +25,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ki](_Audio/qui-9d2442.m4a)
+[🔊 ki](Media/qui-9d2442.m4a)
 
 **qui** · *대명사*
 

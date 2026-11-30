@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["voila"]
 ---
-[🔊 vwala](_Audio/voila-957c44.m4a)
+[🔊 vwala](Media/voila-957c44.m4a)
 
 **voilà** · *부사*
 

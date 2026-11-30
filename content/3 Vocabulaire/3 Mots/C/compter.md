@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kɔ̃te](_Audio/compter-873545.m4a)
+[🔊 kɔ̃te](Media/compter-873545.m4a)
 
 **compter** · *동사*
 

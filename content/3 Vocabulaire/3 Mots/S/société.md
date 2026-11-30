@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["societe", "la société"]
 ---
-une société [🔊 yn sɔsjete](_Audio/une-societe-4c9982.m4a) · les sociétés [🔊 le sɔsjete](_Audio/les-societes-0dc486.m4a)
+une société [🔊 yn sɔsjete](Media/une-societe-4c9982.m4a) · les sociétés [🔊 le sɔsjete](Media/les-societes-0dc486.m4a)
 
 **la société** · *명사 · 여성*
 

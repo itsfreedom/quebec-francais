@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 malɡaʃ](_Audio/malgache-59d886.m4a)
+[🔊 malɡaʃ](Media/malgache-59d886.m4a)
 
 **malgache** · *형용사 · 남녀 공통*
 

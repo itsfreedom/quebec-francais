@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 paʁ](_Audio/par-d01826.m4a)
+[🔊 paʁ](Media/par-d01826.m4a)
 
 **par** · *전치사*
 
@@ -42,3 +42,4 @@ aliases: []
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]
+🎧 듣기 (Agir): [[N1 CO Int-02]]

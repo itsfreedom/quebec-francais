@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la route"]
 ---
-une route [🔊 yn ʁut](_Audio/une-route-89b952.m4a) · les routes [🔊 le ʁut](_Audio/les-routes-93fcc1.m4a)
+une route [🔊 yn ʁut](Media/une-route-89b952.m4a) · les routes [🔊 le ʁut](Media/les-routes-93fcc1.m4a)
 
 **la route** · *명사 · 여성*
 
@@ -37,3 +37,4 @@ une route [🔊 yn ʁut](_Audio/une-route-89b952.m4a) · les routes [🔊 le ʁu
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#R|사전 R]]
+🎧 듣기 (Agir): [[N1 CO Int-01]]

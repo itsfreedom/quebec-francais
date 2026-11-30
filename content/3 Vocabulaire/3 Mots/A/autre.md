@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 otʁ](_Audio/autre-c8f538.m4a)
+[🔊 otʁ](Media/autre-c8f538.m4a)
 
 **autre** · *형용사 · 남녀 공통*
 
@@ -41,3 +41,4 @@ aliases: []
 
 ---
 📂 주제: [[01 Salutations|Salutations]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]
+🎧 듣기 (Agir): [[N2 CO Int-03]]

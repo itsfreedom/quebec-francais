@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 no](_Audio/nos-757aa4.m4a)
+[🔊 no](Media/nos-757aa4.m4a)
 
 **nos** · *한정사*
 

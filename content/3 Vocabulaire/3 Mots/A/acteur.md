@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'acteur"]
 ---
-l'acteur [🔊 laktœʁ](_Audio/l-acteur-5b10f3.m4a) · un acteur [🔊 œ̃n‿aktœʁ](_Audio/un-acteur-91dad0.m4a) · les acteurs [🔊 lez‿aktœʁ](_Audio/les-acteurs-666db3.m4a)
+l'acteur [🔊 laktœʁ](Media/l-acteur-5b10f3.m4a) · un acteur [🔊 œ̃n‿aktœʁ](Media/un-acteur-91dad0.m4a) · les acteurs [🔊 lez‿aktœʁ](Media/les-acteurs-666db3.m4a)
 
 **l'acteur** · *명사 · 남성* · 여성형 **actrice**
 
@@ -39,9 +39,10 @@ l'acteur [🔊 laktœʁ](_Audio/l-acteur-5b10f3.m4a) · un acteur [🔊 œ̃n‿
 **English** · actor · ≈ *actor* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| actrice | [🔊 aktʁis](_Audio/actrice-0fe13c.m4a) | 여성형 |
+| actrice | [🔊 aktʁis](Media/actrice-0fe13c.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 남성 → 여성: -teur → **-trice** [tʁis]

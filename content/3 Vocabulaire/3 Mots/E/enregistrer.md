@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɑ̃ʁəʒistʁe](_Audio/enregistrer-2aa6f9.m4a)
+[🔊 ɑ̃ʁəʒistʁe](Media/enregistrer-2aa6f9.m4a)
 
 **enregistrer** · *동사*
 
@@ -40,9 +40,10 @@ aliases: []
 **English** · to record, to save
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| enregistrez | [🔊 ɑ̃ʁəʒistʁe](_Audio/enregistrez-cc4312.m4a) | 녹음하세요 |
+| enregistrez | [🔊 ɑ̃ʁəʒistʁe](Media/enregistrez-cc4312.m4a) | 녹음하세요 |
 
 ## 발음 · 쓰임
 명령형 → [[04 Impératif|Impératif]]

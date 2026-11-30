@@ -35,7 +35,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 diʁ](_Audio/dire-2fca68.m4a)
+[🔊 diʁ](Media/dire-2fca68.m4a)
 
 **dire** · *동사*
 
@@ -45,13 +45,15 @@ aliases: []
 **English** · to say
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| on dit | [🔊 ɔ̃ di](_Audio/on-dit-eea9e1.m4a) | (사람들이) ~라고 말한다 |
-| dites | [🔊 dit](_Audio/dites-1158a2.m4a) | 말하세요 |
+| on dit | [🔊 ɔ̃ di](Media/on-dit-eea9e1.m4a) | (사람들이) ~라고 말한다 |
+| dites | [🔊 dit](Media/dites-1158a2.m4a) | 말하세요 |
 
 ## 예문
 - **Comment on dit … en français ?** — …를 불어로 어떻게 말해요?
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]
+🎧 듣기 (Agir): [[N1 CO Int-01]]

@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 asosje](_Audio/associer-af8b94.m4a)
+[🔊 asosje](Media/associer-af8b94.m4a)
 
 **associer** · *동사*
 
@@ -40,9 +40,10 @@ aliases: []
 **English** · to associate, to match · ≈ *associate* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| associez | [🔊 asosje](_Audio/associez-a0615c.m4a) | 연결하세요 (명령) |
+| associez | [🔊 asosje](Media/associez-a0615c.m4a) | 연결하세요 (명령) |
 
 ## 발음 · 쓰임
 ss = [s], 모음 사이 s = [z]와 비교 ([[01 Consonnes|Consonnes]]) · 명령형 → [[04 Impératif|Impératif]]

@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʁɑ̃kɔ̃tʁe](_Audio/rencontrer-5e5f65.m4a)
+[🔊 ʁɑ̃kɔ̃tʁe](Media/rencontrer-5e5f65.m4a)
 
 **rencontrer** · *동사*
 

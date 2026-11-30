@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 iʁanjɛ̃](_Audio/iranien-add134.m4a)
+[🔊 iʁanjɛ̃](Media/iranien-add134.m4a)
 
 **iranien** · *형용사 · 남성* · 여성형 **iranienne**
 
@@ -39,9 +39,10 @@ aliases: []
 **English** · Iranian · ≈ *Iranian* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| iranienne | [🔊 iʁanjɛn](_Audio/iranienne-9001fe.m4a) | 여성형 |
+| iranienne | [🔊 iʁanjɛn](Media/iranienne-9001fe.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

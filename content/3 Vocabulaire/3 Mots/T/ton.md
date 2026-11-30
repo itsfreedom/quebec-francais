@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 tɔ̃](_Audio/ton-511942.m4a)
+[🔊 tɔ̃](Media/ton-511942.m4a)
 
 **ton** · *한정사 · 남성* · 여성형 **ta**
 

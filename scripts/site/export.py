@@ -2,20 +2,20 @@ import os,re,shutil,glob,sys,json
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from paths import VAULT as V, REPO, OUT as Q
 sys.path.insert(0,f'{V}/_Tools/blog')
-AUD=re.compile(r'\[\[_Audio/([^|\]\\]+)\\?\|🔊 ([^\]]+)\]\]')
+AUD=re.compile(r'\[\[Media/([^|\]\\]+)\\?\|🔊 ([^\]]+)\]\]')
 BADNAME=re.compile(r'junhyung|kye',re.I)
-BADF={l.split('\t')[0] for l in open(f'{V}/_Audio/audio_list.tsv') if re.search(r'junhyung|kye\b|준형',l,re.I)}
+BADF={l.split('\t')[0] for l in open(f'{V}/_Tools/audio/audio_list.tsv') if re.search(r'junhyung|kye\b|준형',l,re.I)}
 def site_audio(t):
     # drop links whose audio contains the real name; keep others
-    t=AUD.sub(lambda m:(f'[{m.group(2)}]' if m.group(1) in BADF else f'[🔊 {m.group(2)}](_Audio/{m.group(1)})') if 'ëëë' not in m.group(2) else m.group(0),t)
-    t=re.sub(r'\[\[_Audio/([^|]+)\|▶ 이어서 듣기 \(문장 사이 3초\)\]\]',lambda m:'' if m.group(1) in BADF else f'[▶ 이어서 듣기 (문장 사이 3초)](_Audio/{m.group(1)})',t)
-    t=re.sub(r'(?m)^\[▶ 이어서 듣기 \(문장 사이 3초\)\]\(_Audio/([^)]+)\)\n+',lambda m:'' if m.group(1) in BADF else m.group(0),t)
-    # 대화문 문장 링크 [[_Audio/f|문장]] → [문장](_Audio/f), 실명 파일은 글자만
-    t=re.sub(r'\[\[_Audio/([^|\]\\]+)\\?\|([^\]]+)\]\]',lambda m:m.group(2) if m.group(1) in BADF else f'[{m.group(2)}](_Audio/{m.group(1)})',t)
+    t=AUD.sub(lambda m:(f'[{m.group(2)}]' if m.group(1) in BADF else f'[🔊 {m.group(2)}](Media/{m.group(1)})') if 'ëëë' not in m.group(2) else m.group(0),t)
+    t=re.sub(r'\[\[Media/([^|]+)\|▶ 이어서 듣기 \(문장 사이 3초\)\]\]',lambda m:'' if m.group(1) in BADF else f'[▶ 이어서 듣기 (문장 사이 3초)](Media/{m.group(1)})',t)
+    t=re.sub(r'(?m)^\[▶ 이어서 듣기 \(문장 사이 3초\)\]\(Media/([^)]+)\)\n+',lambda m:'' if m.group(1) in BADF else m.group(0),t)
+    # 대화문 문장 링크 [[Media/f|문장]] → [문장](Media/f), 실명 파일은 글자만
+    t=re.sub(r'\[\[Media/([^|\]\\]+)\\?\|([^\]]+)\]\]',lambda m:m.group(2) if m.group(1) in BADF else f'[{m.group(2)}](Media/{m.group(1)})',t)
     return t
 def plain_audio(t):
     return AUD.sub(lambda m:f'[{m.group(1)}]',t)
-DAY={os.path.basename(d):f'{os.path.basename(d)[:4]}-{os.path.basename(d)[4:6]}-{os.path.basename(d)[6:]}' for d in glob.glob(f'{V}/5 Cours/*/2026*') if os.path.isdir(d)}   # 수업 날짜 → 사이트 날짜 페이지
+DAY={os.path.basename(d):f'{os.path.basename(d)[:4]}-{os.path.basename(d)[4:6]}-{os.path.basename(d)[6:]}' for d in glob.glob(f'{V}/5 Cours/_Archive/*/2026*') if os.path.isdir(d)}   # 수업 날짜 → 사이트 날짜 페이지
 def fix_common(t):
     t=re.sub(r'```dataview.*?```','',t,flags=re.S)
     t=re.sub(r'(?m)^#flashcards/\S+\s*$','',t)
@@ -25,44 +25,60 @@ def fix_common(t):
         t=re.sub(r'\[\['+k+r'(?:_[A-Za-z]+)?(?:#[^\]|]*)?\|([^\]]+)\]\]',lambda m,d=d:f'[[{d}|{m.group(1)}]]',t)
         t=re.sub(r'\[\['+k+r'(?:_[A-Za-z]+)?\]\]',f'[[{d}]]',t)
     t=re.sub(r'<!--SR:.*?-->','',t)
+    for a_,b_ in DLG.items():   # 대화 노트 → 그 대화가 있는 Cours 주제 페이지
+        t=re.sub(r'\[\['+re.escape(a_)+r'(?:#[^\]|]*)?(\\?\|[^\]]*)?\]\]',lambda m,b_=b_,a_=a_:f'[[{b_}{m.group(1) or "|"+a_[3:]}]]' if b_ else (m.group(1) or '|'+a_[3:])[1:].lstrip('|'),t)
+    t=re.sub(r'(?m)^- 묶음 PDF:.*\n','',t)   # 볼트에만 있는 교재 묶음 PDF 링크
     return site_audio(t)
+DLG={'01 Se présenter':'03 Se présenter','02 Au secrétariat':'04 Identité','03 Au centre sportif':'04 Identité','00 Dialogues':''}   # Cours 순서가 바뀌면 같이 (theme.py ORDER)
+TEACHER=re.compile(r'(\d{8})_(?:Isabelle|YiLing)_')   # 수업 자료 파일 이름의 선생님 이름
 def run():
     shutil.rmtree(Q,ignore_errors=True); os.makedirs(Q)
-    for folder in ['1 Grammaire','2 Dialogues','3 Vocabulaire','4 Phonétique']:
+    for folder in ['1 Grammaire','3 Vocabulaire','4 Phonétique','6 Agir pour interagir']:   # 2 Dialogues는 안 보내요: 대화는 Cours 주제 페이지 대화 칸에 (2026-11-29)   # 6: 교재 정리 (md만, 묶음 PDF는 안 올려요)
         for p in glob.glob(f'{V}/{folder}/**/*.md',recursive=True):
             rel=os.path.relpath(p,V); out=f'{Q}/{rel}'
             os.makedirs(os.path.dirname(out),exist_ok=True)
             open(out,'w').write(fix_common(open(p).read()))
-    # 날짜 페이지 = 볼트 수업 노트 모양 그대로 (daypage.py) + 수업 자료 내려받기
+    # 수업 = 주제별 페이지 (볼트 5 Cours/NN 이름.md, theme.py가 만듦 · 날짜 노트는 5 Cours/_Archive) → 사이트 Cours/ (2026-11-29)
+    # 날짜별 수업 노트는 볼트에만 두고 사이트로 안 보내요 (내용이 여러 날 되풀이돼서 헷갈려요)
     sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
     import daypage
     from blogmake import NAME
-    os.makedirs(f'{Q}/수업/자료',exist_ok=True)
-    days=[]
-    for k in daypage.days():
-        if k not in DAY: DAY[k]=f'{k[:4]}-{k[4:6]}-{k[6:]}'
-        d=DAY[k]; title,md=daypage.build(k); days.append((d,title))
-        for a,b in NAME: md=md.replace(a,b)
-        open(f'{Q}/수업/{d}.md','w').write(f'---\ntitle: "{title}"\ndate: {d}\ntags: [수업]\n---\n\n'+fix_common(md))
-        for f in glob.glob(f'{V}/5 Cours/*/{k}/*'):
-            if f.lower().endswith(('.pdf','.pptx')): shutil.copy(f,f'{Q}/수업/자료/')
-            if f.endswith('_복습.m4a') and k not in daypage.NOREVIEW: os.makedirs(f'{Q}/_Audio',exist_ok=True); shutil.copy(f,f'{Q}/_Audio/')
-    for f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)),'img','*.png')): shutil.copy(f,f'{Q}/수업/자료/')   # 자료에서 잘라 온 그림
-    idx='---\ntitle: 퀘벡 불어 노트\n---\n\n몬트리올에서 정부 불어 과정(Francisation)을 들으며 매일 정리하는 노트예요. 🔊 발음기호를 누르면 캐나다 프랑스어 음성으로 들을 수 있어요.\n\n## 📅 수업\n'
-    for d,t in sorted(days,reverse=True): idx+=f'- [[{d}|{t}]]\n'
-    idx+='\n## 📚 책\n1. [[00 Grammaire|📐 문법]]\n2. [[00 Dialogues|🗣 대화]]\n3. [[00 Vocabulaire|📚 단어 · 표현]]\n4. [[00 Phonétique|🔤 발음]]\n'
+    os.makedirs(f'{Q}/Cours/자료',exist_ok=True)
+    themes=[]
+    for p in sorted(glob.glob(f'{V}/5 Cours/*.md')):
+        t=open(p).read()
+        for a_,b_ in NAME: t=t.replace(a_,b_)
+        t=re.sub(r'(?m)^.*\[\[[^\]]*_정답[^\]]*\]\].*\n?','',t)   # 정답 링크 줄
+        for (d_,k_),img in daypage.IMAGES.items():   # 자료에서 잘라 온 그림 (칸 제목 밑)
+            t=re.sub(r'(?m)^(### [^\n]*'+re.escape(k_)+r'[^\n]*\n)',lambda m,img=img:m.group(1)+f'\n![[{img}]]\n',t,count=1)
+        for pdf in re.findall(r'\[\[([^\]|]+\.(?:pdf|pptx))',t):   # 선생님 이름 없는 파일 이름으로 올려요: 20261124_YiLing_X.pdf → 20261124_X.pdf
+            pn=TEACHER.sub(r'\1_',pdf); rb=f'{V}/5 Cours/자료/pdf/{pn}'   # 사진 PDF는 글자 문서로 다시 만든 것을 올려요 (볼트 _Tools/notes/pdf_rebuild.py)
+            if os.path.exists(rb): shutil.copy(rb,f'{Q}/Cours/자료/{pn}'); continue
+            for f in glob.glob(f'{V}/5 Cours/_Archive/*/*/{glob.escape(pdf)}'): shutil.copy(f,f'{Q}/Cours/자료/'+pn)
+        t=TEACHER.sub(r'\1_',t)
+        open(f'{Q}/Cours/{os.path.basename(p)}','w').write(fix_common(t))
+        m=re.search(r'(?m)^title:\s*"?(.*?)"?\s*$',t)
+        if not os.path.basename(p).startswith('00 '): themes.append((os.path.basename(p)[:-3],m.group(1) if m else os.path.basename(p)[3:-3]))
+    for f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)),'img','*.png')): shutil.copy(f,f'{Q}/Cours/자료/')   # 자료에서 잘라 온 그림
+    # 수업 PDF 사본에서 선생님 · 학생 이름 가리기 (볼트 원본은 그대로) — redact.py (PyMuPDF)
+    import subprocess
+    pdfs=sorted(glob.glob(f'{Q}/Cours/자료/*.pdf'))
+    if pdfs: subprocess.run(['uv','run','-q','--no-project','--python','>=3.12','--with','pymupdf','python3',os.path.join(os.path.dirname(os.path.abspath(__file__)),'redact.py')]+pdfs,check=True)
+    idx='---\ntitle: 퀘벡 불어 노트\n---\n\n몬트리올에서 정부 불어 과정(Francisation)을 들으며 매일 정리하는 노트예요. 🔊 발음기호를 누르면 캐나다 프랑스어 음성으로 들을 수 있어요.\n\n## 📅 수업 (주제별)\n'
+    for f,t in themes: idx+=f'- [[{f}|{t}]]\n'
+    idx+='\n## 📚 책\n1. [[00 Grammaire|📐 문법]]\n2. [[00 Vocabulaire|📚 단어 · 표현]]\n3. [[00 Phonétique|🔤 발음]]\n4. [[00 Agir pour interagir|📖 Agir pour interagir 교재]]\n'
     open(f'{Q}/index.md','w').write(idx)
     # audio
-    os.makedirs(f'{Q}/_Audio',exist_ok=True)
-    for a in glob.glob(f'{V}/_Audio/*.m4a'):
-        if os.path.basename(a) not in BADF: shutil.copy(a,f'{Q}/_Audio/')
+    os.makedirs(f'{Q}/Media',exist_ok=True)
+    for a in glob.glob(f'{V}/Media/*.m4a'):
+        if os.path.basename(a) not in BADF and not a.endswith('_복습.m4a'): shutil.copy(a,f'{Q}/Media/')   # 날마다 복습 오디오는 사이트에 안 올려요 (2026-11-29)
     # keep audio already published in the site repo
-    for a in glob.glob(f'{REPO}/content/_Audio/*.m4a'):
+    for a in glob.glob(f'{REPO}/content/Media/*.m4a'):
         b=os.path.basename(a)
-        if b not in BADF and not os.path.exists(f'{Q}/_Audio/{b}'): shutil.copy(a,f'{Q}/_Audio/')
+        if b not in BADF and not b.endswith('_복습.m4a') and not os.path.exists(f'{Q}/Media/{b}'): shutil.copy(a,f'{Q}/Media/')
     used=set()
-    for p in glob.glob(f'{Q}/**/*.md',recursive=True): used|=set(re.findall(r'_Audio/([^)\s]+\.m4a)',open(p).read()))
-    have={os.path.basename(a) for a in glob.glob(f'{Q}/_Audio/*.m4a')}
+    for p in glob.glob(f'{Q}/**/*.md',recursive=True): used|=set(re.findall(r'Media/([^)\s]+\.m4a)',open(p).read()))
+    have={os.path.basename(a) for a in glob.glob(f'{Q}/Media/*.m4a')}
     print('audio linked',len(used),'missing',len(used-have))
     leak=[p for p in glob.glob(f'{Q}/**/*.md',recursive=True) if re.search(r'junhyung|준형|\bkye\b|계준형',open(p).read(),re.I)]
     print('pages',len(glob.glob(f'{Q}/**/*.md',recursive=True)),'leaks',leak)
@@ -70,3 +86,9 @@ if __name__=='__main__':
     run()
     # 사이트용 정리 (번호·날짜·안내 상자·중복 빼기, 색인 노트 → 폴더 첫 화면)
     import subprocess; subprocess.run([sys.executable,os.path.join(os.path.dirname(os.path.abspath(__file__)),'tidy.py'),Q],check=True)
+    # 날짜 페이지는 안 올려요 → 남은 날짜 링크는 글자만 (2026-11-29)
+    for p in glob.glob(f'{Q}/**/*.md',recursive=True):
+        t=open(p).read()
+        n=re.sub(r'\[\[\d{4}-\d\d-\d\d(?:#[^\]|]*)?\\?\|([^\]]+)\]\]',r'\1',t)
+        n=re.sub(r'\[\[\d{4}-(\d\d)-(\d\d)(?:#[^\]|]*)?\]\]',r'\1/\2',n)
+        if n!=t: open(p,'w').write(n)

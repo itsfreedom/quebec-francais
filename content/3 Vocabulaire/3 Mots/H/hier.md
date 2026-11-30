@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 jɛʁ](_Audio/hier-240723.m4a)
+[🔊 jɛʁ](Media/hier-240723.m4a)
 
 **hier** · *부사*
 

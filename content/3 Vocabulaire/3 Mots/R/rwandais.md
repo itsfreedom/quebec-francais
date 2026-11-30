@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʁwɑ̃dɛ](_Audio/rwandais-2a93e4.m4a)
+[🔊 ʁwɑ̃dɛ](Media/rwandais-2a93e4.m4a)
 
 **rwandais** · *형용사 · 남성* · 여성형 **rwandaise**
 
@@ -39,9 +39,10 @@ aliases: []
 **English** · Rwandan · ≈ *Rwandan* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| rwandaise | [🔊 ʁwɑ̃dɛz](_Audio/rwandaise-6a8af9.m4a) | 여성형 |
+| rwandaise | [🔊 ʁwɑ̃dɛz](Media/rwandaise-6a8af9.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

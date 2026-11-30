@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["frere", "le frère"]
 ---
-un frère [🔊 œ̃ fʁɛʁ](_Audio/un-frere-619283.m4a) · les frères [🔊 le fʁɛʁ](_Audio/les-freres-cae41a.m4a)
+un frère [🔊 œ̃ fʁɛʁ](Media/un-frere-619283.m4a) · les frères [🔊 le fʁɛʁ](Media/les-freres-cae41a.m4a)
 
 **le frère** · *명사 · 남성*
 
@@ -44,3 +44,4 @@ un frère [🔊 œ̃ fʁɛʁ](_Audio/un-frere-619283.m4a) · les frères [🔊 l
 
 ---
 📂 주제: [[08 État civil et famille|État civil et famille]] · 🔤 [[3 Vocabulaire/3 Mots/index#F|사전 F]]
+🎧 듣기 (Agir): [[N1 CO Int-05]]

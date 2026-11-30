@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'abonnement"]
 ---
-l'abonnement [🔊 labɔnmɑ̃](_Audio/l-abonnement-0653b0.m4a) · un abonnement [🔊 œ̃n‿abɔnmɑ̃](_Audio/un-abonnement-64f5f5.m4a) · les abonnements [🔊 lez‿abɔnmɑ̃](_Audio/les-abonnements-c420a0.m4a)
+l'abonnement [🔊 labɔnmɑ̃](Media/l-abonnement-0653b0.m4a) · un abonnement [🔊 œ̃n‿abɔnmɑ̃](Media/un-abonnement-64f5f5.m4a) · les abonnements [🔊 lez‿abɔnmɑ̃](Media/les-abonnements-c420a0.m4a)
 
 **l'abonnement** · *명사 · 남성*
 

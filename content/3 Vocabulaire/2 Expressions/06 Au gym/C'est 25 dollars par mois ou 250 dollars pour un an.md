@@ -20,4 +20,4 @@ aliases: ["cest-25-dollars-par-mois"]
 **단어**: [[dollar|le dollar]] · [[par]] · [[mois|le mois]] · [[an|l'an]]
 
 ---
-💬 상황: [[3 Vocabulaire/2 Expressions/06 Au gym/index|Au gym]] · 🗣 대화문: [[03 Au centre sportif|Au centre sportif]]
+💬 상황: [[3 Vocabulaire/2 Expressions/06 Au gym/index|Au gym]] · 🗣 대화문: [[04 Identité|Au centre sportif]]

@@ -18,4 +18,4 @@ aliases: ["quel-est-votre-numero"]
 **단어**: [[quel]] · [[être]] · [[votre]] · [[numéro|le numéro]] · [[téléphone|le téléphone]]
 
 ---
-💬 상황: [[3 Vocabulaire/2 Expressions/03 Renseignements personnels/index|Renseignements personnels]] · 🗣 대화문: [[02 Au secrétariat|Au secrétariat]]
+💬 상황: [[3 Vocabulaire/2 Expressions/03 Renseignements personnels/index|Renseignements personnels]] · 🗣 대화문: [[04 Identité|Au secrétariat]]

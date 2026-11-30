@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 sɔmaljɛ̃](_Audio/somalien-ba9630.m4a)
+[🔊 sɔmaljɛ̃](Media/somalien-ba9630.m4a)
 
 **somalien** · *형용사 · 남성* · 여성형 **somalienne**
 
@@ -39,9 +39,10 @@ aliases: []
 **English** · Somali · ≈ *Somali* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| somalienne | [🔊 sɔmaljɛn](_Audio/somalienne-b4277f.m4a) | 여성형 |
+| somalienne | [🔊 sɔmaljɛn](Media/somalienne-b4277f.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

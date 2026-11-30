@@ -1,6 +1,7 @@
 ---
 title: "B"
 ---
+- [[3 Vocabulaire/3 Mots/B/bac|bac]]
 - [[3 Vocabulaire/3 Mots/B/banc|banc]]
 - [[3 Vocabulaire/3 Mots/B/baragouiner|baragouiner]]
 - [[3 Vocabulaire/3 Mots/B/bateau|bateau]]
@@ -10,15 +11,19 @@ title: "B"
 - [[3 Vocabulaire/3 Mots/B/bengali|bengali]]
 - [[3 Vocabulaire/3 Mots/B/bien sûr|bien sûr]]
 - [[3 Vocabulaire/3 Mots/B/bien|bien]]
+- [[3 Vocabulaire/3 Mots/B/bientôt|bientôt]]
+- [[3 Vocabulaire/3 Mots/B/billet|billet]]
 - [[3 Vocabulaire/3 Mots/B/bleu|bleu]]
 - [[3 Vocabulaire/3 Mots/B/blonde|blonde]]
 - [[3 Vocabulaire/3 Mots/B/blé|blé]]
 - [[3 Vocabulaire/3 Mots/B/bolivien|bolivien]]
 - [[3 Vocabulaire/3 Mots/B/bon|bon]]
+- [[3 Vocabulaire/3 Mots/B/bonbon|bonbon]]
 - [[3 Vocabulaire/3 Mots/B/bonjour|bonjour]]
 - [[3 Vocabulaire/3 Mots/B/bonsoir|bonsoir]]
 - [[3 Vocabulaire/3 Mots/B/bosniaque|bosniaque]]
 - [[3 Vocabulaire/3 Mots/B/boulanger|boulanger]]
 - [[3 Vocabulaire/3 Mots/B/boulevard|boulevard]]
+- [[3 Vocabulaire/3 Mots/B/bureau de poste|bureau de poste]]
 - [[3 Vocabulaire/3 Mots/B/bureau|bureau]]
 - [[3 Vocabulaire/3 Mots/B/Bénin|Bénin]]

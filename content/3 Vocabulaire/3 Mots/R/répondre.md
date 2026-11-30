@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["repondre"]
 ---
-[🔊 ʁepɔ̃dʁ](_Audio/repondre-e3a81f.m4a)
+[🔊 ʁepɔ̃dʁ](Media/repondre-e3a81f.m4a)
 
 **répondre** · *동사*
 
@@ -39,9 +39,10 @@ aliases: ["repondre"]
 **English** · to answer · ≈ *respond* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| répondez | [🔊 ʁepɔ̃de](_Audio/repondez-f08112.m4a) | 대답하세요 |
+| répondez | [🔊 ʁepɔ̃de](Media/repondez-f08112.m4a) | 대답하세요 |
 
 ---
 📂 주제: [[18 Consignes|Consignes]] · 🔤 [[3 Vocabulaire/3 Mots/index#R|사전 R]]

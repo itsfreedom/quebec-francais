@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["soiree", "la soirée"]
 ---
-une soirée [🔊 yn swaʁe](_Audio/une-soiree-e2a3cf.m4a) · les soirées [🔊 le swaʁe](_Audio/les-soirees-36ef92.m4a)
+une soirée [🔊 yn swaʁe](Media/une-soiree-e2a3cf.m4a) · les soirées [🔊 le swaʁe](Media/les-soirees-36ef92.m4a)
 
 **la soirée** · *명사 · 여성*
 

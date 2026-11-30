@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le fond"]
 ---
-[🔊 lə fɔ̃](_Audio/le-fond-f1d527.m4a)
+[🔊 lə fɔ̃](Media/le-fond-f1d527.m4a)
 
 **le fond** · *명사 · 남성*
 
@@ -40,3 +40,4 @@ aliases: ["le fond"]
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#F|사전 F]]
+🎧 듣기 (Agir): [[N2 CO Int-01]] · [[N2 CO Int-04]]

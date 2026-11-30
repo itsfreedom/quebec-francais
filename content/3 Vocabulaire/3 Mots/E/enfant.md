@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'enfant"]
 ---
-l'enfant [🔊 lɑ̃fɑ̃](_Audio/l-enfant-6e5b94.m4a) · un enfant [🔊 œ̃n‿ɑ̃fɑ̃](_Audio/un-enfant-11181b.m4a) · une enfant [🔊 ynɑ̃fɑ̃](_Audio/une-enfant-fab90b.m4a) · les enfants [🔊 lez‿ɑ̃fɑ̃](_Audio/les-enfants-6ebb09.m4a)
+l'enfant [🔊 lɑ̃fɑ̃](Media/l-enfant-6e5b94.m4a) · un enfant [🔊 œ̃n‿ɑ̃fɑ̃](Media/un-enfant-11181b.m4a) · une enfant [🔊 ynɑ̃fɑ̃](Media/une-enfant-fab90b.m4a) · les enfants [🔊 lez‿ɑ̃fɑ̃](Media/les-enfants-6ebb09.m4a)
 
 **l'enfant** · *명사 · 남녀 공통*
 

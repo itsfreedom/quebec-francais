@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'origine"]
 ---
-[🔊 lɔʁiʒin](_Audio/l-origine-39dc38.m4a)
+[🔊 lɔʁiʒin](Media/l-origine-39dc38.m4a)
 
 **l'origine** · *명사 · 여성*
 
@@ -41,3 +41,4 @@ aliases: ["l'origine"]
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#O|사전 O]]
+🎧 듣기 (Agir): [[N1 CO Int-05]]

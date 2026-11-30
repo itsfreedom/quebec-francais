@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la question"]
 ---
-une question [🔊 yn kɛstjɔ̃](_Audio/une-question-672704.m4a) · les questions [🔊 le kɛstjɔ̃](_Audio/les-questions-a3d30f.m4a)
+une question [🔊 yn kɛstjɔ̃](Media/une-question-672704.m4a) · les questions [🔊 le kɛstjɔ̃](Media/les-questions-a3d30f.m4a)
 
 **la question** · *명사 · 여성*
 
@@ -36,3 +36,4 @@ une question [🔊 yn kɛstjɔ̃](_Audio/une-question-672704.m4a) · les questio
 
 ---
 📂 주제: [[18 Consignes|Consignes]] · 🔤 [[3 Vocabulaire/3 Mots/index#Q|사전 Q]]
+🎧 듣기 (Agir): [[N1 CO Int-01]] · [[N1 CO Int-03]] · [[N1 CO Int-05]] · [[N2 CO Int-03]]

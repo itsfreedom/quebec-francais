@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'ami"]
 ---
-l'ami [🔊 lami](_Audio/l-ami-7a34fa.m4a) · un ami [🔊 œ̃n‿ami](_Audio/un-ami-ee3842.m4a) · les amis [🔊 lez‿ami](_Audio/les-amis-d2f633.m4a)
+l'ami [🔊 lami](Media/l-ami-7a34fa.m4a) · un ami [🔊 œ̃n‿ami](Media/un-ami-ee3842.m4a) · les amis [🔊 lez‿ami](Media/les-amis-d2f633.m4a)
 
 **l'ami** · *명사 · 남성* · 여성형 **amie**
 

@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la province"]
 ---
-une province [🔊 yn pʁɔvɛ̃s](_Audio/une-province-8c89d7.m4a) · les provinces [🔊 le pʁɔvɛ̃s](_Audio/les-provinces-af00cc.m4a)
+une province [🔊 yn pʁɔvɛ̃s](Media/une-province-8c89d7.m4a) · les provinces [🔊 le pʁɔvɛ̃s](Media/les-provinces-af00cc.m4a)
 
 **la province** · *명사 · 여성*
 

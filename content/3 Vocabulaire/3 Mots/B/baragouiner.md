@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 baʁaɡwine](_Audio/baragouiner-bc36d9.m4a)
+[🔊 baʁaɡwine](Media/baragouiner-bc36d9.m4a)
 
 **baragouiner** · *동사*
 

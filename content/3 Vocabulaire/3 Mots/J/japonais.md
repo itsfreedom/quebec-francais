@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʒapɔnɛ](_Audio/japonais-2ff198.m4a)
+[🔊 ʒapɔnɛ](Media/japonais-2ff198.m4a)
 
 **japonais** · *형용사 · 남성* · 여성형 **japonaise**
 
@@ -40,9 +40,10 @@ aliases: []
 **English** · Japanese
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| japonaise | [🔊 ʒapɔnɛz](_Audio/japonaise-4281b8.m4a) | 여성형 |
+| japonaise | [🔊 ʒapɔnɛz](Media/japonaise-4281b8.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la faim"]
 ---
-[🔊 la fɛ̃](_Audio/la-faim-78b9a5.m4a)
+[🔊 la fɛ̃](Media/la-faim-78b9a5.m4a)
 
 **la faim** · *명사 · 여성*
 

@@ -5,16 +5,18 @@
 import re, os, glob
 import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paths import VAULT as V
-C = f'{V}/5 Cours/2026-11'
-TITLE = {}   # 비어 있으면 'N일차'
+C = f'{V}/5 Cours/_Archive/2026-11'   # 2026-11-29 날짜 노트는 보관 폴더
+TITLE = {}   # 비어 있으면 요일 + 날짜 'mer. 18 nov.' (메뉴에 짧게 · 불어, 2026-11-29)
+JOURS = ['lun.','mar.','mer.','jeu.','ven.','sam.','dim.']
+MOIS = ['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.']
 # 칸 제목(앞부분) → 자료에서 잘라 온 그림 (_Tools/site/img → 사이트 수업/자료)
 IMAGES = {('20261118', 'Les voyelles orales'): 'voyelles-orales.png',
           ('20261118', 'Les voyelles nasales'): 'voyelles-nasales.png',
           ('20261118', 'Les semi-consonnes'): 'semi-consonnes.png'}
 # 이링 수업 칸을 이사벨 수업의 어느 칸 뒤에 붙일지 (없으면 이사벨 칸 다음에 전부)
 AFTER = {'20261118': "Les lettres de l'alphabet", '20261120': 'Les nombres'}
-NOREVIEW = {'20261120'}   # 생년월일 문장이 들어 있어 사용자 확인 전까지 안 올림
-GROUPS = ['👋 인사', '📅 요일', '🗓 달', '🔢 숫자', '🌍 나라 · 언어', '명사', '동사', '형용사', '그 밖']
+NOREVIEW = set()   # 11/20 생년월일은 교재 문장이라 공개 OK (사용자 확인)
+GROUPS = ['인사', '요일', '달', '숫자', '나라 · 언어', '직업', '명사', '동사', '형용사', '그 밖']   # 볼트 lib.GROUPS와 같은 이름 (이모지 없음: 상자 아이콘과 겹침)
 
 def split(path):
     t = open(path, encoding='utf-8').read()
@@ -33,14 +35,14 @@ def clean(t):
     t = re.sub(r'(?m)^←.*→\s*$\n?', '', t)
     return t
 
-EXITEM = r'(\[\[[^\]|]+(?:\|[^\]]*)?\]\]) \[\[_Audio/([^|\]]+)\|🔊 ?([^\]]*)\]\]'
+EXITEM = r'(\[\[[^\]|]+(?:\|[^\]]*)?\]\]) \[\[Media/([^|\]]+)\|🔊 ?([^\]]*)\]\]'
 def ex_tables(t):
     """예시 줄 'six 🔊 · salut 🔊 …' → 단어 | 발음 표 (한 줄에 몰려 있으면 단어와 발음 기호가 구분이 안 돼요)"""
     def block(m):
         rows = []
         for line in m.group(0).strip('\n').split('\n'):
             for w, f, ipa in re.findall(EXITEM, line):
-                rows.append(f'| {w} | [[_Audio/{f}\\|🔊 {ipa}]] |' if ipa else f'| {w} | [[_Audio/{f}\\|🔊]] |')
+                rows.append(f'| {w} | [[Media/{f}\\|🔊 {ipa}]] |' if ipa else f'| {w} | [[Media/{f}\\|🔊]] |')
         return '| 단어 | 발음 |\n|---|---|\n' + '\n'.join(rows) + '\n'
     return re.sub(r'(?m)(^(?:- )?' + EXITEM + r'(?: · ' + EXITEM + r')*[ \t]*$\n?)+', '', t)   # 예시 줄은 빼기 (아래 📖 노트 표에 같은 예시가 있음)
     return re.sub(r'(?m)(^(?:- )?' + EXITEM + r'(?: · ' + EXITEM + r')*[ \t]*$\n?)+', block, t)
@@ -56,7 +58,7 @@ def dedupe_embeds(t):
 
 def nobox(b):
     """칸마다 있는 '📚 단어 (N)' 상자 빼기 (맨 끝 '오늘 새 단어'에 다 있음)"""
-    return re.sub(r'(?m)^> \[!example\][-+]? 📚 단어 \(\d+\)\n(?:>.*\n?)*\n?', '', b)
+    return re.sub(r'(?m)^> \[!example\][-+]? (?:📚 )?단어 \(\d+\)\n(?:>.*\n?)*\n?', '', b)
 
 def merge_words(bodies):
     """여러 '📚 오늘 새 단어' 칸 → 묶음(주제·품사)별 접힌 상자 하나씩"""
@@ -85,9 +87,9 @@ def summary(pres):
         for l in m.group(1).split('\n'):
             l = l.strip()
             if '_복습.m4a' in l:                                      # 복습 오디오: 사이트 소리 링크로
-                m2 = re.search(r'\[\[(\d{8})_복습\.m4a[^\]]*\]\](.*)', l)
-                if m2 and m2.group(1) not in NOREVIEW and glob.glob(f'{V}/5 Cours/*/{m2.group(1)}/{m2.group(1)}_복습.m4a'):   # 파일이 있을 때만
-                    l = f'> 🎧 [복습 듣기](_Audio/{m2.group(1)}_복습.m4a){m2.group(2)}'
+                m2 = re.search(r'\[\[(?:Media/)?(\d{8})_복습\.m4a[^\]]*\]\](.*)', l)
+                if m2 and m2.group(1) not in NOREVIEW and os.path.exists(f'{V}/Media/{m2.group(1)}_복습.m4a'):   # 파일이 있을 때만
+                    l = f'> 🎧 [복습 듣기](Media/{m2.group(1)}_복습.m4a){m2.group(2)}'
                 else: continue
             if not l or l in seen: continue
             seen.add(l); lines.append(l)
@@ -124,7 +126,9 @@ def build(day):
     if more: out.append('## ➕ Un peu plus · 조금 더 (필기)\n\n' + '\n\n'.join(more) + '\n')
     if words: out.append(merge_words(words))
     n = days().index(day) + 1
-    return TITLE.get(day, f'{n}일차'), dedupe_embeds(clean('\n'.join(x for x in out if x)))
+    import datetime
+    wd = JOURS[datetime.date(int(day[:4]), int(day[4:6]), int(day[6:])).weekday()]
+    return TITLE.get(day, f'{wd} {int(day[6:])} {MOIS[int(day[4:6]) - 1]}'), dedupe_embeds(clean('\n'.join(x for x in out if x)))
 
 def days():
     return sorted(os.path.basename(d) for d in glob.glob(f'{C}/2026*') if os.path.isdir(d))

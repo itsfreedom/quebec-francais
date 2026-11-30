@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'heure"]
 ---
-l'heure [🔊 lœʁ](_Audio/l-heure-fb1db1.m4a) · une heure [🔊 ynœʁ](_Audio/une-heure-865805.m4a) · les heures [🔊 lez‿œʁ](_Audio/les-heures-ee19ed.m4a)
+l'heure [🔊 lœʁ](Media/l-heure-fb1db1.m4a) · une heure [🔊 ynœʁ](Media/une-heure-865805.m4a) · les heures [🔊 lez‿œʁ](Media/les-heures-ee19ed.m4a)
 
 **l'heure** · *명사 · 여성*
 
@@ -45,3 +45,4 @@ h 묵음 ([[02 Lettres muettes|Lettres muettes]])
 
 ---
 📂 주제: [[12 Expressions avec avoir|Expressions avec avoir]] · 🔤 [[3 Vocabulaire/3 Mots/index#H|사전 H]]
+🎧 듣기 (Agir): [[N1 CO Int-02]] · [[N1 CO Int-03]] · [[N2 CO Int-01]] · [[N2 CO Int-03]] · [[N2 CO Int-05]]

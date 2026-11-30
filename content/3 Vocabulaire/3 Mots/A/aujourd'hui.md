@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["aujourdhui"]
 ---
-[🔊 oʒuʁdɥi](_Audio/aujourd-hui-874ced.m4a)
+[🔊 oʒuʁdɥi](Media/aujourd-hui-874ced.m4a)
 
 **aujourd'hui** · *부사*
 
@@ -36,3 +36,4 @@ aliases: ["aujourdhui"]
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]
+🎧 듣기 (Agir): [[N1 CO Int-03]] · [[N1 CO Int-05]]

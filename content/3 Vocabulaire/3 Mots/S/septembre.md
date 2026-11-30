@@ -25,7 +25,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 sɛptɑ̃bʁ](_Audio/septembre-b18a3a.m4a)
+[🔊 sɛptɑ̃bʁ](Media/septembre-b18a3a.m4a)
 
 **septembre** · *명사 · 남성*
 

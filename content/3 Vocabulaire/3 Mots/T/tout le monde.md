@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["tout-le-monde"]
 ---
-[🔊 tu lə mɔ̃d](_Audio/tout-le-monde-74288c.m4a)
+[🔊 tu lə mɔ̃d](Media/tout-le-monde-74288c.m4a)
 
 **tout le monde** · *대명사*
 
@@ -41,3 +41,4 @@ aliases: ["tout-le-monde"]
 
 ---
 📂 주제: [[01 Salutations|Salutations]] · 🔤 [[3 Vocabulaire/3 Mots/index#T|사전 T]]
+🎧 듣기 (Agir): [[N2 CO Int-03]]

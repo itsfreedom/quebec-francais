@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["age", "l'âge"]
 ---
-[🔊 lɑʒ](_Audio/l-age-88a520.m4a)
+[🔊 lɑʒ](Media/l-age-88a520.m4a)
 
 **l'âge** · *명사 · 남성*
 
@@ -44,3 +44,4 @@ aliases: ["age", "l'âge"]
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]
+🎧 듣기 (Agir): [[N1 CO Int-01]] · [[N1 CO Int-05]]

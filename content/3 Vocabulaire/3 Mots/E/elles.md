@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɛl](_Audio/elles-610795.m4a)
+[🔊 ɛl](Media/elles-610795.m4a)
 
 **elles** · *대명사*
 

@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 swasɑ̃t](_Audio/soixante-101866.m4a)
+[🔊 swasɑ̃t](Media/soixante-101866.m4a)
 
 **soixante** · *숫자*
 

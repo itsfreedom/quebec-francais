@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 dis](_Audio/dix-569c81.m4a)
+[🔊 dis](Media/dix-569c81.m4a)
 
 **dix** · *숫자*
 

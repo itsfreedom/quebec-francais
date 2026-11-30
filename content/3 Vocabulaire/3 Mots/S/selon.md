@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 səlɔ̃](_Audio/selon-b0a95e.m4a)
+[🔊 səlɔ̃](Media/selon-b0a95e.m4a)
 
 **selon** · *전치사*
 

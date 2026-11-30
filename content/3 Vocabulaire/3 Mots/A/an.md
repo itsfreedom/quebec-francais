@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'an"]
 ---
-l'an [🔊 lɑ̃](_Audio/l-an-215650.m4a) · un an [🔊 œ̃n‿ɑ̃](_Audio/un-an-4e5605.m4a) · les ans [🔊 lez‿ɑ̃](_Audio/les-ans-95ff7c.m4a)
+l'an [🔊 lɑ̃](Media/l-an-215650.m4a) · un an [🔊 œ̃n‿ɑ̃](Media/un-an-4e5605.m4a) · les ans [🔊 lez‿ɑ̃](Media/les-ans-95ff7c.m4a)
 
 **l'an** · *명사 · 남성*
 
@@ -45,3 +45,4 @@ an = [ɑ̃] ([[02 Voyelles nasales|Voyelles nasales]]). ans는 année(해)와 �
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]
+🎧 듣기 (Agir): [[N1 CO Int-01]] · [[N1 CO Int-05]]

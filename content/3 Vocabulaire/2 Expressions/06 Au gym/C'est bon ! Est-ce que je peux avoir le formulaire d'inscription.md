@@ -18,4 +18,4 @@ aliases: ["est-ce-que-je-peux-avoir-le-formulaire"]
 **단어**: [[bon]] · [[je]] · [[pouvoir]] · [[avoir]] · [[formulaire|le formulaire]] · [[inscription|l'inscription]]
 
 ---
-💬 상황: [[3 Vocabulaire/2 Expressions/06 Au gym/index|Au gym]] · 🗣 대화문: [[03 Au centre sportif|Au centre sportif]]
+💬 상황: [[3 Vocabulaire/2 Expressions/06 Au gym/index|Au gym]] · 🗣 대화문: [[04 Identité|Au centre sportif]]

@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɛksɛlɑ̃](_Audio/excellent-7a3af6.m4a)
+[🔊 ɛksɛlɑ̃](Media/excellent-7a3af6.m4a)
 
 **excellent** · *형용사 · 남성* · 여성형 **excellente**
 

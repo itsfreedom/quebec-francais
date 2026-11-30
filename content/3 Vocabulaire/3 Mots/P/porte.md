@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la porte"]
 ---
-une porte [🔊 yn pɔʁt](_Audio/une-porte-c9f5ae.m4a) · les portes [🔊 le pɔʁt](_Audio/les-portes-017c0a.m4a)
+une porte [🔊 yn pɔʁt](Media/une-porte-c9f5ae.m4a) · les portes [🔊 le pɔʁt](Media/les-portes-017c0a.m4a)
 
 **la porte** · *명사 · 여성*
 
@@ -41,3 +41,4 @@ une porte [🔊 yn pɔʁt](_Audio/une-porte-c9f5ae.m4a) · les portes [🔊 le p
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]
+🎧 듣기 (Agir): [[N1 CO Int-03]]

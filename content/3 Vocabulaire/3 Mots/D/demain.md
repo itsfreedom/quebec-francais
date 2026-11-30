@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 dəmɛ̃](_Audio/demain-2fdb30.m4a)
+[🔊 dəmɛ̃](Media/demain-2fdb30.m4a)
 
 **demain** · *부사*
 
@@ -39,3 +39,4 @@ ain = [ɛ̃] ([[02 Voyelles nasales|Voyelles nasales]])
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]
+🎧 듣기 (Agir): [[N1 CO Int-03]]

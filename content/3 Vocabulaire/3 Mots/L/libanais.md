@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 libanɛ](_Audio/libanais-d5c054.m4a)
+[🔊 libanɛ](Media/libanais-d5c054.m4a)
 
 **libanais** · *형용사 · 남성* · 여성형 **libanaise**
 
@@ -39,9 +39,10 @@ aliases: []
 **English** · Lebanese
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| libanaise | [🔊 libanɛz](_Audio/libanaise-bfaf4e.m4a) | 여성형 |
+| libanaise | [🔊 libanɛz](Media/libanaise-bfaf4e.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

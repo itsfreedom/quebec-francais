@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 aʁʒɑ̃tɛ̃](_Audio/argentin-5545de.m4a)
+[🔊 aʁʒɑ̃tɛ̃](Media/argentin-5545de.m4a)
 
 **argentin** · *형용사 · 남성* · 여성형 **argentine**
 
@@ -39,9 +39,10 @@ aliases: []
 **English** · Argentinian · ≈ *Argentinian* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| argentine | [🔊 aʁʒɑ̃tin](_Audio/argentine-4cd5a3.m4a) | 여성형 |
+| argentine | [🔊 aʁʒɑ̃tin](Media/argentine-4cd5a3.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

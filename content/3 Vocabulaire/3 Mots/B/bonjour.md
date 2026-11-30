@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 bɔ̃ʒuʁ](_Audio/bonjour-f02368.m4a)
+[🔊 bɔ̃ʒuʁ](Media/bonjour-f02368.m4a)
 
 **bonjour** · *감탄사*
 
@@ -44,3 +44,4 @@ on = [[02 Voyelles nasales|비모음]] [ɔ̃], ou = [u] ([[03 Voyelles composée
 
 ---
 📂 주제: [[01 Salutations|Salutations]] · 🔤 [[3 Vocabulaire/3 Mots/index#B|사전 B]]
+🎧 듣기 (Agir): [[N1 CO Int-01]] · [[N1 CO Int-03]] · [[N2 CO Int-01]] · [[N2 CO Int-03]]

@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["passe"]
 ---
-[🔊 pɑse](_Audio/passe-764a5b.m4a)
+[🔊 pɑse](Media/passe-764a5b.m4a)
 
 **passé** · *형용사 · 남성* · 여성형 **passée**
 

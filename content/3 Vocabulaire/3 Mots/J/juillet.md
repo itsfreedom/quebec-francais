@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʒɥijɛ](_Audio/juillet-40df84.m4a)
+[🔊 ʒɥijɛ](Media/juillet-40df84.m4a)
 
 **juillet** · *명사 · 남성*
 

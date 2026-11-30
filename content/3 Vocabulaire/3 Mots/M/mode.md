@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la mode"]
 ---
-[🔊 la mɔd](_Audio/la-mode-5b933b.m4a)
+[🔊 la mɔd](Media/la-mode-5b933b.m4a)
 
 **la mode** · *명사 · 여성*
 

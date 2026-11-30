@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 sɛt](_Audio/sept-abd0df.m4a)
+[🔊 sɛt](Media/sept-abd0df.m4a)
 
 **sept** · *숫자*
 

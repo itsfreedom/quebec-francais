@@ -31,7 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kɔ̃pʁɑ̃dʁ](_Audio/comprendre-8f8f74.m4a)
+[🔊 kɔ̃pʁɑ̃dʁ](Media/comprendre-8f8f74.m4a)
 
 **comprendre** · *동사*
 
@@ -41,12 +41,14 @@ aliases: []
 **English** · to understand · ≈ *comprehend* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| je ne comprends pas | [🔊 ʒə nə kɔ̃pʁɑ̃ pa](_Audio/je-ne-comprends-pas-966cc1.m4a) | 이해가 안 돼요 |
+| je ne comprends pas | [🔊 ʒə nə kɔ̃pʁɑ̃ pa](Media/je-ne-comprends-pas-966cc1.m4a) | 이해가 안 돼요 |
 
 ## 예문
 - **Je peux comprendre les questions.** — 나는 질문을 이해할 수 있어요.
 
 ---
 📂 주제: [[18 Consignes|Consignes]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]
+🎧 듣기 (Agir): [[N2 CO Int-04]]

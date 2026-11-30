@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 bo](_Audio/beau-08880d.m4a)
+[🔊 bo](Media/beau-08880d.m4a)
 
 **beau** · *형용사 · 남성* · 여성형 **belle**
 

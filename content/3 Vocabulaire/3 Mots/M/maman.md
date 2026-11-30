@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la maman"]
 ---
-une maman [🔊 yn mamɑ̃](_Audio/une-maman-7492d0.m4a) · les mamans [🔊 le mamɑ̃](_Audio/les-mamans-2c86e8.m4a)
+une maman [🔊 yn mamɑ̃](Media/une-maman-7492d0.m4a) · les mamans [🔊 le mamɑ̃](Media/les-mamans-2c86e8.m4a)
 
 **la maman** · *명사 · 여성*
 

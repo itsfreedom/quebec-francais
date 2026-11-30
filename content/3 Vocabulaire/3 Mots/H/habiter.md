@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 abite](_Audio/habiter-ed9477.m4a)
+[🔊 abite](Media/habiter-ed9477.m4a)
 
 **habiter** · *동사*
 
@@ -47,3 +47,4 @@ h는 읽지 않아요 → j'habite, nous‿habitons [nuzabitɔ̃]
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#H|사전 H]]
+🎧 듣기 (Agir): [[N1 CO Int-05]]

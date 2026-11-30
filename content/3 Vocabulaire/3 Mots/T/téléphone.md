@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["telephone", "le téléphone"]
 ---
-un téléphone [🔊 œ̃ telefɔn](_Audio/un-telephone-bdd741.m4a) · les téléphones [🔊 le telefɔn](_Audio/les-telephones-af3a10.m4a)
+un téléphone [🔊 œ̃ telefɔn](Media/un-telephone-bdd741.m4a) · les téléphones [🔊 le telefɔn](Media/les-telephones-af3a10.m4a)
 
 **le téléphone** · *명사 · 남성*
 

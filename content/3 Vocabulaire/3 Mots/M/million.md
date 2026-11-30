@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 miljɔ̃](_Audio/million-bafd00.m4a)
+[🔊 miljɔ̃](Media/million-bafd00.m4a)
 
 **million** · *숫자*
 

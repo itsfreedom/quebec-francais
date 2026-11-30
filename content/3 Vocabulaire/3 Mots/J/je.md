@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʒə](_Audio/je-79563e.m4a)
+[🔊 ʒə](Media/je-79563e.m4a)
 
 **je** · *대명사*
 

@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 tʁwa](_Audio/trois-df8091.m4a)
+[🔊 tʁwa](Media/trois-df8091.m4a)
 
 **trois** · *숫자*
 
@@ -36,3 +36,4 @@ aliases: []
 
 ---
 📂 주제: [[05 Nombres|Nombres]] · 🔤 [[3 Vocabulaire/3 Mots/index#T|사전 T]]
+🎧 듣기 (Agir): [[N1 CO Int-05]]

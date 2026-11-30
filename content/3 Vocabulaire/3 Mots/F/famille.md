@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la famille"]
 ---
-une famille [🔊 yn famij](_Audio/une-famille-3fadf8.m4a) · les familles [🔊 le famij](_Audio/les-familles-fc1f1c.m4a)
+une famille [🔊 yn famij](Media/une-famille-3fadf8.m4a) · les familles [🔊 le famij](Media/les-familles-fc1f1c.m4a)
 
 **la famille** · *명사 · 여성*
 

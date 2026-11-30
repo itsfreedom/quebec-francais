@@ -25,7 +25,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["hotel", "l'hôtel"]
 ---
-l'hôtel [🔊 lotɛl](_Audio/l-hotel-a5bcc7.m4a) · un hôtel [🔊 œ̃n‿otɛl](_Audio/un-hotel-0716b9.m4a) · les hôtels [🔊 lez‿otɛl](_Audio/les-hotels-86ef63.m4a)
+l'hôtel [🔊 lotɛl](Media/l-hotel-a5bcc7.m4a) · un hôtel [🔊 œ̃n‿otɛl](Media/un-hotel-0716b9.m4a) · les hôtels [🔊 lez‿otɛl](Media/les-hotels-86ef63.m4a)
 
 **l'hôtel** · *명사 · 남성*
 

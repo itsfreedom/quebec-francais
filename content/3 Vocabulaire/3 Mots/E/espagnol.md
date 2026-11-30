@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'espagnol"]
 ---
-[🔊 lɛspaɲɔl](_Audio/l-espagnol-5a3fcd.m4a)
+[🔊 lɛspaɲɔl](Media/l-espagnol-5a3fcd.m4a)
 
 **l'espagnol** · *명사 · 남성* · 여성형 **espagnole**
 
@@ -36,3 +36,4 @@ aliases: ["l'espagnol"]
 
 ---
 📂 주제: [[09 Pays du monde|Pays du monde]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]
+🎧 듣기 (Agir): [[N2 CO Int-01]]

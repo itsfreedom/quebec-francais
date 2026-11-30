@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["benin", "le Bénin"]
 ---
-[🔊 lə benɛ̃](_Audio/le-benin-962586.m4a)
+[🔊 lə benɛ̃](Media/le-benin-962586.m4a)
 
 **le Bénin** · *명사 · 남성*
 

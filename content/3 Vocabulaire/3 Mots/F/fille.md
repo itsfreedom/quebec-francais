@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la fille"]
 ---
-une fille [🔊 yn fij](_Audio/une-fille-c7829a.m4a) · les filles [🔊 le fij](_Audio/les-filles-ed9949.m4a)
+une fille [🔊 yn fij](Media/une-fille-c7829a.m4a) · les filles [🔊 le fij](Media/les-filles-ed9949.m4a)
 
 **la fille** · *명사 · 여성*
 
@@ -37,3 +37,4 @@ une fille [🔊 yn fij](_Audio/une-fille-c7829a.m4a) · les filles [🔊 le fij]
 
 ---
 📂 주제: [[07 Personnes|Personnes]] · 🔤 [[3 Vocabulaire/3 Mots/index#F|사전 F]]
+🎧 듣기 (Agir): [[N1 CO Int-05]]

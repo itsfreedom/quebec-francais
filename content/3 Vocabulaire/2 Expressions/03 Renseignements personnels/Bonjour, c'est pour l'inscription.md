@@ -18,4 +18,4 @@ aliases: ["cest-pour-linscription"]
 **단어**: [[bonjour]] · [[être]] · [[inscription|l'inscription]]
 
 ---
-💬 상황: [[3 Vocabulaire/2 Expressions/03 Renseignements personnels/index|Renseignements personnels]] · 🗣 대화문: [[02 Au secrétariat|Au secrétariat]]
+💬 상황: [[3 Vocabulaire/2 Expressions/03 Renseignements personnels/index|Renseignements personnels]] · 🗣 대화문: [[04 Identité|Au secrétariat]]

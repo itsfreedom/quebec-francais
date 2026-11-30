@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 siʁjɛ̃](_Audio/syrien-32212f.m4a)
+[🔊 siʁjɛ̃](Media/syrien-32212f.m4a)
 
 **syrien** · *형용사 · 남성* · 여성형 **syrienne**
 
@@ -39,9 +39,10 @@ aliases: []
 **English** · Syrian · ≈ *Syrian* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| syrienne | [🔊 siʁjɛn](_Audio/syrienne-13ee41.m4a) | 여성형 |
+| syrienne | [🔊 siʁjɛn](Media/syrienne-13ee41.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

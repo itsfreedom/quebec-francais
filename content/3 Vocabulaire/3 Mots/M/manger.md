@@ -29,7 +29,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 mɑ̃ʒe](_Audio/manger-cea28c.m4a)
+[🔊 mɑ̃ʒe](Media/manger-cea28c.m4a)
 
 **manger** · *동사*
 
@@ -39,9 +39,10 @@ aliases: []
 **English** · to eat
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| nous mangeons | [🔊 nu mɑ̃ʒɔ̃](_Audio/nous-mangeons-710539.m4a) | 우리는 먹어요 |
+| nous mangeons | [🔊 nu mɑ̃ʒɔ̃](Media/nous-mangeons-710539.m4a) | 우리는 먹어요 |
 
 ## 발음 · 쓰임
 nous mangeons: g 뒤에 e를 넣어 [ʒ] 소리를 지켜요

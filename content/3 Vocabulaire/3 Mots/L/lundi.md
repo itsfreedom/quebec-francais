@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le lundi"]
 ---
-[🔊 lə lœ̃di](_Audio/le-lundi-7499e0.m4a)
+[🔊 lə lœ̃di](Media/le-lundi-7499e0.m4a)
 
 **le lundi** · *명사 · 남성*
 
@@ -36,3 +36,4 @@ aliases: ["le lundi"]
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#L|사전 L]]
+🎧 듣기 (Agir): [[N1 CO Int-02]] · [[N2 CO Int-01]] · [[N2 CO Int-03]]

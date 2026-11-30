@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 maʁs](_Audio/mars-68834f.m4a)
+[🔊 maʁs](Media/mars-68834f.m4a)
 
 **mars** · *명사 · 남성*
 
@@ -39,3 +39,4 @@ aliases: []
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]
+🎧 듣기 (Agir): [[N1 CO Int-05]]

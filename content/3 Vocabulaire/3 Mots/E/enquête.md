@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["enquete", "la enquête"]
 ---
-une enquête [🔊 ynɑ̃kɛt](_Audio/une-enquete-503836.m4a) · les enquêtes [🔊 lez‿ɑ̃kɛt](_Audio/les-enquetes-234b61.m4a)
+une enquête [🔊 ynɑ̃kɛt](Media/une-enquete-503836.m4a) · les enquêtes [🔊 lez‿ɑ̃kɛt](Media/les-enquetes-234b61.m4a)
 
 **la enquête** · *명사 · 여성*
 

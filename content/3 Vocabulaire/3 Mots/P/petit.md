@@ -25,7 +25,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 pəti](_Audio/petit-e3ab6d.m4a)
+[🔊 pəti](Media/petit-e3ab6d.m4a)
 
 **petit** · *형용사 · 남성* · 여성형 **petite**
 
@@ -39,4 +39,4 @@ aliases: []
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]
-📌 기본 단어
+🎧 듣기 (Agir): [[N1 CO Int-01]] · [[N1 CO Int-05]]

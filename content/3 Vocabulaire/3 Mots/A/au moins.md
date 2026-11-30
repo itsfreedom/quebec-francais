@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["au-moins"]
 ---
-[🔊 o mwɛ̃](_Audio/au-moins-0e6297.m4a)
+[🔊 o mwɛ̃](Media/au-moins-0e6297.m4a)
 
 **au moins** · *부사*
 

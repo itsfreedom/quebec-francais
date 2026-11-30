@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["francais"]
 ---
-[🔊 fʁɑ̃sɛ](_Audio/francais-616e89.m4a)
+[🔊 fʁɑ̃sɛ](Media/francais-616e89.m4a)
 
 **français** · *형용사 · 남성* · 여성형 **française**
 
@@ -37,3 +37,4 @@ aliases: ["francais"]
 
 ---
 📂 주제: [[07 Personnes|Personnes]] · 🔤 [[3 Vocabulaire/3 Mots/index#F|사전 F]]
+🎧 듣기 (Agir): [[N1 CO Int-01]]

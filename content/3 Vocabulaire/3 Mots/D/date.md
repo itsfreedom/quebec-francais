@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la date"]
 ---
-une date [🔊 yn dat](_Audio/une-date-ff5be7.m4a) · les dates [🔊 le dat](_Audio/les-dates-77b2cc.m4a)
+une date [🔊 yn dat](Media/une-date-ff5be7.m4a) · les dates [🔊 le dat](Media/les-dates-77b2cc.m4a)
 
 **la date** · *명사 · 여성*
 
@@ -41,3 +41,4 @@ une date [🔊 yn dat](_Audio/une-date-ff5be7.m4a) · les dates [🔊 le dat](_A
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]
+🎧 듣기 (Agir): [[N1 CO Int-05]] · [[N2 CO Int-01]]

@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʃinwa](_Audio/chinois-237864.m4a)
+[🔊 ʃinwa](Media/chinois-237864.m4a)
 
 **chinois** · *형용사 · 남성* · 여성형 **chinoise**
 
@@ -40,9 +40,10 @@ aliases: []
 **English** · Chinese
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| chinoise | [🔊 ʃinwaz](_Audio/chinoise-a81bd6.m4a) | 여성형 |
+| chinoise | [🔊 ʃinwaz](Media/chinoise-a81bd6.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

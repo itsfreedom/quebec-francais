@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le parking"]
 ---
-un parking [🔊 œ̃ paʁkiŋ](_Audio/un-parking-9f38cb.m4a) · les parkings [🔊 le paʁkiŋ](_Audio/les-parkings-241dab.m4a)
+un parking [🔊 œ̃ paʁkiŋ](Media/un-parking-9f38cb.m4a) · les parkings [🔊 le paʁkiŋ](Media/les-parkings-241dab.m4a)
 
 **le parking** · *명사 · 남성*
 

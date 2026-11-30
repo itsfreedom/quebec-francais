@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 katʁə vɛ̃](_Audio/quatre-vingts-3f2199.m4a)
+[🔊 katʁə vɛ̃](Media/quatre-vingts-3f2199.m4a)
 
 **quatre-vingts** · *숫자*
 

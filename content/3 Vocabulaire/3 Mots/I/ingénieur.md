@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["ingenieur", "l'ingénieur"]
 ---
-l'ingénieur [🔊 lɛ̃ʒenjœʁ](_Audio/l-ingenieur-2370d6.m4a) · un ingénieur [🔊 œ̃n‿ɛ̃ʒenjœʁ](_Audio/un-ingenieur-52b320.m4a) · les ingénieurs [🔊 lez‿ɛ̃ʒenjœʁ](_Audio/les-ingenieurs-c20aa4.m4a)
+l'ingénieur [🔊 lɛ̃ʒenjœʁ](Media/l-ingenieur-2370d6.m4a) · un ingénieur [🔊 œ̃n‿ɛ̃ʒenjœʁ](Media/un-ingenieur-52b320.m4a) · les ingénieurs [🔊 lez‿ɛ̃ʒenjœʁ](Media/les-ingenieurs-c20aa4.m4a)
 
 **l'ingénieur** · *명사 · 남성* · 여성형 **ingénieure**
 
@@ -36,3 +36,4 @@ l'ingénieur [🔊 lɛ̃ʒenjœʁ](_Audio/l-ingenieur-2370d6.m4a) · un ingénie
 
 ---
 📂 주제: [[19 Professions|Professions]] · 🔤 [[3 Vocabulaire/3 Mots/index#I|사전 I]]
+🎧 듣기 (Agir): [[N1 CO Int-01]]

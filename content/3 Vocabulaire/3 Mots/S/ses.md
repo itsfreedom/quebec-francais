@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 se](_Audio/ses-f2b32b.m4a)
+[🔊 se](Media/ses-f2b32b.m4a)
 
 **ses** · *한정사*
 

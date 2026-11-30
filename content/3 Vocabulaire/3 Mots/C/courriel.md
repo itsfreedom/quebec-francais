@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le courriel"]
 ---
-un courriel [🔊 œ̃ kuʁjɛl](_Audio/un-courriel-72d3b9.m4a) · les courriels [🔊 le kuʁjɛl](_Audio/les-courriels-7e5dfc.m4a)
+un courriel [🔊 œ̃ kuʁjɛl](Media/un-courriel-72d3b9.m4a) · les courriels [🔊 le kuʁjɛl](Media/les-courriels-7e5dfc.m4a)
 
 **le courriel** · *명사 · 남성*
 

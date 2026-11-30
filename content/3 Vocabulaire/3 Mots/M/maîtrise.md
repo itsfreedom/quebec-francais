@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["maitrise", "la maîtrise"]
 ---
-une maîtrise [🔊 yn mɛtʁiz](_Audio/une-maitrise-3ca5b7.m4a) · les maîtrises [🔊 le mɛtʁiz](_Audio/les-maitrises-d80068.m4a)
+une maîtrise [🔊 yn mɛtʁiz](Media/une-maitrise-3ca5b7.m4a) · les maîtrises [🔊 le mɛtʁiz](Media/les-maitrises-d80068.m4a)
 
 **la maîtrise** · *명사 · 여성*
 

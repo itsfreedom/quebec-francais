@@ -37,7 +37,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 paʁle](_Audio/parler-4cecc2.m4a)
+[🔊 paʁle](Media/parler-4cecc2.m4a)
 
 **parler** · *동사*
 
@@ -47,14 +47,16 @@ aliases: []
 **English** · to speak
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| vous parlez | [🔊 vu paʁle](_Audio/vous-parlez-b9aa94.m4a) | 당신이 말하다 / 말하세요 |
-| tu parles | [🔊 ty paʁl](_Audio/tu-parles-9588e8.m4a) | 너는 말한다 |
-| je parle | [🔊 ʒə paʁl](_Audio/je-parle-087b46.m4a) | 나는 말한다 |
+| vous parlez | [🔊 vu paʁle](Media/vous-parlez-b9aa94.m4a) | 당신이 말하다 / 말하세요 |
+| tu parles | [🔊 ty paʁl](Media/tu-parles-9588e8.m4a) | 너는 말한다 |
+| je parle | [🔊 ʒə paʁl](Media/je-parle-087b46.m4a) | 나는 말한다 |
 
 ## 발음 · 쓰임
 -er 동사의 r은 읽지 않아요 ([[02 Lettres muettes|Lettres muettes]])
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]
+🎧 듣기 (Agir): [[N1 CO Int-01]] · [[N1 CO Int-02]] · [[N2 CO Int-03]]

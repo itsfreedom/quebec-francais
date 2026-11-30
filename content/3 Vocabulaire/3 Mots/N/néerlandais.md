@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["neerlandais"]
 ---
-[🔊 neɛʁlɑ̃dɛ](_Audio/neerlandais-38fe97.m4a)
+[🔊 neɛʁlɑ̃dɛ](Media/neerlandais-38fe97.m4a)
 
 **néerlandais** · *형용사 · 남성* · 여성형 **néerlandaise**
 
@@ -40,9 +40,10 @@ aliases: ["neerlandais"]
 **English** · Dutch
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| néerlandaise | [🔊 neɛʁlɑ̃dɛz](_Audio/neerlandaise-f700a2.m4a) | 여성형 |
+| néerlandaise | [🔊 neɛʁlɑ̃dɛz](Media/neerlandaise-f700a2.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

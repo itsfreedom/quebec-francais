@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 paʁtikylje](_Audio/particulier-1f4165.m4a)
+[🔊 paʁtikylje](Media/particulier-1f4165.m4a)
 
 **particulier** · *형용사 · 남성* · 여성형 **particulière**
 
@@ -41,3 +41,4 @@ aliases: []
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]
+🎧 듣기 (Agir): [[N1 CO Int-05]]

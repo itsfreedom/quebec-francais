@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kuku](_Audio/coucou-721a9b.m4a)
+[🔊 kuku](Media/coucou-721a9b.m4a)
 
 **coucou** · *감탄사*
 
@@ -39,3 +39,4 @@ aliases: []
 
 ---
 📂 주제: [[01 Salutations|Salutations]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]
+🎧 듣기 (Agir): [[N1 CO Int-05]]

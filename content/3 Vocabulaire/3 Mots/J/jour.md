@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le jour"]
 ---
-un jour [🔊 œ̃ ʒuʁ](_Audio/un-jour-e950cd.m4a) · les jours [🔊 le ʒuʁ](_Audio/les-jours-ec9c84.m4a)
+un jour [🔊 œ̃ ʒuʁ](Media/un-jour-e950cd.m4a) · les jours [🔊 le ʒuʁ](Media/les-jours-ec9c84.m4a)
 
 **le jour** · *명사 · 남성*
 
@@ -37,3 +37,4 @@ un jour [🔊 œ̃ ʒuʁ](_Audio/un-jour-e950cd.m4a) · les jours [🔊 le ʒuʁ
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#J|사전 J]]
+🎧 듣기 (Agir): [[N1 CO Int-03]]

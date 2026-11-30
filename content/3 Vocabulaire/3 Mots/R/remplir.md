@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʁɑ̃pliʁ](_Audio/remplir-8235c8.m4a)
+[🔊 ʁɑ̃pliʁ](Media/remplir-8235c8.m4a)
 
 **remplir** · *동사*
 
@@ -40,9 +40,10 @@ aliases: []
 **English** · to fill in
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| remplissez | [🔊 ʁɑ̃plise](_Audio/remplissez-ee908d.m4a) | 작성하세요 |
+| remplissez | [🔊 ʁɑ̃plise](Media/remplissez-ee908d.m4a) | 작성하세요 |
 
 ---
 📂 주제: [[18 Consignes|Consignes]] · 🔤 [[3 Vocabulaire/3 Mots/index#R|사전 R]]

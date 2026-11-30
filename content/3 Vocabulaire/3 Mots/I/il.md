@@ -25,7 +25,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 il](_Audio/il-4605f6.m4a)
+[🔊 il](Media/il-4605f6.m4a)
 
 **il** · *대명사*
 

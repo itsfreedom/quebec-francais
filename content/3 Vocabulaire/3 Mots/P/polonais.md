@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 pɔlɔnɛ](_Audio/polonais-db06c1.m4a)
+[🔊 pɔlɔnɛ](Media/polonais-db06c1.m4a)
 
 **polonais** · *형용사 · 남성* · 여성형 **polonaise**
 
@@ -40,9 +40,10 @@ aliases: []
 **English** · Polish
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| polonaise | [🔊 pɔlɔnɛz](_Audio/polonaise-5d6a41.m4a) | 여성형 |
+| polonaise | [🔊 pɔlɔnɛz](Media/polonaise-5d6a41.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

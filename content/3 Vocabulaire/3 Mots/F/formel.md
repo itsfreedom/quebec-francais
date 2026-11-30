@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 fɔʁmɛl](_Audio/formel-c2cfe0.m4a)
+[🔊 fɔʁmɛl](Media/formel-c2cfe0.m4a)
 
 **formel** · *형용사 · 남성* · 여성형 **formelle**
 

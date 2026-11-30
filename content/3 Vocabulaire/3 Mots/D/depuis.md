@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 dəpɥi](_Audio/depuis-2540c3.m4a)
+[🔊 dəpɥi](Media/depuis-2540c3.m4a)
 
 **depuis** · *전치사*
 
@@ -44,3 +44,4 @@ s는 읽지 않아요
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]
+🎧 듣기 (Agir): [[N1 CO Int-05]]

@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 pɥi](_Audio/puis-691937.m4a)
+[🔊 pɥi](Media/puis-691937.m4a)
 
 **puis** · *부사*
 
@@ -36,3 +36,4 @@ aliases: []
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]
+🎧 듣기 (Agir): [[N2 CO Int-02]]

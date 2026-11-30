@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 vjɛtnamjɛ̃](_Audio/vietnamien-866466.m4a)
+[🔊 vjɛtnamjɛ̃](Media/vietnamien-866466.m4a)
 
 **vietnamien** · *형용사 · 남성* · 여성형 **vietnamienne**
 
@@ -40,9 +40,10 @@ aliases: []
 **English** · Vietnamese · ≈ *Vietnamese* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| vietnamienne | [🔊 vjɛtnamjɛn](_Audio/vietnamienne-f6292d.m4a) | 여성형 |
+| vietnamienne | [🔊 vjɛtnamjɛn](Media/vietnamienne-f6292d.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kɔʃe](_Audio/cocher-e97181.m4a)
+[🔊 kɔʃe](Media/cocher-e97181.m4a)
 
 **cocher** · *동사*
 

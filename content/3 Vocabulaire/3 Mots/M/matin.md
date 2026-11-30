@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le matin"]
 ---
-[🔊 lə matɛ̃](_Audio/le-matin-0c59cb.m4a)
+[🔊 lə matɛ̃](Media/le-matin-0c59cb.m4a)
 
 **le matin** · *명사 · 남성*
 
@@ -36,3 +36,4 @@ aliases: ["le matin"]
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]
+🎧 듣기 (Agir): [[N2 CO Int-03]]

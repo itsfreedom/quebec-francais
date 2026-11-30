@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le directeur"]
 ---
-un directeur [🔊 œ̃ diʁɛktœʁ](_Audio/un-directeur-75446e.m4a) · les directeurs [🔊 le diʁɛktœʁ](_Audio/les-directeurs-20a47f.m4a)
+un directeur [🔊 œ̃ diʁɛktœʁ](Media/un-directeur-75446e.m4a) · les directeurs [🔊 le diʁɛktœʁ](Media/les-directeurs-20a47f.m4a)
 
 **le directeur** · *명사 · 남성* · 여성형 **directrice**
 
@@ -39,9 +39,10 @@ un directeur [🔊 œ̃ diʁɛktœʁ](_Audio/un-directeur-75446e.m4a) · les dir
 **English** · director, manager · ≈ *director* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| directrice | [🔊 diʁɛktʁis](_Audio/directrice-e9f25b.m4a) | 여성형 |
+| directrice | [🔊 diʁɛktʁis](Media/directrice-e9f25b.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 남성 → 여성: -teur → **-trice** [tʁis]

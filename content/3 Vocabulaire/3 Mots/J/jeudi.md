@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le jeudi"]
 ---
-[🔊 lə ʒødi](_Audio/le-jeudi-602d7a.m4a)
+[🔊 lə ʒødi](Media/le-jeudi-602d7a.m4a)
 
 **le jeudi** · *명사 · 남성*
 
@@ -39,3 +39,4 @@ eu = [ø] ([[03 Voyelles composées|Voyelles composées]])
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#J|사전 J]]
+🎧 듣기 (Agir): [[N2 CO Int-01]]

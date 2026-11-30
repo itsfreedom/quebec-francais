@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 sœlmɑ̃](_Audio/seulement-946f82.m4a)
+[🔊 sœlmɑ̃](Media/seulement-946f82.m4a)
 
 **seulement** · *부사*
 

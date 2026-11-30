@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 boku](_Audio/beaucoup-e3aa4b.m4a)
+[🔊 boku](Media/beaucoup-e3aa4b.m4a)
 
 **beaucoup** · *부사*
 
@@ -41,3 +41,4 @@ aliases: []
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#B|사전 B]]
+🎧 듣기 (Agir): [[N2 CO Int-01]] · [[N2 CO Int-04]]

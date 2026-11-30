@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɛ̃djɛ̃](_Audio/indien-3d39fd.m4a)
+[🔊 ɛ̃djɛ̃](Media/indien-3d39fd.m4a)
 
 **indien** · *형용사 · 남성* · 여성형 **indienne**
 
@@ -39,9 +39,10 @@ aliases: []
 **English** · Indian · ≈ *Indian* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| indienne | [🔊 ɛ̃djɛn](_Audio/indienne-53f627.m4a) | 여성형 |
+| indienne | [🔊 ɛ̃djɛn](Media/indienne-53f627.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

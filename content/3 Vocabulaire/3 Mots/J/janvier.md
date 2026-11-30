@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʒɑ̃vje](_Audio/janvier-76951e.m4a)
+[🔊 ʒɑ̃vje](Media/janvier-76951e.m4a)
 
 **janvier** · *명사 · 남성*
 
@@ -39,3 +39,4 @@ aliases: []
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#J|사전 J]]
+🎧 듣기 (Agir): [[N1 CO Int-05]]

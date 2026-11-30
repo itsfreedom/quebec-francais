@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 pø](_Audio/peu-a9539d.m4a)
+[🔊 pø](Media/peu-a9539d.m4a)
 
 **peu** · *부사*
 
@@ -44,3 +44,4 @@ aliases: []
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]
+🎧 듣기 (Agir): [[N1 CO Int-01]] · [[N2 CO Int-05]]

@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 afɡɑ̃](_Audio/afghan-f086b5.m4a)
+[🔊 afɡɑ̃](Media/afghan-f086b5.m4a)
 
 **afghan** · *형용사 · 남성* · 여성형 **afghane**
 
@@ -39,9 +39,10 @@ aliases: []
 **English** · Afghan · ≈ *Afghan* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| afghane | [🔊 afɡan](_Audio/afghane-6b825c.m4a) | 여성형 |
+| afghane | [🔊 afɡan](Media/afghane-6b825c.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

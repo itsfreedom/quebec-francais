@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'arabe"]
 ---
-[🔊 laʁab](_Audio/l-arabe-2d4c68.m4a)
+[🔊 laʁab](Media/l-arabe-2d4c68.m4a)
 
 **l'arabe** · *명사 · 남성*
 
@@ -36,3 +36,4 @@ aliases: ["l'arabe"]
 
 ---
 📂 주제: [[09 Pays du monde|Pays du monde]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]
+🎧 듣기 (Agir): [[N1 CO Int-01]]

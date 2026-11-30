@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le nom"]
 ---
-un nom [🔊 œ̃ nɔ̃](_Audio/un-nom-3fe218.m4a) · les noms [🔊 le nɔ̃](_Audio/les-noms-4428cb.m4a)
+un nom [🔊 œ̃ nɔ̃](Media/un-nom-3fe218.m4a) · les noms [🔊 le nɔ̃](Media/les-noms-4428cb.m4a)
 
 **le nom** · *명사 · 남성*
 
@@ -36,3 +36,4 @@ un nom [🔊 œ̃ nɔ̃](_Audio/un-nom-3fe218.m4a) · les noms [🔊 le nɔ̃](_
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#N|사전 N]]
+🎧 듣기 (Agir): [[N1 CO Int-01]] · [[N1 CO Int-03]] · [[N1 CO Int-05]]

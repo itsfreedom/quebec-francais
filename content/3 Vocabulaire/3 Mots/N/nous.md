@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 nu](_Audio/nous-23300e.m4a)
+[🔊 nu](Media/nous-23300e.m4a)
 
 **nous** · *대명사*
 

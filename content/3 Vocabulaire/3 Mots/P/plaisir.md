@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le plaisir"]
 ---
-[🔊 lə plɛziʁ](_Audio/le-plaisir-a31afe.m4a)
+[🔊 lə plɛziʁ](Media/le-plaisir-a31afe.m4a)
 
 **le plaisir** · *명사 · 남성*
 
@@ -41,3 +41,4 @@ aliases: ["le plaisir"]
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]
+🎧 듣기 (Agir): [[N1 CO Int-03]] · [[N1 CO Int-06]]

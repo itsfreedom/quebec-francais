@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 slɔvak](_Audio/slovaque-07eb26.m4a)
+[🔊 slɔvak](Media/slovaque-07eb26.m4a)
 
 **slovaque** · *형용사 · 남녀 공통*
 

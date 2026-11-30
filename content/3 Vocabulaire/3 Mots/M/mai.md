@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 mɛ](_Audio/mai-2b2858.m4a)
+[🔊 mɛ](Media/mai-2b2858.m4a)
 
 **mai** · *명사 · 남성*
 

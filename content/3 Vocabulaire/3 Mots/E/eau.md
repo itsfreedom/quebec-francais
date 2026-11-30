@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'eau"]
 ---
-[🔊 lo](_Audio/l-eau-6b33d7.m4a)
+[🔊 lo](Media/l-eau-6b33d7.m4a)
 
 **l'eau** · *명사 · 여성*
 

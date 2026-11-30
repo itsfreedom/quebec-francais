@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["haiti"]
 ---
-[🔊 aiti](_Audio/haiti-565662.m4a)
+[🔊 aiti](Media/haiti-565662.m4a)
 
 **Haïti** · *명사 · 남성*
 

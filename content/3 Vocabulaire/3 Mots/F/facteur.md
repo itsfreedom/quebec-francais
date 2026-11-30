@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le facteur"]
 ---
-un facteur [🔊 œ̃ faktœʁ](_Audio/un-facteur-f24d89.m4a) · les facteurs [🔊 le faktœʁ](_Audio/les-facteurs-bfd75b.m4a)
+un facteur [🔊 œ̃ faktœʁ](Media/un-facteur-f24d89.m4a) · les facteurs [🔊 le faktœʁ](Media/les-facteurs-bfd75b.m4a)
 
 **le facteur** · *명사 · 남성* · 여성형 **factrice**
 
@@ -42,9 +42,10 @@ un facteur [🔊 œ̃ faktœʁ](_Audio/un-facteur-f24d89.m4a) · les facteurs [�
 > 영어 factor(요인)가 아니라 **우편집배원**. (요인이라는 뜻도 있지만 수업에서는 직업)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| factrice | [🔊 faktʁis](_Audio/factrice-9782ee.m4a) | 여성형 |
+| factrice | [🔊 faktʁis](Media/factrice-9782ee.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 남성 → 여성: -teur → **-trice** [tʁis]

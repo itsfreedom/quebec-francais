@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["ecouter"]
 ---
-[🔊 ekute](_Audio/ecouter-170290.m4a)
+[🔊 ekute](Media/ecouter-170290.m4a)
 
 **écouter** · *동사*
 
@@ -39,9 +39,10 @@ aliases: ["ecouter"]
 **English** · to listen
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| écoutez | [🔊 ekute](_Audio/ecoutez-1ae2e7.m4a) | 들으세요 |
+| écoutez | [🔊 ekute](Media/ecoutez-1ae2e7.m4a) | 들으세요 |
 
 ## 발음 · 쓰임
 명령형 → [[04 Impératif|Impératif]]

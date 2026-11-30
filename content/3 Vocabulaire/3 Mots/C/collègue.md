@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["collegue", "le/la collègue"]
 ---
-un collègue [🔊 œ̃ kɔlɛɡ](_Audio/un-collegue-d4536c.m4a) · une collègue [🔊 yn kɔlɛɡ](_Audio/une-collegue-4f1cb6.m4a) · les collègues [🔊 le kɔlɛɡ](_Audio/les-collegues-2e7aef.m4a)
+un collègue [🔊 œ̃ kɔlɛɡ](Media/un-collegue-d4536c.m4a) · une collègue [🔊 yn kɔlɛɡ](Media/une-collegue-4f1cb6.m4a) · les collègues [🔊 le kɔlɛɡ](Media/les-collegues-2e7aef.m4a)
 
 **le/la collègue** · *명사 · 남녀 공통*
 

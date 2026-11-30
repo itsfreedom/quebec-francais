@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kɑ̃](_Audio/quand-ece202.m4a)
+[🔊 kɑ̃](Media/quand-ece202.m4a)
 
 **quand** · *부사*
 
@@ -36,3 +36,4 @@ aliases: []
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#Q|사전 Q]]
+🎧 듣기 (Agir): [[N1 CO Int-01]]

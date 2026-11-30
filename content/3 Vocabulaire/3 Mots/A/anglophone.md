@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɑ̃glɔfɔn](_Audio/anglophone-7b596d.m4a)
+[🔊 ɑ̃glɔfɔn](Media/anglophone-7b596d.m4a)
 
 **anglophone** · *형용사 · 남녀 공통*
 

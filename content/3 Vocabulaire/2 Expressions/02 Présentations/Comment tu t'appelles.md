@@ -18,4 +18,4 @@ aliases: ["comment-tu-tappelles"]
 **단어**: [[comment]] · [[tu]] · [[s'appeler]]
 
 ---
-💬 상황: [[3 Vocabulaire/2 Expressions/02 Présentations/index|Présentations]] · 🗣 대화문: [[01 Se présenter|Se présenter]]
+💬 상황: [[3 Vocabulaire/2 Expressions/02 Présentations/index|Présentations]] · 🗣 대화문: [[03 Se présenter|Se présenter]]

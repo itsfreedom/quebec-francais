@@ -2,7 +2,7 @@
 - 단어 뜻: 단어 노트 머리말 meaning_en 사용 (단어 표 '뜻' 칸, 단어 노트 '뜻', 말풍선)
 - 나머지 한글 설명: 번역 캐시 i18n/ko-en.json 에서 찾아 바꿈 (한글 덩어리 → 영어)
   캐시에 없는 덩어리는 한글 그대로 두고 i18n/missing.txt 에 적어요 → 번역해서 캐시에 넣으면 다음 빌드부터 영어
-- 소리 파일은 복사 안 함 (영문판도 한글판 /_audio/ 를 씀 · Head.tsx)
+- 소리 파일은 복사 안 함 (영문판도 한글판 /media/ 를 씀 · Head.tsx)
 사용: python3 scripts/en_site.py content content-en [--missing]"""
 import os, re, sys, json, glob, shutil
 
@@ -117,7 +117,7 @@ if __name__ == '__main__':
     shutil.rmtree(DST, ignore_errors=True)
     for p in glob.glob(os.path.join(SRC, '**', '*'), recursive=True):
         rel = os.path.relpath(p, SRC)
-        if rel.split(os.sep)[0] == '_Audio' or os.path.isdir(p): continue
+        if rel.split(os.sep)[0] == 'Media' or os.path.isdir(p): continue
         out = os.path.join(DST, rel); os.makedirs(os.path.dirname(out), exist_ok=True)
         if p.endswith('.md'): open(out, 'w', encoding='utf-8').write(convert(open(p, encoding='utf-8').read()))
         else: shutil.copy(p, out)

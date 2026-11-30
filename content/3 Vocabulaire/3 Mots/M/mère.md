@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["mere", "la mère"]
 ---
-une mère [🔊 yn mɛʁ](_Audio/une-mere-cb74c0.m4a) · les mères [🔊 le mɛʁ](_Audio/les-meres-30d8f8.m4a)
+une mère [🔊 yn mɛʁ](Media/une-mere-cb74c0.m4a) · les mères [🔊 le mɛʁ](Media/les-meres-30d8f8.m4a)
 
 **la mère** · *명사 · 여성*
 

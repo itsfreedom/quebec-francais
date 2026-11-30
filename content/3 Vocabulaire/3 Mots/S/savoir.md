@@ -31,7 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 savwaʁ](_Audio/savoir-68cdd2.m4a)
+[🔊 savwaʁ](Media/savoir-68cdd2.m4a)
 
 **savoir** · *동사*
 
@@ -41,12 +41,14 @@ aliases: []
 **English** · to know
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| je sais | [🔊 ʒə sɛ](_Audio/je-sais-f248ea.m4a) | 나는 안다 |
+| je sais | [🔊 ʒə sɛ](Media/je-sais-f248ea.m4a) | 나는 안다 |
 
 ## 예문
 - **Je ne sais pas.** — 모르겠어요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]
+🎧 듣기 (Agir): [[N1 CO Int-01]] · [[N1 CO Int-02]] · [[N1 CO Int-03]] · [[N2 CO Int-01]] · [[N2 CO Int-02]] · [[N2 CO Int-03]]

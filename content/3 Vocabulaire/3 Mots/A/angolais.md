@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɑ̃ɡɔlɛ](_Audio/angolais-fc37a2.m4a)
+[🔊 ɑ̃ɡɔlɛ](Media/angolais-fc37a2.m4a)
 
 **angolais** · *형용사 · 남성* · 여성형 **angolaise**
 
@@ -39,9 +39,10 @@ aliases: []
 **English** · Angolan · ≈ *Angolan* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| angolaise | [🔊 ɑ̃ɡɔlɛz](_Audio/angolaise-56c863.m4a) | 여성형 |
+| angolaise | [🔊 ɑ̃ɡɔlɛz](Media/angolaise-56c863.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

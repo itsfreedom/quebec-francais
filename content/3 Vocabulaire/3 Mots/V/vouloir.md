@@ -33,7 +33,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 vulwaʁ](_Audio/vouloir-b126ec.m4a)
+[🔊 vulwaʁ](Media/vouloir-b126ec.m4a)
 
 **vouloir** · *동사*
 
@@ -43,10 +43,12 @@ aliases: []
 **English** · to want
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| vous voulez | [🔊 vu vule](_Audio/vous-voulez-b0699e.m4a) | 당신은 원한다 |
-| ça veut dire | [🔊 sa vø diʁ](_Audio/ca-veut-dire-8add37.m4a) | 그건 ~라는 뜻이다 |
+| vous voulez | [🔊 vu vule](Media/vous-voulez-b0699e.m4a) | 당신은 원한다 |
+| ça veut dire | [🔊 sa vø diʁ](Media/ca-veut-dire-8add37.m4a) | 그건 ~라는 뜻이다 |
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#V|사전 V]]
+🎧 듣기 (Agir): [[N1 CO Int-01]] · [[N1 CO Int-03]]

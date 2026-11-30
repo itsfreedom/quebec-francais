@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la neige"]
 ---
-[🔊 la nɛʒ](_Audio/la-neige-3cbdc6.m4a)
+[🔊 la nɛʒ](Media/la-neige-3cbdc6.m4a)
 
 **la neige** · *명사 · 여성*
 

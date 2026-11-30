@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le mois"]
 ---
-un mois [🔊 œ̃ mwa](_Audio/un-mois-8376b3.m4a) · les mois [🔊 le mwa](_Audio/les-mois-f5e083.m4a)
+un mois [🔊 œ̃ mwa](Media/un-mois-8376b3.m4a) · les mois [🔊 le mwa](Media/les-mois-f5e083.m4a)
 
 **le mois** · *명사 · 남성*
 
@@ -45,3 +45,4 @@ un mois [🔊 œ̃ mwa](_Audio/un-mois-8376b3.m4a) · les mois [🔊 le mwa](_Au
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]
+🎧 듣기 (Agir): [[N1 CO Int-05]]

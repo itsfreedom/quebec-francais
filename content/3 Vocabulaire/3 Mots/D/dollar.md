@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le dollar"]
 ---
-un dollar [🔊 œ̃ dɔlaʁ](_Audio/un-dollar-aa01a2.m4a) · les dollars [🔊 le dɔlaʁ](_Audio/les-dollars-c80f8c.m4a)
+un dollar [🔊 œ̃ dɔlaʁ](Media/un-dollar-aa01a2.m4a) · les dollars [🔊 le dɔlaʁ](Media/les-dollars-c80f8c.m4a)
 
 **le dollar** · *명사 · 남성*
 

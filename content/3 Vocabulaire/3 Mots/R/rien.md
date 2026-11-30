@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʁjɛ̃](_Audio/rien-8dda99.m4a)
+[🔊 ʁjɛ̃](Media/rien-8dda99.m4a)
 
 **rien** · *대명사*
 
@@ -36,3 +36,4 @@ aliases: []
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#R|사전 R]]
+🎧 듣기 (Agir): [[N1 CO Int-03]] · [[N2 CO Int-02]] · [[N2 CO Int-04]]

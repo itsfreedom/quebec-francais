@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 pɔʁtyɡɛ](_Audio/portugais-02f5a4.m4a)
+[🔊 pɔʁtyɡɛ](Media/portugais-02f5a4.m4a)
 
 **portugais** · *형용사 · 남성* · 여성형 **portugaise**
 
@@ -40,9 +40,10 @@ aliases: []
 **English** · Portuguese · ≈ *Portuguese* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| portugaise | [🔊 pɔʁtyɡɛz](_Audio/portugaise-2f3c4a.m4a) | 여성형 |
+| portugaise | [🔊 pɔʁtyɡɛz](Media/portugaise-2f3c4a.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

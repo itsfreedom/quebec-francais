@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kɔmɑ̃](_Audio/comment-06d4cd.m4a)
+[🔊 kɔmɑ̃](Media/comment-06d4cd.m4a)
 
 **comment** · *부사*
 
@@ -47,3 +47,4 @@ ent = [[02 Voyelles nasales|비모음]] [ɑ̃], 끝 t 묵음 ([[02 Lettres muett
 
 ---
 📂 주제: [[01 Salutations|Salutations]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]
+🎧 듣기 (Agir): [[N1 CO Int-03]] · [[N2 CO Int-01]]

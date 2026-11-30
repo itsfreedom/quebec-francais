@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le/la gestionnaire"]
 ---
-un gestionnaire [🔊 œ̃ ʒɛstjɔnɛʁ](_Audio/un-gestionnaire-321bd2.m4a) · une gestionnaire [🔊 yn ʒɛstjɔnɛʁ](_Audio/une-gestionnaire-90e58a.m4a) · les gestionnaires [🔊 le ʒɛstjɔnɛʁ](_Audio/les-gestionnaires-eb158a.m4a)
+un gestionnaire [🔊 œ̃ ʒɛstjɔnɛʁ](Media/un-gestionnaire-321bd2.m4a) · une gestionnaire [🔊 yn ʒɛstjɔnɛʁ](Media/une-gestionnaire-90e58a.m4a) · les gestionnaires [🔊 le ʒɛstjɔnɛʁ](Media/les-gestionnaires-eb158a.m4a)
 
 **le/la gestionnaire** · *명사 · 남녀 공통*
 

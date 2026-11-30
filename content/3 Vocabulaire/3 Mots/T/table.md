@@ -25,7 +25,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la table"]
 ---
-une table [🔊 yn tabl](_Audio/une-table-2d17f6.m4a) · les tables [🔊 le tabl](_Audio/les-tables-de1e55.m4a)
+une table [🔊 yn tabl](Media/une-table-2d17f6.m4a) · les tables [🔊 le tabl](Media/les-tables-de1e55.m4a)
 
 **la table** · *명사 · 여성*
 
@@ -39,4 +39,4 @@ une table [🔊 yn tabl](_Audio/une-table-2d17f6.m4a) · les tables [🔊 le tab
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#T|사전 T]]
-📌 기본 단어
+🎧 듣기 (Agir): [[N2 CO Int-05]]

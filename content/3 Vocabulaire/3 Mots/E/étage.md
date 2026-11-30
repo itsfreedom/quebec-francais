@@ -1,0 +1,39 @@
+---
+title: "étage"
+type: word
+id: "etage"
+lang: "fr"
+native: "ko"
+text: "étage"
+article: "l'"
+gender: "m"
+pos: "noun"
+feminine: ""
+ipa: "etaʒ"
+pron_native: ""
+meaning: ["층"]
+display: "un étage"
+display_ipa: "œ̃n‿etaʒ"
+display_say: "un étage"
+meaning_en: "floor, storey"
+cognate: ""
+faux_ami: ""
+forms: []
+examples: []
+theme: "Lieux et objets"
+origin: "base"
+tags: [francisation, word]
+aliases: ["etage", "l'étage"]
+---
+l'étage [🔊 letaʒ](Media/l-etage-de3b0e.m4a) · un étage [🔊 œ̃n‿etaʒ](Media/un-etage-af67cf.m4a) · les étages [🔊 lez‿etaʒ](Media/les-etages-abb4bf.m4a)
+
+**l'étage** · *명사 · 남성*
+
+## 뜻
+1. 층
+
+**English** · floor, storey
+
+---
+📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]
+🎧 듣기 (Agir): [[N2 CO Int-02]]

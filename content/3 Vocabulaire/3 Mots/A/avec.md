@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 avɛk](_Audio/avec-ba36fe.m4a)
+[🔊 avɛk](Media/avec-ba36fe.m4a)
 
 **avec** · *전치사*
 
@@ -41,4 +41,4 @@ aliases: []
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]
-📌 기본 단어
+🎧 듣기 (Agir): [[N1 CO Int-01]]

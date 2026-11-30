@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["aout"]
 ---
-[🔊 u](_Audio/aout-3daa4c.m4a)
+[🔊 u](Media/aout-3daa4c.m4a)
 
 **août** · *명사 · 남성*
 
@@ -39,3 +39,4 @@ aliases: ["aout"]
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]
+🎧 듣기 (Agir): [[N2 CO Int-01]]

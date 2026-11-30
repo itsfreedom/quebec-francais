@@ -25,7 +25,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la photo"]
 ---
-une photo [🔊 yn fɔto](_Audio/une-photo-d0aa8c.m4a) · les photos [🔊 le fɔto](_Audio/les-photos-c704c8.m4a)
+une photo [🔊 yn fɔto](Media/une-photo-d0aa8c.m4a) · les photos [🔊 le fɔto](Media/les-photos-c704c8.m4a)
 
 **la photo** · *명사 · 여성*
 

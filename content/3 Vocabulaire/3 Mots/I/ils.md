@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 il](_Audio/ils-f86d49.m4a)
+[🔊 il](Media/ils-f86d49.m4a)
 
 **ils** · *대명사*
 

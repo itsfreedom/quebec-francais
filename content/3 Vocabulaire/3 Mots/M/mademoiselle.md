@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 madmwazɛl](_Audio/mademoiselle-b7d84e.m4a)
+[🔊 madmwazɛl](Media/mademoiselle-b7d84e.m4a)
 
 **mademoiselle** · *명사 · 여성*
 

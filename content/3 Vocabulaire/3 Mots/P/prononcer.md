@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 pʁɔnɔ̃se](_Audio/prononcer-2734cd.m4a)
+[🔊 pʁɔnɔ̃se](Media/prononcer-2734cd.m4a)
 
 **prononcer** · *동사*
 
@@ -39,9 +39,10 @@ aliases: []
 **English** · to pronounce · ≈ *pronounce* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| prononcez | [🔊 pʁɔnɔ̃se](_Audio/prononcez-54c0bb.m4a) | 발음하세요 |
+| prononcez | [🔊 pʁɔnɔ̃se](Media/prononcez-54c0bb.m4a) | 발음하세요 |
 
 ## 발음 · 쓰임
 명령형 → [[04 Impératif|Impératif]]

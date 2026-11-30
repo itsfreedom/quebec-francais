@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le dimanche"]
 ---
-[🔊 lə dimɑ̃ʃ](_Audio/le-dimanche-699482.m4a)
+[🔊 lə dimɑ̃ʃ](Media/le-dimanche-699482.m4a)
 
 **le dimanche** · *명사 · 남성*
 

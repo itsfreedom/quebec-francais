@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 wi](_Audio/oui-b2a5ab.m4a)
+[🔊 wi](Media/oui-b2a5ab.m4a)
 
 **oui** · *부사*
 
@@ -36,3 +36,4 @@ aliases: []
 
 ---
 📂 주제: [[01 Salutations|Salutations]] · 🔤 [[3 Vocabulaire/3 Mots/index#O|사전 O]]
+🎧 듣기 (Agir): [[N2 CO Int-02]]

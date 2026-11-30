@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 akœjiʁ](_Audio/accueillir-43d7a6.m4a)
+[🔊 akœjiʁ](Media/accueillir-43d7a6.m4a)
 
 **accueillir** · *동사*
 

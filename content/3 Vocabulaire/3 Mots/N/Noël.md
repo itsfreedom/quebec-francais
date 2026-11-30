@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["noel"]
 ---
-[🔊 nɔɛl](_Audio/noel-6b025d.m4a)
+[🔊 nɔɛl](Media/noel-6b025d.m4a)
 
 **Noël** · *명사 · 남성*
 

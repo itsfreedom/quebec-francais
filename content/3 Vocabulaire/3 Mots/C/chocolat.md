@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le chocolat"]
 ---
-[🔊 lə ʃɔkɔla](_Audio/le-chocolat-12b976.m4a)
+[🔊 lə ʃɔkɔla](Media/le-chocolat-12b976.m4a)
 
 **le chocolat** · *명사 · 남성*
 

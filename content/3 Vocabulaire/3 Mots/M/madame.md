@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 madam](_Audio/madame-43ee1d.m4a)
+[🔊 madam](Media/madame-43ee1d.m4a)
 
 **madame** · *명사 · 여성*
 
@@ -39,3 +39,4 @@ aliases: []
 
 ---
 📂 주제: [[01 Salutations|Salutations]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]
+🎧 듣기 (Agir): [[N1 CO Int-03]] · [[N1 CO Int-06]] · [[N2 CO Int-03]]

@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le livreur"]
 ---
-un livreur [🔊 œ̃ livʁœʁ](_Audio/un-livreur-7ea673.m4a) · les livreurs [🔊 le livʁœʁ](_Audio/les-livreurs-0b6638.m4a)
+un livreur [🔊 œ̃ livʁœʁ](Media/un-livreur-7ea673.m4a) · les livreurs [🔊 le livʁœʁ](Media/les-livreurs-0b6638.m4a)
 
 **le livreur** · *명사 · 남성* · 여성형 **livreuse**
 
@@ -39,9 +39,10 @@ un livreur [🔊 œ̃ livʁœʁ](_Audio/un-livreur-7ea673.m4a) · les livreurs [
 **English** · delivery person
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| livreuse | [🔊 livʁøz](_Audio/livreuse-85929a.m4a) | 여성형 |
+| livreuse | [🔊 livʁøz](Media/livreuse-85929a.m4a) | 여성형 |
 
 ## 발음 · 쓰임
 남성 → 여성: -eur [œʁ] → **-euse** [øz]

@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʁəɡaʁde](_Audio/regarder-d9ea0d.m4a)
+[🔊 ʁəɡaʁde](Media/regarder-d9ea0d.m4a)
 
 **regarder** · *동사*
 
@@ -39,12 +39,14 @@ aliases: []
 **English** · to look at, to watch
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| regardez | [🔊 ʁəɡaʁde](_Audio/regardez-79ad3a.m4a) | 보세요 |
+| regardez | [🔊 ʁəɡaʁde](Media/regardez-79ad3a.m4a) | 보세요 |
 
 ## 발음 · 쓰임
 명령형 → [[04 Impératif|Impératif]]
 
 ---
 📂 주제: [[18 Consignes|Consignes]] · 🔤 [[3 Vocabulaire/3 Mots/index#R|사전 R]]
+🎧 듣기 (Agir): [[N2 CO Int-05]]

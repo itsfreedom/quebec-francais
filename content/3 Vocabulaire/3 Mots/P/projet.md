@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le projet"]
 ---
-un projet [🔊 œ̃ pʁɔʒɛ](_Audio/un-projet-14b93f.m4a) · les projets [🔊 le pʁɔʒɛ](_Audio/les-projets-623f0d.m4a)
+un projet [🔊 œ̃ pʁɔʒɛ](Media/un-projet-14b93f.m4a) · les projets [🔊 le pʁɔʒɛ](Media/les-projets-623f0d.m4a)
 
 **le projet** · *명사 · 남성*
 

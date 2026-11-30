@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la prononciation"]
 ---
-[🔊 la pʁɔnɔ̃sjasjɔ̃](_Audio/la-prononciation-86e549.m4a)
+[🔊 la pʁɔnɔ̃sjasjɔ̃](Media/la-prononciation-86e549.m4a)
 
 **la prononciation** · *명사 · 여성*
 

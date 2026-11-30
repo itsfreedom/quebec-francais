@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["maroc", "le Maroc"]
 ---
-[🔊 lə maʁɔk](_Audio/le-maroc-7f9802.m4a)
+[🔊 lə maʁɔk](Media/le-maroc-7f9802.m4a)
 
 **le Maroc** · *명사 · 남성*
 
@@ -44,3 +44,4 @@ aliases: ["maroc", "le Maroc"]
 
 ---
 📂 주제: [[09 Pays du monde|Pays du monde]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]
+🎧 듣기 (Agir): [[N1 CO Int-01]]

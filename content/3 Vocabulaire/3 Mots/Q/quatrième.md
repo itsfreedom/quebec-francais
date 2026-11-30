@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["quatrieme"]
 ---
-[🔊 katʁijɛm](_Audio/quatrieme-4519c5.m4a)
+[🔊 katʁijɛm](Media/quatrieme-4519c5.m4a)
 
 **quatrième** · *형용사 · 남녀 공통*
 

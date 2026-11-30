@@ -13,6 +13,7 @@ aliases: [Tu et vous, tu vous, 반말 존댓말, informel formel]
 - 관공서나 학교 사무실에서는 항상 **vous**를 써요.
 
 ## 같은 질문, 두 가지 말투
+
 | tu (반말) | vous (존댓말) | 뜻 |
 |---|---|---|
 | Quel est **ton** nom ? | Quel est **votre** nom ? | 이름이 뭐예요? |
@@ -40,4 +41,4 @@ aliases: [Tu et vous, tu vous, 반말 존댓말, informel formel]
 ## 인사에서
 같은 구분이 인사에도 있어요: Comment **vas-tu** ? (반말) / Comment **allez-vous** ? (존댓말) → [[3 Vocabulaire/2 Expressions/01 Saluer et prendre congé/index|Saluer et prendre congé]]
 
-관련: [[01 Pronoms sujets|Pronoms sujets]] · [[03 Quel et quelle|Quel et quelle]] · 대화문: [[02 Au secrétariat|Au secrétariat]]
+관련: [[01 Pronoms sujets|Pronoms sujets]] · [[03 Quel et quelle|Quel et quelle]] · 대화문: [[04 Identité|Au secrétariat]]

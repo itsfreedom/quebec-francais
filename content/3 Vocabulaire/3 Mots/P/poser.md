@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 poze](_Audio/poser-f7370f.m4a)
+[🔊 poze](Media/poser-f7370f.m4a)
 
 **poser** · *동사*
 
@@ -41,3 +41,4 @@ aliases: []
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]
+🎧 듣기 (Agir): [[N1 CO Int-01]]

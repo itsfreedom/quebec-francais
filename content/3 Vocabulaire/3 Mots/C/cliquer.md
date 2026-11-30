@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 klike](_Audio/cliquer-46e9de.m4a)
+[🔊 klike](Media/cliquer-46e9de.m4a)
 
 **cliquer** · *동사*
 
@@ -39,9 +39,10 @@ aliases: []
 **English** · to click · ≈ *click* (비슷한 영어 단어)
 
 ## 형태
+
 | 형태 | 발음 | 뜻 |
 |---|---|---|
-| cliquez ici | [🔊 klike isi](_Audio/cliquez-ici-72b24e.m4a) | 여기를 클릭하세요 |
+| cliquez ici | [🔊 klike isi](Media/cliquez-ici-72b24e.m4a) | 여기를 클릭하세요 |
 
 ---
 📂 주제: [[18 Consignes|Consignes]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

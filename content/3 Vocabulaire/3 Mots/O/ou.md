@@ -25,7 +25,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 u](_Audio/ou-583eb7.m4a)
+[🔊 u](Media/ou-583eb7.m4a)
 
 **ou** · *접속사*
 

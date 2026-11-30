@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["separe"]
 ---
-[🔊 sepaʁe](_Audio/separe-faa761.m4a)
+[🔊 sepaʁe](Media/separe-faa761.m4a)
 
 **séparé** · *형용사 · 남성* · 여성형 **séparée**
 

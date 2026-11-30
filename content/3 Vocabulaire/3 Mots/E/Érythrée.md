@@ -25,7 +25,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["erythree", "l'Érythrée"]
 ---
-[🔊 leʁitʁe](_Audio/l-erythree-2e67b2.m4a)
+[🔊 leʁitʁe](Media/l-erythree-2e67b2.m4a)
 
 **l'Érythrée** · *명사 · 여성*
 

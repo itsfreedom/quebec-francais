@@ -25,7 +25,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 lœʁ](_Audio/leur-5b3ed4.m4a)
+[🔊 lœʁ](Media/leur-5b3ed4.m4a)
 
 **leur** · *한정사*
 

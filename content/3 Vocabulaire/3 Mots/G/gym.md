@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le gym"]
 ---
-[🔊 lə dʒim](_Audio/le-gym-c3b734.m4a)
+[🔊 lə dʒim](Media/le-gym-c3b734.m4a)
 
 **le gym** · *명사 · 남성*
 
