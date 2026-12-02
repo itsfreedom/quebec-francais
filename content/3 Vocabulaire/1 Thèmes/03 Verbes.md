@@ -45,6 +45,7 @@ aliases: [동사]
 | [[manger]] | [🔊 mɑ̃ʒe](Media/manger-cea28c.m4a) | 먹다 |
 | [[mesurer]] | [🔊 məzyʁe](Media/mesurer-4d9bc3.m4a) | (키가) ~이다, 재다 · *measure* |
 | [[mettre]] | [🔊 mɛtʁ](Media/mettre-570b70.m4a) | 놓다, 두다 |
+| [[monter]] | [🔊 mɔ̃te](Media/monter-e51860.m4a) | 올라가다 |
 | [[naître]] | [🔊 nɛtʁ](Media/naitre-34e8d8.m4a) | 태어나다 |
 | [[parler]] | [🔊 paʁle](Media/parler-4cecc2.m4a) | 말하다 |
 | [[partir]] | [🔊 paʁtiʁ](Media/partir-cf5f1c.m4a) | 떠나다, 출발하다 |

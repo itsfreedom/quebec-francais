@@ -3,7 +3,7 @@ title: "Documents"
 type: moc
 tags: [francisation, cours]
 ---
-수업 자료 13개를 날짜 순서로 모았어요. 📄 자료를 누르면 새 창으로 열려요.
+수업 자료 15개를 날짜 순서로 모았어요. 📄 자료를 누르면 새 창으로 열려요.
 
 | 날짜 | 자료 | 쪽 | 테마 |
 |---|---|---|---|
@@ -20,3 +20,5 @@ tags: [francisation, cours]
 | 11/25 | [[20261125_Professions.pdf\|📄 Professions]] | 2 | [[07 Professions\|07 · Professions]] |
 | 11/26 | [[20261126_Pronom-interrogatif.pdf\|📄 Pronom interrogatif]] | 3 | [[03 Se présenter\|03 · Se présenter]] · [[12 Verbes en -er\|12 · Verbes en -er]] · [[13 Quel\|13 · Quel]] · [[14 Possessifs\|14 · Possessifs]] |
 | 11/30 | [[20261130_Jours-mois-date.pdf\|📄 Jours, mois, date]] | 1 | [[09 Jours et mois\|09 · Jours et mois]] |
+| 12/2 | [[20261202_Liaison-ages.pdf\|📄 Liaison : les âges]] | 1 | [[10 Nombres\|10 · Nombres]] |
+| 12/2 | [[20261202_Education-Orient.pdf\|📄 Éducation, orientation]] | 6 | [[16 S'orienter\|16 · S'orienter]] |

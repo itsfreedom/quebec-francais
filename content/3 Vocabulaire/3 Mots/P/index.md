@@ -2,6 +2,7 @@
 title: "P"
 ---
 - [[3 Vocabulaire/3 Mots/P/pakistanais|pakistanais]]
+- [[3 Vocabulaire/3 Mots/P/par terre|par terre]]
 - [[3 Vocabulaire/3 Mots/P/par|par]]
 - [[3 Vocabulaire/3 Mots/P/parc|parc]]
 - [[3 Vocabulaire/3 Mots/P/parce que|parce que]]
@@ -31,12 +32,15 @@ title: "P"
 - [[3 Vocabulaire/3 Mots/P/photo|photo]]
 - [[3 Vocabulaire/3 Mots/P/photographe|photographe]]
 - [[3 Vocabulaire/3 Mots/P/pianiste|pianiste]]
+- [[3 Vocabulaire/3 Mots/P/pictogramme|pictogramme]]
 - [[3 Vocabulaire/3 Mots/P/pied|pied]]
 - [[3 Vocabulaire/3 Mots/P/pile|pile]]
 - [[3 Vocabulaire/3 Mots/P/pire|pire]]
+- [[3 Vocabulaire/3 Mots/P/piscine|piscine]]
 - [[3 Vocabulaire/3 Mots/P/placer|placer]]
 - [[3 Vocabulaire/3 Mots/P/plaire|plaire]]
 - [[3 Vocabulaire/3 Mots/P/plaisir|plaisir]]
+- [[3 Vocabulaire/3 Mots/P/plan|plan]]
 - [[3 Vocabulaire/3 Mots/P/pluriel|pluriel]]
 - [[3 Vocabulaire/3 Mots/P/plus|plus]]
 - [[3 Vocabulaire/3 Mots/P/point|point]]

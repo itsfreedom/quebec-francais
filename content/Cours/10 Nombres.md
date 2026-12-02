@@ -10,10 +10,41 @@ tags: [francisation, cours]
 - 0~16은 외우고, 17부터는 규칙 (dix-sept = 10 + 7).
 - 70 · 80 · 90은 특별해요: soixante-dix, quatre-vingts, quatre-vingt-dix.
 - 전화번호는 세 자리 · 세 자리 · 네 자리로 끊어 읽어요.
+- 나이: J'ai + 숫자 + **ans**. 숫자 끝소리를 ans에 이어 읽어요: deux‿ans [døzɑ̃] · neuf‿ans [nœvɑ̃] (f → [v])
 
-📎 **수업 자료**: [[20261120_Nombres.pdf|📄 Nombres.pdf]] · [[20261118_Phonetique.pdf|📄 Phonetique.pdf]]
+📎 **수업 자료**: [[20261120_Nombres.pdf|📄 Nombres.pdf]] · [[20261118_Phonetique.pdf|📄 Phonetique.pdf]] · [[20261202_Liaison-ages.pdf|📄 Liaison-ages.pdf]]
 
 ## 연습
+
+### 📝 Liaison : les âges · 나이와 이어 읽기 (프린트)
+
+숫자 끝소리를 **ans**에 이어 읽어요 → [[01 Liaison|Liaison]]
+
+| 나이 | 이어 읽기 | 소리 | 이어지는 소리 |
+|---|---|---|---|
+| 1 | un‿an | [🔊 œ̃nɑ̃](Media/un-an-4e5605.m4a) | [n] |
+| 2 | deux‿ans | [🔊 døzɑ̃](Media/deux-ans-eb6441.m4a) | [z] |
+| 3 | trois‿ans | [🔊 tʁwazɑ̃](Media/trois-ans-f69c5f.m4a) | [z] |
+| 4 | quatre‿ans | [🔊 katʁɑ̃](Media/quatre-ans-06b2f5.m4a) | [ʁ] |
+| 5 | cinq‿ans | [🔊 sɛ̃kɑ̃](Media/cinq-ans-eda3b9.m4a) | [k] |
+| 6 | six‿ans | [🔊 sizɑ̃](Media/six-ans-828346.m4a) | [z] |
+| 7 | sept‿ans | [🔊 sɛtɑ̃](Media/sept-ans-cef78f.m4a) | [t] |
+| 8 | huit‿ans | [🔊 ɥitɑ̃](Media/huit-ans-d2d167.m4a) | [t] |
+| 9 | neuf‿ans | [🔊 nœvɑ̃](Media/neuf-ans-30ff89.m4a) | [v] |
+| 10 | dix‿ans | [🔊 dizɑ̃](Media/dix-ans-f04eb5.m4a) | [z] |
+| 11 | onze‿ans | [🔊 ɔ̃zɑ̃](Media/onze-ans-4a2935.m4a) | [z] |
+| 12 | douze‿ans | [🔊 duzɑ̃](Media/douze-ans-293e8e.m4a) | [z] |
+| 13 | treize‿ans | [🔊 tʁɛzɑ̃](Media/treize-ans-fcfe18.m4a) | [z] |
+| 14 | quatorze‿ans | [🔊 katɔʁzɑ̃](Media/quatorze-ans-7d81b2.m4a) | [z] |
+| 15 | quinze‿ans | [🔊 kɛ̃zɑ̃](Media/quinze-ans-bd8be6.m4a) | [z] |
+| 16 | seize‿ans | [🔊 sɛzɑ̃](Media/seize-ans-0d66f0.m4a) | [z] |
+| 17 | dix-sept‿ans | [🔊 disɛtɑ̃](Media/dix-sept-ans-f6e118.m4a) | [t] |
+| 18 | dix-huit‿ans | [🔊 dizɥitɑ̃](Media/dix-huit-ans-303c26.m4a) | [t] |
+| 19 | dix-neuf‿ans | [🔊 diznœvɑ̃](Media/dix-neuf-ans-0d24b7.m4a) | [v] |
+| 20 | vingt‿ans | [🔊 vɛ̃tɑ̃](Media/vingt-ans-35c852.m4a) | [t] |
+| 21 | vingt‿et un‿ans | [🔊 vɛ̃te œ̃nɑ̃](Media/vingt-et-un-ans-46ef73.m4a) | [t] + [n] |
+
+> [!warning] et 뒤에서는 이어 읽지 않아요: vingt‿et / un‿ans (et와 un 사이는 끊어요).
 
 ### 🔢 Les nombres de 1 à 10 · 숫자 1~10
 

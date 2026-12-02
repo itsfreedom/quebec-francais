@@ -1,7 +1,9 @@
 ---
 title: "G"
 ---
+- [[3 Vocabulaire/3 Mots/G/garderie|garderie]]
 - [[3 Vocabulaire/3 Mots/G/garçon|garçon]]
+- [[3 Vocabulaire/3 Mots/G/gauche|gauche]]
 - [[3 Vocabulaire/3 Mots/G/genou|genou]]
 - [[3 Vocabulaire/3 Mots/G/gestionnaire|gestionnaire]]
 - [[3 Vocabulaire/3 Mots/G/goût|goût]]
@@ -12,4 +14,5 @@ title: "G"
 - [[3 Vocabulaire/3 Mots/G/guinéen|guinéen]]
 - [[3 Vocabulaire/3 Mots/G/guitare|guitare]]
 - [[3 Vocabulaire/3 Mots/G/gym|gym]]
+- [[3 Vocabulaire/3 Mots/G/gymnase|gymnase]]
 - [[3 Vocabulaire/3 Mots/G/gâteau|gâteau]]

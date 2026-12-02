@@ -20,6 +20,7 @@ title: "퀘벡 불어 노트"
 - [[Cours/13 Quel|13 · Quel]]
 - [[Cours/14 Possessifs|14 · Possessifs]]
 - [[Cours/15 En classe|15 · En classe]]
+- [[Cours/16 S'orienter|16 · S'orienter]]
 
 ## 📚 책
 1. [[1 Grammaire/index|📐 문법]]

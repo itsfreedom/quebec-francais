@@ -9,6 +9,7 @@ title: "F"
 - [[3 Vocabulaire/3 Mots/F/famille|famille]]
 - [[3 Vocabulaire/3 Mots/F/femelle|femelle]]
 - [[3 Vocabulaire/3 Mots/F/femme|femme]]
+- [[3 Vocabulaire/3 Mots/F/fenêtre|fenêtre]]
 - [[3 Vocabulaire/3 Mots/F/fermer|fermer]]
 - [[3 Vocabulaire/3 Mots/F/fiche|fiche]]
 - [[3 Vocabulaire/3 Mots/F/fille|fille]]

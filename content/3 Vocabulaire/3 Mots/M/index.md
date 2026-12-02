@@ -1,6 +1,7 @@
 ---
 title: "M"
 ---
+- [[3 Vocabulaire/3 Mots/M/machine distributrice|machine distributrice]]
 - [[3 Vocabulaire/3 Mots/M/madame|madame]]
 - [[3 Vocabulaire/3 Mots/M/mademoiselle|mademoiselle]]
 - [[3 Vocabulaire/3 Mots/M/mai|mai]]
@@ -30,6 +31,7 @@ title: "M"
 - [[3 Vocabulaire/3 Mots/M/mesurer|mesurer]]
 - [[3 Vocabulaire/3 Mots/M/mettre|mettre]]
 - [[3 Vocabulaire/3 Mots/M/midi|midi]]
+- [[3 Vocabulaire/3 Mots/M/milieu|milieu]]
 - [[3 Vocabulaire/3 Mots/M/mille|mille]]
 - [[3 Vocabulaire/3 Mots/M/million|million]]
 - [[3 Vocabulaire/3 Mots/M/minute|minute]]
@@ -40,6 +42,7 @@ title: "M"
 - [[3 Vocabulaire/3 Mots/M/mon|mon]]
 - [[3 Vocabulaire/3 Mots/M/Monaco|Monaco]]
 - [[3 Vocabulaire/3 Mots/M/monsieur|monsieur]]
+- [[3 Vocabulaire/3 Mots/M/monter|monter]]
 - [[3 Vocabulaire/3 Mots/M/Montréal|Montréal]]
 - [[3 Vocabulaire/3 Mots/M/mot|mot]]
 - [[3 Vocabulaire/3 Mots/M/mère|mère]]

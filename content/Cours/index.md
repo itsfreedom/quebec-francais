@@ -21,3 +21,4 @@ type: moc
 - [[13 Quel|13 · Quel]] — quel · quelle · quels · quelles (무슨, 어느)
 - [[14 Possessifs|14 · Possessifs]] — mon · ma · mes … (나의 · 너의 · 그의)
 - [[15 En classe|15 · En classe]] — 수업 시간에 쓰는 말 · 프린트 기호
+- [[16 S'orienter|16 · S'orienter]] — 학교 안에서 길 묻기 · 길 안내 · 위치 · 순서

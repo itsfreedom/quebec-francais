@@ -31,6 +31,7 @@ aliases: [수업 용어]
 | [[niveau\|un niveau]] | [🔊 œ̃ nivo](Media/un-niveau-b73e83.m4a) | 수준, 레벨 |
 | [[particulier\|particulier / particulière]] | [🔊 paʁtikylje](Media/particulier-1f4165.m4a) | 특별한, 독특한 · *particular* |
 | [[personne\|une personne]] | [🔊 yn pɛʁsɔn](Media/une-personne-eb9e79.m4a) | 사람, (문법) 인칭 · *person* |
+| [[pictogramme\|un pictogramme]] | [🔊 œ̃ piktɔɡʁam](Media/un-pictogramme-682a9c.m4a) | 그림 표지, 픽토그램 · *pictogram* |
 | [[pluriel\|un pluriel]] | [🔊 œ̃ plyʁjɛl](Media/un-pluriel-4615f3.m4a) | 복수 · *plural* |
 | [[point\|un point]] | [🔊 œ̃ pwɛ̃](Media/un-point-d18fde.m4a) | 점, 요점 |
 | [[présent\|présent(e)]] | [🔊 pʁezɑ̃](Media/present-ac6660.m4a) | 출석한, 있는, 현재의 · *present* |

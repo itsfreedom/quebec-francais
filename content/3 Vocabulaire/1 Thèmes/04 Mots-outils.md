@@ -12,6 +12,7 @@ aliases: [작은 단어]
 | [[à]] | [🔊 a](Media/a-c9759c.m4a) | ~에, ~에서, ~로 |
 | [[alors]] | [🔊 alɔʁ](Media/alors-8af32f.m4a) | 그럼, 자 |
 | [[au moins]] | [🔊 o mwɛ̃](Media/au-moins-0e6297.m4a) | 적어도, 최소한 |
+| [[au-dessus]] | [🔊 o dəsy](Media/au-dessus-d1f7cf.m4a) | 위쪽에 (au-dessus de: ~ 위쪽에, 닿지 않고) |
 | [[aussi]] | [🔊 osi](Media/aussi-baadce.m4a) | ~도, 또한 |
 | [[avant]] | [🔊 avɑ̃](Media/avant-a5dba9.m4a) | ~ 전에, ~ 앞에 |
 | [[avec]] | [🔊 avɛk](Media/avec-ba36fe.m4a) | ~와 함께 |
@@ -28,12 +29,15 @@ aliases: [작은 단어]
 | [[de]] | [🔊 də](Media/de-5f02f0.m4a) | ~에서 (출신), ~의 |
 | [[déjà]] | [🔊 deʒa](Media/deja-eb49cf.m4a) | 이미, 벌써 (… déjà? 뭐였더라?) |
 | [[depuis]] | [🔊 dəpɥi](Media/depuis-2540c3.m4a) | ~부터, ~ 이후로, ~ 전부터 |
+| [[derrière]] | [🔊 dɛʁjɛʁ](Media/derriere-58baef.m4a) | ~ 뒤에 |
 | [[devant]] | [🔊 dəvɑ̃](Media/devant-ff42a8.m4a) | ~ 앞에 |
 | [[donc]] | [🔊 dɔ̃k](Media/donc-9ffc65.m4a) | 그러니까, 그래서 |
 | [[du]] | [🔊 dy](Media/du-13a014.m4a) | ~의, ~에서 (de + le) |
 | [[en]] | [🔊 ɑ̃](Media/en-9cfefe.m4a) | ~에(서), ~로 (언어 · 달) |
+| [[en face]] | [🔊 ɑ̃ fas](Media/en-face-0bd56a.m4a) | 맞은편에 (en face de: ~ 맞은편에) |
 | [[encore]] | [🔊 ɑ̃kɔʁ](Media/encore-84f9bd.m4a) | 아직, 또 |
 | [[ensuite]] | [🔊 ɑ̃sɥit](Media/ensuite-8ebcf3.m4a) | 그다음에 |
+| [[entre]] | [🔊 ɑ̃tʁ](Media/entre-d38e89.m4a) | ~ 사이에 |
 | [[et]] | [🔊 e](Media/et-4de1b7.m4a) | 그리고 |
 | [[exactement]] | [🔊 ɛɡzaktəmɑ̃](Media/exactement-38e584.m4a) | 정확히, 맞아요 · *exactly* |
 | [[ici]] | [🔊 isi](Media/ici-9ee592.m4a) | 여기 |
@@ -52,6 +56,7 @@ aliases: [작은 단어]
 | [[ou]] | [🔊 u](Media/ou-583eb7.m4a) | 또는, 아니면 |
 | [[où]] | [🔊 u](Media/ou-5ac527.m4a) | 어디 |
 | [[par]] | [🔊 paʁ](Media/par-d01826.m4a) | ~마다, ~으로 |
+| [[par terre]] | [🔊 paʁ tɛʁ](Media/par-terre-df40d6.m4a) | 바닥에 |
 | [[parce que]] | [🔊 paʁs(ə) kə](Media/parce-que-648d20.m4a) | 왜냐하면, ~니까 |
 | [[pas]] | [🔊 pɑ](Media/pas-cd0acf.m4a) | ~아니다 (부정) |
 | [[peu]] | [🔊 pø](Media/peu-a9539d.m4a) | 조금, 별로 |
@@ -73,6 +78,7 @@ aliases: [작은 단어]
 | [[sans]] | [🔊 sɑ̃](Media/sans-0ddd63.m4a) | ~없이 |
 | [[seulement]] | [🔊 sœlmɑ̃](Media/seulement-946f82.m4a) | ~만, 오직 |
 | [[si]] | [🔊 si](Media/si-ac5585.m4a) | 만약 ~면 |
+| [[sous]] | [🔊 su](Media/sous-233172.m4a) | ~ 아래에 |
 | [[sur]] | [🔊 syʁ](Media/sur-a587b1.m4a) | ~위에, ~에 대해 |
 | [[tard]] | [🔊 taʁ](Media/tard-e6dab8.m4a) | 늦게 |
 | [[tout]] | [🔊 tu](Media/tout-8fee03.m4a) | 모두, 전부 |
