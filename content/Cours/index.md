@@ -6,7 +6,7 @@ type: moc
 
 - [[Documents]] — 수업 자료를 한눈에
 
-- [[01 Alphabet|01 · Alphabet]] — 알파벳 · 모음 · 자음 · 악센트 기호
+- [[Cours/01 Alphabet|01 · Alphabet]] — 알파벳 · 모음 · 자음 · 악센트 기호
 - [[02 Salutations|02 · Salutations]] — 만날 때 · 헤어질 때 인사 (존댓말 · 반말)
 - [[03 Se présenter|03 · Se présenter]] — 자기소개 · 소개하기 · 역할극 · 인터뷰
 - [[04 Identité|04 · Identité]] — 이름 · 주소 · 개인 정보 묻고 답하기 · 등록 신청서

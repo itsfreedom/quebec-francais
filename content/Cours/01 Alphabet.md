@@ -74,7 +74,7 @@ tags: [francisation, cours]
 
 ### Révision : alphabet · 알파벳 복습
 
-![[01 Alphabet]]
+![[4 Phonétique/1 Lettres et accents/01 Alphabet]]
 ![[02 Accents]]
 
 ## 단어 (7)
@@ -101,7 +101,7 @@ tags: [francisation, cours]
 ## 문법
 
 > [!info]- 알파벳
-> ![[01 Alphabet]]
+> ![[4 Phonétique/1 Lettres et accents/01 Alphabet]]
 
 > [!info]- 악센트 기호
 > ![[02 Accents]]

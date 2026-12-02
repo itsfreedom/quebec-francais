@@ -5,7 +5,7 @@ section: vocabulaire
 tags: [francisation, vocabulaire, theme]
 aliases: [수업 용어]
 ---
-관련: [[01 Alphabet|Alphabet]] (26글자 = 자음 20 + 모음 6)
+관련: [[4 Phonétique/1 Lettres et accents/01 Alphabet|Alphabet]] (26글자 = 자음 20 + 모음 6)
 
 | 단어 | 발음 | 뜻 |
 |---|---|---|

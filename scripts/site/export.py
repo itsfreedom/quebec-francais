@@ -25,6 +25,7 @@ def fix_common(t):
         t=re.sub(r'\[\['+k+r'(?:_[A-Za-z]+)?(?:#[^\]|]*)?\|([^\]]+)\]\]',lambda m,d=d:f'[[{d}|{m.group(1)}]]',t)
         t=re.sub(r'\[\['+k+r'(?:_[A-Za-z]+)?\]\]',f'[[{d}]]',t)
     t=re.sub(r'<!--SR:.*?-->','',t)
+    t=TEACHER.sub(r'\1_',t)   # 어느 폴더든 수업 자료 링크의 선생님 이름 빼기 (사이트 Cours/자료/에 같은 이름으로 있어요)
     for a_,b_ in DLG.items():   # 대화 노트 → 그 대화가 있는 Cours 주제 페이지
         t=re.sub(r'\[\['+re.escape(a_)+r'(?:#[^\]|]*)?(\\?\|[^\]]*)?\]\]',lambda m,b_=b_,a_=a_:f'[[{b_}{m.group(1) or "|"+a_[3:]}]]' if b_ else (m.group(1) or '|'+a_[3:])[1:].lstrip('|'),t)
     t=re.sub(r'(?m)^- 묶음 PDF:.*\n','',t)   # 볼트에만 있는 교재 묶음 PDF 링크
@@ -67,7 +68,7 @@ def run():
     if pdfs: subprocess.run(['uv','run','-q','--no-project','--python','>=3.12','--with','pymupdf','python3',os.path.join(os.path.dirname(os.path.abspath(__file__)),'redact.py')]+pdfs,check=True)
     idx='---\ntitle: 퀘벡 불어 노트\n---\n\n몬트리올에서 정부 불어 과정(Francisation)을 들으며 매일 정리하는 노트예요. 🔊 발음기호를 누르면 캐나다 프랑스어 음성으로 들을 수 있어요.\n\n## 📅 수업 (주제별)\n'
     themes.sort(key=lambda x:x[0]!='Documents')   # 수업 자료 한눈에가 맨 위 (볼트 notes/documents.py, 2026-12-02)
-    for f,t in themes: idx+=f'- [[{f}|{t}]]\n'
+    for f,t in themes: idx+=f'- [[Cours/{f}|{t}]]\n'   # 경로를 붙여요: 같은 이름 노트(4 Phonétique/…/01 Alphabet)와 안 헷갈리게
     idx+='\n## 📚 책\n1. [[00 Grammaire|📐 문법]]\n2. [[00 Vocabulaire|📚 단어 · 표현]]\n3. [[00 Phonétique|🔤 발음]]\n4. [[00 Agir pour interagir|📖 Agir pour interagir 교재]]\n'
     open(f'{Q}/index.md','w').write(idx)
     # audio
@@ -82,7 +83,7 @@ def run():
     for p in glob.glob(f'{Q}/**/*.md',recursive=True): used|=set(re.findall(r'Media/([^)\s]+\.m4a)',open(p).read()))
     have={os.path.basename(a) for a in glob.glob(f'{Q}/Media/*.m4a')}
     print('audio linked',len(used),'missing',len(used-have))
-    leak=[p for p in glob.glob(f'{Q}/**/*.md',recursive=True) if re.search(r'junhyung|준형|\bkye\b|계준형',open(p).read(),re.I)]
+    leak=[p for p in glob.glob(f'{Q}/**/*.md',recursive=True) if (re.search(r'junhyung|준형|\bkye\b|계준형',open(p).read(),re.I) or TEACHER.search(open(p).read()))]
     print('pages',len(glob.glob(f'{Q}/**/*.md',recursive=True)),'leaks',leak)
 if __name__=='__main__':
     run()
