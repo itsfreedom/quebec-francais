@@ -40,11 +40,11 @@ tags: [francisation, cours]
 
 | 말 | 뜻 | 예 |
 |---|---|---|
-| avant-hier [🔊](Media/avant-hier-b20963.m4a) | 그저께 | mercredi 25 |
+| [avant-hier](<3 Vocabulaire/3 Mots/A/avant-hier.md#snd-avant-hier-b20963> "그저께") [🔊](Media/avant-hier-b20963.m4a) | 그저께 | mercredi 25 |
 | [hier](<3 Vocabulaire/3 Mots/H/hier.md#snd-hier-240723> "어제") [🔊](Media/hier-240723.m4a) | 어제 | jeudi 26 |
 | [aujourd'hui](<3 Vocabulaire/3 Mots/A/aujourd'hui.md#snd-aujourd-hui-874ced> "오늘") [🔊](Media/aujourd-hui-874ced.m4a) | 오늘 | vendredi 27 |
 | [demain](<3 Vocabulaire/3 Mots/D/demain.md#snd-demain-2fdb30> "내일") [🔊](Media/demain-2fdb30.m4a) | 내일 | samedi 28 |
-| après-demain [🔊](Media/apres-demain-d12610.m4a) | 모레 | dimanche 29 |
+| [après-demain](<3 Vocabulaire/3 Mots/A/après-demain.md#snd-apres-demain-d12610> "모레") [🔊](Media/apres-demain-d12610.m4a) | 모레 | dimanche 29 |
 
 ### 📝 Jours, mois, saisons · 요일 · 달 · 계절 (프린트)
 

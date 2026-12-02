@@ -56,6 +56,7 @@ def run():
             if os.path.exists(rb): shutil.copy(rb,f'{Q}/Cours/자료/{pn}'); continue
             for f in glob.glob(f'{V}/5 Cours/_Archive/*/*/{glob.escape(pdf)}'): shutil.copy(f,f'{Q}/Cours/자료/'+pn)
         t=TEACHER.sub(r'\1_',t)
+        t=re.sub(r'\[\[5 Cours/(?!_Archive/|자료/)','[[Cours/',t)   # 같은 이름 노트가 여럿일 때 경로를 붙인 링크 (볼트 notes/documents.py)
         open(f'{Q}/Cours/{os.path.basename(p)}','w').write(fix_common(t))
         m=re.search(r'(?m)^title:\s*"?(.*?)"?\s*$',t)
         if not os.path.basename(p).startswith('00 '): themes.append((os.path.basename(p)[:-3],m.group(1) if m else os.path.basename(p)[3:-3]))
@@ -65,6 +66,7 @@ def run():
     pdfs=sorted(glob.glob(f'{Q}/Cours/자료/*.pdf'))
     if pdfs: subprocess.run(['uv','run','-q','--no-project','--python','>=3.12','--with','pymupdf','python3',os.path.join(os.path.dirname(os.path.abspath(__file__)),'redact.py')]+pdfs,check=True)
     idx='---\ntitle: 퀘벡 불어 노트\n---\n\n몬트리올에서 정부 불어 과정(Francisation)을 들으며 매일 정리하는 노트예요. 🔊 발음기호를 누르면 캐나다 프랑스어 음성으로 들을 수 있어요.\n\n## 📅 수업 (주제별)\n'
+    themes.sort(key=lambda x:x[0]!='Documents')   # 수업 자료 한눈에가 맨 위 (볼트 notes/documents.py, 2026-12-02)
     for f,t in themes: idx+=f'- [[{f}|{t}]]\n'
     idx+='\n## 📚 책\n1. [[00 Grammaire|📐 문법]]\n2. [[00 Vocabulaire|📚 단어 · 표현]]\n3. [[00 Phonétique|🔤 발음]]\n4. [[00 Agir pour interagir|📖 Agir pour interagir 교재]]\n'
     open(f'{Q}/index.md','w').write(idx)
