@@ -81,7 +81,7 @@ IRR.update({'aller': IRR['aller'] + " allais allait", 'pouvoir': IRR['pouvoir'] 
             'voir': "vois voit voyons voyez voient vu", 'attendre': "attends attend attendons attendez", 'sasseoir': "asseyez assieds assois",
             'se-rappeler': "rappelle rappelles rappelez", 'se-souvenir': "souviens souvient souvenez", 'se-terminer': "termine terminent",
             'mettre': "mets met mettons mettez mis", 'naitre': "né née nés", 'vivre': "vis vit vivons vivez vécu", 'devoir': "dois doit devons devez doivent",
-            'animal': "animaux", 'un': "une"})
+            'animal': "animaux", 'un': "une", 'se-joindre': "joins joint joignons joignez joignent"})   # se joint (볼트 scriptlink.py와 같게, 2026-12-03)
 for sid, fs in IRR.items():
     if sid in WORDS:
         for f in fs.split(): put(f, sid)
