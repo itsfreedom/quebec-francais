@@ -37,7 +37,9 @@ aliases: [서류 작성]
 | [[immeuble\|un immeuble]] | [🔊 œ̃n‿imœbl](Media/un-immeuble-5d3d02.m4a) | 건물 |
 | [[indicatif régional\|un indicatif régional]] | [🔊 œ̃n‿ɛ̃dikatif ʁeʒjɔnal](Media/un-indicatif-regional-af7790.m4a) | 지역 번호 |
 | [[inscription\|une inscription]] | [🔊 ynɛ̃skʁipsjɔ̃](Media/une-inscription-47da0d.m4a) | 등록 · *inscription* |
+| [[juridique]] | [🔊 ʒyʁidik](Media/juridique-fc44f7.m4a) | 법적인, 법률의 |
 | [[langue\|une langue]] | [🔊 yn lɑ̃ɡ](Media/une-langue-882f02.m4a) | 언어 · *language* |
+| [[légalement]] | [🔊 leɡalmɑ̃](Media/legalement-ae38e5.m4a) | 법적으로 · *legally* |
 | [[logement\|un logement]] | [🔊 œ̃ lɔʒmɑ̃](Media/un-logement-d4da5e.m4a) | 집, 주택 (한 세대) |
 | [[naissance\|la naissance]] | [🔊 la nɛsɑ̃s](Media/la-naissance-8493f9.m4a) | 출생, 탄생 |
 | [[nationalité\|une nationalité]] | [🔊 yn nasjɔnalite](Media/une-nationalite-6da5ef.m4a) | 국적 · *nationality* |
@@ -47,6 +49,7 @@ aliases: [서류 작성]
 | [[porte\|une porte]] | [🔊 yn pɔʁt](Media/une-porte-c9f5ae.m4a) | 문 |
 | [[poste\|un poste]] | [🔊 œ̃ pɔst](Media/un-poste-8b4fbd.m4a) | (전화) 내선 번호 |
 | [[prénom\|un prénom]] | [🔊 œ̃ pʁenɔ̃](Media/un-prenom-a205eb.m4a) | 이름 (성을 뺀 이름) |
+| [[procédure\|une procédure]] | [🔊 yn pʁɔsedyʁ](Media/une-procedure-01ab7f.m4a) | 절차 · *procedure* |
 | [[promenade\|une promenade]] | [🔊 yn pʁɔmnad](Media/une-promenade-699377.m4a) | 산책로 (길 이름), 산책 · *promenade* |
 | [[province\|une province]] | [🔊 yn pʁɔvɛ̃s](Media/une-province-8c89d7.m4a) | 주 (캐나다) · *province* |
 | [[renseignement\|un renseignement]] | [🔊 œ̃ ʁɑ̃sɛɲmɑ̃](Media/un-renseignement-d3d80e.m4a) | 정보, 안내 |

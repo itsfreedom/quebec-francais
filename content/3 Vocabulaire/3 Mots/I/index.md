@@ -8,6 +8,7 @@ title: "I"
 - [[3 Vocabulaire/3 Mots/I/ils|ils]]
 - [[3 Vocabulaire/3 Mots/I/immeuble|immeuble]]
 - [[3 Vocabulaire/3 Mots/I/important|important]]
+- [[3 Vocabulaire/3 Mots/I/importer|importer]]
 - [[3 Vocabulaire/3 Mots/I/inclusivement|inclusivement]]
 - [[3 Vocabulaire/3 Mots/I/Inde|Inde]]
 - [[3 Vocabulaire/3 Mots/I/indicatif régional|indicatif régional]]

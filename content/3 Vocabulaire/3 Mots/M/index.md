@@ -51,5 +51,6 @@ title: "M"
 - [[3 Vocabulaire/3 Mots/M/mécanicien|mécanicien]]
 - [[3 Vocabulaire/3 Mots/M/médecin|médecin]]
 - [[3 Vocabulaire/3 Mots/M/ménage|ménage]]
+- [[3 Vocabulaire/3 Mots/M/méthode|méthode]]
 - [[3 Vocabulaire/3 Mots/M/métier|métier]]
 - [[3 Vocabulaire/3 Mots/M/même|même]]

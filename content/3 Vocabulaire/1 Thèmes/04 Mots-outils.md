@@ -21,6 +21,7 @@ aliases: [작은 단어]
 | [[ce]] | [🔊 sə](Media/ce-9b5394.m4a) | 이것, 그것 |
 | [[ces]] | [🔊 se](Media/ces-9d89e2.m4a) | 이, 그 (복수) |
 | [[cette]] | [🔊 sɛt](Media/cette-8d204a.m4a) | 이, 그 (여성) |
+| [[chaque]] | [🔊 ʃak](Media/chaque-1ca4d2.m4a) | 각각의, ~마다 |
 | [[chose\|une chose]] | [🔊 yn ʃoz](Media/une-chose-a426ae.m4a) | 것, 일 |
 | [[combien]] | [🔊 kɔ̃bjɛ̃](Media/combien-71d769.m4a) | 얼마, 몇 |
 | [[comme]] | [🔊 kɔm](Media/comme-791f59.m4a) | ~처럼, ~듯이 |
@@ -36,10 +37,13 @@ aliases: [작은 단어]
 | [[en]] | [🔊 ɑ̃](Media/en-9cfefe.m4a) | ~에(서), ~로 (언어 · 달) |
 | [[en face]] | [🔊 ɑ̃ fas](Media/en-face-0bd56a.m4a) | 맞은편에 (en face de: ~ 맞은편에) |
 | [[encore]] | [🔊 ɑ̃kɔʁ](Media/encore-84f9bd.m4a) | 아직, 또 |
+| [[ensemble]] | [🔊 ɑ̃sɑ̃bl](Media/ensemble-52406e.m4a) | 함께, 같이 |
 | [[ensuite]] | [🔊 ɑ̃sɥit](Media/ensuite-8ebcf3.m4a) | 그다음에 |
 | [[entre]] | [🔊 ɑ̃tʁ](Media/entre-d38e89.m4a) | ~ 사이에 |
 | [[et]] | [🔊 e](Media/et-4de1b7.m4a) | 그리고 |
 | [[exactement]] | [🔊 ɛɡzaktəmɑ̃](Media/exactement-38e584.m4a) | 정확히, 맞아요 · *exactly* |
+| [[façon\|une façon]] | [🔊 yn fasɔ̃](Media/une-facon-9d4880.m4a) | 방식, 방법 |
+| [[généralement]] | [🔊 ʒeneʁalmɑ̃](Media/generalement-d67aed.m4a) | 보통, 일반적으로 · *generally* |
 | [[ici]] | [🔊 isi](Media/ici-9ee592.m4a) | 여기 |
 | [[inclusivement]] | [🔊 ɛ̃klyzivmɑ̃](Media/inclusivement-b6f61a.m4a) | (끝 날짜까지) 포함해서 · *inclusive(ly)* |
 | [[jamais]] | [🔊 ʒamɛ](Media/jamais-02edcd.m4a) | 한 번도 (ne … jamais: 절대 ~않다) |
@@ -76,6 +80,7 @@ aliases: [작은 단어]
 | [[quoi]] | [🔊 kwa](Media/quoi-6f6b9c.m4a) | 무엇 |
 | [[rien]] | [🔊 ʁjɛ̃](Media/rien-8dda99.m4a) | 아무것도 (없다) |
 | [[sans]] | [🔊 sɑ̃](Media/sans-0ddd63.m4a) | ~없이 |
+| [[seul\|seul(e)]] | [🔊 sœl](Media/seul-f51446.m4a) | 유일한, 혼자의 (seul un divorce 이혼만이) |
 | [[seulement]] | [🔊 sœlmɑ̃](Media/seulement-946f82.m4a) | ~만, 오직 |
 | [[si]] | [🔊 si](Media/si-ac5585.m4a) | 만약 ~면 |
 | [[sous]] | [🔊 su](Media/sous-233172.m4a) | ~ 아래에 |

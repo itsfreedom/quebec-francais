@@ -30,11 +30,12 @@ def fix_common(t):
         t=re.sub(r'\[\['+re.escape(a_)+r'(?:#[^\]|]*)?(\\?\|[^\]]*)?\]\]',lambda m,b_=b_,a_=a_:f'[[{b_}{m.group(1) or "|"+a_[3:]}]]' if b_ else (m.group(1) or '|'+a_[3:])[1:].lstrip('|'),t)
     t=re.sub(r'(?m)^- 묶음 PDF:.*\n','',t)   # 볼트에만 있는 교재 묶음 PDF 링크
     # 2026-12-03 볼트 5 Cours/Thèmes (주제 페이지) → 사이트 Cours/ 바로 밑 · 목차 00 Thèmes → Cours/00 Cours (단어 주제 목록 '00 Thèmes'와 이름이 겹쳐서)
-    t=t.replace('[[5 Cours/Thèmes/00 Thèmes','[[00 Cours').replace('[[5 Cours/Thèmes/','[[Cours/')
+    t=t.replace('[[5 Cours/Thèmes/00 Thèmes','[[00 Cours').replace('[[5 Cours/Thèmes/','[[Cours/Thèmes/')   # 사이트 Cours = Thèmes/ + Documents/ (볼트와 같게, 2026-12-03)
     t=t.replace('[[3 Vocabulaire/1 Thèmes/00 Thèmes','[[00 Thèmes')   # 볼트는 같은 이름이라 경로를 붙였지만 사이트에는 하나뿐 (tidy가 index로 바꿔요)
     t=re.sub(r'(\[\[\d{8}_[^\]|]+)_글자(\.pdf)',r'\1\2',t)   # 글자로 다시 만든 PDF도 원래 이름으로 (아래 run())
     return site_audio(t)
 DLG={'01 Se présenter':'03 Se présenter','02 Au secrétariat':'04 Identité','03 Au centre sportif':'04 Identité','00 Dialogues':''}   # Cours 순서가 바뀌면 같이 (theme.py ORDER)
+EXPL=['20261123 Salutations en québécois']   # 사이트에 올리는 설명 노트 (볼트 5 Cours/설명) — 검토가 끝나면 이름을 더해요
 TEACHER=re.compile(r'(\d{8})_(?:Isabelle|YiLing)_')   # 수업 자료 파일 이름의 선생님 이름
 def run():
     shutil.rmtree(Q,ignore_errors=True); os.makedirs(Q)
@@ -64,17 +65,40 @@ def run():
             assert src, f'자료 파일이 없어요: {pdf}'
             shutil.copy(src[0],f'{Q}/Cours/자료/{pn}')
         t=TEACHER.sub(r'\1_',t)
-        open(f'{Q}/Cours/{base}','w').write(fix_common(t))   # 같은 이름 노트가 여럿일 때 경로를 붙인 링크 [[5 Cours/Thèmes/…]] → [[Cours/…]] (fix_common)
+        sub='Documents' if base=='Documents.md' else 'Thèmes'; os.makedirs(f'{Q}/Cours/{sub}',exist_ok=True)   # Documents.md → Cours/Documents/ 첫 화면 (tidy)
+        open(f'{Q}/Cours/{sub}/{base}','w').write(fix_common(t))   # 같은 이름 노트가 여럿일 때 경로를 붙인 링크 [[5 Cours/Thèmes/…]] → [[Cours/…]] (fix_common)
         m=re.search(r'(?m)^title:\s*"?(.*?)"?\s*$',t)
         if not base.startswith('00 '): themes.append((base[:-3],m.group(1) if m else base[3:-3]))
+    # 설명 노트 (볼트 5 Cours/설명, 손으로 쓴 노트) → 사이트 Cours/Documents/ (Documents 표 다음, 2026-12-03): 검토를 마친 것만 EXPL 목록으로 올려요
+    expl=[]
+    for name in EXPL:
+        p=f'{V}/5 Cours/설명/{name}.md'; t=open(p).read()
+        for a_,b_ in NAME: t=t.replace(a_,b_)
+        t=re.sub(r'(?m)^.*\[\[[^\]]*_정답[^\]]*\]\].*\n?','',t)
+        for pdf in re.findall(r'\[\[([^\]|]+\.(?:pdf|pptx))',t):   # 수업 자료: 주제 페이지와 같은 Cours/자료/ (글자 PDF가 있으면 그것)
+            pn=pdf.replace('_글자.pdf','.pdf'); src=glob.glob(f'{V}/5 Cours/자료/*/{glob.escape(pn[:-4])}_글자.pdf') or glob.glob(f'{V}/5 Cours/자료/*/{glob.escape(pn)}')
+            assert src, f'자료 파일이 없어요: {pdf}'
+            shutil.copy(src[0],f'{Q}/Cours/자료/{pn}')
+        for f,_ in themes: t=re.sub(r'\[\['+re.escape(f)+r'(?=[\]|#])',(f'[[{f}' if f=='Documents' else f'[[Cours/Thèmes/{f}'),t)   # 주제 링크는 경로를 붙여요 (단어 주제 노트와 이름이 겹칠 수 있어서)
+        t=TEACHER.sub(r'\1_',t)
+        m=re.search(r'(?m)^title:\s*"?(.*?)"?\s*$',t); title=m.group(1) if m else name[9:]
+        open(f'{Q}/Cours/Documents/{name}.md','w').write(fix_common(t))
+        expl.append((name,title,re.findall(r'\[\[(\d{8}_[^\]|]+?)(?:_글자)?\.pdf',t)))
     for f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)),'img','*.png')): shutil.copy(f,f'{Q}/Cours/자료/')   # 자료에서 잘라 온 그림
     # 수업 PDF 사본에서 선생님 · 학생 이름 가리기 (볼트 원본은 그대로) — redact.py (PyMuPDF)
     import subprocess
     pdfs=sorted(glob.glob(f'{Q}/Cours/자료/*.pdf'))
     if pdfs: subprocess.run(['uv','run','-q','--no-project','--python','>=3.12','--with','pymupdf','python3',os.path.join(os.path.dirname(os.path.abspath(__file__)),'redact.py')]+pdfs,check=True)
     idx='---\ntitle: 퀘벡 불어 노트\n---\n\n몬트리올에서 정부 불어 과정(Francisation)을 들으며 매일 정리하는 노트예요. 🔊 발음기호를 누르면 캐나다 프랑스어 음성으로 들을 수 있어요.\n\n## 📅 수업 (주제별)\n'
+    open(f'{Q}/Cours/index.md','w').write('---\ntitle: "Cours"\n---\n\n- [[00 Cours|Thèmes]] — 주제별 수업 내용\n- [[Documents|Documents]] — 수업 자료 · 설명 노트\n')   # 폴더 첫 화면 (자료 폴더는 빼요)
+    if expl and os.path.exists(f'{Q}/Cours/Documents/Documents.md'):   # 수업 자료 한눈에: 설명 노트가 있는 자료 줄에 링크
+        d=open(f'{Q}/Cours/Documents/Documents.md').read()
+        for n,t,stems in expl:
+            for st in stems:
+                d=re.sub(r'(?m)^(\|[^\n]*\[\['+re.escape(st)+r'\.pdf[^\n]*?)\s*\|\s*$',lambda m,n=n:m.group(1)+f' · [[Cours/Documents/{n}\\|📝 Explication]] |',d,count=1)
+        open(f'{Q}/Cours/Documents/Documents.md','w').write(d)
     themes.sort(key=lambda x:x[0]!='Documents')   # 수업 자료 한눈에가 맨 위 (볼트 notes/documents.py, 2026-12-02)
-    for f,t in themes: idx+=f'- [[Cours/{f}|{t}]]\n'   # 경로를 붙여요: 같은 이름 노트(4 Phonétique/…/01 Alphabet)와 안 헷갈리게
+    for f,t in themes: idx+=(f'- [[Documents|{t}]]\n' if f=='Documents' else f'- [[Cours/Thèmes/{f}|{t}]]\n')   # Documents 는 tidy가 Cours/Documents/index 로   # 경로를 붙여요: 같은 이름 노트(4 Phonétique/…/01 Alphabet)와 안 헷갈리게
     idx+='\n## 📚 책\n1. [[00 Grammaire|📐 문법]]\n2. [[00 Vocabulaire|📚 단어 · 표현]]\n3. [[00 Phonétique|🔤 발음]]\n4. [[00 Agir pour interagir|📖 Agir pour interagir 교재]]\n'
     open(f'{Q}/index.md','w').write(idx)
     # audio

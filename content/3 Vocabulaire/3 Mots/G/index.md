@@ -17,3 +17,4 @@ title: "G"
 - [[3 Vocabulaire/3 Mots/G/gym|gym]]
 - [[3 Vocabulaire/3 Mots/G/gymnase|gymnase]]
 - [[3 Vocabulaire/3 Mots/G/gâteau|gâteau]]
+- [[3 Vocabulaire/3 Mots/G/généralement|généralement]]

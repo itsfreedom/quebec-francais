@@ -1,6 +1,7 @@
 ---
 title: "P"
 ---
+- [[3 Vocabulaire/3 Mots/P/page|page]]
 - [[3 Vocabulaire/3 Mots/P/pakistanais|pakistanais]]
 - [[3 Vocabulaire/3 Mots/P/par terre|par terre]]
 - [[3 Vocabulaire/3 Mots/P/par|par]]
@@ -31,12 +32,14 @@ title: "P"
 - [[3 Vocabulaire/3 Mots/P/Philippines|Philippines]]
 - [[3 Vocabulaire/3 Mots/P/photo|photo]]
 - [[3 Vocabulaire/3 Mots/P/photographe|photographe]]
+- [[3 Vocabulaire/3 Mots/P/phrase|phrase]]
 - [[3 Vocabulaire/3 Mots/P/pianiste|pianiste]]
 - [[3 Vocabulaire/3 Mots/P/pictogramme|pictogramme]]
 - [[3 Vocabulaire/3 Mots/P/pied|pied]]
 - [[3 Vocabulaire/3 Mots/P/pile|pile]]
 - [[3 Vocabulaire/3 Mots/P/pire|pire]]
 - [[3 Vocabulaire/3 Mots/P/piscine|piscine]]
+- [[3 Vocabulaire/3 Mots/P/piste|piste]]
 - [[3 Vocabulaire/3 Mots/P/placer|placer]]
 - [[3 Vocabulaire/3 Mots/P/plaire|plaire]]
 - [[3 Vocabulaire/3 Mots/P/plaisir|plaisir]]
@@ -63,6 +66,7 @@ title: "P"
 - [[3 Vocabulaire/3 Mots/P/presque|presque]]
 - [[3 Vocabulaire/3 Mots/P/prochain|prochain]]
 - [[3 Vocabulaire/3 Mots/P/proche|proche]]
+- [[3 Vocabulaire/3 Mots/P/procédure|procédure]]
 - [[3 Vocabulaire/3 Mots/P/produit|produit]]
 - [[3 Vocabulaire/3 Mots/P/professeur|professeur]]
 - [[3 Vocabulaire/3 Mots/P/profession|profession]]
@@ -74,6 +78,7 @@ title: "P"
 - [[3 Vocabulaire/3 Mots/P/près|près]]
 - [[3 Vocabulaire/3 Mots/P/prénom|prénom]]
 - [[3 Vocabulaire/3 Mots/P/préparer|préparer]]
+- [[3 Vocabulaire/3 Mots/P/préposition|préposition]]
 - [[3 Vocabulaire/3 Mots/P/présent|présent]]
 - [[3 Vocabulaire/3 Mots/P/présentation|présentation]]
 - [[3 Vocabulaire/3 Mots/P/présenter|présenter]]
