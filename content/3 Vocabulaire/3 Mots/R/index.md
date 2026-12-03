@@ -18,6 +18,7 @@ title: "R"
 - [[3 Vocabulaire/3 Mots/R/russe|russe]]
 - [[3 Vocabulaire/3 Mots/R/rwandais|rwandais]]
 - [[3 Vocabulaire/3 Mots/R/réalisateur|réalisateur]]
+- [[3 Vocabulaire/3 Mots/R/récent(e)|récent(e)]]
 - [[3 Vocabulaire/3 Mots/R/réception|réception]]
 - [[3 Vocabulaire/3 Mots/R/région|région]]
 - [[3 Vocabulaire/3 Mots/R/régulier|régulier]]

@@ -19,6 +19,7 @@ aliases: [동사]
 | [[attendre]] | [🔊 atɑ̃dʁ](Media/attendre-c5ce85.m4a) | 기다리다 |
 | [[avoir]] | [🔊 avwaʁ](Media/avoir-f6d928.m4a) | 가지다, 있다 |
 | [[baragouiner]] | [🔊 baʁaɡwine](Media/baragouiner-bc36d9.m4a) | (외국어를) 서툴게 하다 |
+| [[chanter]] | [🔊 ʃɑ̃te](Media/chanter-ef884f.m4a) | 노래하다 |
 | [[chercher]] | [🔊 ʃɛʁʃe](Media/chercher-afbe97.m4a) | 찾다 |
 | [[cocher]] | [🔊 kɔʃe](Media/cocher-e97181.m4a) | 체크 표시하다 (✓) |
 | [[commencer]] | [🔊 kɔmɑ̃se](Media/commencer-a5895a.m4a) | 시작하다 |
@@ -71,6 +72,7 @@ aliases: [동사]
 | [[se terminer]] | [🔊 sə tɛʁmine](Media/se-terminer-3d3bb6.m4a) | 끝나다 |
 | [[téléphoner]] | [🔊 telefɔne](Media/telephoner-079b87.m4a) | 전화하다 |
 | [[tourner]] | [🔊 tuʁne](Media/tourner-19754e.m4a) | 돌다, (방향을) 꺾다 · *turn* |
+| [[vendre]] | [🔊 vɑ̃dʁ](Media/vendre-1e8253.m4a) | 팔다 |
 | [[venir]] | [🔊 vəniʁ](Media/venir-2108a7.m4a) | 오다 |
 | [[vivre]] | [🔊 vivʁ](Media/vivre-e037b0.m4a) | 살다 |
 | [[voir]] | [🔊 vwaʁ](Media/voir-c2679c.m4a) | 보다 |

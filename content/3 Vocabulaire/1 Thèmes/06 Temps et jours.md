@@ -45,6 +45,7 @@ aliases: [시간·날, 날짜 말하는 법, Dates et jours, 날짜, 요일, 생
 | [[dimanche\|le dimanche]] | [🔊 lə dimɑ̃ʃ](Media/le-dimanche-699482.m4a) | 일요일 |
 | [[fête\|une fête]] | [🔊 yn fɛt](Media/une-fete-3f317c.m4a) | 파티, 축제 · 🍁 생일 (ma date de fête) |
 | [[février]] | [🔊 fevʁije](Media/fevrier-c83e04.m4a) | 2월 · *February* |
+| [[futur\|un futur]] | [🔊 œ̃ fytyʁ](Media/un-futur-a7a19f.m4a) | 미래, (문법) 미래 시제 (futur proche 가까운 미래) · *future* |
 | [[hier]] | [🔊 jɛʁ](Media/hier-240723.m4a) | 어제 |
 | [[horaire\|un horaire]] | [🔊 œ̃n‿ɔʁɛʁ](Media/un-horaire-270fd3.m4a) | 시간표, (문 여는) 시간 |
 | [[janvier]] | [🔊 ʒɑ̃vje](Media/janvier-76951e.m4a) | 1월 · *January* |

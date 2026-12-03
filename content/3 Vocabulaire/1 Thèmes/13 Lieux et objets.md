@@ -90,6 +90,7 @@ aliases: [장소·물건]
 | [[stationnement\|un stationnement]] | [🔊 œ̃ stasjɔnmɑ̃](Media/un-stationnement-886458.m4a) | 🍁 주차장, 주차 |
 | [[table\|une table]] | [🔊 yn tabl](Media/une-table-2d17f6.m4a) | 탁자, 테이블 · *table* |
 | [[tâche\|une tâche]] | [🔊 yn tɑʃ](Media/une-tache-e05e73.m4a) | 일, 과제 |
+| [[tag\|un tag]] | [🔊 œ̃ taɡ](Media/un-tag-8cf608.m4a) | 태그 (사진 · 게시물에 이름 붙이기) · *tag* |
 | [[toilettes\|des toilettes]] (f.) | [🔊 de twalɛt](Media/des-toilettes-51ac36.m4a) | 화장실 |
 | [[vent\|le vent]] | [🔊 lə vɑ̃](Media/le-vent-447174.m4a) | 바람 |
 | [[vue\|la vue]] | [🔊 la vy](Media/la-vue-797002.m4a) | 시야, 경치 |

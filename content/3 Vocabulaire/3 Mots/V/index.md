@@ -2,6 +2,7 @@
 title: "V"
 ---
 - [[3 Vocabulaire/3 Mots/V/vendeur|vendeur]]
+- [[3 Vocabulaire/3 Mots/V/vendre|vendre]]
 - [[3 Vocabulaire/3 Mots/V/vendredi|vendredi]]
 - [[3 Vocabulaire/3 Mots/V/Venezuela|Venezuela]]
 - [[3 Vocabulaire/3 Mots/V/venir|venir]]

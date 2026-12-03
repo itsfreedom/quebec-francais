@@ -122,6 +122,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[cette]] — 이, 그 (여성)
 - [[chaîne|la chaîne]] — (TV · 유튜브) 채널, 사슬
 - [[changement|le changement]] — 변화, 바뀜
+- [[chanter]] — 노래하다
 - [[chanteur|le chanteur]] — 가수
 - [[chatte|la chatte]] — 암고양이
 - [[chaussure|la chaussure]] — 신발
@@ -158,6 +159,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[commencer]] — 시작하다
 - [[comment]] — 어떻게
 - [[compléter]] — 채우다, 완성하다
+- [[composé(e)]] — 복합의, 합쳐진 (passé composé 복합 과거)
 - [[comprendre]] — 이해하다
 - [[comptable|le/la comptable]] — 회계사
 - [[compter]] — 세다, 숫자를 세다
@@ -299,6 +301,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[franco-ontarien]] — 온타리오의 프랑스어권 사람
 - [[frère|le frère]] — 형제 (형·오빠·남동생)
 - [[froid|le froid]] — 추위
+- [[futur|le futur]] — 미래, (문법) 미래 시제 (futur proche 가까운 미래)
 
 ## G
 - [[garçon|le garçon]] — 소년, 남자아이, 아들
@@ -362,6 +365,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 ## J
 - [[jamais]] — 한 번도 (ne … jamais: 절대 ~않다)
 - [[janvier]] — 1월
+- [[Japon|le Japon]] — 일본
 - [[japonais]] — 일본 사람, 일본어
 - [[je]] — 나는
 - [[jeu|le jeu]] — 놀이, 게임
@@ -441,6 +445,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[métier|le métier]] — 직업, 일
 - [[mètre|le mètre]] — 미터 (1 m 69 = un mètre soixante-neuf)
 - [[mettre]] — 놓다, 두다
+- [[Mexique|le Mexique]] — 멕시코
 - [[midi|le midi]] — 정오, 낮 12시
 - [[milieu|le milieu]] — 가운데 (au milieu de: ~ 가운데에)
 - [[mille]] — 1000
@@ -484,6 +489,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[observer]] — 관찰하다, 잘 보다
 - [[octobre]] — 10월
 - [[on]] — 우리는 (말할 때), 사람들은
+- [[Ontario|l'Ontario]] — 온타리오 (주)
 - [[onze]] — 11
 - [[ordinateur|l'ordinateur]] — 컴퓨터
 - [[origine|l'origine]] — 출신
@@ -567,6 +573,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[presque]] — 거의
 - [[prévenir]] — 미리 알리다
 - [[prochain]] — 다음의
+- [[proche]] — 가까운
 - [[produit|le produit]] — 제품
 - [[professeur|le professeur]] — 선생님, 교수
 - [[profession|la profession]] — 직업
@@ -588,6 +595,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[quatre-vingts]] — 80
 - [[quatrième]] — 네 번째의
 - [[que]] — ~라는 것, 무엇
+- [[Québec|le Québec]] — 퀘벡 (주), 퀘벡시 (도시, 관사 없이)
 - [[québécois]] — 퀘벡 사람, 퀘벡의
 - [[quel]] — 어느, 무슨
 - [[quelque chose]] — 무언가, 어떤 것
@@ -599,6 +607,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 
 ## R
 - [[réalisateur|le réalisateur]] — (영화) 감독
+- [[récent(e)]] — 최근의
 - [[réception|la réception]] — 접수처, 리셉션
 - [[regarder]] — 보다
 - [[région|la région]] — 지역
@@ -692,6 +701,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 ## T
 - [[table|la table]] — 탁자, 테이블
 - [[tâche|la tâche]] — 일, 과제
+- [[tag|le tag]] — 태그 (사진 · 게시물에 이름 붙이기)
 - [[tagalog|le tagalog]] — 타갈로그어 (필리핀)
 - [[taille|la taille]] — 키, 크기
 - [[tamoul|le tamoul]] — 타밀어
@@ -734,6 +744,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 
 ## V
 - [[vendeur|le vendeur]] — 판매원, 점원
+- [[vendre]] — 팔다
 - [[vendredi|le vendredi]] — 금요일
 - [[Venezuela|le Venezuela]] — 베네수엘라
 - [[venir]] — 오다

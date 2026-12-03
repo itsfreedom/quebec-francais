@@ -62,6 +62,7 @@ title: "P"
 - [[3 Vocabulaire/3 Mots/P/prendre|prendre]]
 - [[3 Vocabulaire/3 Mots/P/presque|presque]]
 - [[3 Vocabulaire/3 Mots/P/prochain|prochain]]
+- [[3 Vocabulaire/3 Mots/P/proche|proche]]
 - [[3 Vocabulaire/3 Mots/P/produit|produit]]
 - [[3 Vocabulaire/3 Mots/P/professeur|professeur]]
 - [[3 Vocabulaire/3 Mots/P/profession|profession]]

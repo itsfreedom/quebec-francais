@@ -22,15 +22,19 @@ aliases: [나라]
 | [[Haïti]] | [🔊 aiti](Media/haiti-565662.m4a) | 아이티 · *Haiti* |
 | [[Îles Salomon\|les Îles Salomon]] (f.) | [🔊 lez‿il salɔmɔ̃](Media/les-iles-salomon-6fa813.m4a) | 솔로몬 제도 |
 | [[Inde\|l'Inde]] (f.) | [🔊 lɛ̃d](Media/l-inde-5bbe79.m4a) | 인도 |
+| [[Japon\|le Japon]] | [🔊 lə ʒapɔ̃](Media/le-japon-8f805e.m4a) | 일본 · *Japan* |
 | [[Jordanie\|la Jordanie]] | [🔊 la ʒɔʁdani](Media/la-jordanie-4174f4.m4a) | 요르단 · *Jordan* |
 | [[Liban\|le Liban]] | [🔊 lə libɑ̃](Media/le-liban-3a0a82.m4a) | 레바논 |
 | [[Libye\|la Libye]] | [🔊 la libi](Media/la-libye-4d1c73.m4a) | 리비아 · *Libya* |
 | [[Maroc\|le Maroc]] | [🔊 lə maʁɔk](Media/le-maroc-7f9802.m4a) | 모로코 |
+| [[Mexique\|le Mexique]] | [🔊 lə mɛksik](Media/le-mexique-80704d.m4a) | 멕시코 |
 | [[Monaco]] | [🔊 mɔnako](Media/monaco-d6a297.m4a) | 모나코 · *Monaco* |
 | [[Norvège\|la Norvège]] | [🔊 la nɔʁvɛʒ](Media/la-norvege-edab57.m4a) | 노르웨이 |
+| [[Ontario\|l'Ontario]] (m.) | [🔊 lɔ̃taʁjo](Media/l-ontario-23ffcc.m4a) | 온타리오 (주) · *Ontario* |
 | [[Ouganda\|l'Ouganda]] (m.) | [🔊 luɡɑ̃da](Media/l-ouganda-d8b14d.m4a) | 우간다 · *Uganda* |
 | [[pays\|un pays]] | [🔊 œ̃ pei](Media/un-pays-0a3c21.m4a) | 나라 |
 | [[Pays-Bas\|les Pays-Bas]] (m.) | [🔊 le peiba](Media/les-pays-bas-d88440.m4a) | 네덜란드 |
+| [[Québec\|le Québec]] | [🔊 lə kebɛk](Media/le-quebec-25080f.m4a) | 퀘벡 (주), 퀘벡시 (도시, 관사 없이) · *Quebec* |
 | [[Serbie\|la Serbie]] | [🔊 la sɛʁbi](Media/la-serbie-775939.m4a) | 세르비아 · *Serbia* |
 | [[Thaïlande\|la Thaïlande]] | [🔊 la tajlɑ̃d](Media/la-thailande-a87897.m4a) | 태국 · *Thailand* |
 | [[Togo\|le Togo]] | [🔊 lə tɔɡo](Media/le-togo-eb1f3a.m4a) | 토고 · *Togo* |

@@ -12,6 +12,7 @@ aliases: [형용사]
 | [[bon\|bon(ne)]] | [🔊 bɔ̃](Media/bon-c7f86e.m4a) | 좋은, 맛있는 |
 | [[calme]] | [🔊 kalm](Media/calme-cb2a43.m4a) | 차분한, 조용한 · *calm* |
 | [[chéri\|chéri(e)]] | [🔊 ʃeʁi](Media/cheri-2886ef.m4a) | 사랑하는 (Chérie ! 자기야!) |
+| [[composé(e)\|composé(e) / composée]] | [🔊 kɔ̃poze](Media/compose-e-6f130b.m4a) | 복합의, 합쳐진 (passé composé 복합 과거) · *compound* |
 | [[demi\|demi(e)]] | [🔊 dəmi](Media/demi-a64c9e.m4a) | 반 (quatre ans et demi: 4살 반) |
 | [[domestique]] | [🔊 dɔmɛstik](Media/domestique-17fe03.m4a) | 집에서 기르는 (un animal domestique: 반려동물) · *domestic* |
 | [[drôle]] | [🔊 dʁol](Media/drole-2c3c12.m4a) | 웃긴, 재미있는 |
@@ -31,4 +32,6 @@ aliases: [형용사]
 | [[petit\|petit(e)]] | [🔊 pəti](Media/petit-e3ab6d.m4a) | 작은 |
 | [[pire]] | [🔊 piʁ](Media/pire-4b0ccf.m4a) | 더 나쁜 |
 | [[prochain\|prochain(e)]] | [🔊 pʁɔʃɛ̃](Media/prochain-10a3c4.m4a) | 다음의 |
+| [[proche]] | [🔊 pʁɔʃ](Media/proche-c67df7.m4a) | 가까운 |
+| [[récent(e)\|récent(e) / récente]] | [🔊 ʁesɑ̃](Media/recent-e-a7b97f.m4a) | 최근의 · *recent* |
 | [[tranquille]] | [🔊 tʁɑ̃kil](Media/tranquille-a114ed.m4a) | 조용한, 평온한 |
