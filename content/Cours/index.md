@@ -1,5 +1,5 @@
 ---
-title: "Cours"
+title: "Thèmes"
 type: moc
 ---
 수업 내용을 주제별로 모았어요. 날짜별 수업 노트는 `5 Cours/_Archive/2026-11/`에 보관해요.
