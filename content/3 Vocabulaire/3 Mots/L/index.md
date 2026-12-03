@@ -13,6 +13,7 @@ title: "L"
 - [[3 Vocabulaire/3 Mots/L/leurs|leurs]]
 - [[3 Vocabulaire/3 Mots/L/Liban|Liban]]
 - [[3 Vocabulaire/3 Mots/L/libanais|libanais]]
+- [[3 Vocabulaire/3 Mots/L/libre|libre]]
 - [[3 Vocabulaire/3 Mots/L/Libye|Libye]]
 - [[3 Vocabulaire/3 Mots/L/lieu|lieu]]
 - [[3 Vocabulaire/3 Mots/L/lire|lire]]
@@ -23,3 +24,4 @@ title: "L"
 - [[3 Vocabulaire/3 Mots/L/lundi|lundi]]
 - [[3 Vocabulaire/3 Mots/L/là-bas|là-bas]]
 - [[3 Vocabulaire/3 Mots/L/là|là]]
+- [[3 Vocabulaire/3 Mots/L/légalement|légalement]]

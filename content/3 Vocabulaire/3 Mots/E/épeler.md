@@ -45,7 +45,7 @@ aliases: ["epeler"]
 | épeler votre prénom | [🔊 eple vɔtʁ pʁenɔ̃](Media/epeler-votre-prenom-318be5.m4a) | 이름 철자 말하기 |
 
 ## 발음 · 쓰임
-글자를 하나씩 불러요: H-i-b-a ([[01 Alphabet|Alphabet]])
+글자를 하나씩 불러요: H-i-b-a ([[4 Phonétique/1 Lettres et accents/01 Alphabet|Alphabet]])
 
 ---
 📂 주제: [[18 Consignes|Consignes]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

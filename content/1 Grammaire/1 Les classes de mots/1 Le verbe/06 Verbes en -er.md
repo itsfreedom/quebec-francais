@@ -15,17 +15,17 @@ aliases: [Verbes en -er, Verbes du 1er groupe, 1군 동사, -er 동사, parler, 
 
 | 주어 | [[parler]] (말하다) | [[habiter]] (살다) |
 |---|---|---|
-| je / j' | parl**e** | j'habit**e** |
-| tu | parl**es** | habit**es** |
-| il / elle / on | parl**e** | habit**e** |
-| nous | parl**ons** | nous‿habit**ons** |
-| vous | parl**ez** | vous‿habit**ez** |
-| ils / elles | parl**ent** | ils‿habit**ent** |
+| [[je]] / [[je\|j']] | parl**e** | [[je\|j']]habit**e** |
+| [[tu]] | parl**es** | habit**es** |
+| [[il]] / [[elle]] / [[on]] | parl**e** | habit**e** |
+| [[nous]] | parl**ons** | [[nous]]‿habit**ons** |
+| [[vous]] | parl**ez** | [[vous]]‿habit**ez** |
+| [[ils]] / [[elles]] | parl**ent** | [[ils]]‿habit**ent** |
 
-> [!tip] habiter는 h를 읽지 않아서 **j'habite** (je → j') · nous‿habitons [nuzabitɔ̃] (연음)
+> [!tip] [[habiter]]는 h를 읽지 않아서 **[[je|j']][[habiter|habite]]** ([[je]] → [[je|j']]) · [[nous]]‿[[habiter|habitons]] [nuzabitɔ̃] (연음)
 
 ## 문장으로
-- Je parle français. · Tu parles anglais. · Il parle espagnol.
-- J'habite **à** Montréal (도시) · **dans** l'arrondissement Ville-Marie (구) · **sur** la rue Sainte-Catherine (거리)
+- [[je|Je]] [[parler|parle]] [[français]]. · [[tu|Tu]] [[parler|parles]] [[anglais]]. · [[il|Il]] [[parler|parle]] [[espagnol]].
+- [[je|J']][[habiter|habite]] **[[à]]** [[Montréal]] (도시) · **[[dans]]** [[le|l']][[arrondissement]] [[ville|Ville]]-Marie (구) · **[[sur]]** [[le|la]] [[rue]] Sainte-Catherine (거리)
 
 불규칙 동사: [[01 Verbe être|être]] · [[02 Verbe avoir|avoir]] · 관련: [[01 Pronoms sujets|Pronoms sujets]] · [[02 Élision|Élision]] · [[01 Liaison|Liaison]]

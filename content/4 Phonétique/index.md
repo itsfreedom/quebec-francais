@@ -8,7 +8,7 @@ aliases: [Phonetique, Phonétique, 발음]
 프랑스어 소리 = **모음 16개 + 반자음 3개 + 자음 17개**
 
 ## Lettres et accents (글자)
-1. [[01 Alphabet|알파벳 읽는 법]]
+1. [[4 Phonétique/1 Lettres et accents/01 Alphabet|알파벳 읽는 법]]
 2. [[02 Accents|é è ê ë ç œ, 그리고 e 읽는 법]]
 
 ## Voyelles (모음)

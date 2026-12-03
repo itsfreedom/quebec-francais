@@ -1,0 +1,43 @@
+---
+title: "salle"
+type: word
+id: "salle"
+lang: "fr"
+native: "ko"
+text: "salle"
+article: "une"
+gender: "f"
+pos: "noun"
+feminine: ""
+ipa: "sal"
+pron_native: ""
+meaning: ["방, ~실"]
+display: "une salle"
+display_ipa: "yn sal"
+display_say: "une salle"
+meaning_en: "room"
+cognate: ""
+faux_ami: ""
+forms: []
+examples:
+  - text: "la salle de classe"
+    meaning: "교실"
+theme: "Lieux et objets"
+origin: "class"
+tags: [francisation, word]
+aliases: ["une salle"]
+---
+une salle [🔊 yn sal](Media/une-salle-18a1ca.m4a) · les salles [🔊 le sal](Media/les-salles-412bd9.m4a)
+
+**une salle** · *명사 · 여성*
+
+## 뜻
+1. 방, ~실
+
+**English** · room
+
+## 예문
+- **la salle de classe** — 교실
+
+---
+📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

@@ -29,4 +29,4 @@ aliases: [Accents, Caractères spéciaux, 특수문자, 악센트]
 | 단어 끝 **-er, -ez, -et** | [e] | [[parler]], [[nez]], [[et]] |
 | **e** + 자음 두 개 | [ɛ] | [[merci]], [[beau\|belle]] |
 
-관련: [[01 Alphabet|Alphabet]] · [[01 Voyelles orales|Voyelles orales]] · [[02 Lettres muettes|Lettres muettes]] (끝 e 묵음)
+관련: [[4 Phonétique/1 Lettres et accents/01 Alphabet|Alphabet]] · [[01 Voyelles orales|Voyelles orales]] · [[02 Lettres muettes|Lettres muettes]] (끝 e 묵음)

@@ -17,4 +17,5 @@ title: "Q"
 - [[3 Vocabulaire/3 Mots/Q/qui|qui]]
 - [[3 Vocabulaire/3 Mots/Q/quinze|quinze]]
 - [[3 Vocabulaire/3 Mots/Q/quoi|quoi]]
+- [[3 Vocabulaire/3 Mots/Q/Québec|Québec]]
 - [[3 Vocabulaire/3 Mots/Q/québécois|québécois]]

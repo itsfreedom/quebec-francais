@@ -72,16 +72,17 @@ for sid, w in WORDS.items():
     else: put(t, sid)
     if w['fem']: put(w['fem'], sid)
     if t.startswith("s'") and ' ' not in t: put(t[2:], sid)   # s'appeler → appeler
+    if t.startswith("se ") and t.count(' ') == 1: put(t[3:], sid)   # se débrouiller → débrouiller (2026-12-03)
 IRR = {'etre': "suis es est sommes êtes sont été était étais c'était sera serai", 'avoir': "ai as a avons avez ont eu avais",
        'aller': "vais vas va allons allez vont", 'venir': "viens vient venons venez viennent",
        'pouvoir': "peux peut pouvons pouvez peuvent", 'vouloir': "veux veut voulons voulez veulent voudrais voudriez",
        'faire': "fais fait faisons faites font", 'savoir': "sais sait savons savez savent", 'aimer': "aimerais aimerait"}
 # 영상 스크립트에 나오는 활용형 · 복수형 (2026-11-29)
-IRR.update({'aller': IRR['aller'] + " allais allait", 'pouvoir': IRR['pouvoir'] + " pourrais pourrait", 'etre': IRR['etre'] + " étaient étions",
+IRR.update({'aller': IRR['aller'] + " allais allait", 'pouvoir': IRR['pouvoir'] + " pourrais pourrait", 'etre': IRR['etre'] + " étaient étions soient soit",
             'voir': "vois voit voyons voyez voient vu", 'attendre': "attends attend attendons attendez", 'sasseoir': "asseyez assieds assois",
             'se-rappeler': "rappelle rappelles rappelez", 'se-souvenir': "souviens souvient souvenez", 'se-terminer': "termine terminent",
             'mettre': "mets met mettons mettez mis", 'naitre': "né née nés", 'vivre': "vis vit vivons vivez vécu", 'devoir': "dois doit devons devez doivent",
-            'animal': "animaux", 'un': "une"})
+            'animal': "animaux", 'un': "une", 'tout': "tous toute toutes", 'se-joindre': "joins joint joignons joignez joignent"})   # se joint (볼트 scriptlink.py와 같게, 2026-12-03)
 for sid, fs in IRR.items():
     if sid in WORDS:
         for f in fs.split(): put(f, sid)
@@ -103,7 +104,7 @@ def lookup(tok, hints=()):
     c = LEMMA.get(t, [])
     if not c:
         for a, b in (('lle', 'ler'), ('lles', 'ler'), ('llent', 'ler'), ('tte', 'ter'), ('ez', 'er'), ('ons', 'er'), ('es', 'er'),
-                     ('ent', 'er'), ('e', 'er'), ('é', 'er'), ('ée', 'er'), ('és', 'er'), ('s', ''), ('x', ''), ('e', ''), ('es', '')):
+                     ('ent', 'er'), ('e', 'er'), ('é', 'er'), ('ée', 'er'), ('és', 'er'), ('ées', 'er'), ('s', ''), ('x', ''), ('e', ''), ('es', '')):
             if t.endswith(a) and len(t) > len(a) + 1:
                 c = LEMMA.get(t[:-len(a)] + b, [])
                 if c: break

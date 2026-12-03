@@ -2,6 +2,7 @@
 title: "T"
 ---
 - [[3 Vocabulaire/3 Mots/T/table|table]]
+- [[3 Vocabulaire/3 Mots/T/tag|tag]]
 - [[3 Vocabulaire/3 Mots/T/tagalog|tagalog]]
 - [[3 Vocabulaire/3 Mots/T/taille|taille]]
 - [[3 Vocabulaire/3 Mots/T/tamoul|tamoul]]

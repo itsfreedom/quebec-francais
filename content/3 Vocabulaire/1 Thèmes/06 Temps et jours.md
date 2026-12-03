@@ -35,14 +35,17 @@ aliases: [시간·날, 날짜 말하는 법, Dates et jours, 날짜, 요일, 생
 | [[anniversaire\|un anniversaire]] | [🔊 œ̃n‿anivɛʁsɛʁ](Media/un-anniversaire-c4f428.m4a) | 생일 |
 | [[annuel\|annuel(le)]] | [🔊 anɥɛl](Media/annuel-0f9e41.m4a) | 매년의, 연간 · *annual* |
 | [[août]] | [🔊 u](Media/aout-3daa4c.m4a) | 8월 · *August* |
+| [[après-demain]] | [🔊 apʁɛdəmɛ̃](Media/apres-demain-d12610.m4a) | 모레 |
 | [[après-midi\|un après-midi]] | [🔊 œ̃n‿apʁɛmidi](Media/un-apres-midi-d031bb.m4a) | 오후 |
 | [[aujourd'hui]] | [🔊 oʒuʁdɥi](Media/aujourd-hui-874ced.m4a) | 오늘 |
+| [[avant-hier]] | [🔊 avɑ̃tjɛʁ](Media/avant-hier-b20963.m4a) | 그저께 |
 | [[avril]] | [🔊 avʁil](Media/avril-c7e55c.m4a) | 4월 · *April* |
 | [[décembre]] | [🔊 desɑ̃bʁ](Media/decembre-6a671d.m4a) | 12월 · *December* |
 | [[demain]] | [🔊 dəmɛ̃](Media/demain-2fdb30.m4a) | 내일 |
 | [[dimanche\|le dimanche]] | [🔊 lə dimɑ̃ʃ](Media/le-dimanche-699482.m4a) | 일요일 |
 | [[fête\|une fête]] | [🔊 yn fɛt](Media/une-fete-3f317c.m4a) | 파티, 축제 · 🍁 생일 (ma date de fête) |
 | [[février]] | [🔊 fevʁije](Media/fevrier-c83e04.m4a) | 2월 · *February* |
+| [[futur\|un futur]] | [🔊 œ̃ fytyʁ](Media/un-futur-a7a19f.m4a) | 미래, (문법) 미래 시제 (futur proche 가까운 미래) · *future* |
 | [[hier]] | [🔊 jɛʁ](Media/hier-240723.m4a) | 어제 |
 | [[horaire\|un horaire]] | [🔊 œ̃n‿ɔʁɛʁ](Media/un-horaire-270fd3.m4a) | 시간표, (문 여는) 시간 |
 | [[janvier]] | [🔊 ʒɑ̃vje](Media/janvier-76951e.m4a) | 1월 · *January* |

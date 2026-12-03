@@ -39,8 +39,11 @@ aliases: [숫자]
 | [[mille]] | [🔊 mil](Media/mille-cd827c.m4a) | 1000 |
 | [[million]] | [🔊 miljɔ̃](Media/million-bafd00.m4a) | 1 000 000 · *million* |
 | [[chiffre\|un chiffre]] | [🔊 œ̃ ʃifʁ](Media/un-chiffre-982cbb.m4a) | 숫자 (0~9 한 자리) |
+| [[cinquantième]] | [🔊 sɛ̃kɑ̃tjɛm](Media/cinquantieme-81dba1.m4a) | 쉰 번째의 |
+| [[cinquième]] | [🔊 sɛ̃kjɛm](Media/cinquieme-69072f.m4a) | 다섯 번째의 |
 | [[dernier\|dernier / dernière]] | [🔊 dɛʁnje](Media/dernier-048c5f.m4a) | 마지막의 |
 | [[deuxième]] | [🔊 døzjɛm](Media/deuxieme-0d69c6.m4a) | 두 번째의 |
+| [[dixième]] | [🔊 dizjɛm](Media/dixieme-18cc21.m4a) | 열 번째의 |
 | [[mètre\|un mètre]] | [🔊 œ̃ mɛtʁ](Media/un-metre-ab5d8e.m4a) | 미터 (1 m 69 = un mètre soixante-neuf) · *metre* |
 | [[nombre\|un nombre]] | [🔊 œ̃ nɔ̃bʁ](Media/un-nombre-cb0865.m4a) | 수 |
 | [[premier\|premier / première]] | [🔊 pʁəmje](Media/premier-7168f8.m4a) | 첫 번째의 |
