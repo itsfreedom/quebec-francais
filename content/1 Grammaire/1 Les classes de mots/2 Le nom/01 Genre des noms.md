@@ -25,8 +25,8 @@ aliases: [Genre des noms, 명사의 성, 남성 여성]
 
 | 남성 (masculin) | 여성 (féminin) |
 |---|---|
-| [[présent|présent]] | présente |
-| [[enchanté|enchanté]] | enchantée (발음 같음) |
+| [[présent\|présent]] | [[présent\|présente]] |
+| [[enchanté\|enchanté]] | [[enchanté\|enchantée]] (발음 같음) |
 | [[monsieur]] (M.) | [[madame]] (Mme) |
 
 출석 부를 때: 남자는 **Présent !**, 여자는 **Présente !**

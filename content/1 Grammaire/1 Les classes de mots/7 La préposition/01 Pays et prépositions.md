@@ -12,10 +12,10 @@ aliases: [Pays et prepositions, 나라 전치사, venir de]
 
 | 나라 | 관사 | "~에서 왔어요" | 예 |
 |---|---|---|---|
-| 여성 국가 | la | **de la** | Je viens **de la** [[Corée|Corée]]. / **de la** [[Libye|Libye]] / **de la** [[Chine|Chine]] |
+| 여성 국가 | la | **de la** | Je viens **de la** [[Corée\|Corée]]. / **de la** [[Libye\|Libye]] / **de la** [[Chine\|Chine]] |
 | 남성 국가 | le | **du** (de + le) | Je viens **du** Canada. |
-| 모음으로 시작 | l' | **de l'** | Je viens **de l'**[[Inde|Inde]]. / **de l'**[[Ukraine|Ukraine]] |
-| 모음으로 시작 (짧게) | l' | **d'** | Je viens **d'**[[Érythrée|Érythrée]]. |
+| 모음으로 시작 | l' | **de l'** | Je viens **de l'**[[Inde\|Inde]]. / **de l'**[[Ukraine\|Ukraine]] |
+| 모음으로 시작 (짧게) | l' | **d'** | Je viens **d'**[[Érythrée\|Érythrée]]. |
 
 > [!warning] 자주 하는 실수
 > "du Chine" ❌ → Chine는 **여성**이라서 **de la Chine** ⭕ du는 남성 국가(Canada, Japon, Maroc) 앞에서만 써요.

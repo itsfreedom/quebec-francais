@@ -166,6 +166,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[conjoint|le conjoint]] — 배우자
 - [[consonne|la consonne]] — 자음
 - [[continuer]] — 계속하다, 계속 가다
+- [[conversation|la conversation]] — 대화
 - [[coordonnées|les coordonnées]] — 연락처 (주소 · 전화번호 · 이메일)
 - [[Corée|la Corée]] — 한국
 - [[coréen]] — 한국 사람, 한국어
@@ -284,6 +285,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[février]] — 2월
 - [[fiche|la fiche]] — 카드, 서식
 - [[fille|la fille]] — 딸, 소녀
+- [[fin|la fin]] — 끝
 - [[finalement]] — 마침내, 결국
 - [[finir]] — 끝내다
 - [[flèche|la flèche]] — 화살표
@@ -304,6 +306,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[gâteau|le gâteau]] — 케이크
 - [[gauche|la gauche]] — 왼쪽 (à gauche: 왼쪽에)
 - [[genou|le genou]] — 무릎
+- [[genre|le genre]] — (문법) 성, 종류
 - [[gestionnaire|le/la gestionnaire]] — 관리자, 매니저
 - [[goût|le goût]] — 맛
 - [[grand]] — 큰, (키가) 큰 (Quand je serai grande: 내가 크면)

@@ -5,6 +5,7 @@ title: "G"
 - [[3 Vocabulaire/3 Mots/G/garçon|garçon]]
 - [[3 Vocabulaire/3 Mots/G/gauche|gauche]]
 - [[3 Vocabulaire/3 Mots/G/genou|genou]]
+- [[3 Vocabulaire/3 Mots/G/genre|genre]]
 - [[3 Vocabulaire/3 Mots/G/gestionnaire|gestionnaire]]
 - [[3 Vocabulaire/3 Mots/G/goût|goût]]
 - [[3 Vocabulaire/3 Mots/G/grand|grand]]

@@ -60,6 +60,7 @@ title: "C"
 - [[3 Vocabulaire/3 Mots/C/conjoint|conjoint]]
 - [[3 Vocabulaire/3 Mots/C/consonne|consonne]]
 - [[3 Vocabulaire/3 Mots/C/continuer|continuer]]
+- [[3 Vocabulaire/3 Mots/C/conversation|conversation]]
 - [[3 Vocabulaire/3 Mots/C/coordonnées|coordonnées]]
 - [[3 Vocabulaire/3 Mots/C/corridor|corridor]]
 - [[3 Vocabulaire/3 Mots/C/Corée|Corée]]

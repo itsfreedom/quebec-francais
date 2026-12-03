@@ -5,7 +5,7 @@ section: vocabulaire
 tags: [francisation, vocabulaire, moc]
 aliases: [주제, 주제별 단어]
 ---
-1. [[01 Salutations|Salutations]] (인사) · 45개
+1. [[01 Salutations|Salutations]] (인사) · 48개
 2. [[02 Pronoms|Pronoms]] (대명사·소유) · 27개
 3. [[03 Verbes|Verbes]] (동사) · 66개
 4. [[04 Mots-outils|Mots-outils]] (작은 단어) · 78개

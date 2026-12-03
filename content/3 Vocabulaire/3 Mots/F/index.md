@@ -13,6 +13,7 @@ title: "F"
 - [[3 Vocabulaire/3 Mots/F/fermer|fermer]]
 - [[3 Vocabulaire/3 Mots/F/fiche|fiche]]
 - [[3 Vocabulaire/3 Mots/F/fille|fille]]
+- [[3 Vocabulaire/3 Mots/F/fin|fin]]
 - [[3 Vocabulaire/3 Mots/F/finalement|finalement]]
 - [[3 Vocabulaire/3 Mots/F/finir|finir]]
 - [[3 Vocabulaire/3 Mots/F/fleuriste|fleuriste]]

@@ -10,7 +10,7 @@ aliases: [Temps verbaux, 시제, 과거 현재 미래]
 ---
 | 시제 | 만드는 법 | 예 |
 |---|---|---|
-| **과거** (passé composé) | [[avoir]] / [[être|être]] 현재형 + 과거분사 | Hier, nous **avons été** mardi. |
+| **과거** (passé composé) | [[avoir]] / [[être\|être]] 현재형 + 과거분사 | Hier, nous **avons été** mardi. |
 | **현재** (présent) | 동사 현재형 | Aujourd'hui, nous **sommes** mercredi. |
 | **가까운 미래** (futur proche) | [[aller]] 현재형 + 동사원형 | Demain, nous **allons être** jeudi. |
 

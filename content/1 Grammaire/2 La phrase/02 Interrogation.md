@@ -24,7 +24,7 @@ aliases: [Interrogation, Phrase interrogative, 의문문, 질문하기, est-ce q
 | [[comment]] | 어떻게 | Comment ça va? · Comment allez-vous? |
 | [[quand]] | 언제 | Quand je serai grande … (~할 때) |
 | [[pourquoi]] | 왜 | Et pourquoi? → **Parce que** j'aime les mathématiques. |
-| [[quel]] · quelle | 어떤, 무슨 | Quel est ton nom? · Quelle est ta pointure? → [[03 Quel et quelle|Quel et quelle]] |
+| [[quel]] · quelle | 어떤, 무슨 | Quel est ton nom? · Quelle est ta pointure? → [[03 Quel et quelle\|Quel et quelle]] |
 | [[quoi]] | 무엇 (말할 때) | C'est **quoi** votre nom, déjà? |
 
 > [!tip] 말할 때는 의문사를 끝에 두기도 해요
