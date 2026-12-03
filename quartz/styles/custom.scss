@@ -55,6 +55,21 @@ a.internal {
   background-color: transparent !important;
   padding: 0 !important;
 }
+// 내부 링크(단어 · 노트 링크)는 보통 글자색 + 밑줄 (2026-12-03: 색이 너무 많아서). 소리 링크(.m4a)는 그대로
+article a.internal:not([href$=".m4a"]):not(.tag-link),
+.popover a.internal:not([href$=".m4a"]):not(.tag-link) {
+  color: var(--darkgray);
+  font-weight: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  text-decoration-color: color-mix(in srgb, var(--darkgray) 55%, transparent);
+  &:hover {
+    color: var(--darkgray);
+    text-decoration-thickness: 2px;
+    text-decoration-color: var(--darkgray);
+  }
+}
 .center > hr:last-of-type,
 .page .center > hr {
   display: none;
