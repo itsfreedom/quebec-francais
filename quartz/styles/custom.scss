@@ -1,8 +1,15 @@
 @use "./variables.scss" as *;
 
-// 단순한 2단 화면: 왼쪽 목차(조금 더 어두운 회색) + 오른쪽 내용(중간 회색)
+// 단순한 2단 화면: 왼쪽 목차 + 오른쪽 내용. 2026-12-04 Minimal 스타일 (흰 바탕 · 얇은 선 · 연한 회색 상자)
 :root {
-  --sidebar: #383b40;
+  --sidebar: #ffffff;
+  --block: #f7f7f7;
+}
+// 글꼴: 불어는 Poppins (Avant Garde 계열), 한글은 Gothic A1
+html:root {
+  --bodyFont: "Poppins", "Gothic A1", system-ui, sans-serif;
+  --headerFont: "Poppins", "Gothic A1", system-ui, sans-serif;
+  --titleFont: "Poppins", "Gothic A1", system-ui, sans-serif;
 }
 
 .page {
@@ -11,7 +18,7 @@
 
 @media all and not ($mobile) {
   .page > #quartz-body {
-    grid-template-columns: 300px minmax(0, 1fr);
+    grid-template-columns: 260px minmax(0, 1fr);
     grid-template-areas:
       "grid-sidebar-left grid-header"
       "grid-sidebar-left grid-center"
@@ -21,7 +28,7 @@
 
     & .sidebar.left {
       background: var(--sidebar);
-      padding: 2.5rem 1.5rem 2rem 1.5rem;
+      padding: 2.5rem 1.5rem 2rem 2rem;
     }
     & .sidebar.right {
       display: none;
@@ -31,7 +38,7 @@
     & > footer {
       box-sizing: border-box;
       width: 100%;
-      max-width: 860px;
+      max-width: 820px;
       min-width: 0;
       margin: 0;
       padding-left: 3rem;
@@ -164,16 +171,129 @@ article a.internal:not([href$=".m4a"]):not(.tag-link),
 .explorer .folder-container > div { min-width: 0; flex: 1; }
 .explorer .folder-button { display: block; max-width: 100%; }
 
-// 접는 상자 색: 보라(example) · 하늘(abstract) 대신 사이트 글자색 그대로 (어두운 배경에서 잘 보이게, 2026-11-29)
-.callout[data-callout="example"],
-.callout[data-callout="abstract"],
-.callout[data-callout="quote"] {
-  --color: var(--darkgray);
-  --border: var(--lightgray);
-  --bg: rgba(255, 255, 255, 0.03);
+// 상자(콜아웃): 색을 빼고 연한 회색 상자 하나로 (2026-12-04 Minimal)
+.callout[data-callout] {
+  --color: var(--dark);
+  --border: transparent;
+  --bg: var(--block);
+  border: 0;
+  border-radius: 8px;
+  padding: 0.2rem 1.2rem;
+}
+.callout > .callout-title {
+  font-weight: 600;
+}
+// 접는 상자(단어 묶음 · 번역 등): 상자 대신 위아래 얇은 선만 있는 줄
+.callout.is-collapsible {
+  --bg: transparent;
+  border-radius: 0;
+  border-top: 1px solid var(--lightgray);
+  border-bottom: 1px solid var(--lightgray);
+  padding: 0.1rem 0;
+  margin: 0 !important;
+  & + .callout.is-collapsible {
+    border-top: 0;
+  }
+  & > .callout-title .callout-title-inner {
+    font-weight: 500;
+  }
+  & > .callout-content {
+    padding-left: 1.4rem;
+  }
+}
+.callout.is-collapsible:has(+ :not(.callout.is-collapsible)) {
+  margin-bottom: 1.2rem !important;
+}
+
+// 제목: 작고 단단하게
+article h1, .article-title {
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+article h2 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-top: 2.6rem;
+}
+article h3 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-top: 1.8rem;
+}
+
+// 표: 세로줄 없이 가로 얇은 선, 머리줄은 작은 회색 글자
+article table {
+  border-collapse: collapse;
+  width: 100%;
+  & th {
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--gray);
+    border: 0;
+    border-bottom: 1px solid var(--lightgray);
+    text-align: left;
+  }
+  & td {
+    border: 0;
+    border-bottom: 1px solid #f0f0f0;
+  }
+  & tr:nth-child(even) {
+    background: transparent;
+  }
+}
+.table-container > table {
+  margin: 0.6rem 0;
+}
+
+// 인용(대화 대본): 배경 없이 얇은 왼쪽 선
+article blockquote:not(.callout) {
+  margin: 1rem 0;
+  padding: 0.1rem 0 0.1rem 1rem;
+  border-left: 2px solid var(--lightgray);
+  background: transparent;
+}
+
+// 코드 블록 · 인라인 코드: 연한 회색
+article pre,
+article code {
+  background: var(--block) !important;
+  border: 0 !important;
+}
+article pre {
+  border-radius: 6px;
+}
+
+// 소리 아이콘은 회색, 마우스를 올리면 진하게
+article a.internal[href$=".m4a"] {
+  color: var(--gray);
+  &:hover {
+    color: var(--dark);
+  }
+}
+
+// 목차: 회색 글자, 지금 보는 쪽만 진하게
+.explorer {
+  font-size: 0.92rem;
+  & a, & .folder-button {
+    color: var(--tertiary);
+  }
+  & a.active {
+    color: var(--dark);
+    font-weight: 600;
+  }
 }
 
 // 접는 상자 기본 아이콘 숨김: 제목 이모지와 아이콘 두 개가 겹쳐 보여서 (2026-11-29)
 .callout > .callout-title > .callout-icon {
   display: none;
+}
+
+// 접는 상자 화살표를 제목 왼쪽에
+.callout.is-collapsible > .callout-title .fold-callout-icon {
+  order: -1;
+}
+
+// 제목에도 한글 글꼴(Gothic A1)이 이어지게: 글꼴 플러그인이 h1~h6를 Poppins 하나로만 정해서
+html body :is(h1, h2, h3, h4, h5, h6) {
+  font-family: var(--headerFont);
 }

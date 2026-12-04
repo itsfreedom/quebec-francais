@@ -128,6 +128,9 @@ def sound(seg, sid, spoken=None):
 def segments(s, hints=()):
     out = []; i = 0; low = norm(s)
     while i < len(s):
+        m = re.match(r'</?[A-Za-z][^<>]*>', s[i:])   # HTML 태그(<font color=…> <i>)는 그대로: 안의 글자를 단어로 잇지 않음 (2026-12-04)
+        if m:
+            out.append((m.group(0), None, None)); i += len(m.group(0)); continue
         hit = None
         for ph, sid in PHRASE.items():
             if low.startswith(ph, i) and (i == 0 or not low[i-1].isalpha()) and (i + len(ph) >= len(s) or not low[i+len(ph)].isalpha()):
