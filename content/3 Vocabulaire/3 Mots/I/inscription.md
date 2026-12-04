@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "C'est pour l'inscription ?"
     meaning: "등록하러 오셨어요?"
+  - text: "L'inscription est gratuite."
+    meaning: "등록은 무료예요."
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -38,6 +40,7 @@ l'inscription [🔊 lɛ̃skʁipsjɔ̃](Media/l-inscription-0c029a.m4a) · une in
 
 ## 예문
 - **C'est pour l'inscription ?** — 등록하러 오셨어요?
+- **L'inscription est gratuite.** — 등록은 무료예요.
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#I|사전 I]]

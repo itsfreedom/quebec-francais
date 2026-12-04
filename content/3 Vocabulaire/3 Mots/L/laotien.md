@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "laɔsjɛn"
     pron_native: ""
-examples: []
+examples:
+  - text: "Il est laotien."
+    meaning: "그는 라오스 사람이에요."
 theme: "Nationalités et langues"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ aliases: []
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | laotienne | [🔊 laɔsjɛn](Media/laotienne-d1a6fb.m4a) | 여성형 |
+
+## 예문
+- **Il est laotien.** — 그는 라오스 사람이에요.
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

@@ -19,7 +19,9 @@ meaning_en: "these, those"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Ces livres sont à moi."
+    meaning: "이 책들은 내 거예요."
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 이, 그 (복수)
 
 **English** · these, those
+
+## 예문
+- **Ces livres sont à moi.** — 이 책들은 내 거예요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

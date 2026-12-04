@@ -20,8 +20,8 @@ cognate: "colleague"
 faux_ami: ""
 forms: []
 examples:
-  - text: "Mon premier collègue s'appelle…"
-    meaning: "내 첫 번째 동료 이름은…"
+  - text: "Mon premier collègue s'appelle Paul."
+    meaning: "내 첫 번째 동료 이름은 폴이에요."
 theme: "Personnes"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ un collègue [🔊 œ̃ kɔlɛɡ](Media/un-collegue-d4536c.m4a) · une collègue
 **English** · colleague, classmate · ≈ *colleague* (비슷한 영어 단어)
 
 ## 예문
-- **Mon premier collègue s'appelle…** — 내 첫 번째 동료 이름은…
+- **Mon premier collègue s'appelle Paul.** — 내 첫 번째 동료 이름은 폴이에요.
 
 ---
 📂 주제: [[07 Personnes|Personnes]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

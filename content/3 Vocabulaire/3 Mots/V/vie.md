@@ -19,7 +19,9 @@ meaning_en: "life"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "La vie à Montréal est belle."
+    meaning: "몬트리올에서의 삶은 아름다워요."
 theme: "Personnes"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une vie [🔊 yn vi](Media/une-vie-224701.m4a) · les vies [🔊 le vi](Media/le
 1. 삶, 인생
 
 **English** · life
+
+## 예문
+- **La vie à Montréal est belle.** — 몬트리올에서의 삶은 아름다워요.
 
 ---
 📂 주제: [[07 Personnes|Personnes]] · 🔤 [[3 Vocabulaire/3 Mots/index#V|사전 V]]

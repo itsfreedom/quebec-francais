@@ -23,7 +23,11 @@ forms:
     meaning: "연결하세요 (명령)"
     ipa: "asosje"
     pron_native: "아쏘씨에"
-examples: []
+examples:
+  - text: "Associez les mots aux images."
+    meaning: "단어와 그림을 연결하세요."
+  - text: "Écoutez et associez."
+    meaning: "듣고 연결하세요."
 theme: "Consignes"
 origin: "class"
 tags: [francisation, word]
@@ -44,6 +48,10 @@ aliases: []
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | associez | [🔊 asosje](Media/associez-a0615c.m4a) | 연결하세요 (명령) |
+
+## 예문
+- **Associez les mots aux images.** — 단어와 그림을 연결하세요.
+- **Écoutez et associez.** — 듣고 연결하세요.
 
 ## 발음 · 쓰임
 ss = [s], 모음 사이 s = [z]와 비교 ([[01 Consonnes|Consonnes]]) · 명령형 → [[04 Impératif|Impératif]]

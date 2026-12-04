@@ -19,7 +19,9 @@ meaning_en: "me"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Moi, je m'appelle Paul."
+    meaning: "나는 폴이에요."
 theme: "Pronoms"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 나 (강조할 때)
 
 **English** · me
+
+## 예문
+- **Moi, je m'appelle Paul.** — 나는 폴이에요.
 
 ## 발음 · 쓰임
 oi = [wa]. 🍁 구어에서 '모에'로 들리기도 해요 ([[05 Accent québécois|Accent québécois]])

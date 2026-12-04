@@ -20,8 +20,12 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "toi et moi"
-    meaning: "너와 나"
+  - text: "Toi et moi, on est amis."
+    meaning: "너와 나는 친구야."
+  - text: "Je parle coréen et anglais."
+    meaning: "나는 한국어와 영어를 해요."
+  - text: "J'ai un frère et une sœur."
+    meaning: "나는 남자 형제 한 명과 여자 형제 한 명이 있어요."
 theme: "Mots-outils"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +41,9 @@ aliases: []
 **English** · and
 
 ## 예문
-- **toi et moi** — 너와 나
+- **Toi et moi, on est amis.** — 너와 나는 친구야.
+- **Je parle coréen et anglais.** — 나는 한국어와 영어를 해요.
+- **J'ai un frère et une sœur.** — 나는 남자 형제 한 명과 여자 형제 한 명이 있어요.
 
 ## 발음 · 쓰임
 끝 t 묵음. 뒤에 모음이 와도 절대 [[01 Liaison|리에종]] 안 해요

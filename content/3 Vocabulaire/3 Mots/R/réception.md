@@ -19,7 +19,9 @@ meaning_en: "reception"
 cognate: "reception"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Allez à la réception."
+    meaning: "접수처로 가세요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une réception [🔊 yn ʁesɛpsjɔ̃](Media/une-reception-987761.m4a) · les r�
 1. 접수처, 리셉션
 
 **English** · reception · ≈ *reception* (비슷한 영어 단어)
+
+## 예문
+- **Allez à la réception.** — 접수처로 가세요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#R|사전 R]]

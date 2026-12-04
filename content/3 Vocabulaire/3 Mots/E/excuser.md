@@ -22,8 +22,10 @@ forms: []
 examples:
   - text: "Excusez-moi, monsieur."
     meaning: "실례합니다."
+  - text: "Excusez-moi, je ne comprends pas."
+    meaning: "죄송해요, 이해가 안 돼요."
 theme: "Verbes"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
@@ -38,6 +40,7 @@ aliases: []
 
 ## 예문
 - **Excusez-moi, monsieur.** — 실례합니다.
+- **Excusez-moi, je ne comprends pas.** — 죄송해요, 이해가 안 돼요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

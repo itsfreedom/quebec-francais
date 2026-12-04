@@ -19,7 +19,9 @@ meaning_en: "million"
 cognate: "million"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Montréal a presque deux millions d'habitants."
+    meaning: "몬트리올에는 사람이 거의 2백만 명 살아요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 1 000 000
 
 **English** · million · ≈ *million* (비슷한 영어 단어)
+
+## 예문
+- **Montréal a presque deux millions d'habitants.** — 몬트리올에는 사람이 거의 2백만 명 살아요.
 
 ## 발음 · 쓰임
 un million

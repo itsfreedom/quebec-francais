@@ -20,8 +20,8 @@ cognate: "particular"
 faux_ami: ""
 forms: []
 examples:
-  - text: "un verbe particulier"
-    meaning: "특별한 (불규칙) 동사"
+  - text: "« Aller » est un verbe particulier."
+    meaning: "\"aller\"는 특별한 동사예요."
 theme: "Classe"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · particular, special · ≈ *particular* (비슷한 영어 단어)
 
 ## 예문
-- **un verbe particulier** — 특별한 (불규칙) 동사
+- **« Aller » est un verbe particulier.** — "aller"는 특별한 동사예요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

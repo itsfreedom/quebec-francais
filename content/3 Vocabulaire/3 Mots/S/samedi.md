@@ -19,7 +19,9 @@ meaning_en: "Saturday"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Le samedi, je fais le ménage."
+    meaning: "토요일에는 청소를 해요."
 theme: "Temps et jours"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["le samedi"]
 1. 토요일
 
 **English** · Saturday
+
+## 예문
+- **Le samedi, je fais le ménage.** — 토요일에는 청소를 해요.
 
 ## 발음 · 쓰임
 e는 소리 내지 않아요 ([[02 Lettres muettes|Lettres muettes]])

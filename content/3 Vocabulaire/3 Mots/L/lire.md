@@ -23,7 +23,9 @@ forms:
     meaning: "읽으세요"
     ipa: "lize"
     pron_native: "리제"
-examples: []
+examples:
+  - text: "Lisez le texte."
+    meaning: "글을 읽으세요."
 theme: "Consignes"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ aliases: []
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | lisez | [🔊 lize](Media/lisez-113019.m4a) | 읽으세요 |
+
+## 예문
+- **Lisez le texte.** — 글을 읽으세요.
 
 ## 발음 · 쓰임
 명령형 → [[04 Impératif|Impératif]]

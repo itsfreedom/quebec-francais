@@ -19,7 +19,9 @@ meaning_en: "afternoon"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'ai un cours cet après-midi."
+    meaning: "오늘 오후에 수업이 있어요."
 theme: "Temps et jours"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ l'après-midi [🔊 lapʁɛmidi](Media/l-apres-midi-129e21.m4a) · un après-mid
 1. 오후
 
 **English** · afternoon
+
+## 예문
+- **J'ai un cours cet après-midi.** — 오늘 오후에 수업이 있어요.
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]

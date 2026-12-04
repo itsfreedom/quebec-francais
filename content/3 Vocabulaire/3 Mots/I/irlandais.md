@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "iʁlɑ̃dɛz"
     pron_native: ""
-examples: []
+examples:
+  - text: "Elle est irlandaise."
+    meaning: "그녀는 아일랜드 사람이에요."
 theme: "Nationalités et langues"
 origin: "base"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ aliases: []
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | irlandaise | [🔊 iʁlɑ̃dɛz](Media/irlandaise-cfca03.m4a) | 여성형 |
+
+## 예문
+- **Elle est irlandaise.** — 그녀는 아일랜드 사람이에요.
 
 ---
 📂 주제: [[10 Nationalités et langues|Nationalités et langues]] · 🔤 [[3 Vocabulaire/3 Mots/index#I|사전 I]]

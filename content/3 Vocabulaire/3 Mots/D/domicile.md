@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "le téléphone (domicile)"
-    meaning: "집 전화"
+  - text: "Quel est votre numéro de téléphone à domicile ?"
+    meaning: "집 전화번호가 어떻게 되세요?"
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -38,7 +38,7 @@ aliases: ["le domicile"]
 **English** · home, residence
 
 ## 예문
-- **le téléphone (domicile)** — 집 전화
+- **Quel est votre numéro de téléphone à domicile ?** — 집 전화번호가 어떻게 되세요?
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

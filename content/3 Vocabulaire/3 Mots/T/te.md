@@ -19,7 +19,9 @@ meaning_en: "you, to you (informal)"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je te présente Marie."
+    meaning: "마리를 소개할게."
 theme: "Pronoms"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 너를, 너에게 (모음 앞 t')
 
 **English** · you, to you (informal)
+
+## 예문
+- **Je te présente Marie.** — 마리를 소개할게.
 
 ---
 📂 주제: [[02 Pronoms|Pronoms]] · 🔤 [[3 Vocabulaire/3 Mots/index#T|사전 T]]

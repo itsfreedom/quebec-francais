@@ -19,7 +19,9 @@ meaning_en: "not"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je ne suis pas fatigué."
+    meaning: "나는 피곤하지 않아요."
 theme: "Mots-outils"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. ~아니다 (부정)
 
 **English** · not
+
+## 예문
+- **Je ne suis pas fatigué.** — 나는 피곤하지 않아요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

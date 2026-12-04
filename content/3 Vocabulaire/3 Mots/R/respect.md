@@ -19,7 +19,9 @@ meaning_en: "respect"
 cognate: "respect"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Le respect est important."
+    meaning: "예의가 중요해요."
 theme: "Personnes"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["le respect"]
 1. 존중, 예의
 
 **English** · respect · ≈ *respect* (비슷한 영어 단어)
+
+## 예문
+- **Le respect est important.** — 예의가 중요해요.
 
 ---
 📂 주제: [[07 Personnes|Personnes]] · 🔤 [[3 Vocabulaire/3 Mots/index#R|사전 R]]

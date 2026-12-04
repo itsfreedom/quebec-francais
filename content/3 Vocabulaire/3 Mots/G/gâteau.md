@@ -19,7 +19,9 @@ meaning_en: "cake"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'aime le gâteau au chocolat."
+    meaning: "나는 초콜릿 케이크를 좋아해요."
 theme: "Nourriture"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un gâteau [🔊 œ̃ gɑto](Media/un-gateau-9e34dd.m4a) · les gâteaux [🔊 l
 1. 케이크
 
 **English** · cake
+
+## 예문
+- **J'aime le gâteau au chocolat.** — 나는 초콜릿 케이크를 좋아해요.
 
 ---
 📂 주제: [[16 Nourriture|Nourriture]] · 🔤 [[3 Vocabulaire/3 Mots/index#G|사전 G]]

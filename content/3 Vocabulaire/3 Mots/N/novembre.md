@@ -19,7 +19,11 @@ meaning_en: "November"
 cognate: "November"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Mon anniversaire est en novembre."
+    meaning: "내 생일은 11월이에요."
+  - text: "Le cours commence en novembre."
+    meaning: "수업은 11월에 시작해요."
 theme: "Temps et jours"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +37,10 @@ aliases: []
 1. 11월
 
 **English** · November · ≈ *November* (비슷한 영어 단어)
+
+## 예문
+- **Mon anniversaire est en novembre.** — 내 생일은 11월이에요.
+- **Le cours commence en novembre.** — 수업은 11월에 시작해요.
 
 ## 발음 · 쓰임
 달 이름은 소문자로 써요 ([[06 Temps et jours#📌 날짜 말하는 법|날짜 말하는 법]])

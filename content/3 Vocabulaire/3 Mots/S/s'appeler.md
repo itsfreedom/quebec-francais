@@ -27,7 +27,13 @@ forms:
     meaning: "네 이름은 ~이다"
     ipa: "ty tapɛl"
     pron_native: "뛰 따뻴"
-examples: []
+examples:
+  - text: "Je m'appelle Paul."
+    meaning: "제 이름은 폴이에요."
+  - text: "Comment tu t'appelles ?"
+    meaning: "이름이 뭐야?"
+  - text: "Elle s'appelle Marie."
+    meaning: "그녀의 이름은 마리예요."
 theme: "Verbes"
 origin: "class"
 tags: [francisation, word]
@@ -48,6 +54,11 @@ aliases: ["sappeler"]
 |---|---|---|
 | je m'appelle | [🔊 ʒə mapɛl](Media/je-m-appelle-644147.m4a) | 내 이름은 ~이다 |
 | tu t'appelles | [🔊 ty tapɛl](Media/tu-t-appelles-468081.m4a) | 네 이름은 ~이다 |
+
+## 예문
+- **Je m'appelle Paul.** — 제 이름은 폴이에요.
+- **Comment tu t'appelles ?** — 이름이 뭐야?
+- **Elle s'appelle Marie.** — 그녀의 이름은 마리예요.
 
 ## 발음 · 쓰임
 me, te + 모음 → m', t' ([[02 Élision|Élision]])

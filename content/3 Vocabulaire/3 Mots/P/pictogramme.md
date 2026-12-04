@@ -19,7 +19,9 @@ meaning_en: "pictogram"
 cognate: "pictogram"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Regardez le pictogramme sur la porte."
+    meaning: "문에 있는 그림 표지를 보세요."
 theme: "Classe"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un pictogramme [🔊 œ̃ piktɔɡʁam](Media/un-pictogramme-682a9c.m4a) · les 
 1. 그림 표지, 픽토그램
 
 **English** · pictogram · ≈ *pictogram* (비슷한 영어 단어)
+
+## 예문
+- **Regardez le pictogramme sur la porte.** — 문에 있는 그림 표지를 보세요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

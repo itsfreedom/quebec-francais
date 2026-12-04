@@ -19,7 +19,9 @@ meaning_en: "schedule, opening hours"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Quel est l'horaire de la bibliothèque ?"
+    meaning: "도서관은 몇 시에 열어요?"
 theme: "Temps et jours"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ l'horaire [🔊 lɔʁɛʁ](Media/l-horaire-a43965.m4a) · un horaire [🔊 œ̃n
 1. 시간표, (문 여는) 시간
 
 **English** · schedule, opening hours
+
+## 예문
+- **Quel est l'horaire de la bibliothèque ?** — 도서관은 몇 시에 열어요?
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#H|사전 H]]

@@ -19,7 +19,9 @@ meaning_en: "Bengali"
 cognate: "Bengali"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Il parle bengali."
+    meaning: "그는 벵골어를 해요."
 theme: "Nationalités et langues"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["le bengali"]
 1. 벵골어
 
 **English** · Bengali · ≈ *Bengali* (비슷한 영어 단어)
+
+## 예문
+- **Il parle bengali.** — 그는 벵골어를 해요.
 
 ## 발음 · 쓰임
 언어 이름은 남성 명사, 소문자: Je parle bengali.

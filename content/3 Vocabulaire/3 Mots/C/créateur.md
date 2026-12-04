@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "kʁeatʁis"
     pron_native: ""
-examples: []
+examples:
+  - text: "Elle est créatrice de mode."
+    meaning: "그녀는 패션 디자이너예요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ un créateur [🔊 œ̃ kʁeatœʁ](Media/un-createur-eb8beb.m4a) · les créate
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | créatrice | [🔊 kʁeatʁis](Media/creatrice-cf450c.m4a) | 여성형 |
+
+## 예문
+- **Elle est créatrice de mode.** — 그녀는 패션 디자이너예요.
 
 ## 발음 · 쓰임
 남성 → 여성: -teur → **-trice** [tʁis]

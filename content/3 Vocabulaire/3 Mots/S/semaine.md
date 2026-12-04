@@ -19,7 +19,9 @@ meaning_en: "week"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'ai trois cours par semaine."
+    meaning: "일주일에 수업이 세 번 있어요."
 theme: "Temps et jours"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une semaine [🔊 yn səmɛn](Media/une-semaine-c5f117.m4a) · les semaines [�
 1. 주, 일주일
 
 **English** · week
+
+## 예문
+- **J'ai trois cours par semaine.** — 일주일에 수업이 세 번 있어요.
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

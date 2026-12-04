@@ -19,7 +19,9 @@ meaning_en: "only, alone"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'habite seul."
+    meaning: "나는 혼자 살아요."
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 유일한, 혼자의 (seul un divorce 이혼만이)
 
 **English** · only, alone
+
+## 예문
+- **J'habite seul.** — 나는 혼자 살아요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

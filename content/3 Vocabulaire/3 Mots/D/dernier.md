@@ -24,8 +24,8 @@ forms:
     ipa: "dɛʁnjɛʁ"
     pron_native: ""
 examples:
-  - text: "le dernier invité"
-    meaning: "마지막 손님"
+  - text: "C'est le dernier invité."
+    meaning: "마지막 손님이에요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -47,7 +47,7 @@ aliases: []
 | dernière | [🔊 dɛʁnjɛʁ](Media/derniere-1c0a97.m4a) | 여성형 |
 
 ## 예문
-- **le dernier invité** — 마지막 손님
+- **C'est le dernier invité.** — 마지막 손님이에요.
 
 ---
 📂 주제: [[05 Nombres|Nombres]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

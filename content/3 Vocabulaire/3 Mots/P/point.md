@@ -19,7 +19,9 @@ meaning_en: "point"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "C'est un point important."
+    meaning: "중요한 점이에요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un point [🔊 œ̃ pwɛ̃](Media/un-point-d18fde.m4a) · les points [🔊 le pw
 1. 점, 요점
 
 **English** · point
+
+## 예문
+- **C'est un point important.** — 중요한 점이에요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

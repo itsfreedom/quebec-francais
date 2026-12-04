@@ -27,7 +27,13 @@ forms:
     meaning: "해 주실 수 있어요?"
     ipa: "puve vu"
     pron_native: "뿌베 부"
-examples: []
+examples:
+  - text: "Je peux compter en français."
+    meaning: "나는 프랑스어로 숫자를 셀 수 있어요."
+  - text: "Pouvez-vous répéter ?"
+    meaning: "다시 말해 주실 수 있어요?"
+  - text: "Pouvez-vous parler lentement, s'il vous plaît ?"
+    meaning: "천천히 말해 주실 수 있어요?"
 theme: "Verbes"
 origin: "class"
 tags: [francisation, word]
@@ -48,6 +54,11 @@ aliases: []
 |---|---|---|
 | je peux | [🔊 ʒə pø](Media/je-peux-755f76.m4a) | 나는 할 수 있다 |
 | pouvez-vous ? | [🔊 puve vu](Media/pouvez-vous-f918cc.m4a) | 해 주실 수 있어요? |
+
+## 예문
+- **Je peux compter en français.** — 나는 프랑스어로 숫자를 셀 수 있어요.
+- **Pouvez-vous répéter ?** — 다시 말해 주실 수 있어요?
+- **Pouvez-vous parler lentement, s'il vous plaît ?** — 천천히 말해 주실 수 있어요?
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "mon père"
-    meaning: "내 아버지"
+  - text: "Mon père est médecin."
+    meaning: "우리 아버지는 의사예요."
 theme: "État civil et famille"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ un père [🔊 œ̃ pɛʁ](Media/un-pere-4f37cc.m4a) · les pères [🔊 le pɛ�
 **English** · father
 
 ## 예문
-- **mon père** — 내 아버지
+- **Mon père est médecin.** — 우리 아버지는 의사예요.
 
 ---
 📂 주제: [[08 État civil et famille|État civil et famille]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

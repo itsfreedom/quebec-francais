@@ -19,7 +19,9 @@ meaning_en: "cell phone"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Quel est votre numéro de cellulaire ?"
+    meaning: "휴대전화 번호가 어떻게 되세요?"
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un cellulaire [🔊 œ̃ selylɛʁ](Media/un-cellulaire-cbbe76.m4a) · les cellu
 1. 휴대전화
 
 **English** · cell phone
+
+## 예문
+- **Quel est votre numéro de cellulaire ?** — 휴대전화 번호가 어떻게 되세요?
 
 ## 발음 · 쓰임
 🍁 퀘벡에서는 cell [sɛl]이라고도 해요

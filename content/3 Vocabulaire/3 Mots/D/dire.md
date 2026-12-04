@@ -28,8 +28,12 @@ forms:
     ipa: "dit"
     pron_native: "디뜨"
 examples:
-  - text: "Comment on dit … en français ?"
-    meaning: "…를 불어로 어떻게 말해요?"
+  - text: "Comment on dit « bonjour » en coréen ?"
+    meaning: "\"bonjour\"를 한국어로 어떻게 말해요?"
+  - text: "Dites votre nom, s'il vous plaît."
+    meaning: "이름을 말해 주세요."
+  - text: "Comment on dit @ en français ?"
+    meaning: "@를 불어로 어떻게 말해요?"
 theme: "Verbes"
 origin: "class"
 tags: [francisation, word]
@@ -52,7 +56,9 @@ aliases: []
 | dites | [🔊 dit](Media/dites-1158a2.m4a) | 말하세요 |
 
 ## 예문
-- **Comment on dit … en français ?** — …를 불어로 어떻게 말해요?
+- **Comment on dit « bonjour » en coréen ?** — "bonjour"를 한국어로 어떻게 말해요?
+- **Dites votre nom, s'il vous plaît.** — 이름을 말해 주세요.
+- **Comment on dit @ en français ?** — @를 불어로 어떻게 말해요?
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

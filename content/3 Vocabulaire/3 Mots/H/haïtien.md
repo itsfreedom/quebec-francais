@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "aisjɛn"
     pron_native: ""
-examples: []
+examples:
+  - text: "Il est haïtien."
+    meaning: "그는 아이티 사람이에요."
 theme: "Nationalités et langues"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ aliases: ["haitien"]
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | haïtienne | [🔊 aisjɛn](Media/haitienne-3b81b7.m4a) | 여성형 |
+
+## 예문
+- **Il est haïtien.** — 그는 아이티 사람이에요.
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

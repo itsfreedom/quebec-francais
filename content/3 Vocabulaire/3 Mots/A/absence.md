@@ -19,7 +19,9 @@ meaning_en: "absence"
 cognate: "absence"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je dois justifier mon absence."
+    meaning: "결석 이유를 알려야 해요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ l'absence [🔊 lapsɑ̃s](Media/l-absence-0c3566.m4a) · une absence [🔊 ynap
 1. 결석, 자리에 없음
 
 **English** · absence · ≈ *absence* (비슷한 영어 단어)
+
+## 예문
+- **Je dois justifier mon absence.** — 결석 이유를 알려야 해요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]

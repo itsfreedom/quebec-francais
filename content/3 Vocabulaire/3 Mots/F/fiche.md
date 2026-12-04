@@ -20,8 +20,10 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "la fiche d'identité"
-    meaning: "신상 카드"
+  - text: "Remplissez la fiche d'identité."
+    meaning: "신상 카드를 채우세요."
+  - text: "J'écris mon adresse sur la fiche."
+    meaning: "카드에 내 주소를 써요."
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -38,7 +40,8 @@ une fiche [🔊 yn fiʃ](Media/une-fiche-307514.m4a) · les fiches [🔊 le fiʃ
 **English** · card, form
 
 ## 예문
-- **la fiche d'identité** — 신상 카드
+- **Remplissez la fiche d'identité.** — 신상 카드를 채우세요.
+- **J'écris mon adresse sur la fiche.** — 카드에 내 주소를 써요.
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#F|사전 F]]

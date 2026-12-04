@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "vers les autres invités"
-    meaning: "다른 손님들 쪽으로"
+  - text: "Il va vers les autres invités."
+    meaning: "그는 다른 손님들 쪽으로 가요."
 theme: "Salutations"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · towards
 
 ## 예문
-- **vers les autres invités** — 다른 손님들 쪽으로
+- **Il va vers les autres invités.** — 그는 다른 손님들 쪽으로 가요.
 
 ## 발음 · 쓰임
 끝 s는 읽지 않아요

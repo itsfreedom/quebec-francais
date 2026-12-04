@@ -19,7 +19,9 @@ meaning_en: "bus"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je prends l'autobus pour aller à l'école."
+    meaning: "학교에 가려고 버스를 타요."
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ l'autobus [🔊 lotobys](Media/l-autobus-639a69.m4a) · un autobus [🔊 œ̃n�
 1. 버스
 
 **English** · bus
+
+## 예문
+- **Je prends l'autobus pour aller à l'école.** — 학교에 가려고 버스를 타요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]

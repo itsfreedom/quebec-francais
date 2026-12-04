@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "tɔɡɔlɛz"
     pron_native: ""
-examples: []
+examples:
+  - text: "Elle est togolaise."
+    meaning: "그녀는 토고 사람이에요."
 theme: "Nationalités et langues"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ aliases: []
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | togolaise | [🔊 tɔɡɔlɛz](Media/togolaise-0bb980.m4a) | 여성형 |
+
+## 예문
+- **Elle est togolaise.** — 그녀는 토고 사람이에요.
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

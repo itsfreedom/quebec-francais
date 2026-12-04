@@ -19,7 +19,9 @@ meaning_en: "annual, yearly"
 cognate: "annual"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "L'abonnement annuel coûte 300 dollars."
+    meaning: "연간 회원권은 300달러예요."
 theme: "Temps et jours"
 origin: "class"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ aliases: []
 2. 연간
 
 **English** · annual, yearly · ≈ *annual* (비슷한 영어 단어)
+
+## 예문
+- **L'abonnement annuel coûte 300 dollars.** — 연간 회원권은 300달러예요.
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]

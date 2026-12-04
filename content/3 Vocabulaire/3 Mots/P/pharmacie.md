@@ -19,7 +19,9 @@ meaning_en: "pharmacy"
 cognate: "pharmacy"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "La pharmacie est au coin de la rue."
+    meaning: "약국은 길모퉁이에 있어요."
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une pharmacie [🔊 yn faʁmasi](Media/une-pharmacie-5fddf1.m4a) · les pharmaci
 1. 약국
 
 **English** · pharmacy · ≈ *pharmacy* (비슷한 영어 단어)
+
+## 예문
+- **La pharmacie est au coin de la rue.** — 약국은 길모퉁이에 있어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

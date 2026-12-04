@@ -47,5 +47,6 @@ aliases: [숫자]
 | [[mètre\|un mètre]] | [🔊 œ̃ mɛtʁ](Media/un-metre-ab5d8e.m4a) | 미터 (1 m 69 = un mètre soixante-neuf) · *metre* |
 | [[nombre\|un nombre]] | [🔊 œ̃ nɔ̃bʁ](Media/un-nombre-cb0865.m4a) | 수 |
 | [[premier\|premier / première]] | [🔊 pʁəmje](Media/premier-7168f8.m4a) | 첫 번째의 |
+| [[quantité\|une quantité]] | [🔊 yn kɑ̃tite](Media/une-quantite-d625f1.m4a) | 양, 수량 · *quantity* |
 | [[quatrième]] | [🔊 katʁijɛm](Media/quatrieme-4519c5.m4a) | 네 번째의 |
 | [[troisième]] | [🔊 tʁwazjɛm](Media/troisieme-659349.m4a) | 세 번째의 |

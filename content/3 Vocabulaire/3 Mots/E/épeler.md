@@ -23,7 +23,9 @@ forms:
     meaning: "이름 철자 말하기"
     ipa: "eple vɔtʁ pʁenɔ̃"
     pron_native: "에쁠레 보트흐 프헤농"
-examples: []
+examples:
+  - text: "Pouvez-vous épeler votre prénom ?"
+    meaning: "이름 철자를 말해 주시겠어요?"
 theme: "Consignes"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ aliases: ["epeler"]
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | épeler votre prénom | [🔊 eple vɔtʁ pʁenɔ̃](Media/epeler-votre-prenom-318be5.m4a) | 이름 철자 말하기 |
+
+## 예문
+- **Pouvez-vous épeler votre prénom ?** — 이름 철자를 말해 주시겠어요?
 
 ## 발음 · 쓰임
 글자를 하나씩 불러요: H-i-b-a ([[4 Phonétique/1 Lettres et accents/01 Alphabet|Alphabet]])

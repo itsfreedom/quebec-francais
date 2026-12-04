@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "siʁjɛn"
     pron_native: "씨히엔"
-examples: []
+examples:
+  - text: "Elle est syrienne."
+    meaning: "그녀는 시리아 사람이에요."
 theme: "Nationalités et langues"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ aliases: []
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | syrienne | [🔊 siʁjɛn](Media/syrienne-13ee41.m4a) | 여성형 |
+
+## 예문
+- **Elle est syrienne.** — 그녀는 시리아 사람이에요.
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

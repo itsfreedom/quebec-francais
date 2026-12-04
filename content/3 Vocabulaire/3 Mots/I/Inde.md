@@ -19,7 +19,13 @@ meaning_en: "India"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je viens de l'Inde."
+    meaning: "나는 인도에서 왔어요."
+  - text: "Il habite en Inde."
+    meaning: "그는 인도에 살아요."
+  - text: "New Delhi est en Inde."
+    meaning: "뉴델리는 인도에 있어요."
 theme: "Pays du monde"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +39,11 @@ aliases: ["inde", "l'Inde"]
 1. 인도
 
 **English** · India
+
+## 예문
+- **Je viens de l'Inde.** — 나는 인도에서 왔어요.
+- **Il habite en Inde.** — 그는 인도에 살아요.
+- **New Delhi est en Inde.** — 뉴델리는 인도에 있어요.
 
 ---
 📂 주제: [[09 Pays du monde|Pays du monde]] · 🔤 [[3 Vocabulaire/3 Mots/index#I|사전 I]]

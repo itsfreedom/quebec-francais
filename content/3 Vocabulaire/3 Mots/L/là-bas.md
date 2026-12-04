@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "Sur la table, là-bas."
-    meaning: "저기 탁자 위에."
+  - text: "Le livre est sur la table, là-bas."
+    meaning: "책은 저기 탁자 위에 있어요."
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: ["la-bas"]
 **English** · over there
 
 ## 예문
-- **Sur la table, là-bas.** — 저기 탁자 위에.
+- **Le livre est sur la table, là-bas.** — 책은 저기 탁자 위에 있어요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#L|사전 L]]

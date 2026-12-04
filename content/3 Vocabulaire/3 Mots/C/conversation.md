@@ -20,8 +20,8 @@ cognate: "conversation"
 faux_ami: ""
 forms: []
 examples:
-  - text: "à la fin de la conversation"
-    meaning: "대화 끝에"
+  - text: "On se dit au revoir à la fin de la conversation."
+    meaning: "대화 끝에 작별 인사를 해요."
 theme: "Salutations"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ une conversation [🔊 yn kɔ̃vɛʁsasjɔ̃](Media/une-conversation-b9906f.m4a)
 **English** · conversation · ≈ *conversation* (비슷한 영어 단어)
 
 ## 예문
-- **à la fin de la conversation** — 대화 끝에
+- **On se dit au revoir à la fin de la conversation.** — 대화 끝에 작별 인사를 해요.
 
 ---
 📂 주제: [[01 Salutations|Salutations]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

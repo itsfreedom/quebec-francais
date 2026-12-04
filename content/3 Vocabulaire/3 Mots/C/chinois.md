@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "ʃinwaz"
     pron_native: "시누아즈"
-examples: []
+examples:
+  - text: "Elle est chinoise."
+    meaning: "그녀는 중국 사람이에요."
 theme: "Nationalités et langues"
 origin: "class"
 tags: [francisation, word]
@@ -44,6 +46,9 @@ aliases: []
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | chinoise | [🔊 ʃinwaz](Media/chinoise-a81bd6.m4a) | 여성형 |
+
+## 예문
+- **Elle est chinoise.** — 그녀는 중국 사람이에요.
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

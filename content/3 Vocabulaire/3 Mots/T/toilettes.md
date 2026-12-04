@@ -19,7 +19,9 @@ meaning_en: "restroom"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Où sont les toilettes ?"
+    meaning: "화장실이 어디 있어요?"
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ les toilettes [🔊 le twalɛt](Media/les-toilettes-f86dcb.m4a) · des toilettes
 1. 화장실
 
 **English** · restroom
+
+## 예문
+- **Où sont les toilettes ?** — 화장실이 어디 있어요?
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#T|사전 T]]

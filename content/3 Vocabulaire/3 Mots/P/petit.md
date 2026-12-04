@@ -19,7 +19,9 @@ meaning_en: "small"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'ai un petit chien."
+    meaning: "나는 작은 개가 있어요."
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 작은
 
 **English** · small
+
+## 예문
+- **J'ai un petit chien.** — 나는 작은 개가 있어요.
 
 ## 발음 · 쓰임
 끝 t는 읽지 않아요. 여성형 petite [pətit]은 t를 읽어요 ([[02 Lettres muettes|Lettres muettes]])

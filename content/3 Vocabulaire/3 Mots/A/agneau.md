@@ -19,7 +19,9 @@ meaning_en: "lamb"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Le petit agneau est dans le champ."
+    meaning: "어린 양이 들판에 있어요."
 theme: "Nourriture"
 origin: "class"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ aliases: ["l'agneau"]
 2. 양고기
 
 **English** · lamb
+
+## 예문
+- **Le petit agneau est dans le champ.** — 어린 양이 들판에 있어요.
 
 ---
 📂 주제: [[16 Nourriture|Nourriture]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]

@@ -19,7 +19,9 @@ meaning_en: "psychology"
 cognate: "psychology"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'étudie la psychologie."
+    meaning: "나는 심리학을 공부해요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["la psychologie"]
 1. 심리학
 
 **English** · psychology · ≈ *psychology* (비슷한 영어 단어)
+
+## 예문
+- **J'étudie la psychologie.** — 나는 심리학을 공부해요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

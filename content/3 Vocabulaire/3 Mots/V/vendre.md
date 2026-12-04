@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "vendre → vendeur → vendeuse"
-    meaning: "팔다 → 판매원"
+  - text: "Il vend des livres."
+    meaning: "그는 책을 팔아요."
 theme: "Verbes"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · to sell
 
 ## 예문
-- **vendre → vendeur → vendeuse** — 팔다 → 판매원
+- **Il vend des livres.** — 그는 책을 팔아요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#V|사전 V]]

@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "bulɑ̃ʒɛʁ"
     pron_native: ""
-examples: []
+examples:
+  - text: "Ma voisine est boulangère."
+    meaning: "내 이웃은 제빵사예요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ un boulanger [🔊 œ̃ bulɑ̃ʒe](Media/un-boulanger-2f9354.m4a) · les boulan
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | boulangère | [🔊 bulɑ̃ʒɛʁ](Media/boulangere-e7b2c0.m4a) | 여성형 |
+
+## 예문
+- **Ma voisine est boulangère.** — 내 이웃은 제빵사예요.
 
 ## 발음 · 쓰임
 남성 → 여성: -er → **-ère** [e] → [ɛʁ]

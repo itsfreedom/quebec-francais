@@ -20,8 +20,10 @@ cognate: "origin"
 faux_ami: ""
 forms: []
 examples:
-  - text: "le pays d'origine"
-    meaning: "출신 국가"
+  - text: "Quel est votre pays d'origine ?"
+    meaning: "출신 국가가 어디예요?"
+  - text: "Je suis d'origine coréenne."
+    meaning: "나는 한국 출신이에요."
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +39,8 @@ aliases: ["l'origine"]
 **English** · origin · ≈ *origin* (비슷한 영어 단어)
 
 ## 예문
-- **le pays d'origine** — 출신 국가
+- **Quel est votre pays d'origine ?** — 출신 국가가 어디예요?
+- **Je suis d'origine coréenne.** — 나는 한국 출신이에요.
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#O|사전 O]]

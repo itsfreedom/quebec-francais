@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "au bout du couloir"
-    meaning: "복도 끝에"
+  - text: "La salle 210 est au bout du couloir."
+    meaning: "210호는 복도 끝에 있어요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ un couloir [🔊 œ̃ kulwaʁ](Media/un-couloir-d991c0.m4a) · les couloirs [�
 **English** · hallway
 
 ## 예문
-- **au bout du couloir** — 복도 끝에
+- **La salle 210 est au bout du couloir.** — 210호는 복도 끝에 있어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

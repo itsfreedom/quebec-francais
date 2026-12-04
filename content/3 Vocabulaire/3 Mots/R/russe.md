@@ -19,7 +19,9 @@ meaning_en: "Russian"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Elle est russe."
+    meaning: "그녀는 러시아 사람이에요."
 theme: "Nationalités et langues"
 origin: "class"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ aliases: []
 2. 러시아어
 
 **English** · Russian
+
+## 예문
+- **Elle est russe.** — 그녀는 러시아 사람이에요.
 
 ## 발음 · 쓰임
 -e로 끝나서 남녀 모양이 같아요: il est russe · elle est russe

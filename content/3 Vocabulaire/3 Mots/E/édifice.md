@@ -19,7 +19,9 @@ meaning_en: "building"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "L'édifice a cinq étages."
+    meaning: "그 건물은 5층이에요."
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ l'édifice [🔊 ledifis](Media/l-edifice-c2388c.m4a) · un édifice [🔊 œ̃n
 1. 건물
 
 **English** · building
+
+## 예문
+- **L'édifice a cinq étages.** — 그 건물은 5층이에요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

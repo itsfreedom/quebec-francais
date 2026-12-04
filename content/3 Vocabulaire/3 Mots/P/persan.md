@@ -19,7 +19,9 @@ meaning_en: "Persian"
 cognate: "Persian"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Il parle persan."
+    meaning: "그는 페르시아어를 해요."
 theme: "Nationalités et langues"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["le persan"]
 1. 페르시아어 (이란어)
 
 **English** · Persian · ≈ *Persian* (비슷한 영어 단어)
+
+## 예문
+- **Il parle persan.** — 그는 페르시아어를 해요.
 
 ## 발음 · 쓰임
 언어 이름은 남성 명사, 소문자: Je parle persan.

@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "diʁɛktʁis"
     pron_native: ""
-examples: []
+examples:
+  - text: "Elle est directrice d'école."
+    meaning: "그녀는 교장이에요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ un directeur [🔊 œ̃ diʁɛktœʁ](Media/un-directeur-75446e.m4a) · les dire
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | directrice | [🔊 diʁɛktʁis](Media/directrice-e9f25b.m4a) | 여성형 |
+
+## 예문
+- **Elle est directrice d'école.** — 그녀는 교장이에요.
 
 ## 발음 · 쓰임
 남성 → 여성: -teur → **-trice** [tʁis]

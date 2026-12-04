@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "Quel sport tu aimes ?"
     meaning: "무슨 운동 좋아해?"
+  - text: "Je fais du sport le samedi."
+    meaning: "토요일에 운동해요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -39,6 +41,7 @@ aliases: ["le sport"]
 
 ## 예문
 - **Quel sport tu aimes ?** — 무슨 운동 좋아해?
+- **Je fais du sport le samedi.** — 토요일에 운동해요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

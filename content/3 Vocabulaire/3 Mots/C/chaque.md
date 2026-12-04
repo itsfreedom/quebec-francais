@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "chaque personne"
-    meaning: "사람마다"
+  - text: "Chaque personne dit son nom."
+    meaning: "사람마다 자기 이름을 말해요."
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · each, every
 
 ## 예문
-- **chaque personne** — 사람마다
+- **Chaque personne dit son nom.** — 사람마다 자기 이름을 말해요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

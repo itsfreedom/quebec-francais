@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "kwaføz"
     pron_native: ""
-examples: []
+examples:
+  - text: "Il est coiffeur."
+    meaning: "그는 미용사예요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ un coiffeur [🔊 œ̃ kwafœʁ](Media/un-coiffeur-8ce852.m4a) · les coiffeurs 
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | coiffeuse | [🔊 kwaføz](Media/coiffeuse-0084e8.m4a) | 여성형 |
+
+## 예문
+- **Il est coiffeur.** — 그는 미용사예요.
 
 ## 발음 · 쓰임
 남성 → 여성: -eur [œʁ] → **-euse** [øz]

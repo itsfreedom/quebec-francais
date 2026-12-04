@@ -19,7 +19,11 @@ meaning_en: "ten"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'ai dix ans."
+    meaning: "나는 열 살이에요."
+  - text: "Il y a dix élèves dans la classe."
+    meaning: "반에 학생이 열 명 있어요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +37,10 @@ aliases: []
 1. 10
 
 **English** · ten
+
+## 예문
+- **J'ai dix ans.** — 나는 열 살이에요.
+- **Il y a dix élèves dans la classe.** — 반에 학생이 열 명 있어요.
 
 ---
 📂 주제: [[05 Nombres|Nombres]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

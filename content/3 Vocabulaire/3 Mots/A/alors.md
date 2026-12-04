@@ -19,7 +19,9 @@ meaning_en: "so, then"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Alors, on commence ?"
+    meaning: "자, 시작할까요?"
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 그럼, 자
 
 **English** · so, then
+
+## 예문
+- **Alors, on commence ?** — 자, 시작할까요?
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]

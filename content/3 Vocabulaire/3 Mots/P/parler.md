@@ -31,7 +31,15 @@ forms:
     meaning: "나는 말한다"
     ipa: "ʒə paʁl"
     pron_native: "즈 빠흘"
-examples: []
+examples:
+  - text: "Je parle coréen."
+    meaning: "나는 한국어를 해요."
+  - text: "Tu parles anglais ?"
+    meaning: "너 영어 해?"
+  - text: "Vous parlez français ?"
+    meaning: "프랑스어 하세요?"
+  - text: "Vous parlez trop vite pour moi."
+    meaning: "저한테는 말이 너무 빨라요."
 theme: "Verbes"
 origin: "class"
 tags: [francisation, word]
@@ -53,6 +61,12 @@ aliases: []
 | vous parlez | [🔊 vu paʁle](Media/vous-parlez-b9aa94.m4a) | 당신이 말하다 / 말하세요 |
 | tu parles | [🔊 ty paʁl](Media/tu-parles-9588e8.m4a) | 너는 말한다 |
 | je parle | [🔊 ʒə paʁl](Media/je-parle-087b46.m4a) | 나는 말한다 |
+
+## 예문
+- **Je parle coréen.** — 나는 한국어를 해요.
+- **Tu parles anglais ?** — 너 영어 해?
+- **Vous parlez français ?** — 프랑스어 하세요?
+- **Vous parlez trop vite pour moi.** — 저한테는 말이 너무 빨라요.
 
 ## 발음 · 쓰임
 -er 동사의 r은 읽지 않아요 ([[02 Lettres muettes|Lettres muettes]])

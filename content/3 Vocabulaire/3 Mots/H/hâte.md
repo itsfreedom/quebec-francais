@@ -19,7 +19,9 @@ meaning_en: "haste (avoir hâte de: to look forward to)"
 cognate: "haste"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'ai hâte de te voir !"
+    meaning: "빨리 너를 보고 싶어!"
 theme: "Expressions avec avoir"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["hate", "la hâte"]
 1. 서두름 · avoir hâte de: ~가 몹시 기다려지다
 
 **English** · haste (avoir hâte de: to look forward to) · ≈ *haste* (비슷한 영어 단어)
+
+## 예문
+- **J'ai hâte de te voir !** — 빨리 너를 보고 싶어!
 
 ---
 📂 주제: [[12 Expressions avec avoir|Expressions avec avoir]] · 🔤 [[3 Vocabulaire/3 Mots/index#H|사전 H]]

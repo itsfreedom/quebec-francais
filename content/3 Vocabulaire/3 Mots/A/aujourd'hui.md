@@ -19,7 +19,9 @@ meaning_en: "today"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Aujourd'hui, nous sommes lundi."
+    meaning: "오늘은 월요일이에요."
 theme: "Temps et jours"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["aujourdhui"]
 1. 오늘
 
 **English** · today
+
+## 예문
+- **Aujourd'hui, nous sommes lundi.** — 오늘은 월요일이에요.
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]

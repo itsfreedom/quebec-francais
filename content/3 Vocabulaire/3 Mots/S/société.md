@@ -19,7 +19,9 @@ meaning_en: "society, company"
 cognate: "society"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Il travaille dans une grande société."
+    meaning: "그는 큰 회사에서 일해요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ une société [🔊 yn sɔsjete](Media/une-societe-4c9982.m4a) · les sociétés
 2. 회사
 
 **English** · society, company · ≈ *society* (비슷한 영어 단어)
+
+## 예문
+- **Il travaille dans une grande société.** — 그는 큰 회사에서 일해요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

@@ -21,7 +21,7 @@ faux_ami: ""
 forms: []
 examples:
   - text: "Le cours commence à 19 h."
-    meaning: "수업은 7시에 시작해요."
+    meaning: "수업은 저녁 7시에 시작해요."
 theme: "Verbes"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · to begin, to start
 
 ## 예문
-- **Le cours commence à 19 h.** — 수업은 7시에 시작해요.
+- **Le cours commence à 19 h.** — 수업은 저녁 7시에 시작해요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

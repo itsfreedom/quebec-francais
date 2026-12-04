@@ -23,7 +23,11 @@ forms:
     meaning: "작성하세요"
     ipa: "ʁɑ̃plise"
     pron_native: "헝쁠리쎄"
-examples: []
+examples:
+  - text: "Remplissez le formulaire."
+    meaning: "신청서를 작성하세요."
+  - text: "Je remplis la fiche d'inscription."
+    meaning: "등록 카드를 작성해요."
 theme: "Consignes"
 origin: "class"
 tags: [francisation, word]
@@ -44,6 +48,10 @@ aliases: []
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | remplissez | [🔊 ʁɑ̃plise](Media/remplissez-ee908d.m4a) | 작성하세요 |
+
+## 예문
+- **Remplissez le formulaire.** — 신청서를 작성하세요.
+- **Je remplis la fiche d'inscription.** — 등록 카드를 작성해요.
 
 ---
 📂 주제: [[18 Consignes|Consignes]] · 🔤 [[3 Vocabulaire/3 Mots/index#R|사전 R]]

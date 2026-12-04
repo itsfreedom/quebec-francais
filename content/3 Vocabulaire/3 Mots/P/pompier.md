@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "pɔ̃pjɛʁ"
     pron_native: ""
-examples: []
+examples:
+  - text: "Il est pompier."
+    meaning: "그는 소방관이에요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ un pompier [🔊 œ̃ pɔ̃pje](Media/un-pompier-cf01a5.m4a) · les pompiers [�
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | pompière | [🔊 pɔ̃pjɛʁ](Media/pompiere-81cb50.m4a) | 여성형 |
+
+## 예문
+- **Il est pompier.** — 그는 소방관이에요.
 
 ## 발음 · 쓰임
 🍁 여성형 pompière는 퀘벡에서 써요

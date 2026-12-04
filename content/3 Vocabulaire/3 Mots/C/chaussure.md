@@ -19,7 +19,9 @@ meaning_en: "shoe"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'enlève mes chaussures."
+    meaning: "신발을 벗어요."
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une chaussure [🔊 yn ʃosyʁ](Media/une-chaussure-2ad688.m4a) · les chaussure
 1. 신발
 
 **English** · shoe
+
+## 예문
+- **J'enlève mes chaussures.** — 신발을 벗어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

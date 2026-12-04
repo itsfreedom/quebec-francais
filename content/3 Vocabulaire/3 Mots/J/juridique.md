@@ -19,7 +19,9 @@ meaning_en: "legal"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'ai une question juridique."
+    meaning: "법적인 질문이 있어요."
 theme: "Formulaires et papiers"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 법적인, 법률의
 
 **English** · legal
+
+## 예문
+- **J'ai une question juridique.** — 법적인 질문이 있어요.
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#J|사전 J]]

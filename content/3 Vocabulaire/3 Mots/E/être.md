@@ -47,7 +47,21 @@ forms:
     meaning: "그들은 ~이다"
     ipa: "il sɔ̃"
     pron_native: "일 쏭"
-examples: []
+examples:
+  - text: "Je suis coréen."
+    meaning: "나는 한국 사람이에요."
+  - text: "Tu es étudiante ?"
+    meaning: "너는 학생이야?"
+  - text: "Il est professeur."
+    meaning: "그는 선생님이에요."
+  - text: "Nous sommes à Montréal."
+    meaning: "우리는 몬트리올에 있어요."
+  - text: "Vous êtes marié ?"
+    meaning: "결혼하셨어요?"
+  - text: "Ils sont dans la classe."
+    meaning: "그들은 교실에 있어요."
+  - text: "J'ai été malade."
+    meaning: "나는 아팠어요."
 theme: "Verbes"
 origin: "class"
 tags: [francisation, word]
@@ -74,6 +88,15 @@ aliases: ["etre"]
 | il est | [🔊 il ɛ](Media/il-est-429bdb.m4a) | 그는 ~이다 |
 | vous êtes | [🔊 vuzɛt](Media/vous-etes-0d9bf3.m4a) | 당신은 ~이다 |
 | ils sont | [🔊 il sɔ̃](Media/ils-sont-8e22cb.m4a) | 그들은 ~이다 |
+
+## 예문
+- **Je suis coréen.** — 나는 한국 사람이에요.
+- **Tu es étudiante ?** — 너는 학생이야?
+- **Il est professeur.** — 그는 선생님이에요.
+- **Nous sommes à Montréal.** — 우리는 몬트리올에 있어요.
+- **Vous êtes marié ?** — 결혼하셨어요?
+- **Ils sont dans la classe.** — 그들은 교실에 있어요.
+- **J'ai été malade.** — 나는 아팠어요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 문법: [[01 Verbe être|Verbe être]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

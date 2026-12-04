@@ -20,8 +20,8 @@ cognate: "quarter"
 faux_ami: ""
 forms: []
 examples:
-  - text: "le centre sportif de votre quartier"
-    meaning: "동네 스포츠 센터"
+  - text: "Je vais au centre sportif de mon quartier."
+    meaning: "동네 스포츠 센터에 가요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ un quartier [🔊 œ̃ kaʁtje](Media/un-quartier-5f2401.m4a) · les quartiers [
 **English** · neighbourhood · ≈ *quarter* (비슷한 영어 단어)
 
 ## 예문
-- **le centre sportif de votre quartier** — 동네 스포츠 센터
+- **Je vais au centre sportif de mon quartier.** — 동네 스포츠 센터에 가요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#Q|사전 Q]]

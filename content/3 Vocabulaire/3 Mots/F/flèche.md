@@ -19,7 +19,9 @@ meaning_en: "arrow"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Suivez la flèche."
+    meaning: "화살표를 따라가세요."
 theme: "Consignes"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une flèche [🔊 yn flɛʃ](Media/une-fleche-d866e0.m4a) · les flèches [🔊 
 1. 화살표
 
 **English** · arrow
+
+## 예문
+- **Suivez la flèche.** — 화살표를 따라가세요.
 
 ## 발음 · 쓰임
 è = [ɛ] ([[02 Accents|Accents]]), ch = [ʃ]

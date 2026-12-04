@@ -19,7 +19,9 @@ meaning_en: "the (plural)"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Les élèves sont dans la classe."
+    meaning: "학생들이 교실에 있어요."
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 그 (복수 정관사)
 
 **English** · the (plural)
+
+## 예문
+- **Les élèves sont dans la classe.** — 학생들이 교실에 있어요.
 
 ## 발음 · 쓰임
 모음 앞에서 이어 읽어요: les‿amis [lezami] ([[01 Liaison|Liaison]])

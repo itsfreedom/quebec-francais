@@ -19,7 +19,9 @@ meaning_en: "letter"
 cognate: "letter"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "« A » est la première lettre."
+    meaning: "\"a\"는 첫 번째 글자예요."
 theme: "Classe"
 origin: "class"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ une lettre [🔊 yn lɛtʁ](Media/une-lettre-708d48.m4a) · les lettres [🔊 le
 2. 편지
 
 **English** · letter · ≈ *letter* (비슷한 영어 단어)
+
+## 예문
+- **« A » est la première lettre.** — "a"는 첫 번째 글자예요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#L|사전 L]]

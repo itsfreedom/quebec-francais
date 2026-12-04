@@ -19,7 +19,9 @@ meaning_en: "to notify, to warn"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Prévenez le professeur si vous êtes malade."
+    meaning: "아프면 선생님께 미리 알리세요."
 theme: "Verbes"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["prevenir"]
 1. 미리 알리다
 
 **English** · to notify, to warn
+
+## 예문
+- **Prévenez le professeur si vous êtes malade.** — 아프면 선생님께 미리 알리세요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

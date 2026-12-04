@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "Où as-tu appris le français ?"
-    meaning: "프랑스어는 어디서 배웠니?"
+  - text: "J'apprends le français à Montréal."
+    meaning: "나는 몬트리올에서 프랑스어를 배워요."
 theme: "Verbes"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · to learn
 
 ## 예문
-- **Où as-tu appris le français ?** — 프랑스어는 어디서 배웠니?
+- **J'apprends le français à Montréal.** — 나는 몬트리올에서 프랑스어를 배워요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]

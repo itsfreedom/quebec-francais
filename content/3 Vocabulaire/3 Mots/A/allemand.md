@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "almɑ̃d"
     pron_native: ""
-examples: []
+examples:
+  - text: "Elle est allemande."
+    meaning: "그녀는 독일 사람이에요."
 theme: "Nationalités et langues"
 origin: "class"
 tags: [francisation, word]
@@ -44,6 +46,9 @@ aliases: []
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | allemande | [🔊 almɑ̃d](Media/allemande-d29b2f.m4a) | 여성형 |
+
+## 예문
+- **Elle est allemande.** — 그녀는 독일 사람이에요.
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

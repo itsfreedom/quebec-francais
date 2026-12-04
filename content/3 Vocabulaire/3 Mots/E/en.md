@@ -20,10 +20,10 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "en français"
-    meaning: "불어로"
-  - text: "en janvier"
-    meaning: "1월에"
+  - text: "Je parle en français."
+    meaning: "나는 불어로 말해요."
+  - text: "Mon anniversaire est en janvier."
+    meaning: "내 생일은 1월이에요."
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -40,8 +40,8 @@ aliases: []
 **English** · in, to (languages, months)
 
 ## 예문
-- **en français** — 불어로
-- **en janvier** — 1월에
+- **Je parle en français.** — 나는 불어로 말해요.
+- **Mon anniversaire est en janvier.** — 내 생일은 1월이에요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

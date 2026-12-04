@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "la cinquième porte"
-    meaning: "다섯 번째 문"
+  - text: "C'est la cinquième porte à gauche."
+    meaning: "왼쪽 다섯 번째 문이에요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: ["cinquieme"]
 **English** · fifth
 
 ## 예문
-- **la cinquième porte** — 다섯 번째 문
+- **C'est la cinquième porte à gauche.** — 왼쪽 다섯 번째 문이에요.
 
 ## 발음 · 쓰임
 cinq → cinquième (q 뒤에 u를 넣어요)

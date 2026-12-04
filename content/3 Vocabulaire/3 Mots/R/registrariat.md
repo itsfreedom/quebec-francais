@@ -19,7 +19,9 @@ meaning_en: "registrar's office"
 cognate: "registrar's office"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Allez au registrariat pour l'inscription."
+    meaning: "등록하려면 학적과로 가세요."
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un registrariat [🔊 œ̃ ʁeʒistʁaʁja](Media/un-registrariat-22b5fa.m4a) ·
 1. 🍁 (대학) 학적과
 
 **English** · registrar's office · ≈ *registrar's office* (비슷한 영어 단어)
+
+## 예문
+- **Allez au registrariat pour l'inscription.** — 등록하려면 학적과로 가세요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#R|사전 R]]

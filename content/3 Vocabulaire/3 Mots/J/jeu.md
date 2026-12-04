@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "un jeu de rôles"
-    meaning: "역할극"
+  - text: "On fait un jeu de rôles."
+    meaning: "역할극을 해요."
 theme: "Salutations"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ un jeu [🔊 œ̃ ʒø](Media/un-jeu-5def41.m4a) · les jeux [🔊 le ʒø](Medi
 **English** · game
 
 ## 예문
-- **un jeu de rôles** — 역할극
+- **On fait un jeu de rôles.** — 역할극을 해요.
 
 ## 발음 · 쓰임
 복수는 jeux (-x)

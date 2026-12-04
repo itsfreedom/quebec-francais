@@ -19,7 +19,9 @@ meaning_en: "national"
 cognate: "national"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Ottawa est dans la région de la capitale nationale."
+    meaning: "오타와는 수도권에 있어요."
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 나라의, 국가의 (la capitale nationale: 수도권)
 
 **English** · national · ≈ *national* (비슷한 영어 단어)
+
+## 예문
+- **Ottawa est dans la région de la capitale nationale.** — 오타와는 수도권에 있어요.
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#N|사전 N]]

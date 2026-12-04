@@ -20,8 +20,8 @@ cognate: "recent"
 faux_ami: ""
 forms: []
 examples:
-  - text: "le passé récent"
-    meaning: "최근 과거"
+  - text: "C'est un livre récent."
+    meaning: "최근에 나온 책이에요."
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: ["recent"]
 **English** · recent · ≈ *recent* (비슷한 영어 단어)
 
 ## 예문
-- **le passé récent** — 최근 과거
+- **C'est un livre récent.** — 최근에 나온 책이에요.
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#R|사전 R]]

@@ -19,7 +19,9 @@ meaning_en: "shoe size"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Quelle est votre pointure ?"
+    meaning: "신발 사이즈가 어떻게 되세요?"
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une pointure [🔊 yn pwɛ̃tyʁ](Media/une-pointure-8999fa.m4a) · les pointure
 1. 신발 사이즈
 
 **English** · shoe size
+
+## 예문
+- **Quelle est votre pointure ?** — 신발 사이즈가 어떻게 되세요?
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

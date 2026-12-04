@@ -19,7 +19,9 @@ meaning_en: "fiftieth"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "C'est son cinquantième anniversaire."
+    meaning: "그의 쉰 번째 생일이에요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["cinquantieme"]
 1. 쉰 번째의
 
 **English** · fiftieth
+
+## 예문
+- **C'est son cinquantième anniversaire.** — 그의 쉰 번째 생일이에요.
 
 ## 발음 · 쓰임
 cinquante → cinquantième (끝 e를 빼고 -ième)

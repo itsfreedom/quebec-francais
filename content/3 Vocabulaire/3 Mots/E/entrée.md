@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "l'entrée principale"
-    meaning: "정문, 중앙 입구"
+  - text: "L'entrée principale est sur la rue Ontario."
+    meaning: "정문은 온타리오 거리에 있어요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ une entrée [🔊 ynɑ̃tʁe](Media/une-entree-2cb5bf.m4a) · les entrées [🔊
 **English** · entrance
 
 ## 예문
-- **l'entrée principale** — 정문, 중앙 입구
+- **L'entrée principale est sur la rue Ontario.** — 정문은 온타리오 거리에 있어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

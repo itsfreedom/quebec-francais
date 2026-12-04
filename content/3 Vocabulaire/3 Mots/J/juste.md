@@ -20,8 +20,8 @@ cognate: "just"
 faux_ami: ""
 forms: []
 examples:
-  - text: "juste à côté"
-    meaning: "바로 옆에"
+  - text: "La salle est juste à côté."
+    meaning: "교실은 바로 옆에 있어요."
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · just, right · ≈ *just* (비슷한 영어 단어)
 
 ## 예문
-- **juste à côté** — 바로 옆에
+- **La salle est juste à côté.** — 교실은 바로 옆에 있어요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#J|사전 J]]

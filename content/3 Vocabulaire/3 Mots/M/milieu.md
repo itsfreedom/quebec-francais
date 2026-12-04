@@ -19,7 +19,9 @@ meaning_en: "middle"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "La table est au milieu de la salle."
+    meaning: "탁자는 교실 가운데에 있어요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un milieu [🔊 œ̃ miljø](Media/un-milieu-9514f4.m4a) · les milieux [🔊 le
 1. 가운데 (au milieu de: ~ 가운데에)
 
 **English** · middle
+
+## 예문
+- **La table est au milieu de la salle.** — 탁자는 교실 가운데에 있어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]

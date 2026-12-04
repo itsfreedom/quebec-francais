@@ -19,7 +19,9 @@ meaning_en: "hi! (very informal)"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Coucou, ça va ?"
+    meaning: "안녕, 잘 지내?"
 theme: "Salutations"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 안녕! (아주 친한 사이)
 
 **English** · hi! (very informal)
+
+## 예문
+- **Coucou, ça va ?** — 안녕, 잘 지내?
 
 ## 발음 · 쓰임
 가족·친구끼리만 써요 (informel)

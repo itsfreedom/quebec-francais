@@ -24,6 +24,8 @@ examples:
     meaning: "잘 지내?"
   - text: "C'est ça !"
     meaning: "바로 그거야!"
+  - text: "Ça s'écrit comment ?"
+    meaning: "그거 어떻게 써요?"
 theme: "Pronoms"
 origin: "class"
 tags: [francisation, word]
@@ -42,6 +44,7 @@ aliases: ["ca"]
 ## 예문
 - **Ça va ?** — 잘 지내?
 - **C'est ça !** — 바로 그거야!
+- **Ça s'écrit comment ?** — 그거 어떻게 써요?
 
 ## 발음 · 쓰임
 ç = 항상 [s] ([[02 Accents|C cédille]])

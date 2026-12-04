@@ -19,7 +19,9 @@ meaning_en: "vowel"
 cognate: "vowel"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "« A » est une voyelle."
+    meaning: "\"a\"는 모음이에요."
 theme: "Classe"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une voyelle [🔊 yn vwajɛl](Media/une-voyelle-02bdef.m4a) · les voyelles [�
 1. 모음
 
 **English** · vowel · ≈ *vowel* (비슷한 영어 단어)
+
+## 예문
+- **« A » est une voyelle.** — "a"는 모음이에요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#V|사전 V]]

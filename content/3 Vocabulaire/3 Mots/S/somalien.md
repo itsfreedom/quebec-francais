@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "sɔmaljɛn"
     pron_native: ""
-examples: []
+examples:
+  - text: "Elle est somalienne."
+    meaning: "그녀는 소말리아 사람이에요."
 theme: "Nationalités et langues"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ aliases: []
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | somalienne | [🔊 sɔmaljɛn](Media/somalienne-b4277f.m4a) | 여성형 |
+
+## 예문
+- **Elle est somalienne.** — 그녀는 소말리아 사람이에요.
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

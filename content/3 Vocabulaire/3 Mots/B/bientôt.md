@@ -19,7 +19,9 @@ meaning_en: "soon"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "À bientôt !"
+    meaning: "곧 봐요!"
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["bientot"]
 1. 곧
 
 **English** · soon
+
+## 예문
+- **À bientôt !** — 곧 봐요!
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#B|사전 B]]

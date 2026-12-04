@@ -12,29 +12,29 @@ aliases: [Interrogation, Phrase interrogative, 의문문, 질문하기, est-ce q
 
 | 모양 | 만드는 법 | 예 (Agir 듣기) |
 |---|---|---|
-| 1. 억양 | 문장 끝을 올려요 ↗ | Ça va bien? · Le premier étage? |
-| 2. **Est-ce que** | 문장 앞에 est-ce que | **Est-ce que** vous savez où est le registrariat? |
-| 3. 도치 | 동사-주어 (하이픈) | Quel âge **as-tu**? · Comment **puis-je** vous aider? |
+| 1. 억양 | 문장 끝을 올려요 ↗ | [[ça\|Ça]] [[aller\|va]] [[bien]]? · [[le\|Le]] [[premier]] [[étage]]? |
+| 2. **[[être\|Est]]-[[ce]] [[que]]** | 문장 앞에 [[être\|est]]-[[ce]] [[que]] | **[[être\|Est]]-[[ce]] [[que]]** [[vous]] [[savoir\|savez]] [[où]] [[être\|est]] [[le]] [[registrariat]]? |
+| 3. 도치 | 동사-주어 (하이픈) | [[quel\|Quel]] [[âge]] **[[avoir\|as]]-[[tu]]**? · [[comment\|Comment]] **[[puis]]-[[je]]** [[vous]] [[aider]]? |
 
 ## 의문사 (누가 · 언제 · 어디 …)
 
 | 의문사 | 뜻 | 예 |
 |---|---|---|
-| [[où]] | 어디 | D'où viens-tu? · Où habites-tu? · Où ça? |
-| [[comment]] | 어떻게 | Comment ça va? · Comment allez-vous? |
-| [[quand]] | 언제 | Quand je serai grande … (~할 때) |
-| [[pourquoi]] | 왜 | Et pourquoi? → **Parce que** j'aime les mathématiques. |
-| [[quel]] · quelle | 어떤, 무슨 | Quel est ton nom? · Quelle est ta pointure? → [[03 Quel et quelle\|Quel et quelle]] |
-| [[quoi]] | 무엇 (말할 때) | C'est **quoi** votre nom, déjà? |
+| [[où]] | 어디 | [[de\|D']][[où]] [[venir\|viens]]-[[tu]]? · [[où\|Où]] [[habiter\|habites]]-[[tu]]? · [[où\|Où]] [[ça]]? |
+| [[comment]] | 어떻게 | [[comment\|Comment]] [[ça]] [[aller\|va]]? · [[comment\|Comment]] [[aller\|allez-vous]]? |
+| [[quand]] | 언제 | [[quand\|Quand]] [[je]] [[être\|serai]] [[grand\|grande]] … (~할 때) |
+| [[pourquoi]] | 왜 | [[et\|Et]] [[pourquoi]]? → **[[parce que\|Parce que]]** [[je\|j']][[aimer\|aime]] [[les]] [[mathématiques]]. |
+| [[quel]] · [[quel\|quelle]] | 어떤, 무슨 | [[quel\|Quel]] [[être\|est]] [[ton]] [[nom]]? · [[quel\|Quelle]] [[être\|est]] [[ton\|ta]] [[pointure]]? → [[03 Quel et quelle\|Quel et quelle]] |
+| [[quoi]] | 무엇 (말할 때) | [[ce\|C']][[être\|est]] **[[quoi]]** [[votre]] [[nom]], [[déjà]]? |
 
 > [!tip] 말할 때는 의문사를 끝에 두기도 해요
-> Tu viens **d'où**? · Vous habitez **où**? (= Où habitez-vous?)
+> [[tu|Tu]] [[venir|viens]] **[[de|d']][[où]]**? · [[vous|Vous]] [[habiter|habitez]] **[[où]]**? (= [[où|Où]] [[habiter|habitez]]-[[vous]]?)
 
 > [!tip] 🍁 퀘벡 구어: 질문 끝에 **-tu**
-> Tu pourrais-**tu** me dire …? = Tu pourrais me dire …? (표준어에서는 빼요)
+> [[tu|Tu]] [[pouvoir|pourrais]]-**[[tu]]** [[me]] [[dire]] …? = [[tu|Tu]] [[pouvoir|pourrais]] [[me]] [[dire]] …? (표준어에서는 빼요)
 
 ## 길 · 정보 묻기 (공손하게)
-- **Savez-vous** où est …? · **Est-ce que vous savez** où est …?
-- **Pourriez-vous** me dire où …? → [[05 Conditionnel de politesse|Conditionnel de politesse]]
+- **[[savoir|Savez]]-[[vous]]** [[où]] [[être|est]] …? · **[[être|Est]]-[[ce]] [[que]] [[vous]] [[savoir|savez]]** [[où]] [[être|est]] …?
+- **Pourriez-[[vous]]** [[me]] [[dire]] [[où]] …? → [[05 Conditionnel de politesse|Conditionnel de politesse]]
 
 관련: [[02 Tu et vous|Tu et vous]] · [[03 Quel et quelle|Quel et quelle]]

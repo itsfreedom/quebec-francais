@@ -34,6 +34,10 @@ forms:
 examples:
   - text: "J'aime le karaté."
     meaning: "나는 가라데를 좋아해요."
+  - text: "Tu aimes le sport ?"
+    meaning: "너는 운동 좋아해?"
+  - text: "J'aimerais m'inscrire à un cours."
+    meaning: "수업에 등록하고 싶어요."
 theme: "Verbes"
 origin: "class"
 tags: [francisation, word]
@@ -59,6 +63,8 @@ aliases: []
 
 ## 예문
 - **J'aime le karaté.** — 나는 가라데를 좋아해요.
+- **Tu aimes le sport ?** — 너는 운동 좋아해?
+- **J'aimerais m'inscrire à un cours.** — 수업에 등록하고 싶어요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]

@@ -19,7 +19,13 @@ meaning_en: "Mr., sir"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Bonjour, monsieur !"
+    meaning: "안녕하세요!"
+  - text: "Monsieur Roy est mon voisin."
+    meaning: "루아 씨는 내 이웃이에요."
+  - text: "Excusez-moi, monsieur."
+    meaning: "실례합니다."
 theme: "Salutations"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +39,11 @@ aliases: []
 1. ~씨, 선생님 (남성 존칭)
 
 **English** · Mr., sir
+
+## 예문
+- **Bonjour, monsieur !** — 안녕하세요!
+- **Monsieur Roy est mon voisin.** — 루아 씨는 내 이웃이에요.
+- **Excusez-moi, monsieur.** — 실례합니다.
 
 ## 발음 · 쓰임
 줄임말 **M.** · on은 [ə]로 읽어요 (예외)

@@ -19,7 +19,13 @@ meaning_en: "two"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'ai deux enfants."
+    meaning: "나는 아이가 둘 있어요."
+  - text: "« Deux » s'écrit D-E-U-X."
+    meaning: "\"deux\"는 D-E-U-X로 써요."
+  - text: "Le cours coûte deux cents dollars."
+    meaning: "수업료는 200달러예요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +39,11 @@ aliases: []
 1. 2
 
 **English** · two
+
+## 예문
+- **J'ai deux enfants.** — 나는 아이가 둘 있어요.
+- **« Deux » s'écrit D-E-U-X.** — "deux"는 D-E-U-X로 써요.
+- **Le cours coûte deux cents dollars.** — 수업료는 200달러예요.
 
 ---
 📂 주제: [[05 Nombres|Nombres]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

@@ -19,7 +19,9 @@ meaning_en: "how it works"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Le professeur explique le fonctionnement de la classe."
+    meaning: "선생님이 수업 운영 방식을 설명해요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["le fonctionnement"]
 1. 운영 방식, 돌아가는 방식
 
 **English** · how it works
+
+## 예문
+- **Le professeur explique le fonctionnement de la classe.** — 선생님이 수업 운영 방식을 설명해요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#F|사전 F]]

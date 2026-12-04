@@ -20,8 +20,8 @@ cognate: "gender"
 faux_ami: ""
 forms: []
 examples:
-  - text: "le genre des noms"
-    meaning: "명사의 성"
+  - text: "Apprenez le genre des noms."
+    meaning: "명사의 성을 배우세요."
 theme: "Salutations"
 origin: "class"
 tags: [francisation, word]
@@ -38,7 +38,7 @@ un genre [🔊 œ̃ ʒɑ̃ʁ](Media/un-genre-f6de35.m4a) · les genres [🔊 le 
 **English** · gender (grammar); kind · ≈ *gender* (비슷한 영어 단어)
 
 ## 예문
-- **le genre des noms** — 명사의 성
+- **Apprenez le genre des noms.** — 명사의 성을 배우세요.
 
 ---
 📂 주제: [[01 Salutations|Salutations]] · 🔤 [[3 Vocabulaire/3 Mots/index#G|사전 G]]

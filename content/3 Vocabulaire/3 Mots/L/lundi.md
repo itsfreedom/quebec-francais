@@ -19,7 +19,11 @@ meaning_en: "Monday"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'ai un cours le lundi."
+    meaning: "월요일에 수업이 있어요."
+  - text: "Lundi, je vais à l'école."
+    meaning: "월요일에 학교에 가요."
 theme: "Temps et jours"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +37,10 @@ aliases: ["le lundi"]
 1. 월요일
 
 **English** · Monday
+
+## 예문
+- **J'ai un cours le lundi.** — 월요일에 수업이 있어요.
+- **Lundi, je vais à l'école.** — 월요일에 학교에 가요.
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#L|사전 L]]

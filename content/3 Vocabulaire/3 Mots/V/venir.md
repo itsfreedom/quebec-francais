@@ -35,7 +35,13 @@ forms:
     meaning: "당신은 오나요?"
     ipa: "vəne vu"
     pron_native: "브네 부"
-examples: []
+examples:
+  - text: "Je viens de Corée."
+    meaning: "나는 한국에서 왔어요."
+  - text: "D'où viens-tu ?"
+    meaning: "너 어디서 왔어?"
+  - text: "Vous venez d'où ?"
+    meaning: "어디서 오셨어요?"
 theme: "Verbes"
 origin: "class"
 tags: [francisation, word]
@@ -58,6 +64,11 @@ aliases: []
 | tu viens | [🔊 ty vjɛ̃](Media/tu-viens-5ae7dd.m4a) | 너는 온다 |
 | viens-tu ? | [🔊 vjɛ̃ ty](Media/viens-tu-9ec33a.m4a) | 너는 오니? |
 | venez-vous ? | [🔊 vəne vu](Media/venez-vous-340fc6.m4a) | 당신은 오나요? |
+
+## 예문
+- **Je viens de Corée.** — 나는 한국에서 왔어요.
+- **D'où viens-tu ?** — 너 어디서 왔어?
+- **Vous venez d'où ?** — 어디서 오셨어요?
 
 ## 발음 · 쓰임
 출신 말하기: venir de + 나라 ([[01 Pays et prépositions|Pays et prépositions]])

@@ -19,7 +19,11 @@ meaning_en: "tomorrow"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "À demain !"
+    meaning: "내일 봐요!"
+  - text: "Demain, j'ai un cours."
+    meaning: "내일 수업이 있어요."
 theme: "Temps et jours"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +37,10 @@ aliases: []
 1. 내일
 
 **English** · tomorrow
+
+## 예문
+- **À demain !** — 내일 봐요!
+- **Demain, j'ai un cours.** — 내일 수업이 있어요.
 
 ## 발음 · 쓰임
 ain = [ɛ̃] ([[02 Voyelles nasales|Voyelles nasales]])

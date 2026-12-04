@@ -19,7 +19,13 @@ meaning_en: "four"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'ai quatre enfants."
+    meaning: "나는 아이가 넷 있어요."
+  - text: "« Quatre » s'écrit Q-U-A-T-R-E."
+    meaning: "\"quatre\"는 Q-U-A-T-R-E로 써요."
+  - text: "Mon numéro d'appartement est 4."
+    meaning: "우리 집 호수는 4호예요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +39,11 @@ aliases: []
 1. 4
 
 **English** · four
+
+## 예문
+- **J'ai quatre enfants.** — 나는 아이가 넷 있어요.
+- **« Quatre » s'écrit Q-U-A-T-R-E.** — "quatre"는 Q-U-A-T-R-E로 써요.
+- **Mon numéro d'appartement est 4.** — 우리 집 호수는 4호예요.
 
 ---
 📂 주제: [[05 Nombres|Nombres]] · 🔤 [[3 Vocabulaire/3 Mots/index#Q|사전 Q]]

@@ -19,7 +19,9 @@ meaning_en: "grandparents"
 cognate: "grandparents"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Mes grands-parents habitent en Corée."
+    meaning: "우리 조부모님은 한국에 사세요."
 theme: "État civil et famille"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ les grands-parents [🔊 le ɡʁɑ̃paʁɑ̃](Media/les-grands-parents-9e1247.m4
 1. 조부모님
 
 **English** · grandparents · ≈ *grandparents* (비슷한 영어 단어)
+
+## 예문
+- **Mes grands-parents habitent en Corée.** — 우리 조부모님은 한국에 사세요.
 
 ---
 📂 주제: [[08 État civil et famille|État civil et famille]] · 🔤 [[3 Vocabulaire/3 Mots/index#G|사전 G]]

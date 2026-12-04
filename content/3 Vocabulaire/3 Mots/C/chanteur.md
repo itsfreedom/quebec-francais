@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "ʃɑ̃tøz"
     pron_native: ""
-examples: []
+examples:
+  - text: "Elle est chanteuse."
+    meaning: "그녀는 가수예요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ un chanteur [🔊 œ̃ ʃɑ̃tœʁ](Media/un-chanteur-b6f39c.m4a) · les chanteu
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | chanteuse | [🔊 ʃɑ̃tøz](Media/chanteuse-4fbe04.m4a) | 여성형 |
+
+## 예문
+- **Elle est chanteuse.** — 그녀는 가수예요.
 
 ## 발음 · 쓰임
 남성 → 여성: -eur [œʁ] → **-euse** [øz]

@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "au moins 4 collègues"
-    meaning: "적어도 동료 4명"
+  - text: "Parlez avec au moins quatre collègues."
+    meaning: "적어도 동료 네 명과 이야기하세요."
 theme: "Mots-outils"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: ["au-moins"]
 **English** · at least
 
 ## 예문
-- **au moins 4 collègues** — 적어도 동료 4명
+- **Parlez avec au moins quatre collègues.** — 적어도 동료 네 명과 이야기하세요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]

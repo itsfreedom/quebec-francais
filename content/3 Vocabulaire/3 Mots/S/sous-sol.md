@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "au sous-sol"
-    meaning: "지하에"
+  - text: "Le gymnase est au sous-sol."
+    meaning: "체육관은 지하에 있어요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ un sous-sol [🔊 œ̃ susɔl](Media/un-sous-sol-57b618.m4a) · les sous-sols [�
 **English** · basement
 
 ## 예문
-- **au sous-sol** — 지하에
+- **Le gymnase est au sous-sol.** — 체육관은 지하에 있어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

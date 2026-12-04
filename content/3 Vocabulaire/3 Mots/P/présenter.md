@@ -20,8 +20,8 @@ cognate: "present"
 faux_ami: ""
 forms: []
 examples:
-  - text: "Présenter l'invité à d'autres invités."
-    meaning: "손님을 다른 손님들에게 소개하기."
+  - text: "Je présente mon ami aux autres invités."
+    meaning: "내 친구를 다른 손님들에게 소개해요."
 theme: "Salutations"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: ["presenter"]
 **English** · to introduce, to present · ≈ *present* (비슷한 영어 단어)
 
 ## 예문
-- **Présenter l'invité à d'autres invités.** — 손님을 다른 손님들에게 소개하기.
+- **Je présente mon ami aux autres invités.** — 내 친구를 다른 손님들에게 소개해요.
 
 ## 발음 · 쓰임
 s 하나는 모음 사이에서 [z]

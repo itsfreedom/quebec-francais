@@ -20,8 +20,10 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "la date de naissance"
-    meaning: "생년월일"
+  - text: "Quelle est votre date de naissance ?"
+    meaning: "생년월일이 어떻게 되세요?"
+  - text: "Je donne ma date de naissance à la secrétaire."
+    meaning: "비서에게 생년월일을 알려 줘요."
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -38,7 +40,8 @@ aliases: ["la naissance"]
 **English** · birth
 
 ## 예문
-- **la date de naissance** — 생년월일
+- **Quelle est votre date de naissance ?** — 생년월일이 어떻게 되세요?
+- **Je donne ma date de naissance à la secrétaire.** — 비서에게 생년월일을 알려 줘요.
 
 ## 발음 · 쓰임
 ss = [s], an = [ɑ̃] ([[02 Voyelles nasales|Voyelles nasales]]) · 날짜 쓰는 법 → [[06 Temps et jours#📌 날짜 말하는 법|날짜 말하는 법]]

@@ -19,7 +19,9 @@ meaning_en: "Libya"
 cognate: "Libya"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je viens de Libye."
+    meaning: "나는 리비아에서 왔어요."
 theme: "Pays du monde"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["libye", "la Libye"]
 1. 리비아
 
 **English** · Libya · ≈ *Libya* (비슷한 영어 단어)
+
+## 예문
+- **Je viens de Libye.** — 나는 리비아에서 왔어요.
 
 ---
 📂 주제: [[09 Pays du monde|Pays du monde]] · 🔤 [[3 Vocabulaire/3 Mots/index#L|사전 L]]

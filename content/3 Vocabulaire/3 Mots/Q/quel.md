@@ -24,6 +24,8 @@ examples:
     meaning: "어느 나라에서 왔어?"
   - text: "Quelle est votre adresse ?"
     meaning: "주소가 어떻게 되세요?"
+  - text: "Quel âge avez-vous ?"
+    meaning: "몇 살이에요?"
 theme: "Mots-outils"
 origin: "class"
 tags: [francisation, word]
@@ -42,6 +44,7 @@ aliases: []
 ## 예문
 - **De quel pays tu viens ?** — 어느 나라에서 왔어?
 - **Quelle est votre adresse ?** — 주소가 어떻게 되세요?
+- **Quel âge avez-vous ?** — 몇 살이에요?
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#Q|사전 Q]]

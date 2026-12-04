@@ -20,8 +20,8 @@ cognate: "compound"
 faux_ami: ""
 forms: []
 examples:
-  - text: "le passé composé"
-    meaning: "복합 과거"
+  - text: "J'apprends le passé composé."
+    meaning: "복합 과거를 배워요."
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: ["compose"]
 **English** · compound, composed · ≈ *compound* (비슷한 영어 단어)
 
 ## 예문
-- **le passé composé** — 복합 과거
+- **J'apprends le passé composé.** — 복합 과거를 배워요.
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

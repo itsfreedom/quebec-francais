@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "juste avant la sortie"
-    meaning: "출구 바로 앞"
+  - text: "La porte est juste avant la sortie."
+    meaning: "그 문은 출구 바로 앞에 있어요."
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · before
 
 ## 예문
-- **juste avant la sortie** — 출구 바로 앞
+- **La porte est juste avant la sortie.** — 그 문은 출구 바로 앞에 있어요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]

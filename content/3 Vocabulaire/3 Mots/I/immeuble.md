@@ -20,10 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "un immeuble à logements"
-    meaning: "아파트 건물"
-  - text: "un immeuble de bureaux"
-    meaning: "사무실 건물"
+  - text: "J'habite dans un immeuble à logements."
+    meaning: "나는 아파트 건물에 살아요."
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -39,8 +37,7 @@ l'immeuble [🔊 limœbl](Media/l-immeuble-b957b3.m4a) · un immeuble [🔊 œ̃
 **English** · building
 
 ## 예문
-- **un immeuble à logements** — 아파트 건물
-- **un immeuble de bureaux** — 사무실 건물
+- **J'habite dans un immeuble à logements.** — 나는 아파트 건물에 살아요.
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#I|사전 I]]

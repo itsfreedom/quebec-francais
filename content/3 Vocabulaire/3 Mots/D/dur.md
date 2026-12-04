@@ -19,7 +19,9 @@ meaning_en: "hard"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Le français, c'est dur !"
+    meaning: "프랑스어는 어려워요!"
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ aliases: []
 2. 어려운
 
 **English** · hard
+
+## 예문
+- **Le français, c'est dur !** — 프랑스어는 어려워요!
 
 ## 발음 · 쓰임
 퀘벡에서는 d + u가 [dz]에 가깝게 들려요 ([[05 Accent québécois|Accent québécois]])

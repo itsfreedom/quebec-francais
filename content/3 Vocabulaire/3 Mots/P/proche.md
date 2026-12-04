@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "le futur proche"
-    meaning: "가까운 미래"
+  - text: "« Je vais manger » est au futur proche."
+    meaning: "\"Je vais manger\"는 가까운 미래예요."
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · near, close
 
 ## 예문
-- **le futur proche** — 가까운 미래
+- **« Je vais manger » est au futur proche.** — "Je vais manger"는 가까운 미래예요.
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

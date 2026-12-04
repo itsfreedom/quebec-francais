@@ -19,7 +19,9 @@ meaning_en: "exception"
 cognate: "exception"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "« Femme » est une exception."
+    meaning: "\"femme\"은 예외예요."
 theme: "Classe"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ l'exception [🔊 lɛksɛpsjɔ̃](Media/l-exception-6a3139.m4a) · une exception
 1. 예외
 
 **English** · exception · ≈ *exception* (비슷한 영어 단어)
+
+## 예문
+- **« Femme » est une exception.** — "femme"은 예외예요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

@@ -20,8 +20,8 @@ cognate: "group"
 faux_ami: ""
 forms: []
 examples:
-  - text: "les verbes du 1er groupe"
-    meaning: "1군 동사 (-er 동사)"
+  - text: "« Parler » est un verbe du 1er groupe."
+    meaning: "\"parler\"는 1군 동사예요."
 theme: "Classe"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ un groupe [🔊 œ̃ ɡʁup](Media/un-groupe-8866f9.m4a) · les groupes [🔊 le
 **English** · group · ≈ *group* (비슷한 영어 단어)
 
 ## 예문
-- **les verbes du 1er groupe** — 1군 동사 (-er 동사)
+- **« Parler » est un verbe du 1er groupe.** — "parler"는 1군 동사예요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#G|사전 G]]

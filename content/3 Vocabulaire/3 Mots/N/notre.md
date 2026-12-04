@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "notre classe"
-    meaning: "우리 반"
+  - text: "Notre classe est grande."
+    meaning: "우리 반은 커요."
 theme: "Pronoms"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · our
 
 ## 예문
-- **notre classe** — 우리 반
+- **Notre classe est grande.** — 우리 반은 커요.
 
 ---
 📂 주제: [[02 Pronoms|Pronoms]] · 🔤 [[3 Vocabulaire/3 Mots/index#N|사전 N]]

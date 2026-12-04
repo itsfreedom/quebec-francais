@@ -19,7 +19,9 @@ meaning_en: "their"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "C'est leur maison."
+    meaning: "그들의 집이에요."
 theme: "Pronoms"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 그들의
 
 **English** · their
+
+## 예문
+- **C'est leur maison.** — 그들의 집이에요.
 
 ---
 📂 주제: [[02 Pronoms|Pronoms]] · 🔤 [[3 Vocabulaire/3 Mots/index#L|사전 L]]

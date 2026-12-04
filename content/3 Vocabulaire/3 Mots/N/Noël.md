@@ -19,7 +19,9 @@ meaning_en: "Christmas"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Joyeux Noël !"
+    meaning: "메리 크리스마스!"
 theme: "Temps et jours"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["noel"]
 1. 크리스마스
 
 **English** · Christmas
+
+## 예문
+- **Joyeux Noël !** — 메리 크리스마스!
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#N|사전 N]]

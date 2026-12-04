@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "en face des toilettes"
-    meaning: "화장실 맞은편에"
+  - text: "La salle est en face des toilettes."
+    meaning: "교실은 화장실 맞은편에 있어요."
 theme: "Mots-outils"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: ["en-face"]
 **English** · opposite, across
 
 ## 예문
-- **en face des toilettes** — 화장실 맞은편에
+- **La salle est en face des toilettes.** — 교실은 화장실 맞은편에 있어요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

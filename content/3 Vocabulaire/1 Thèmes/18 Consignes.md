@@ -25,9 +25,11 @@ aliases: [지시문]
 |---|---|---|
 | [[aide\|l'aide]] (f.) | [🔊 lɛd](Media/l-aide-a2c282.m4a) | 도움 |
 | [[associer]] | [🔊 asosje](Media/associer-af8b94.m4a) | 연결하다, 짝짓다 · *associate* |
+| [[attention\|une attention]] | [🔊 ynatɑ̃sjɔ̃](Media/une-attention-c12bbb.m4a) | 주의 (Attention ! 조심!) · *attention* |
 | [[choisir]] | [🔊 ʃwaziʁ](Media/choisir-1ed980.m4a) | 고르다 |
 | [[classer]] | [🔊 klase](Media/classer-63745a.m4a) | 분류하다, 나누다 · *classify* |
 | [[cliquer]] | [🔊 klike](Media/cliquer-46e9de.m4a) | 클릭하다 · *click* |
+| [[comparer]] | [🔊 kɔ̃paʁe](Media/comparer-9f89a8.m4a) | 비교하다 · *compare* |
 | [[compléter]] | [🔊 kɔ̃plete](Media/completer-211691.m4a) | 채우다, 완성하다 · *complete* |
 | [[comprendre]] | [🔊 kɔ̃pʁɑ̃dʁ](Media/comprendre-8f8f74.m4a) | 이해하다 · *comprehend* |
 | [[dialogue\|un dialogue]] | [🔊 œ̃ djalɔɡ](Media/un-dialogue-e8ebdb.m4a) | 대화, 대화문 · *dialogue* |
@@ -43,6 +45,7 @@ aliases: [지시문]
 | [[informel\|informel(le)]] | [🔊 ɛ̃fɔʁmɛl](Media/informel-f116ba.m4a) | 편한 (반말) · *informal* |
 | [[lire]] | [🔊 liʁ](Media/lire-62db9e.m4a) | 읽다 |
 | [[mot\|un mot]] | [🔊 œ̃ mo](Media/un-mot-2a774c.m4a) | 단어, 낱말 |
+| [[noter]] | [🔊 nɔte](Media/noter-4cc687.m4a) | 적다, 메모하다 · *note* |
 | [[observer]] | [🔊 ɔpsɛʁve](Media/observer-dfda0d.m4a) | 관찰하다, 잘 보다 · *observe* |
 | [[partenaire\|un/une partenaire]] | [🔊 œ̃ paʁtənɛʁ](Media/un-partenaire-f4c7ab.m4a) | 짝, 파트너 |
 | [[placer]] | [🔊 plase](Media/placer-379b73.m4a) | 놓다, 배치하다 · *place* |
@@ -57,6 +60,7 @@ aliases: [지시문]
 | [[répondre]] | [🔊 ʁepɔ̃dʁ](Media/repondre-e3a81f.m4a) | 대답하다 · *respond* |
 | [[réponse\|une réponse]] | [🔊 yn ʁepɔ̃s](Media/une-reponse-d891ae.m4a) | 대답 |
 | [[selon]] | [🔊 səlɔ̃](Media/selon-b0a95e.m4a) | ~에 따라 |
+| [[suivant\|suivant(e)]] | [🔊 sɥivɑ̃](Media/suivant-dc3beb.m4a) | 다음의 |
 | [[surligner]] | [🔊 syʁliɲe](Media/surligner-926a31.m4a) | 형광펜으로 칠하다 |
 | [[transcrire]] | [🔊 tʁɑ̃skʁiʁ](Media/transcrire-b8203e.m4a) | 옮겨 적다 · *transcribe* |
 | [[visionner]] | [🔊 vizjɔne](Media/visionner-d24736.m4a) | (영상을) 보다 |

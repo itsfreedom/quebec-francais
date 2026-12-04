@@ -10,14 +10,17 @@ aliases: [직업]
 | 단어 | 발음 | 뜻 |
 |---|---|---|
 | [[acteur\|un acteur / une actrice]] | [🔊 œ̃n‿aktœʁ](Media/un-acteur-91dad0.m4a) | 배우 · *actor* |
+| [[agent\|un(e) agent(e)]] | [🔊 œ̃n‿aʒɑ̃](Media/un-agent-e4a650.m4a) | 직원, 중개인, 요원 · *agent* |
 | [[agent immobilier\|un agent immobilier / une agente immobilière]] | [🔊 œ̃n‿aʒɑ̃ imɔbilje](Media/un-agent-immobilier-91bc00.m4a) | 부동산 중개인 |
 | [[artiste\|un/une artiste]] | [🔊 œ̃n‿aʁtist](Media/un-artiste-ac4057.m4a) | 예술가 · *artist* |
 | [[avocat\|un(e) avocat(e)]] | [🔊 œ̃n‿avɔka](Media/un-avocat-091e6d.m4a) | 변호사 |
 | [[boulanger\|un boulanger / une boulangère]] | [🔊 œ̃ bulɑ̃ʒe](Media/un-boulanger-2f9354.m4a) | 제빵사, 빵집 주인 |
 | [[caissier\|un caissier / une caissière]] | [🔊 œ̃ kesje](Media/un-caissier-73dbf8.m4a) | 계산원 · *cashier* |
 | [[chanteur\|un chanteur / une chanteuse]] | [🔊 œ̃ ʃɑ̃tœʁ](Media/un-chanteur-b6f39c.m4a) | 가수 |
+| [[chef\|un(e) chef(fe)]] | [🔊 œ̃ ʃɛf](Media/un-chef-e918ce.m4a) | 주방장 (chef cuisinier), 우두머리 · *chef* |
 | [[chercheur\|un chercheur / une chercheuse]] | [🔊 œ̃ ʃɛʁʃœʁ](Media/un-chercheur-378a51.m4a) | 연구원 |
 | [[chirurgien\|un(e) chirurgien(ne)]] | [🔊 œ̃ ʃiʁyʁʒjɛ̃](Media/un-chirurgien-96c0cb.m4a) | 외과 의사 · *surgeon* |
+| [[cinéaste\|un/une cinéaste]] | [🔊 œ̃ sineast](Media/un-cineaste-2648c5.m4a) | 영화감독, 영화인 |
 | [[coiffeur\|un coiffeur / une coiffeuse]] | [🔊 œ̃ kwafœʁ](Media/un-coiffeur-8ce852.m4a) | 미용사 |
 | [[comptable\|un/une comptable]] | [🔊 œ̃ kɔ̃tabl](Media/un-comptable-a3a9f6.m4a) | 회계사 |
 | [[créateur\|un créateur / une créatrice]] | [🔊 œ̃ kʁeatœʁ](Media/un-createur-eb8beb.m4a) | 창작자, 디자이너 · *creator* |
@@ -29,6 +32,7 @@ aliases: [직업]
 | [[directeur\|un directeur / une directrice]] | [🔊 œ̃ diʁɛktœʁ](Media/un-directeur-75446e.m4a) | (회사·학교) 원장, 책임자 · *director* |
 | [[écrivain\|un(e) écrivain(e)]] | [🔊 œ̃n‿ekʁivɛ̃](Media/un-ecrivain-9507dc.m4a) | 작가 |
 | [[épicier\|un épicier / une épicière]] | [🔊 œ̃n‿episje](Media/un-epicier-159234.m4a) | 식료품 가게 주인 |
+| [[expérience\|une expérience]] | [🔊 ynɛkspeʁjɑ̃s](Media/une-experience-e78a00.m4a) | 경험, 경력 · *experience* |
 | [[facteur\|un facteur / une factrice]] | [🔊 œ̃ faktœʁ](Media/un-facteur-f24d89.m4a) | 우편집배원 |
 | [[fleuriste\|un/une fleuriste]] | [🔊 œ̃ flœʁist](Media/un-fleuriste-08858e.m4a) | 꽃집 주인, 플로리스트 · *florist* |
 | [[gestionnaire\|un/une gestionnaire]] | [🔊 œ̃ ʒɛstjɔnɛʁ](Media/un-gestionnaire-321bd2.m4a) | 관리자, 매니저 |
@@ -44,7 +48,9 @@ aliases: [직업]
 | [[métier\|un métier]] | [🔊 œ̃ metje](Media/un-metier-27bcc9.m4a) | 직업, 일 |
 | [[ouvrier\|un ouvrier / une ouvrière]] | [🔊 œ̃n‿uvʁije](Media/un-ouvrier-f8f476.m4a) | (공장) 노동자 |
 | [[patron\|un(e) patron(ne)]] | [🔊 œ̃ patʁɔ̃](Media/un-patron-37b5e1.m4a) | 사장, 상사 |
+| [[peintre\|un/une peintre]] | [🔊 œ̃ pɛ̃tʁ](Media/un-peintre-647db5.m4a) | 화가, 페인트공 |
 | [[photographe\|un/une photographe]] | [🔊 œ̃ fɔtɔɡʁaf](Media/un-photographe-7ea190.m4a) | 사진작가 · *photographer* |
+| [[physiothérapeute\|un/une physiothérapeute]] | [🔊 œ̃ fizjoteʁapøt](Media/un-physiotherapeute-9d9cc8.m4a) | 물리치료사 · *physiotherapist* |
 | [[pianiste\|un/une pianiste]] | [🔊 œ̃ pjanist](Media/un-pianiste-b8c731.m4a) | 피아니스트 · *pianist* |
 | [[pompier\|un pompier / une pompière]] | [🔊 œ̃ pɔ̃pje](Media/un-pompier-cf01a5.m4a) | 소방관 |
 | [[professeur\|un(e) professeur(e)]] | [🔊 œ̃ pʁɔfesœʁ](Media/un-professeur-87a7e0.m4a) | 선생님, 교수 · *professor* |

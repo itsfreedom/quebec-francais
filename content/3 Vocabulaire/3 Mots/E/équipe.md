@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "en équipe de deux"
-    meaning: "두 명씩 짝지어"
+  - text: "Travaillez en équipe de deux."
+    meaning: "두 명씩 짝지어 하세요."
 theme: "Consignes"
 origin: "class"
 tags: [francisation, word]
@@ -38,7 +38,7 @@ l'équipe [🔊 lekip](Media/l-equipe-ad6655.m4a) · une équipe [🔊 ynekip](M
 **English** · team
 
 ## 예문
-- **en équipe de deux** — 두 명씩 짝지어
+- **Travaillez en équipe de deux.** — 두 명씩 짝지어 하세요.
 
 ---
 📂 주제: [[18 Consignes|Consignes]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

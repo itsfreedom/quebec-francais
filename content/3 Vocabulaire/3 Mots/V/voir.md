@@ -23,7 +23,9 @@ forms:
     meaning: "당신이 보다 / 보세요"
     ipa: "vu vwaje"
     pron_native: "부 부아예"
-examples: []
+examples:
+  - text: "Vous voyez la porte ?"
+    meaning: "문 보이세요?"
 theme: "Verbes"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ aliases: []
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | vous voyez | [🔊 vu vwaje](Media/vous-voyez-20a5f3.m4a) | 당신이 보다 / 보세요 |
+
+## 예문
+- **Vous voyez la porte ?** — 문 보이세요?
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#V|사전 V]]

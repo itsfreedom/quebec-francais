@@ -20,8 +20,8 @@ cognate: "turn"
 faux_ami: ""
 forms: []
 examples:
-  - text: "à son tour"
-    meaning: "자기 차례에"
+  - text: "Chaque invité sonne à son tour."
+    meaning: "손님마다 자기 차례에 초인종을 눌러요."
 theme: "Salutations"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ un tour [🔊 œ̃ tuʁ](Media/un-tour-05953c.m4a) · les tours [🔊 le tuʁ](M
 **English** · turn · ≈ *turn* (비슷한 영어 단어)
 
 ## 예문
-- **à son tour** — 자기 차례에
+- **Chaque invité sonne à son tour.** — 손님마다 자기 차례에 초인종을 눌러요.
 
 ---
 📂 주제: [[01 Salutations|Salutations]] · 🔤 [[3 Vocabulaire/3 Mots/index#T|사전 T]]

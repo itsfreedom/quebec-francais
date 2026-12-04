@@ -19,7 +19,9 @@ meaning_en: "method; textbook"
 cognate: "method"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "C'est une bonne méthode."
+    meaning: "좋은 방법이에요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une méthode [🔊 yn metɔd](Media/une-methode-7e3cf3.m4a) · les méthodes [�
 1. 방법; 교재 (méthode Par ici)
 
 **English** · method; textbook · ≈ *method* (비슷한 영어 단어)
+
+## 예문
+- **C'est une bonne méthode.** — 좋은 방법이에요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]

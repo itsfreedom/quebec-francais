@@ -2,6 +2,7 @@
 title: "Q"
 ---
 - [[3 Vocabulaire/3 Mots/Q/quand|quand]]
+- [[3 Vocabulaire/3 Mots/Q/quantité|quantité]]
 - [[3 Vocabulaire/3 Mots/Q/quarante|quarante]]
 - [[3 Vocabulaire/3 Mots/Q/quartier|quartier]]
 - [[3 Vocabulaire/3 Mots/Q/quatorze|quatorze]]

@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "ʃɛʁʃøz"
     pron_native: ""
-examples: []
+examples:
+  - text: "Elle est chercheuse."
+    meaning: "그녀는 연구원이에요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ un chercheur [🔊 œ̃ ʃɛʁʃœʁ](Media/un-chercheur-378a51.m4a) · les cher
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | chercheuse | [🔊 ʃɛʁʃøz](Media/chercheuse-e5d990.m4a) | 여성형 |
+
+## 예문
+- **Elle est chercheuse.** — 그녀는 연구원이에요.
 
 ## 발음 · 쓰임
 남성 → 여성: -eur [œʁ] → **-euse** [øz]

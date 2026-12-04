@@ -19,7 +19,9 @@ meaning_en: "manager"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Elle est gestionnaire dans une banque."
+    meaning: "그녀는 은행 매니저예요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un gestionnaire [🔊 œ̃ ʒɛstjɔnɛʁ](Media/un-gestionnaire-321bd2.m4a) · 
 1. 관리자, 매니저
 
 **English** · manager
+
+## 예문
+- **Elle est gestionnaire dans une banque.** — 그녀는 은행 매니저예요.
 
 ## 발음 · 쓰임
 -e로 끝나서 남녀 모양이 같아요

@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "vjɛtnamjɛn"
     pron_native: "비엣나미엔"
-examples: []
+examples:
+  - text: "Elle est vietnamienne."
+    meaning: "그녀는 베트남 사람이에요."
 theme: "Nationalités et langues"
 origin: "class"
 tags: [francisation, word]
@@ -44,6 +46,9 @@ aliases: []
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | vietnamienne | [🔊 vjɛtnamjɛn](Media/vietnamienne-f6292d.m4a) | 여성형 |
+
+## 예문
+- **Elle est vietnamienne.** — 그녀는 베트남 사람이에요.
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

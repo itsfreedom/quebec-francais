@@ -22,6 +22,10 @@ forms: []
 examples:
   - text: "Quel âge avez-vous ?"
     meaning: "몇 살이에요?"
+  - text: "Quel âge a votre fils ?"
+    meaning: "아드님은 몇 살이에요?"
+  - text: "Vous avez quel âge ?"
+    meaning: "몇 살이에요?"
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -38,6 +42,8 @@ aliases: ["age", "l'âge"]
 
 ## 예문
 - **Quel âge avez-vous ?** — 몇 살이에요?
+- **Quel âge a votre fils ?** — 아드님은 몇 살이에요?
+- **Vous avez quel âge ?** — 몇 살이에요?
 
 ## 발음 · 쓰임
 나이는 avoir로 말해요: J'ai 54 ans ([[avoir]])

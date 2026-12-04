@@ -19,7 +19,9 @@ meaning_en: "shoe (Québec)"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'enlève mes souliers."
+    meaning: "신발을 벗어요."
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un soulier [🔊 œ̃ sulje](Media/un-soulier-fac348.m4a) · les souliers [🔊 
 1. 🍁 신발
 
 **English** · shoe (Québec)
+
+## 예문
+- **J'enlève mes souliers.** — 신발을 벗어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

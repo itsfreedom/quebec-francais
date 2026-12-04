@@ -19,7 +19,9 @@ meaning_en: "boat"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Le bateau est sur le fleuve."
+    meaning: "배가 강 위에 있어요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un bateau [🔊 œ̃ bato](Media/un-bateau-e4252f.m4a) · les bateaux [🔊 le b
 1. 배
 
 **English** · boat
+
+## 예문
+- **Le bateau est sur le fleuve.** — 배가 강 위에 있어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#B|사전 B]]

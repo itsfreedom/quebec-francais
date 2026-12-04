@@ -19,7 +19,9 @@ meaning_en: "nose"
 cognate: "nose"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'ai le nez rouge."
+    meaning: "코가 빨개요."
 theme: "Corps"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un nez [🔊 œ̃ ne](Media/un-nez-4dd2cd.m4a) · les nez [🔊 le ne](Media/les
 1. 코
 
 **English** · nose · ≈ *nose* (비슷한 영어 단어)
+
+## 예문
+- **J'ai le nez rouge.** — 코가 빨개요.
 
 ---
 📂 주제: [[15 Corps|Corps]] · 🔤 [[3 Vocabulaire/3 Mots/index#N|사전 N]]

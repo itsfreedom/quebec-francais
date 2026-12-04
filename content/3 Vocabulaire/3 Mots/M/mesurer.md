@@ -20,8 +20,8 @@ cognate: "measure"
 faux_ami: ""
 forms: []
 examples:
-  - text: "Je mesure 5 pieds 10."
-    meaning: "키가 5피트 10인치예요."
+  - text: "Je mesure un mètre soixante-dix."
+    meaning: "키가 1미터 70이에요."
 theme: "Verbes"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · to measure; to be (… tall) · ≈ *measure* (비슷한 영어 단어)
 
 ## 예문
-- **Je mesure 5 pieds 10.** — 키가 5피트 10인치예요.
+- **Je mesure un mètre soixante-dix.** — 키가 1미터 70이에요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]

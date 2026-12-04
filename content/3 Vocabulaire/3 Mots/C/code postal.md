@@ -20,8 +20,10 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "H2T 2V4"
-    meaning: "캐나다 우편번호: 글자·숫자 6자리"
+  - text: "Quel est votre code postal ?"
+    meaning: "우편번호가 어떻게 되세요?"
+  - text: "C'est quoi votre code postal ?"
+    meaning: "우편번호가 뭐예요?"
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +39,8 @@ aliases: ["code-postal", "le code postal"]
 **English** · postal code
 
 ## 예문
-- **H2T 2V4** — 캐나다 우편번호: 글자·숫자 6자리
+- **Quel est votre code postal ?** — 우편번호가 어떻게 되세요?
+- **C'est quoi votre code postal ?** — 우편번호가 뭐예요?
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

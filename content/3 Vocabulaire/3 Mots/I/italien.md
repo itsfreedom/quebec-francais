@@ -19,7 +19,9 @@ meaning_en: "Italian"
 cognate: "Italian"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Il est italien."
+    meaning: "그는 이탈리아 사람이에요."
 theme: "Personnes"
 origin: "class"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ aliases: []
 2. 이탈리아 사람
 
 **English** · Italian · ≈ *Italian* (비슷한 영어 단어)
+
+## 예문
+- **Il est italien.** — 그는 이탈리아 사람이에요.
 
 ---
 📂 주제: [[07 Personnes|Personnes]] · 🔤 [[3 Vocabulaire/3 Mots/index#I|사전 I]]

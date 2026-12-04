@@ -19,7 +19,9 @@ meaning_en: "bottom, back"
 cognate: ""
 faux_ami: "fond"
 forms: []
-examples: []
+examples:
+  - text: "Le sac est au fond de la classe."
+    meaning: "가방은 교실 뒤쪽에 있어요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -37,6 +39,9 @@ aliases: ["le fond"]
 
 > [!warning] 가짜 친구 (faux ami) · ≠ fond
 > 영어 fond(좋아하는)가 아니라 **바닥, 안쪽** (au fond = 안쪽에)
+
+## 예문
+- **Le sac est au fond de la classe.** — 가방은 교실 뒤쪽에 있어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#F|사전 F]]

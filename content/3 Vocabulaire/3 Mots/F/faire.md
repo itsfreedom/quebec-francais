@@ -23,7 +23,9 @@ forms:
     meaning: "그가 하다"
     ipa: "il fɛ"
     pron_native: "일 페"
-examples: []
+examples:
+  - text: "Il fait ses devoirs."
+    meaning: "그는 숙제를 해요."
 theme: "Verbes"
 origin: "class"
 tags: [francisation, word]
@@ -44,6 +46,9 @@ aliases: []
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | il fait | [🔊 il fɛ](Media/il-fait-a80b3a.m4a) | 그가 하다 |
+
+## 예문
+- **Il fait ses devoirs.** — 그는 숙제를 해요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#F|사전 F]]

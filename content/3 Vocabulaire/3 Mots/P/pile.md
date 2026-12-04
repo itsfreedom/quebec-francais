@@ -19,7 +19,9 @@ meaning_en: "battery, pile"
 cognate: ""
 faux_ami: "pile"
 forms: []
-examples: []
+examples:
+  - text: "On commence à 19 h pile."
+    meaning: "7시 정각에 시작해요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -38,6 +40,9 @@ une pile [🔊 yn pil](Media/une-pile-0b9ed0.m4a) · les piles [🔊 le pil](Med
 
 > [!warning] 가짜 친구 (faux ami) · ≠ pile
 > '더미'라는 뜻도 있지만 보통 **건전지**
+
+## 예문
+- **On commence à 19 h pile.** — 7시 정각에 시작해요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

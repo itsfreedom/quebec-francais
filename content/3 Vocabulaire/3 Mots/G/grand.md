@@ -19,7 +19,9 @@ meaning_en: "big, tall"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Mon fils est grand."
+    meaning: "내 아들은 키가 커요."
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 큰, (키가) 큰 (Quand je serai grande: 내가 크면)
 
 **English** · big, tall
+
+## 예문
+- **Mon fils est grand.** — 내 아들은 키가 커요.
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#G|사전 G]]

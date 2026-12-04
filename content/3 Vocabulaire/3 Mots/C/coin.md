@@ -19,7 +19,9 @@ meaning_en: "corner"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "La banque est au coin de la rue."
+    meaning: "은행은 길모퉁이에 있어요."
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un coin [🔊 œ̃ kwɛ̃](Media/un-coin-541fe4.m4a) · les coins [🔊 le kwɛ�
 1. 모퉁이, 구석 (le coin de rue: 길모퉁이)
 
 **English** · corner
+
+## 예문
+- **La banque est au coin de la rue.** — 은행은 길모퉁이에 있어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

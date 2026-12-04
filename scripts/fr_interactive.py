@@ -75,7 +75,7 @@ for sid, w in WORDS.items():
     if t.startswith("se ") and t.count(' ') == 1: put(t[3:], sid)   # se débrouiller → débrouiller (2026-12-03)
 IRR = {'etre': "suis es est sommes êtes sont été était étais c'était sera serai", 'avoir': "ai as a avons avez ont eu avais",
        'aller': "vais vas va allons allez vont", 'venir': "viens vient venons venez viennent",
-       'pouvoir': "peux peut pouvons pouvez peuvent", 'vouloir': "veux veut voulons voulez veulent voudrais voudriez",
+       'pouvoir': "peux peut pouvons pouvez peuvent", 'vouloir': "veux veut voulons voulez veulent voudrais voudriez voudrait",
        'faire': "fais fait faisons faites font", 'savoir': "sais sait savons savez savent", 'aimer': "aimerais aimerait"}
 # 영상 스크립트에 나오는 활용형 · 복수형 (2026-11-29)
 IRR.update({'aller': IRR['aller'] + " allais allait", 'pouvoir': IRR['pouvoir'] + " pourrais pourrait", 'etre': IRR['etre'] + " étaient étions soient soit",
@@ -83,6 +83,9 @@ IRR.update({'aller': IRR['aller'] + " allais allait", 'pouvoir': IRR['pouvoir'] 
             'se-rappeler': "rappelle rappelles rappelez", 'se-souvenir': "souviens souvient souvenez", 'se-terminer': "termine terminent",
             'mettre': "mets met mettons mettez mis", 'naitre': "né née nés", 'vivre': "vis vit vivons vivez vécu", 'devoir': "dois doit devons devez doivent",
             'animal': "animaux", 'un': "une", 'tout': "tous toute toutes", 'se-joindre': "joins joint joignons joignez joignent"})   # se joint (볼트 scriptlink.py와 같게, 2026-12-03)
+IRR.update({'servir': "sers sert servons servez servent", 'falloir': "faut", 'posseder': "possède possèdent", 'verbal': "verbaux",
+            'connaitre': "connais connaît connaissons connaissez connaissent", 'ce': "cet", 'lorsque': "lorsqu", 'machine-distributrice': "distributrice distributrices machines", 'porte': "portes", 'repeter': "répète répètes répètent", 'envoyer': "envoie envoies envoient", 'descendre': "descends descend descendons descendez descendent", 'apprendre': "apprends apprend apprenons apprenez apprennent", 'repondre': "réponds répond répondons répondez répondent", 'ecrire': "écris écrit écrivons écrivez écrivent", 'entendre': "entends entend entendons entendez entendent"})   # 설명 노트 (볼트 scriptlink.py와 같게, 2026-12-04)
+IRR.update({'ouvrir': "ouvre ouvres ouvrez ouvrons ouvrent ouvert", 'reconnaitre': "reconnaitre reconnais reconnaît reconnaissez"})   # 12/03 Les questions
 for sid, fs in IRR.items():
     if sid in WORDS:
         for f in fs.split(): put(f, sid)

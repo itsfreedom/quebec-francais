@@ -19,7 +19,9 @@ meaning_en: "then"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Écoutez, puis répétez."
+    meaning: "듣고 나서 따라 하세요."
 theme: "Mots-outils"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 그 다음에
 
 **English** · then
+
+## 예문
+- **Écoutez, puis répétez.** — 듣고 나서 따라 하세요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

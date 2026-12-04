@@ -19,7 +19,9 @@ meaning_en: "crazy"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Tu es fou !"
+    meaning: "너 미쳤구나!"
 theme: "Adjectifs"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 미친
 
 **English** · crazy
+
+## 예문
+- **Tu es fou !** — 너 미쳤구나!
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#F|사전 F]]

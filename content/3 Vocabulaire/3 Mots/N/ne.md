@@ -19,7 +19,9 @@ meaning_en: "not (ne … pas)"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je ne parle pas anglais."
+    meaning: "나는 영어를 못 해요."
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. (ne … pas) ~아니다
 
 **English** · not (ne … pas)
+
+## 예문
+- **Je ne parle pas anglais.** — 나는 영어를 못 해요.
 
 ## 발음 · 쓰임
 모음 앞에서 n' ([[02 Élision|Élision]]) · [[01 Négation|Négation]]

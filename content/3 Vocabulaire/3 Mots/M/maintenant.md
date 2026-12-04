@@ -19,7 +19,9 @@ meaning_en: "now"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'habite à Montréal maintenant."
+    meaning: "지금은 몬트리올에 살아요."
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 지금, 이제
 
 **English** · now
+
+## 예문
+- **J'habite à Montréal maintenant.** — 지금은 몬트리올에 살아요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]

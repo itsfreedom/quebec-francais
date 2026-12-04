@@ -19,7 +19,9 @@ meaning_en: "important"
 cognate: "important"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "C'est très important."
+    meaning: "아주 중요해요."
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 중요한
 
 **English** · important · ≈ *important* (비슷한 영어 단어)
+
+## 예문
+- **C'est très important.** — 아주 중요해요.
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#I|사전 I]]

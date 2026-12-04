@@ -19,7 +19,9 @@ meaning_en: "doctor, physician"
 cognate: ""
 faux_ami: "medicine"
 forms: []
-examples: []
+examples:
+  - text: "Je vais chez le médecin."
+    meaning: "병원에 가요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -36,6 +38,9 @@ un médecin [🔊 œ̃ mɛdsɛ̃](Media/un-medecin-15034d.m4a) · les médecins 
 
 > [!warning] 가짜 친구 (faux ami) · ≠ medicine
 > 영어 medicine(약 · 의학)이 아니라 **의사**. 약은 le médicament
+
+## 예문
+- **Je vais chez le médecin.** — 병원에 가요.
 
 ## 발음 · 쓰임
 가운데 e를 거의 읽지 않아요: [mɛdsɛ̃]. 🍁 퀘벡에서는 여자 의사를 une médecin이라고도 해요

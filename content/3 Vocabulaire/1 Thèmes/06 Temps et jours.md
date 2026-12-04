@@ -38,15 +38,19 @@ aliases: [시간·날, 날짜 말하는 법, Dates et jours, 날짜, 요일, 생
 | [[après-demain]] | [🔊 apʁɛdəmɛ̃](Media/apres-demain-d12610.m4a) | 모레 |
 | [[après-midi\|un après-midi]] | [🔊 œ̃n‿apʁɛmidi](Media/un-apres-midi-d031bb.m4a) | 오후 |
 | [[aujourd'hui]] | [🔊 oʒuʁdɥi](Media/aujourd-hui-874ced.m4a) | 오늘 |
+| [[automne\|un automne]] | [🔊 œ̃n‿otɔn](Media/un-automne-dfca4d.m4a) | 가을 · *autumn* |
 | [[avant-hier]] | [🔊 avɑ̃tjɛʁ](Media/avant-hier-b20963.m4a) | 그저께 |
 | [[avril]] | [🔊 avʁil](Media/avril-c7e55c.m4a) | 4월 · *April* |
 | [[décembre]] | [🔊 desɑ̃bʁ](Media/decembre-6a671d.m4a) | 12월 · *December* |
 | [[demain]] | [🔊 dəmɛ̃](Media/demain-2fdb30.m4a) | 내일 |
 | [[dimanche\|le dimanche]] | [🔊 lə dimɑ̃ʃ](Media/le-dimanche-699482.m4a) | 일요일 |
+| [[été\|un été]] | [🔊 œ̃n‿ete](Media/un-ete-4ed1d9.m4a) | 여름 |
 | [[fête\|une fête]] | [🔊 yn fɛt](Media/une-fete-3f317c.m4a) | 파티, 축제 · 🍁 생일 (ma date de fête) |
 | [[février]] | [🔊 fevʁije](Media/fevrier-c83e04.m4a) | 2월 · *February* |
+| [[fin de semaine\|une fin de semaine]] | [🔊 yn fɛ̃ d(ə) səmɛn](Media/une-fin-de-semaine-1e3c9e.m4a) | 주말 (퀘벡 말) |
 | [[futur\|un futur]] | [🔊 œ̃ fytyʁ](Media/un-futur-a7a19f.m4a) | 미래, (문법) 미래 시제 (futur proche 가까운 미래) · *future* |
 | [[hier]] | [🔊 jɛʁ](Media/hier-240723.m4a) | 어제 |
+| [[hiver\|un hiver]] | [🔊 œ̃n‿ivɛʁ](Media/un-hiver-835bac.m4a) | 겨울 |
 | [[horaire\|un horaire]] | [🔊 œ̃n‿ɔʁɛʁ](Media/un-horaire-270fd3.m4a) | 시간표, (문 여는) 시간 |
 | [[janvier]] | [🔊 ʒɑ̃vje](Media/janvier-76951e.m4a) | 1월 · *January* |
 | [[jeudi\|le jeudi]] | [🔊 lə ʒødi](Media/le-jeudi-602d7a.m4a) | 목요일 |
@@ -68,9 +72,13 @@ aliases: [시간·날, 날짜 말하는 법, Dates et jours, 날짜, 요일, 생
 | [[octobre]] | [🔊 ɔktɔbʁ](Media/octobre-e13b12.m4a) | 10월 · *October* |
 | [[pause\|une pause]] | [🔊 yn poz](Media/une-pause-82cb23.m4a) | 쉬는 시간 |
 | [[période\|une période]] | [🔊 yn peʁjɔd](Media/une-periode-00a950.m4a) | 기간 · *period* |
+| [[printemps\|un printemps]] | [🔊 œ̃ pʁɛ̃tɑ̃](Media/un-printemps-5854ab.m4a) | 봄 |
 | [[retard\|le retard]] | [🔊 lə ʁətaʁ](Media/le-retard-7b6551.m4a) | 늦음 (en retard: 늦은) |
+| [[saison\|une saison]] | [🔊 yn sɛzɔ̃](Media/une-saison-f47038.m4a) | 계절 · *season* |
 | [[samedi\|le samedi]] | [🔊 lə samdi](Media/le-samedi-d88e59.m4a) | 토요일 |
 | [[semaine\|une semaine]] | [🔊 yn səmɛn](Media/une-semaine-c5f117.m4a) | 주, 일주일 |
 | [[septembre]] | [🔊 sɛptɑ̃bʁ](Media/septembre-b18a3a.m4a) | 9월 · *September* |
+| [[soir\|un soir]] | [🔊 œ̃ swaʁ](Media/un-soir-5cdffb.m4a) | 저녁 |
 | [[temps\|le temps]] | [🔊 lə tɑ̃](Media/le-temps-802f4b.m4a) | 시간, 날씨 |
 | [[vendredi\|le vendredi]] | [🔊 lə vɑ̃dʁədi](Media/le-vendredi-a8ed86.m4a) | 금요일 |
+| [[week-end\|un week-end]] | [🔊 œ̃ wikɛnd](Media/un-week-end-867002.m4a) | 주말 · *weekend* |

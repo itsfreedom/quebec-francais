@@ -23,7 +23,9 @@ forms:
     meaning: "당신은 ~해야 한다"
     ipa: "vu dəve"
     pron_native: "부 드베"
-examples: []
+examples:
+  - text: "Vous devez remplir le formulaire."
+    meaning: "신청서를 채워야 해요."
 theme: "Verbes"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ aliases: []
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | vous devez | [🔊 vu dəve](Media/vous-devez-1ebc48.m4a) | 당신은 ~해야 한다 |
+
+## 예문
+- **Vous devez remplir le formulaire.** — 신청서를 채워야 해요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

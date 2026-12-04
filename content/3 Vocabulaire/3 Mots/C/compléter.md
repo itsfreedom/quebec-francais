@@ -23,7 +23,9 @@ forms:
     meaning: "채우세요"
     ipa: "kɔ̃plete"
     pron_native: "꽁쁠레떼"
-examples: []
+examples:
+  - text: "Complétez la fiche."
+    meaning: "카드를 채우세요."
 theme: "Consignes"
 origin: "class"
 tags: [francisation, word]
@@ -44,6 +46,9 @@ aliases: ["completer"]
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | complétez | [🔊 kɔ̃plete](Media/completez-338dae.m4a) | 채우세요 |
+
+## 예문
+- **Complétez la fiche.** — 카드를 채우세요.
 
 ## 발음 · 쓰임
 명령형 → [[04 Impératif|Impératif]]

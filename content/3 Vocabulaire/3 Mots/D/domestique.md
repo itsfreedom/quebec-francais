@@ -19,7 +19,9 @@ meaning_en: "domestic"
 cognate: "domestic"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Avez-vous un animal domestique ?"
+    meaning: "반려동물이 있으세요?"
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 집에서 기르는 (un animal domestique: 반려동물)
 
 **English** · domestic · ≈ *domestic* (비슷한 영어 단어)
+
+## 예문
+- **Avez-vous un animal domestique ?** — 반려동물이 있으세요?
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

@@ -35,8 +35,9 @@ def fix_common(t):
     t=re.sub(r'(\[\[\d{8}_[^\]|]+)_글자(\.pdf)',r'\1\2',t)   # 글자로 다시 만든 PDF도 원래 이름으로 (아래 run())
     return site_audio(t)
 DLG={'01 Se présenter':'03 Se présenter','02 Au secrétariat':'04 Identité','03 Au centre sportif':'04 Identité','00 Dialogues':''}   # Cours 순서가 바뀌면 같이 (theme.py ORDER)
-EXPL=['20261123 Salutations en québécois']   # 사이트에 올리는 설명 노트 (볼트 5 Cours/설명) — 검토가 끝나면 이름을 더해요
-TEACHER=re.compile(r'(\d{8})_(?:Isabelle|YiLing)_')   # 수업 자료 파일 이름의 선생님 이름
+EXPLP={os.path.basename(f)[:-3]:f for f in glob.glob(f'{V}/5 Cours/설명/**/*.md',recursive=True)}; EXPL=sorted(EXPLP)   # 설명/<선생님>/ 폴더 (2026-12-04)   # 사이트에 올리는 설명 노트 (볼트 5 Cours/설명) — 전부 (2026-12-04 사용자: 올린 걸 보고 고칠게요)
+TEACHER=re.compile(r'(\d{8})_(?:Isabelle|YiLing)_')
+TEACHER_HEAD={'Isabelle':'Cours A','Yi-ling':'Cours B','Yiling':'Cours B'}   # 사이트 Documents 표 제목: 볼트 선생님 이름 → 사이트에 보일 이름 (비어 있으면 그대로)   # 수업 자료 파일 이름의 선생님 이름
 def run():
     shutil.rmtree(Q,ignore_errors=True); os.makedirs(Q)
     for folder in ['1 Grammaire','3 Vocabulaire','4 Phonétique','6 Agir pour interagir']:   # 2 Dialogues는 안 보내요: 대화는 Cours 주제 페이지 대화 칸에 (2026-11-29)   # 6: 교재 정리 (md만, 묶음 PDF는 안 올려요)
@@ -72,13 +73,14 @@ def run():
     # 설명 노트 (볼트 5 Cours/설명, 손으로 쓴 노트) → 사이트 Cours/Documents/ (Documents 표 다음, 2026-12-03): 검토를 마친 것만 EXPL 목록으로 올려요
     expl=[]
     for name in EXPL:
-        p=f'{V}/5 Cours/설명/{name}.md'; t=open(p).read()
+        p=EXPLP[name]; t=open(p).read()
         for a_,b_ in NAME: t=t.replace(a_,b_)
         t=re.sub(r'(?m)^.*\[\[[^\]]*_정답[^\]]*\]\].*\n?','',t)
         for pdf in re.findall(r'\[\[([^\]|]+\.(?:pdf|pptx))',t):   # 수업 자료: 주제 페이지와 같은 Cours/자료/ (글자 PDF가 있으면 그것)
             pn=pdf.replace('_글자.pdf','.pdf'); src=glob.glob(f'{V}/5 Cours/자료/*/{glob.escape(pn[:-4])}_글자.pdf') or glob.glob(f'{V}/5 Cours/자료/*/{glob.escape(pn)}')
             assert src, f'자료 파일이 없어요: {pdf}'
             shutil.copy(src[0],f'{Q}/Cours/자료/{pn}')
+        t=re.sub(r'\[\[[^\]|]+\.docx\\?\|([^\]]+)\]\]',r'\1 (프린트)',t)   # 선생님 원본 .docx는 사이트에 안 올려요 (글자만, 2026-12-04)
         for f,_ in themes: t=re.sub(r'\[\['+re.escape(f)+r'(?=[\]|#])',(f'[[{f}' if f=='Documents' else f'[[Cours/Thèmes/{f}'),t)   # 주제 링크는 경로를 붙여요 (단어 주제 노트와 이름이 겹칠 수 있어서)
         t=TEACHER.sub(r'\1_',t)
         m=re.search(r'(?m)^title:\s*"?(.*?)"?\s*$',t); title=m.group(1) if m else name[9:]
@@ -91,11 +93,10 @@ def run():
     if pdfs: subprocess.run(['uv','run','-q','--no-project','--python','>=3.12','--with','pymupdf','python3',os.path.join(os.path.dirname(os.path.abspath(__file__)),'redact.py')]+pdfs,check=True)
     idx='---\ntitle: 퀘벡 불어 노트\n---\n\n몬트리올에서 정부 불어 과정(Francisation)을 들으며 매일 정리하는 노트예요. 🔊 발음기호를 누르면 캐나다 프랑스어 음성으로 들을 수 있어요.\n\n## 📅 수업 (주제별)\n'
     open(f'{Q}/Cours/index.md','w').write('---\ntitle: "Cours"\n---\n\n- [[00 Cours|Thèmes]] — 주제별 수업 내용\n- [[Documents|Documents]] — 수업 자료 · 설명 노트\n')   # 폴더 첫 화면 (자료 폴더는 빼요)
-    if expl and os.path.exists(f'{Q}/Cours/Documents/Documents.md'):   # 수업 자료 한눈에: 설명 노트가 있는 자료 줄에 링크
+    if expl and os.path.exists(f'{Q}/Cours/Documents/Documents.md'):   # 수업 자료 한눈에: 볼트 표의 설명 칸(📝) 링크 → 사이트 Cours/Documents/<설명 노트> (2026-12-04: 볼트 documents.py가 설명 칸을 만들어요)
         d=open(f'{Q}/Cours/Documents/Documents.md').read()
-        for n,t,stems in expl:
-            for st in stems:
-                d=re.sub(r'(?m)^(\|[^\n]*\[\['+re.escape(st)+r'\.pdf[^\n]*?)\s*\|\s*$',lambda m,n=n:m.group(1)+f' · [[Cours/Documents/{n}\\|📝 Explication]] |',d,count=1)
+        for n,_,_ in expl: d=d.replace(f'[[{n}\\|📝',f'[[Cours/Documents/{n}\\|📝')
+        for a_,b_ in TEACHER_HEAD.items(): d=re.sub(r'(?m)^## '+re.escape(a_)+r'$','## '+b_,d)   # 선생님 표 제목
         open(f'{Q}/Cours/Documents/Documents.md','w').write(d)
     themes.sort(key=lambda x:x[0]!='Documents')   # 수업 자료 한눈에가 맨 위 (볼트 notes/documents.py, 2026-12-02)
     for f,t in themes: idx+=(f'- [[Documents|{t}]]\n' if f=='Documents' else f'- [[Cours/Thèmes/{f}|{t}]]\n')   # Documents 는 tidy가 Cours/Documents/index 로   # 경로를 붙여요: 같은 이름 노트(4 Phonétique/…/01 Alphabet)와 안 헷갈리게
@@ -113,7 +114,10 @@ def run():
     for p in glob.glob(f'{Q}/**/*.md',recursive=True): used|=set(re.findall(r'Media/([^)\s]+\.m4a)',open(p).read()))
     have={os.path.basename(a) for a in glob.glob(f'{Q}/Media/*.m4a')}
     print('audio linked',len(used),'missing',len(used-have))
-    leak=[p for p in glob.glob(f'{Q}/**/*.md',recursive=True) if (re.search(r'junhyung|준형|\bkye\b|계준형',open(p).read(),re.I) or TEACHER.search(open(p).read()))]
+    for p in glob.glob(f'{Q}/**/*.md',recursive=True):   # 본문 속 선생님 이름 빼기 (2026-12-04: 설명 노트 source 칸 '이링 선생님 프린트' 등). 표 제목은 TEACHER_HEAD
+        s=open(p).read(); s2=re.sub(r'(?:이링|이사벨) 선생님','선생님',s); s2=re.sub(r' (?:이링|이사벨)(?=[)\]])','',s2); s2=re.sub(r' ?\[\[[^\]|]*\|(?:이링|이사벨)\]\]','',s2)
+        if s2!=s: open(p,'w').write(s2)
+    leak=[p for p in glob.glob(f'{Q}/**/*.md',recursive=True) if (re.search(r'junhyung|준형|\bkye\b|계준형|isabelle|yi-?ling',open(p).read(),re.I) or TEACHER.search(open(p).read()))]
     print('pages',len(glob.glob(f'{Q}/**/*.md',recursive=True)),'leaks',leak)
 if __name__=='__main__':
     run()

@@ -19,7 +19,9 @@ meaning_en: "time, weather"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je n'ai pas le temps."
+    meaning: "시간이 없어요."
 theme: "Temps et jours"
 origin: "class"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ aliases: ["le temps"]
 2. 날씨
 
 **English** · time, weather
+
+## 예문
+- **Je n'ai pas le temps.** — 시간이 없어요.
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#T|사전 T]]

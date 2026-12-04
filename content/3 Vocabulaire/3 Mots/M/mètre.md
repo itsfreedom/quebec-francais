@@ -19,7 +19,9 @@ meaning_en: "metre"
 cognate: "metre"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je mesure un mètre soixante-neuf."
+    meaning: "키가 1미터 69예요."
 theme: "Nombres"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un mètre [🔊 œ̃ mɛtʁ](Media/un-metre-ab5d8e.m4a) · les mètres [🔊 le 
 1. 미터 (1 m 69 = un mètre soixante-neuf)
 
 **English** · metre · ≈ *metre* (비슷한 영어 단어)
+
+## 예문
+- **Je mesure un mètre soixante-neuf.** — 키가 1미터 69예요.
 
 ---
 📂 주제: [[05 Nombres|Nombres]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]

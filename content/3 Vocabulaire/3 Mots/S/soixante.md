@@ -19,7 +19,9 @@ meaning_en: "sixty"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Mon père a soixante ans."
+    meaning: "우리 아버지는 예순 살이에요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 60
 
 **English** · sixty
+
+## 예문
+- **Mon père a soixante ans.** — 우리 아버지는 예순 살이에요.
 
 ## 발음 · 쓰임
 x = [s]

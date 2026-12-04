@@ -19,7 +19,11 @@ meaning_en: "word"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Répétez le mot."
+    meaning: "단어를 따라 하세요."
+  - text: "Je ne connais pas ce mot."
+    meaning: "이 단어를 몰라요."
 theme: "Consignes"
 origin: "class"
 tags: [francisation, word]
@@ -34,6 +38,10 @@ un mot [🔊 œ̃ mo](Media/un-mot-2a774c.m4a) · les mots [🔊 le mo](Media/le
 2. 낱말
 
 **English** · word
+
+## 예문
+- **Répétez le mot.** — 단어를 따라 하세요.
+- **Je ne connais pas ce mot.** — 이 단어를 몰라요.
 
 ## 발음 · 쓰임
 끝 t 묵음 ([[02 Lettres muettes|Lettres muettes]])

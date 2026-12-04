@@ -19,7 +19,9 @@ meaning_en: "happy"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je suis heureux à Montréal."
+    meaning: "나는 몬트리올에서 행복해요."
 theme: "Adjectifs"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 행복한
 
 **English** · happy
+
+## 예문
+- **Je suis heureux à Montréal.** — 나는 몬트리올에서 행복해요.
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#H|사전 H]]

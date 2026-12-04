@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "avec un dessin ou un mot"
-    meaning: "그림이나 단어로"
+  - text: "Répondez avec un dessin ou un mot."
+    meaning: "그림이나 단어로 대답하세요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ un dessin [🔊 œ̃ desɛ̃](Media/un-dessin-85adaa.m4a) · les dessins [🔊 l
 **English** · drawing
 
 ## 예문
-- **avec un dessin ou un mot** — 그림이나 단어로
+- **Répondez avec un dessin ou un mot.** — 그림이나 단어로 대답하세요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

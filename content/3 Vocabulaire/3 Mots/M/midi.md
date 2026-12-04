@@ -19,7 +19,9 @@ meaning_en: "noon"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "On mange à midi."
+    meaning: "정오에 밥 먹어요."
 theme: "Temps et jours"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["le midi"]
 1. 정오, 낮 12시
 
 **English** · noon
+
+## 예문
+- **On mange à midi.** — 정오에 밥 먹어요.
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]

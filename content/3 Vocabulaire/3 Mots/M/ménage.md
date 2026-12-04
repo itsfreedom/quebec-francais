@@ -19,7 +19,9 @@ meaning_en: "housework"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je fais le ménage le samedi."
+    meaning: "토요일에 청소를 해요."
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["menage", "le ménage"]
 1. 집안 청소 (faire le ménage: 청소하다)
 
 **English** · housework
+
+## 예문
+- **Je fais le ménage le samedi.** — 토요일에 청소를 해요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]

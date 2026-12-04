@@ -20,8 +20,8 @@ cognate: "gym"
 faux_ami: ""
 forms: []
 examples:
-  - text: "m'abonner au gym"
-    meaning: "헬스장 등록하기"
+  - text: "Je veux m'abonner au gym."
+    meaning: "헬스장에 등록하고 싶어요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: ["le gym"]
 **English** · gym · ≈ *gym* (비슷한 영어 단어)
 
 ## 예문
-- **m'abonner au gym** — 헬스장 등록하기
+- **Je veux m'abonner au gym.** — 헬스장에 등록하고 싶어요.
 
 ## 발음 · 쓰임
 🍁 퀘벡에서는 le gym

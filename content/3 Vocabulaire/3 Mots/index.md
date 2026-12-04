@@ -5,31 +5,40 @@ section: vocabulaire
 tags: [francisation, vocabulaire, moc]
 aliases: [사전, 단어 색인, 알파벳순]
 ---
-[[#A]] · [[#B]] · [[#C]] · [[#D]] · [[#E]] · [[#F]] · [[#G]] · [[#H]] · [[#I]] · [[#J]] · [[#K]] · [[#L]] · [[#M]] · [[#N]] · [[#O]] · [[#P]] · [[#Q]] · [[#R]] · [[#S]] · [[#T]] · [[#U]] · [[#V]] · [[#Y]] · [[#Z]]
+[[#A]] · [[#B]] · [[#C]] · [[#D]] · [[#E]] · [[#F]] · [[#G]] · [[#H]] · [[#I]] · [[#J]] · [[#K]] · [[#L]] · [[#M]] · [[#N]] · [[#O]] · [[#P]] · [[#Q]] · [[#R]] · [[#S]] · [[#T]] · [[#U]] · [[#V]] · [[#W]] · [[#Y]] · [[#Z]]
 
 ## A
 - [[à]] — ~에, ~에서, ~로
 - [[abonnement|l'abonnement]] — 정기 회원권, 구독
+- [[abréviation|une abréviation]] — 줄임말
 - [[absence|l'absence]] — 결석, 자리에 없음
+- [[absolument]] — 물론이죠, 완전히
+- [[accent|un accent]] — (글자 위) 악센트 표시 (é è ê), 말투, 억양 (accent québécois)
 - [[accueil|l'accueil]] — 안내 데스크, 맞이하기
 - [[accueillir]] — 맞이하다, 맞아들이다
 - [[acteur|l'acteur]] — 배우
 - [[activité|l'activité]] — 활동
 - [[actuel]] — 현재의
+- [[adjectif|un adjectif]] — 형용사
 - [[adorable]] — 사랑스러운, 귀여운
 - [[adresse|l'adresse]] — 주소
 - [[afghan]] — 아프가니스탄 사람
 - [[âge|l'âge]] — 나이
+- [[agent|un agent]] — 직원, 중개인, 요원
 - [[agent immobilier|l'agent immobilier]] — 부동산 중개인
 - [[agneau|l'agneau]] — 어린 양, 양고기
 - [[aide|l'aide]] — 도움
 - [[aider]] — 돕다
+- [[aigu]] — (악센트) 테귀 é
+- [[ailleurs]] — 다른 곳에서
 - [[aimer]] — 좋아하다, 사랑하다
+- [[air|l'air]] — 공기, 하늘
 - [[algérien]] — 알제리 사람
 - [[allemand]] — 독일 사람, 독일어
 - [[aller]] — 가다
 - [[allo]] — 여보세요, 안녕 (퀘벡 일상 인사)
 - [[alors]] — 그럼, 자
+- [[alphabet|un alphabet]] — 알파벳
 - [[américain]] — 미국 사람
 - [[ami|l'ami]] — 친구
 - [[amphithéâtre|un amphithéâtre]] — 강당, 계단식 강의실
@@ -43,28 +52,39 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[annuel]] — 매년의, 연간
 - [[août]] — 8월
 - [[appartement|l'appartement]] — 아파트 (한 세대), 집 호수
+- [[appellation|une appellation]] — 이름, 부르는 말
 - [[apporter]] — 가져오다
+- [[apprenant|un apprenant]] — 배우는 사람, 학습자
 - [[apprendre]] — 배우다
+- [[après]] — ~ 뒤에, ~ 후에
 - [[après-demain]] — 모레
 - [[après-midi|l'après-midi]] — 오후
+- [[aquarelle|l'aquarelle]] — 수채화
 - [[arabe|l'arabe]] — 아랍어
 - [[argentin]] — 아르헨티나 사람
+- [[arobas|l'arobas]] — 골뱅이 기호 @
 - [[arrêter]] — 그만두다, 멈추다
+- [[arrivée|une arrivée]] — 도착
 - [[arriver]] — 도착하다, 오다
 - [[arrondissement|l'arrondissement]] — (도시의) 구, 행정 구역
+- [[article|un article]] — 관사, 기사
 - [[artiste|l'artiste]] — 예술가
 - [[ascenseur|l'ascenseur]] — 엘리베이터
 - [[associer]] — 연결하다, 짝짓다
 - [[attendre]] — 기다리다
+- [[attention|l'attention]] — 주의 (Attention ! 조심!)
 - [[au moins]] — 적어도, 최소한
 - [[au revoir]] — 안녕히 가세요, 안녕히 계세요
 - [[au-dessus]] — 위쪽에 (au-dessus de: ~ 위쪽에, 닿지 않고)
+- [[audio]] — 소리의, 오디오
 - [[aujourd'hui]] — 오늘
 - [[aussi]] — ~도, 또한
 - [[Australie|l'Australie]] — 호주
 - [[auto|l'auto]] — 자동차
 - [[autobus|l'autobus]] — 버스
+- [[automne|l'automne]] — 가을
 - [[autre]] — 다른
+- [[autrement]] — 다르게 (autrement dit 다시 말해)
 - [[avant]] — ~ 전에, ~ 앞에
 - [[avant-hier]] — 그저께
 - [[avec]] — ~와 함께
@@ -77,12 +97,15 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[bac|le bac]] — 🍁 학사 과정 (대학)
 - [[banc|le banc]] — 벤치
 - [[baragouiner]] — (외국어를) 서툴게 하다
+- [[base|une base]] — 기초, 바탕
 - [[bateau|le bateau]] — 배
 - [[beau]] — 아름다운, 멋진
 - [[beaucoup]] — 많이
+- [[bébé|un bébé]] — 아기
 - [[belge]] — 벨기에 사람
 - [[bengali|le bengali]] — 벵골어
 - [[Bénin|le Bénin]] — 베냉
+- [[besoin|un besoin]] — 필요
 - [[bibliothèque|une bibliothèque]] — 도서관
 - [[bien]] — 잘, 좋게
 - [[bien sûr]] — 물론이죠
@@ -100,7 +123,10 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[bosniaque]] — 보스니아 사람
 - [[boulanger|le boulanger]] — 제빵사, 빵집 주인
 - [[boulevard|le boulevard]] — 대로, 큰길
+- [[boulevard|le boulevard]] — 큰길, 대로 (줄임 boul.)
 - [[bout|le bout]] — 끝 (au bout de: ~ 끝에)
+- [[bouteille|une bouteille]] — 병
+- [[bulle|une bulle]] — 말풍선, 거품
 - [[bureau|le bureau]] — 사무실, 책상
 - [[bureau de poste|le bureau de poste]] — 우체국
 
@@ -109,29 +135,45 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[cafétéria|une cafétéria]] — 카페테리아, 구내식당
 - [[caissier|le caissier]] — 계산원
 - [[calme]] — 차분한, 조용한
+- [[camarade|le/la camarade]] — 친구, 동료 (camarade de classe 반 친구)
 - [[Canada|le Canada]] — 캐나다
 - [[canadien]] — 캐나다 사람, 캐나다의
+- [[capable]] — ~할 수 있는
 - [[capitale|la capitale]] — 수도
+- [[capsule|une capsule]] — 짧은 영상, 짧은 설명 (capsule vidéo)
+- [[caractère|un caractère]] — 글자, 문자, 성격
+- [[carte|une carte]] — 카드, 지도
 - [[casier|un casier]] — 사물함
 - [[ce]] — 이것, 그것
+- [[cédille|une cédille]] — 세디유 ç
 - [[célébrant|un célébrant]] — 주례 (결혼식을 진행하는 사람)
 - [[célibataire]] — 미혼의, 싱글
 - [[cellulaire|le cellulaire]] — 휴대전화
 - [[cent]] — 100
 - [[centre|le centre]] — 센터, 중심
+- [[certain]] — 어떤 (certains 몇몇), 확실한
 - [[ces]] — 이, 그 (복수)
 - [[cette]] — 이, 그 (여성)
+- [[chacun]] — 각자, 하나하나
 - [[chaîne|la chaîne]] — (TV · 유튜브) 채널, 사슬
+- [[chance|la chance]] — 운, 행운
 - [[changement|le changement]] — 변화, 바뀜
+- [[chanson|une chanson]] — 노래
 - [[chanter]] — 노래하다
 - [[chanteur|le chanteur]] — 가수
+- [[chapeau|un chapeau]] — 모자
 - [[chaque]] — 각각의, ~마다
+- [[chat|un chat]] — 고양이
 - [[chatte|la chatte]] — 암고양이
+- [[chaud|le chaud]] — 더위
 - [[chaussure|la chaussure]] — 신발
+- [[chef|un chef]] — 주방장 (chef cuisinier), 우두머리
 - [[chemin|le chemin]] — 길, 경로
+- [[chemin|le chemin]] — 길 (줄임 ch.)
 - [[chercher]] — 찾다
 - [[chercheur|le chercheur]] — 연구원
 - [[chéri]] — 사랑하는 (Chérie ! 자기야!)
+- [[chien|un chien]] — 개
 - [[chiffre|le chiffre]] — 숫자 (0~9 한 자리)
 - [[Chili|le Chili]] — 칠레
 - [[Chine|la Chine]] — 중국
@@ -141,14 +183,17 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[choisir]] — 고르다
 - [[chose|la chose]] — 것, 일
 - [[chum|le chum]] — 남자친구 (퀘벡), 친구
+- [[cinéaste|le/la cinéaste]] — 영화감독, 영화인
 - [[cinq]] — 5
 - [[cinquante]] — 50
 - [[cinquantième]] — 쉰 번째의
 - [[cinquième]] — 다섯 번째의
+- [[circonflexe]] — (악센트) 시르콩플렉스 ê
 - [[citoyenneté|la citoyenneté]] — 시민권
 - [[civil]] — 민간의, 민법상의 (mariage civil 민법상 결혼)
 - [[classe|la classe]] — 반, 교실, 수업
 - [[classer]] — 분류하다, 나누다
+- [[clé|une clé]] — 열쇠
 - [[cliquer]] — 클릭하다
 - [[cocher]] — 체크 표시하다 (✓)
 - [[code postal|le code postal]] — 우편번호
@@ -161,21 +206,36 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[comme]] — ~처럼, ~듯이
 - [[commencer]] — 시작하다
 - [[comment]] — 어떻게
+- [[commercial]] — 상업의 (a commercial: @)
+- [[communautaire]] — 지역 사회의 (centre communautaire 주민 센터)
+- [[communiquer]] — 소통하다
+- [[comparer]] — 비교하다
+- [[complet]] — 완전한, 전부의
 - [[compléter]] — 채우다, 완성하다
 - [[composé]] — 복합의, 합쳐진 (passé composé 복합 과거)
+- [[composer]] — 이루다, 만들다 (être composé de ~로 되어 있다), (번호를) 누르다
 - [[comprendre]] — 이해하다
 - [[comptable|le/la comptable]] — 회계사
 - [[compter]] — 세다, 숫자를 세다
 - [[concours|le concours]] — (선발) 시험, 대회
+- [[congé|un congé]] — 휴가, 작별 (prendre congé 작별 인사하다)
 - [[congolais]] — 콩고 사람
 - [[conjoint|le conjoint]] — 배우자
+- [[conjugaison|une conjugaison]] — (동사) 활용
+- [[conjuguer]] — (동사를) 활용하다
+- [[connaître]] — 알다 (사람 · 장소 · 낱말)
 - [[consonne|la consonne]] — 자음
+- [[construire]] — 만들다, 짓다
+- [[contacter]] — 연락하다
+- [[content]] — 기쁜, 만족한
 - [[continuer]] — 계속하다, 계속 가다
 - [[conversation|la conversation]] — 대화
 - [[coordonnées|les coordonnées]] — 연락처 (주소 · 전화번호 · 이메일)
 - [[Corée|la Corée]] — 한국
 - [[coréen]] — 한국 사람, 한국어
+- [[correctement]] — 바르게
 - [[correspondance|une correspondance]] — 대응, 연결 (교재 쪽 안내)
+- [[correspondant]] — 알맞은, 해당하는
 - [[corridor|un corridor]] — 복도 (🍁 퀘벡에서 자주)
 - [[côté|le côté]] — 옆, 쪽 (à côté de: ~ 옆에)
 - [[coucou]] — 안녕! (아주 친한 사이)
@@ -188,6 +248,8 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[créateur|le créateur]] — 창작자, 디자이너
 - [[cubain]] — 쿠바 사람
 - [[cuisinier|le cuisinier]] — 요리사
+- [[culture|la culture]] — 문화
+- [[cursive|la cursive]] — 필기체, 흘림체
 
 ## D
 - [[dactylo|le/la dactylo]] — 타자수 (옛 직업)
@@ -196,29 +258,43 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[danseur|le danseur]] — 무용수, 댄서
 - [[date|la date]] — 날짜
 - [[de]] — ~에서 (출신), ~의
+- [[débutant|un débutant]] — 초보자
 - [[débuter]] — 시작하다
 - [[décembre]] — 12월
+- [[défi|un défi]] — 도전
 - [[définir]] — 정의하다 (se définir: 자기를 ~라고 말하다)
 - [[déjà]] — 이미, 벌써 (… déjà? 뭐였더라?)
 - [[demain]] — 내일
+- [[demander]] — 묻다, 부탁하다
 - [[demi]] — 반 (quatre ans et demi: 4살 반)
 - [[dent|la dent]] — 이, 치아
 - [[dentiste|le/la dentiste]] — 치과의사
+- [[départ|un départ]] — 출발, 떠남
 - [[dépendre]] — ~에 달려 있다
 - [[depuis]] — ~부터, ~ 이후로, ~ 전부터
 - [[dernier]] — 마지막의
 - [[derrière]] — ~ 뒤에
 - [[descendre]] — 내려가다
+- [[description|une description]] — 묘사, 설명
+- [[désigner]] — 가리키다, 뜻하다
 - [[dessin|un dessin]] — 그림
+- [[dessous]] — 아래에 (ci-dessous 아래의)
+- [[déterminant|un déterminant]] — 한정사 (관사 등)
 - [[deux]] — 2
 - [[deuxième]] — 두 번째의
 - [[devant]] — ~ 앞에
 - [[développeur|le développeur]] — (웹·앱) 개발자
 - [[devoir]] — ~해야 한다
 - [[dialogue|le dialogue]] — 대화, 대화문
+- [[différence|une différence]] — 차이
+- [[différent]] — 다른
+- [[difficulté|une difficulté]] — 어려움
 - [[dimanche|le dimanche]] — 일요일
 - [[dire]] — 말하다
 - [[directeur|le directeur]] — (회사·학교) 원장, 책임자
+- [[direction|une direction]] — 방향, 길 안내
+- [[distinction|une distinction]] — 구분
+- [[distinguer]] — 구별하다
 - [[divorcé]] — 이혼한
 - [[divorce|un divorce]] — 이혼
 - [[dix]] — 10
@@ -227,6 +303,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[domestique]] — 집에서 기르는 (un animal domestique: 반려동물)
 - [[domicile|le domicile]] — 집, 주거지
 - [[donc]] — 그러니까, 그래서
+- [[donner]] — 주다, (정보를) 말하다, 알려 주다
 - [[dormir]] — 자다
 - [[douze]] — 12
 - [[droite|la droite]] — 오른쪽 (à droite: 오른쪽에)
@@ -242,19 +319,26 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[écrivain|l'écrivain]] — 작가
 - [[édifice|l'édifice]] — 건물
 - [[Égypte|l'Égypte]] — 이집트
+- [[élément|un élément]] — 요소
 - [[élève|l'élève]] — 학생 (수업 듣는 사람)
 - [[elle]] — 그녀는
 - [[elles]] — 그녀들은, 그것들은 (여성 복수)
+- [[émotion|une émotion]] — 감정
 - [[en]] — ~에(서), ~로 (언어 · 달)
 - [[en face]] — 맞은편에 (en face de: ~ 맞은편에)
+- [[encercler]] — 동그라미 치다
+- [[enchaînement|un enchaînement]] — 앙셴망 (끝 자음을 다음 모음에 붙여 읽기)
 - [[enchanté]] — 만나서 반가워요
 - [[encore]] — 아직, 또
+- [[endroit|un endroit]] — 곳, 자리
 - [[enfant|l'enfant]] — 아이, 자녀
 - [[enquête|la enquête]] — 설문 조사, 조사
+- [[enregistrement|un enregistrement]] — 녹음
 - [[enregistrer]] — 녹음하다, 저장하다
 - [[enseigner]] — 가르치다
 - [[ensemble]] — 함께, 같이
 - [[ensuite]] — 그다음에
+- [[entendre]] — 듣다, 들리다
 - [[entre]] — ~ 사이에
 - [[entrée|une entrée]] — 입구
 - [[entrer]] — 들어가다, 들어오다
@@ -264,12 +348,19 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[épisode|un épisode]] — (교재 · 드라마의) 회, 에피소드
 - [[équipe|l'équipe]] — 팀, 조
 - [[Érythrée|l'Érythrée]] — 에리트레아
+- [[érythréen]] — 에리트레아 사람
 - [[escalier|l'escalier]] — 계단
 - [[espagnol|l'espagnol]] — 스페인어
+- [[essayer]] — 해 보다
+- [[essentiel]] — 아주 중요한, 꼭 필요한
 - [[et]] — 그리고
+- [[établissement|un établissement]] — 기관, 건물 (학교 · 회사 등)
 - [[étage|l'étage]] — 층
+- [[état|un état]] — 상태
 - [[état civil|l'état civil]] — 혼인 상태 (결혼 여부)
 - [[États-Unis|les États-Unis]] — 미국
+- [[été|l'été]] — 여름
+- [[éthiopien]] — 에티오피아 사람
 - [[être]] — ~이다, 있다
 - [[étudiant|l'étudiant]] — 학생 (대학생)
 - [[exactement]] — 정확히, 맞아요
@@ -277,6 +368,11 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[exception|l'exception]] — 예외
 - [[excuser]] — 용서하다 (Excusez-moi: 실례합니다)
 - [[exemple|l'exemple]] — 예, 보기
+- [[exercice|un exercice]] — 연습 문제
+- [[expérience|une expérience]] — 경험, 경력
+- [[explorer]] — 둘러보다, 탐험하다
+- [[expression|une expression]] — 표현
+- [[exprimer]] — 나타내다, 표현하다
 - [[extincteur|un extincteur]] — 소화기
 
 ## F
@@ -286,8 +382,11 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[faim|la faim]] — 배고픔
 - [[faire]] — 하다, 만들다
 - [[falloir]] — ~해야 하다 (il faut)
+- [[falloir]] — ~해야 한다 (il faut)
+- [[familial]] — 가족의
 - [[familier]] — 친숙한, 격식 없는 (말투)
 - [[famille|la famille]] — 가족
+- [[fatigué]] — 피곤한
 - [[femelle|la femelle]] — 암컷
 - [[féminin]] — 여성의
 - [[femme|la femme]] — 여자, 아내
@@ -298,19 +397,26 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[fiche|la fiche]] — 카드, 서식
 - [[fille|la fille]] — 딸, 소녀
 - [[fin|la fin]] — 끝
+- [[fin de semaine|la fin de semaine]] — 주말 (퀘벡 말)
 - [[finalement]] — 마침내, 결국
 - [[finir]] — 끝내다
 - [[flèche|la flèche]] — 화살표
 - [[fleuriste|le/la fleuriste]] — 꽃집 주인, 플로리스트
+- [[fois|une fois]] — 번, 회
 - [[fonctionnement|le fonctionnement]] — 운영 방식, 돌아가는 방식
 - [[fond|le fond]] — 바닥, 깊은 곳
+- [[forme|une forme]] — 형태
 - [[formel]] — 격식 있는 (존댓말)
+- [[former]] — 만들다, 이루다
 - [[formulaire|le formulaire]] — 서식, 신청서
 - [[fou]] — 미친
 - [[français]] — 프랑스어, 프랑스의
+- [[francisation|la francisation]] — (이민자를 위한) 프랑스어 교육
 - [[franco-ontarien]] — 온타리오의 프랑스어권 사람
+- [[fréquent]] — 자주 있는
 - [[frère|le frère]] — 형제 (형·오빠·남동생)
 - [[froid|le froid]] — 추위
+- [[fumoir|un fumoir]] — 흡연실
 - [[futur|le futur]] — 미래, (문법) 미래 시제 (futur proche 가까운 미래)
 
 ## G
@@ -318,15 +424,24 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[garderie|une garderie]] — 어린이집, 탁아소
 - [[gâteau|le gâteau]] — 케이크
 - [[gauche|la gauche]] — 왼쪽 (à gauche: 왼쪽에)
+- [[général]] — 일반적인 (en général 보통)
 - [[généralement]] — 보통, 일반적으로
 - [[genou|le genou]] — 무릎
 - [[genre|le genre]] — (문법) 성, 종류
+- [[gentil]] — 친절한, 착한
 - [[gestionnaire|le/la gestionnaire]] — 관리자, 매니저
+- [[gorge|la gorge]] — 목 (목구멍)
 - [[goût|le goût]] — 맛
+- [[grammaire|la grammaire]] — 문법
+- [[grammatical]] — 문법의
 - [[grand]] — 큰, (키가) 큰 (Quand je serai grande: 내가 크면)
 - [[grands-parents|les grands-parents]] — 조부모님
+- [[graphique]] — 글자의, 표기의
 - [[gratuit]] — 무료의
+- [[grave]] — (악센트) 그라브 è, 심각한
 - [[groupe|le groupe]] — 그룹, 무리
+- [[grouper]] — 묶다
+- [[guide|un guide]] — 안내서, 안내인
 - [[guinéen]] — 기니 사람
 - [[guitare|la guitare]] — 기타 (악기)
 - [[gym|le gym]] — 헬스장
@@ -338,10 +453,14 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[Haïti]] — 아이티
 - [[haïtien]] — 아이티 사람
 - [[hâte|la hâte]] — 서두름 · avoir hâte de: ~가 몹시 기다려지다
+- [[haut]] — 높은 (à voix haute 큰 소리로)
+- [[hein]] — 응? 뭐? (편한 말)
 - [[heure|l'heure]] — 시간, ~시
 - [[heureux]] — 행복한
 - [[hier]] — 어제
 - [[hindi|le hindi]] — 힌디어
+- [[hiver|l'hiver]] — 겨울
+- [[homme|un homme]] — 남자
 - [[horaire|l'horaire]] — 시간표, (문 여는) 시간
 - [[horloge|l'horloge]] — (벽)시계
 - [[hôte|l'hôte]] — (손님을 맞는) 주인, 호스트
@@ -351,12 +470,16 @@ aliases: [사전, 단어 색인, 알파벳순]
 
 ## I
 - [[ici]] — 여기
+- [[idée|une idée]] — 생각, 아이디어
 - [[identique]] — 똑같은
 - [[identité|l'identité]] — 신원, 정체
 - [[il]] — 그는, (날씨 · 시간) 그것은
 - [[Îles Salomon|les Îles Salomon]] — 솔로몬 제도
 - [[ils]] — 그들은
+- [[image|une image]] — 그림, 사진
 - [[immeuble|l'immeuble]] — 건물
+- [[impératif|un impératif]] — 명령형
+- [[impoli]] — 무례한, 예의 없는
 - [[important]] — 중요한
 - [[importer]] — 중요하다 (peu importe ~ 상관없이)
 - [[inclusivement]] — (끝 날짜까지) 포함해서
@@ -366,12 +489,16 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[indiquer]] — 표시하다, 알려 주다
 - [[infirmier|l'infirmier]] — 간호사
 - [[informaticien|l'informaticien]] — IT 전문가, 프로그래머
+- [[information|une information]] — 정보
 - [[informel]] — 편한 (반말)
 - [[ingénieur|l'ingénieur]] — 엔지니어
 - [[inscription|l'inscription]] — 등록
+- [[intelligent]] — 똑똑한
+- [[interrogatif]] — 의문의
 - [[invité|l'invité]] — 손님, 초대받은 사람
 - [[iranien]] — 이란 사람
 - [[irlandais]] — 아일랜드의, 아일랜드 사람
+- [[irrégulier]] — 불규칙한
 - [[italien]] — 이탈리아의, 이탈리아 사람
 
 ## J
@@ -379,6 +506,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[janvier]] — 1월
 - [[Japon|le Japon]] — 일본
 - [[japonais]] — 일본 사람, 일본어
+- [[jaune]] — 노란
 - [[je]] — 나는
 - [[jeu|le jeu]] — 놀이, 게임
 - [[jeudi|le jeudi]] — 목요일
@@ -407,20 +535,30 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[le]] — 그 (남성 정관사)
 - [[légalement]] — 법적으로
 - [[lent]] — 느린
+- [[lentement]] — 천천히
 - [[les]] — 그 (복수 정관사)
 - [[lettre|la lettre]] — 글자, 편지
 - [[leur]] — 그들의
 - [[leurs]] — 그들의 (복수 명사 앞)
+- [[liaison|la liaison]] — 리에종 (단어를 이어 읽기)
 - [[Liban|le Liban]] — 레바논
 - [[libanais]] — 레바논 사람
 - [[libre]] — 자유로운 (union libre 사실혼)
 - [[Libye|la Libye]] — 리비아
+- [[lien|un lien]] — 링크, 연결
 - [[lieu|le lieu]] — 장소
 - [[lire]] — 읽다
+- [[liste|une liste]] — 목록
 - [[lit|le lit]] — 침대
+- [[livre|un livre]] — 책
 - [[livreur|le livreur]] — 배달원
+- [[localisation|la localisation]] — 위치, 위치 찾기
+- [[localiser]] — 위치를 찾다, 위치를 말하다
 - [[logement|le logement]] — 집, 주택 (한 세대)
+- [[logique|la logique]] — 논리
+- [[loin]] — 멀리 (plus loin 더 나아가)
 - [[longtemps]] — 오래, 오랫동안
+- [[lorsque]] — ~할 때
 - [[lundi|le lundi]] — 월요일
 
 ## M
@@ -431,9 +569,13 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[maintenant]] — 지금, 이제
 - [[maison|la maison]] — 집
 - [[maîtrise|la maîtrise]] — 능숙함, 숙달
+- [[majuscule|une majuscule]] — 대문자
+- [[mal|le mal]] — 아픔
+- [[malade]] — 아픈
 - [[malgache]] — 마다가스카르 사람
 - [[malien]] — 말리 사람
 - [[maman|la maman]] — 엄마
+- [[mandarin|le mandarin]] — 중국어 (표준어)
 - [[manger]] — 먹다
 - [[maquilleur|le maquilleur]] — 메이크업 아티스트
 - [[mardi|le mardi]] — 화요일
@@ -450,6 +592,9 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[mécanicien|le mécanicien]] — 정비사
 - [[médecin|le médecin]] — 의사
 - [[même]] — 같은, ~ 자신 (Très bien, vous-même ? 잘 지내요, 당신은요?)
+- [[mémo|un mémo]] — 메모, 정리 상자
+- [[mémoire|la mémoire]] — 기억 (aide-mémoire 정리표)
+- [[mémoriser]] — 외우다
 - [[ménage|le ménage]] — 집안 청소 (faire le ménage: 청소하다)
 - [[mensuel]] — 매달의, 월간
 - [[merci]] — 고마워요
@@ -466,6 +611,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[milieu|le milieu]] — 가운데 (au milieu de: ~ 가운데에)
 - [[mille]] — 1000
 - [[million]] — 1 000 000
+- [[minuscule|une minuscule]] — 소문자
 - [[minute|la minute]] — 분
 - [[misère|la misère]] — 고생, 가난 · 🍁 avoir de la misère à: ~하기 힘들다
 - [[mode|la mode]] — 패션, 유행
@@ -477,10 +623,12 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[monter]] — 올라가다
 - [[Montréal]] — 몬트리올 (도시)
 - [[mot|le mot]] — 단어, 낱말
+- [[muet]] — 소리 나지 않는, 말이 없는
 
 ## N
 - [[naissance|la naissance]] — 출생, 탄생
 - [[naître]] — 태어나다
+- [[nasal]] — 콧소리의
 - [[national]] — 나라의, 국가의 (la capitale nationale: 수도권)
 - [[nationalité|la nationalité]] — 국적
 - [[ne]] — (ne … pas) ~아니다
@@ -492,24 +640,35 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[Noël]] — 크리스마스
 - [[nom|le nom]] — 이름
 - [[nombre|le nombre]] — 수
+- [[nommer]] — 이름을 대다, 부르다
 - [[non]] — 아니요
+- [[normal]] — 보통의, 당연한
 - [[Norvège|la Norvège]] — 노르웨이
 - [[nos]] — 우리의 (복수 명사 앞)
+- [[noter]] — 적다, 메모하다
 - [[notre]] — 우리의
 - [[nous]] — 우리는
+- [[nouveau]] — 새로운 (à nouveau 다시)
 - [[novembre]] — 11월
 - [[numéro|le numéro]] — 번호
 
 ## O
+- [[objet|un objet]] — 물건
 - [[obligatoire]] — 꼭 해야 하는, 의무인
+- [[observation|une observation]] — 관찰
 - [[observer]] — 관찰하다, 잘 보다
+- [[obtenir]] — 얻다, 받다
 - [[octobre]] — 10월
+- [[OK]] — 좋아요, 알았어요
 - [[on]] — 우리는 (말할 때), 사람들은
 - [[Ontario|l'Ontario]] — 온타리오 (주)
 - [[onze]] — 11
 - [[opposé]] — 반대의 (sexe opposé 이성)
 - [[oral]] — 말로 하는, 구두의 (à l'oral 말할 때)
+- [[orange]] — 주황색의
 - [[ordinateur|l'ordinateur]] — 컴퓨터
+- [[ordre|un ordre]] — 순서
+- [[oreille|une oreille]] — 귀
 - [[origine|l'origine]] — 출신
 - [[ou]] — 또는, 아니면
 - [[où]] — 어디
@@ -518,10 +677,12 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[oui]] — 네
 - [[ouvert]] — 열린, 문을 연
 - [[ouvrier|l'ouvrier]] — (공장) 노동자
+- [[ouvrir]] — 열다
 - [[œuf|l'œuf]] — 달걀
 
 ## P
 - [[page|une page]] — 쪽, 페이지
+- [[paix|la paix]] — 평화
 - [[pakistanais]] — 파키스탄 사람
 - [[par]] — ~마다, ~으로
 - [[par terre]] — 바닥에
@@ -529,6 +690,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[parce que]] — 왜냐하면, ~니까
 - [[pardon]] — 죄송해요, 뭐라고요?
 - [[parent|le parent]] — 부모 (한 사람)
+- [[parfait]] — 완벽한
 - [[parking|le parking]] — 주차장
 - [[parler]] — 말하다
 - [[partenaire|le/la partenaire]] — 짝, 파트너
@@ -542,19 +704,23 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[pause|la pause]] — 쉬는 시간
 - [[pays|le pays]] — 나라
 - [[Pays-Bas|les Pays-Bas]] — 네덜란드
+- [[peintre|le/la peintre]] — 화가, 페인트공
 - [[père|le père]] — 아버지
 - [[période|la période]] — 기간
 - [[persan|le persan]] — 페르시아어 (이란어)
 - [[personne|la personne]] — 사람, (문법) 인칭
+- [[personnel]] — 개인의
 - [[petit]] — 작은
 - [[peu]] — 조금, 별로
 - [[peur|la peur]] — 두려움
 - [[pharmacie|la pharmacie]] — 약국
 - [[philippin]] — 필리핀 사람
 - [[Philippines|les Philippines]] — 필리핀
+- [[phonétique|la phonétique]] — 음성학, 발음 (발음 기호)
 - [[photo|la photo]] — 사진
 - [[photographe|le/la photographe]] — 사진작가
 - [[phrase|une phrase]] — 문장
+- [[physiothérapeute|le/la physiothérapeute]] — 물리치료사
 - [[pianiste|le/la pianiste]] — 피아니스트
 - [[pictogramme|un pictogramme]] — 그림 표지, 픽토그램
 - [[pied|le pied]] — 발 · 피트 (길이)
@@ -568,22 +734,29 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[plan|un plan]] — 평면도, 지도
 - [[pluriel|le pluriel]] — 복수
 - [[plus]] — (ne … plus) 더 이상 ~않다
+- [[plusieurs]] — 여러
 - [[point|le point]] — 점, 요점
 - [[pointure|la pointure]] — 신발 사이즈
 - [[poisson|le poisson]] — 생선, 물고기
 - [[polonais]] — 폴란드 사람, 폴란드어
 - [[pompier|le pompier]] — 소방관
+- [[populaire]] — 인기 있는, 흔한
 - [[porte|la porte]] — 문
 - [[portefeuille|le portefeuille]] — 지갑
 - [[porter]] — (옷 · 신발을) 입다, 신다
 - [[portugais]] — 포르투갈 사람, 포르투갈어
 - [[poser]] — (질문을) 하다, 놓다
+- [[posséder]] — 가지다, 소유하다
+- [[possessif]] — 소유의 (소유 형용사)
+- [[possession|la possession]] — 소유
+- [[possible]] — 가능한
 - [[poste|le poste]] — (전화) 내선 번호
 - [[pour]] — ~을 위해, ~동안, ~로
 - [[pourquoi]] — 왜
 - [[pouvoir]] — ~할 수 있다
 - [[pratiquer]] — 연습하다
 - [[premier]] — 첫 번째의
+- [[premièrement]] — 먼저, 첫째로
 - [[prendre]] — 타다, 잡다, 가지다
 - [[prénom|le prénom]] — 이름 (성을 뺀 이름)
 - [[préparer]] — 준비하다
@@ -594,22 +767,30 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[présenter]] — 소개하다
 - [[presque]] — 거의
 - [[prévenir]] — 미리 알리다
+- [[principal]] — 주된 (entrée principale 정문)
+- [[printemps|le printemps]] — 봄
+- [[problème|un problème]] — 문제
 - [[procédure|une procédure]] — 절차
 - [[prochain]] — 다음의
 - [[proche]] — 가까운
 - [[produit|le produit]] — 제품
 - [[professeur|le professeur]] — 선생님, 교수
 - [[profession|la profession]] — 직업
+- [[progressivement]] — 조금씩, 점점
 - [[projet|le projet]] — 프로젝트, 계획
 - [[promenade|la promenade]] — 산책로 (길 이름), 산책
+- [[pronom|un pronom]] — 대명사
 - [[prononcer]] — 발음하다
 - [[prononciation|la prononciation]] — 발음
+- [[propre]] — 자기 자신의, 깨끗한
 - [[province|la province]] — 주 (캐나다)
 - [[psychologie|la psychologie]] — 심리학
+- [[public]] — 공공의
 - [[puis]] — 그 다음에
 
 ## Q
 - [[quand]] — 언제
+- [[quantité|une quantité]] — 양, 수량
 - [[quarante]] — 40
 - [[quartier|le quartier]] — 동네
 - [[quatorze]] — 14
@@ -629,9 +810,12 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[quoi]] — 무엇
 
 ## R
+- [[raison|la raison]] — 이유, 옳음
+- [[rajouter]] — 덧붙이다
 - [[réalisateur|le réalisateur]] — (영화) 감독
 - [[récent]] — 최근의
 - [[réception|la réception]] — 접수처, 리셉션
+- [[reconnaître]] — 알아보다, 알아듣다
 - [[réécouter]] — 다시 듣다
 - [[regarder]] — 보다
 - [[région|la région]] — 지역
@@ -640,19 +824,25 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[régulier]] — 규칙적인
 - [[relier]] — 잇다, 연결하다
 - [[religieux]] — 종교의, 종교적인
+- [[remarque|une remarque]] — 참고, 주의할 점
 - [[remercier]] — 감사하다
 - [[remplir]] — 채우다, 작성하다
 - [[rencontrer]] — 만나다
 - [[renseignement|le renseignement]] — 정보, 안내
 - [[rentrer]] — (안으로) 들어가다, 돌아가다
+- [[repérer]] — 찾아내다, 알아보다
 - [[répéter]] — 따라 하다, 반복하다
+- [[répétition|la répétition]] — 반복
 - [[répondre]] — 대답하다
 - [[réponse|la réponse]] — 대답
+- [[résidence|une résidence]] — 거주, 사는 곳
 - [[respect|le respect]] — 존중, 예의
 - [[retard|le retard]] — 늦음 (en retard: 늦은)
+- [[retrouver]] — 다시 찾다, 찾아내다
 - [[rez-de-chaussée|le rez-de-chaussée]] — 1층 (땅과 같은 층, RC)
 - [[rien]] — 아무것도 (없다)
 - [[rôle|le rôle]] — 역할
+- [[rouge]] — 빨간
 - [[route|la route]] — 도로, 길
 - [[rue|la rue]] — 길, 거리
 - [[russe]] — 러시아 사람, 러시아어
@@ -668,6 +858,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[s'il vous plaît]] — 부탁합니다, ~해 주세요
 - [[s'inscrire]] — 등록하다
 - [[s'unir]] — 결합하다, 하나가 되다
+- [[saison|une saison]] — 계절
 - [[salle|une salle]] — 방, ~실
 - [[saluer]] — 인사하다
 - [[salut]] — 안녕 (친한 사이, 만날 때·헤어질 때)
@@ -690,16 +881,22 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[seize]] — 16
 - [[selon]] — ~에 따라
 - [[semaine|la semaine]] — 주, 일주일
+- [[semi-consonne|une semi-consonne]] — 반자음 (반모음)
+- [[sensation|une sensation]] — 느낌, 감각
 - [[séparé]] — 별거 중인
+- [[séparément]] — 따로따로, 하나씩
 - [[sept]] — 7
 - [[septembre]] — 9월
 - [[Serbie|la Serbie]] — 세르비아
+- [[servir]] — 쓰이다, 도움이 되다 (servir à ~하는 데 쓰이다), (음식을) 내다
 - [[ses]] — 그의, 그녀의 (복수 명사 앞)
 - [[seul]] — 유일한, 혼자의 (seul un divorce 이혼만이)
 - [[seulement]] — ~만, 오직
 - [[sexe|le sexe]] — 성별
 - [[si]] — 만약 ~면
 - [[signature|la signature]] — 서명
+- [[signifier]] — 뜻하다
+- [[simple]] — 간단한, 쉬운
 - [[singulier|le singulier]] — 단수
 - [[site|le site]] — 사이트, 장소
 - [[situation|une situation]] — 상황
@@ -708,30 +905,44 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[slovène]] — 슬로베니아 사람
 - [[société|la société]] — 사회, 회사
 - [[soif|la soif]] — 목마름
+- [[soir|le soir]] — 저녁
 - [[soirée|la soirée]] — 저녁 (시간)
 - [[soixante]] — 60
 - [[soixante-dix]] — 70
 - [[somalien]] — 소말리아 사람
+- [[sommeil|le sommeil]] — 잠, 졸음
 - [[son]] — 그의, 그녀의 (남성 명사 앞)
 - [[sonner]] — (초인종을) 누르다, 울리다
 - [[sortie|la sortie]] — 출구
+- [[souhaiter]] — 바라다, 원하다
 - [[soulier|le soulier]] — 🍁 신발
+- [[souligner]] — 밑줄 긋다
 - [[sous]] — ~ 아래에
 - [[sous-sol|le sous-sol]] — 지하(층) (SS)
+- [[souvent]] — 자주, 보통
+- [[spécial]] — 특별한
 - [[spécialiste|le/la spécialiste]] — 전문의, 전문가
 - [[sport|le sport]] — 운동, 스포츠
 - [[sportif]] — 운동의, 운동을 좋아하는
 - [[stationnement|un stationnement]] — 🍁 주차장, 주차
+- [[stressé]] — 스트레스 받은
+- [[stylo|un stylo]] — 펜, 볼펜
 - [[sud-africain]] — 남아프리카 사람
 - [[suédois]] — 스웨덴 사람, 스웨덴어
+- [[suivant]] — 다음의
+- [[sujet|un sujet]] — 주제 (au sujet de ~에 대해), 주어
 - [[sœur|la sœur]] — 자매 (언니·누나·여동생)
 - [[sur]] — ~위에, ~에 대해
 - [[surligner]] — 형광펜으로 칠하다
 - [[surnom|le surnom]] — 별명
+- [[symbole|un symbole]] — 기호
+- [[synonyme|un synonyme]] — 같은 뜻의 말, 동의어
 - [[syrien]] — 시리아 사람
+- [[système|un système]] — 체계, 시스템
 
 ## T
 - [[table|la table]] — 탁자, 테이블
+- [[tableau|un tableau]] — 표, 칠판
 - [[tâche|la tâche]] — 일, 과제
 - [[tag|le tag]] — 태그 (사진 · 게시물에 이름 붙이기)
 - [[tagalog|le tagalog]] — 타갈로그어 (필리핀)
@@ -745,14 +956,18 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[temps|le temps]] — 시간, 날씨
 - [[terminaison|la terminaison]] — (단어의) 끝 모양, 어미
 - [[terrasse|la terrasse]] — 테라스
+- [[terre|la terre]] — 땅, 바닥 (par terre 바닥에)
 - [[tes]] — 너의 (복수 명사 앞)
+- [[texte|un texte]] — 글, 텍스트
 - [[Thaïlande|la Thaïlande]] — 태국
 - [[thé|le thé]] — 차 (마시는 차)
+- [[thème|un thème]] — 주제
 - [[Togo|le Togo]] — 토고
 - [[togolais]] — 토고 사람
 - [[toi]] — 너 (강조)
 - [[toilettes|les toilettes]] — 화장실
 - [[ton]] — 너의
+- [[tort|le tort]] — 잘못
 - [[tour|le tour]] — 차례, 순서
 - [[tourner]] — 돌다, (방향을) 꺾다
 - [[tout]] — 모두, 전부
@@ -760,19 +975,25 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[tout le monde]] — 모두, 모든 사람
 - [[tranquille]] — 조용한, 평온한
 - [[transcrire]] — 옮겨 적다
+- [[travail|le travail]] — 일, 직장
 - [[treize]] — 13
+- [[tréma|un tréma]] — 트레마 ë ï
 - [[trente]] — 30
 - [[très]] — 매우, 아주
 - [[trois]] — 3
 - [[troisième]] — 세 번째의
 - [[trop]] — 너무
+- [[trouver]] — 찾다, 발견하다
 - [[tu]] — 너는
 
 ## U
 - [[Ukraine|l'Ukraine]] — 우크라이나
+- [[ukrainien]] — 우크라이나 사람, 우크라이나어
 - [[un]] — 1, 한, 하나 (부정관사)
 - [[union|l'union]] — 결합
+- [[urgence|une urgence]] — 비상, 응급 (sortie d'urgence 비상구)
 - [[Uruguay|l'Uruguay]] — 우루과이
+- [[usage|un usage]] — 사용, 쓰임
 - [[utiliser]] — 사용하다, 쓰다
 
 ## V
@@ -782,22 +1003,27 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[Venezuela|le Venezuela]] — 베네수엘라
 - [[venir]] — 오다
 - [[vent|le vent]] — 바람
+- [[verbal]] — 동사의 (temps verbaux 시제)
 - [[verbe|le verbe]] — 동사
 - [[verre|le verre]] — (유리)잔, 유리
 - [[vers]] — ~ 쪽으로, ~에게
 - [[vétérinaire|le/la vétérinaire]] — 수의사
 - [[veuf]] — 배우자를 잃은 (사별한)
+- [[vidéo|une vidéo]] — 영상, 동영상
 - [[vie|la vie]] — 삶, 인생
 - [[Vietnam|le Vietnam]] — 베트남
 - [[vietnamien]] — 베트남 사람, 베트남어
 - [[ville|la ville]] — 도시
 - [[vingt]] — 20
 - [[visionner]] — (영상을) 보다
+- [[visuel]] — 눈으로 보는, 시각의
 - [[vite]] — 빨리
 - [[vivre]] — 살다
 - [[voici]] — 여기 ~이 있어요, 이분이 ~예요
 - [[voilà]] — 자, 여기 있어요, 바로 그거예요
 - [[voir]] — 보다
+- [[voisin|un voisin]] — 이웃
+- [[voiture|une voiture]] — 자동차
 - [[voix|la voix]] — 목소리
 - [[vos]] — 당신의, 너희의 (복수 명사 앞)
 - [[votre]] — 당신의
@@ -806,6 +1032,9 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[voyelle|la voyelle]] — 모음
 - [[vraiment]] — 정말
 - [[vue|la vue]] — 시야, 경치
+
+## W
+- [[week-end|un week-end]] — 주말
 
 ## Y
 - [[y]] — 거기에, 그것에 (Allons-y ! 가자!)

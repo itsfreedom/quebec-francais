@@ -27,6 +27,8 @@ aliases: [국적·언어]
 | [[congolais\|congolais(e)]] | [🔊 kɔ̃ɡɔlɛ](Media/congolais-beb067.m4a) | 콩고 사람 · *Congolese* |
 | [[coréen\|coréen(ne)]] | [🔊 kɔʁeɛ̃](Media/coreen-9c306a.m4a) | 한국 사람, 한국어 |
 | [[cubain\|cubain(e)]] | [🔊 kybɛ̃](Media/cubain-3f7b0b.m4a) | 쿠바 사람 · *Cuban* |
+| [[érythréen\|érythréen(ne)]] | [🔊 eʁitʁeɛ̃](Media/erythreen-0b68e5.m4a) | 에리트레아 사람 |
+| [[éthiopien\|éthiopien(ne)]] | [🔊 etjɔpjɛ̃](Media/ethiopien-6993e4.m4a) | 에티오피아 사람 · *Ethiopian* |
 | [[franco-ontarien\|franco-ontarien(ne)]] | [🔊 fʁɑ̃ko ɔ̃taʁjɛ̃](Media/franco-ontarien-8a00db.m4a) | 온타리오의 프랑스어권 사람 · *Franco-Ontarian* |
 | [[guinéen\|guinéen(ne)]] | [🔊 ɡineɛ̃](Media/guineen-0c28ea.m4a) | 기니 사람 · *Guinean* |
 | [[haïtien\|haïtien(ne)]] | [🔊 aisjɛ̃](Media/haitien-6f8aa0.m4a) | 아이티 사람 · *Haitian* |
@@ -40,6 +42,7 @@ aliases: [국적·언어]
 | [[libanais\|libanais(e)]] | [🔊 libanɛ](Media/libanais-d5c054.m4a) | 레바논 사람 |
 | [[malgache]] | [🔊 malɡaʃ](Media/malgache-59d886.m4a) | 마다가스카르 사람 |
 | [[malien\|malien(ne)]] | [🔊 maljɛ̃](Media/malien-08c366.m4a) | 말리 사람 · *Malian* |
+| [[mandarin\|le mandarin]] | [🔊 lə mɑ̃daʁɛ̃](Media/le-mandarin-06053e.m4a) | 중국어 (표준어) · *Mandarin* |
 | [[marocain\|marocain(e)]] | [🔊 maʁɔkɛ̃](Media/marocain-a6943c.m4a) | 모로코 사람 · *Moroccan* |
 | [[néerlandais\|néerlandais(e)]] | [🔊 neɛʁlɑ̃dɛ](Media/neerlandais-38fe97.m4a) | 네덜란드 사람, 네덜란드어 |
 | [[pakistanais\|pakistanais(e)]] | [🔊 pakistanɛ](Media/pakistanais-4f8130.m4a) | 파키스탄 사람 · *Pakistani* |
@@ -60,4 +63,5 @@ aliases: [국적·언어]
 | [[tagalog\|le tagalog]] | [🔊 lə taɡalɔɡ](Media/le-tagalog-ea3014.m4a) | 타갈로그어 (필리핀) · *Tagalog* |
 | [[tamoul\|le tamoul]] | [🔊 lə tamul](Media/le-tamoul-8d0461.m4a) | 타밀어 · *Tamil* |
 | [[togolais\|togolais(e)]] | [🔊 tɔɡɔlɛ](Media/togolais-3643ca.m4a) | 토고 사람 · *Togolese* |
+| [[ukrainien\|ukrainien(ne)]] | [🔊 ykʁɛnjɛ̃](Media/ukrainien-94c8c1.m4a) | 우크라이나 사람, 우크라이나어 · *Ukrainian* |
 | [[vietnamien\|vietnamien(ne)]] | [🔊 vjɛtnamjɛ̃](Media/vietnamien-866466.m4a) | 베트남 사람, 베트남어 · *Vietnamese* |

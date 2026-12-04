@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "Mes parents"
-    meaning: "내 부모님"
+  - text: "Mes parents habitent en Corée."
+    meaning: "내 부모님은 한국에 사세요."
 theme: "Pronoms"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · my (plural)
 
 ## 예문
-- **Mes parents** — 내 부모님
+- **Mes parents habitent en Corée.** — 내 부모님은 한국에 사세요.
 
 ---
 📂 주제: [[02 Pronoms|Pronoms]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]

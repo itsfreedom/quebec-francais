@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "kanadjɛn"
     pron_native: "까나디엔"
-examples: []
+examples:
+  - text: "Elle est canadienne."
+    meaning: "그녀는 캐나다 사람이에요."
 theme: "Nationalités et langues"
 origin: "class"
 tags: [francisation, word]
@@ -44,6 +46,9 @@ aliases: []
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | canadienne | [🔊 kanadjɛn](Media/canadienne-60d8c8.m4a) | 여성형 |
+
+## 예문
+- **Elle est canadienne.** — 그녀는 캐나다 사람이에요.
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

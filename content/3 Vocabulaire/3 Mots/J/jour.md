@@ -19,7 +19,9 @@ meaning_en: "day"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Quel jour sommes-nous ?"
+    meaning: "오늘 무슨 요일이에요?"
 theme: "Temps et jours"
 origin: "class"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ un jour [🔊 œ̃ ʒuʁ](Media/un-jour-e950cd.m4a) · les jours [🔊 le ʒuʁ]
 2. 일
 
 **English** · day
+
+## 예문
+- **Quel jour sommes-nous ?** — 오늘 무슨 요일이에요?
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#J|사전 J]]

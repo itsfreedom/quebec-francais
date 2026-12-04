@@ -19,7 +19,9 @@ meaning_en: "signature"
 cognate: "signature"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Mettez votre signature ici."
+    meaning: "여기에 서명하세요."
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une signature [🔊 yn siɲatyʁ](Media/une-signature-10e468.m4a) · les signatu
 1. 서명
 
 **English** · signature · ≈ *signature* (비슷한 영어 단어)
+
+## 예문
+- **Mettez votre signature ici.** — 여기에 서명하세요.
 
 ## 발음 · 쓰임
 gn = [ɲ] ([[01 Consonnes|Consonnes]])

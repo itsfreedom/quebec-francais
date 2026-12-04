@@ -19,7 +19,9 @@ meaning_en: "taste"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Ce café a un bon goût."
+    meaning: "이 커피는 맛이 좋아요."
 theme: "Nourriture"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["gout", "le goût"]
 1. 맛
 
 **English** · taste
+
+## 예문
+- **Ce café a un bon goût.** — 이 커피는 맛이 좋아요.
 
 ---
 📂 주제: [[16 Nourriture|Nourriture]] · 🔤 [[3 Vocabulaire/3 Mots/index#G|사전 G]]

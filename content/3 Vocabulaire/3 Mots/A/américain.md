@@ -23,7 +23,11 @@ forms:
     meaning: "여성형"
     ipa: "ameʁikɛn"
     pron_native: "아메히껜"
-examples: []
+examples:
+  - text: "Elle est américaine."
+    meaning: "그녀는 미국 사람이에요."
+  - text: "Je suis américaine."
+    meaning: "나는 미국 사람이에요."
 theme: "Nationalités et langues"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +47,10 @@ aliases: ["americain"]
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | américaine | [🔊 ameʁikɛn](Media/americaine-c107cb.m4a) | 여성형 |
+
+## 예문
+- **Elle est américaine.** — 그녀는 미국 사람이에요.
+- **Je suis américaine.** — 나는 미국 사람이에요.
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

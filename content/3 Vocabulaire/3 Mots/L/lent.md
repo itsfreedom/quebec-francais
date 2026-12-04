@@ -19,7 +19,9 @@ meaning_en: "slow"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "La tortue est lente."
+    meaning: "거북이는 느려요."
 theme: "Adjectifs"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 느린
 
 **English** · slow
+
+## 예문
+- **La tortue est lente.** — 거북이는 느려요.
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#L|사전 L]]

@@ -19,7 +19,9 @@ meaning_en: "house"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'habite dans une maison."
+    meaning: "나는 단독 주택에 살아요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une maison [🔊 yn mɛzɔ̃](Media/une-maison-770823.m4a) · les maisons [🔊 
 1. 집
 
 **English** · house
+
+## 예문
+- **J'habite dans une maison.** — 나는 단독 주택에 살아요.
 
 ## 발음 · 쓰임
 모음 사이 s = [z] ([[01 Consonnes|Consonnes]])

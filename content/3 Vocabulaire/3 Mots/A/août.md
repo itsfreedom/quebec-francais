@@ -19,7 +19,9 @@ meaning_en: "August"
 cognate: "August"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Mon anniversaire est en août."
+    meaning: "내 생일은 8월이에요."
 theme: "Temps et jours"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["aout"]
 1. 8월
 
 **English** · August · ≈ *August* (비슷한 영어 단어)
+
+## 예문
+- **Mon anniversaire est en août.** — 내 생일은 8월이에요.
 
 ## 발음 · 쓰임
 [u] 또는 [ut]. 퀘벡에서는 [ut]가 흔해요

@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "On t'enseignait le français ?"
-    meaning: "프랑스어를 가르쳤니?"
+  - text: "Elle enseigne le français."
+    meaning: "그녀는 프랑스어를 가르쳐요."
 theme: "Verbes"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · to teach
 
 ## 예문
-- **On t'enseignait le français ?** — 프랑스어를 가르쳤니?
+- **Elle enseigne le français.** — 그녀는 프랑스어를 가르쳐요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

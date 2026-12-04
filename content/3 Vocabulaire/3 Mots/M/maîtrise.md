@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "le niveau de maîtrise des langues"
-    meaning: "언어 능숙도"
+  - text: "Quel est votre niveau de maîtrise du français ?"
+    meaning: "프랑스어 능숙도가 어느 정도예요?"
 theme: "Classe"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ une maîtrise [🔊 yn mɛtʁiz](Media/une-maitrise-3ca5b7.m4a) · les maîtrise
 **English** · mastery
 
 ## 예문
-- **le niveau de maîtrise des langues** — 언어 능숙도
+- **Quel est votre niveau de maîtrise du français ?** — 프랑스어 능숙도가 어느 정도예요?
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]

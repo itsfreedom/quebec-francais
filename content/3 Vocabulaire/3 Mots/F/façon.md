@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "de deux façons"
-    meaning: "두 가지 방식으로"
+  - text: "On peut le dire de deux façons."
+    meaning: "두 가지 방식으로 말할 수 있어요."
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ une façon [🔊 yn fasɔ̃](Media/une-facon-9d4880.m4a) · les façons [🔊 le
 **English** · way, manner
 
 ## 예문
-- **de deux façons** — 두 가지 방식으로
+- **On peut le dire de deux façons.** — 두 가지 방식으로 말할 수 있어요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#F|사전 F]]

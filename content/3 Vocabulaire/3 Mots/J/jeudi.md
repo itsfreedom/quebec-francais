@@ -19,7 +19,9 @@ meaning_en: "Thursday"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'ai un cours le jeudi."
+    meaning: "목요일에 수업이 있어요."
 theme: "Temps et jours"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["le jeudi"]
 1. 목요일
 
 **English** · Thursday
+
+## 예문
+- **J'ai un cours le jeudi.** — 목요일에 수업이 있어요.
 
 ## 발음 · 쓰임
 eu = [ø] ([[03 Voyelles composées|Voyelles composées]])

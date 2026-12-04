@@ -19,7 +19,11 @@ meaning_en: "May"
 cognate: "May"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Mon anniversaire est en mai."
+    meaning: "내 생일은 5월이에요."
+  - text: "Il fait beau en mai."
+    meaning: "5월에는 날씨가 좋아요."
 theme: "Temps et jours"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +37,10 @@ aliases: []
 1. 5월
 
 **English** · May · ≈ *May* (비슷한 영어 단어)
+
+## 예문
+- **Mon anniversaire est en mai.** — 내 생일은 5월이에요.
+- **Il fait beau en mai.** — 5월에는 날씨가 좋아요.
 
 ## 발음 · 쓰임
 ai = [ɛ] ([[03 Voyelles composées|Voyelles composées]])

@@ -26,8 +26,8 @@ forms:
 examples:
   - text: "Voici le deuxième invité."
     meaning: "두 번째 손님이에요."
-  - text: "Le dernier invité : Charles."
-    meaning: "마지막 손님, 샤를이에요."
+  - text: "La dernière invitée s'appelle Julie."
+    meaning: "마지막 손님 이름은 쥘리예요."
 theme: "Salutations"
 origin: "class"
 tags: [francisation, word]
@@ -50,7 +50,7 @@ l'invité [🔊 lɛ̃vite](Media/l-invite-61cc09.m4a) · un invité [🔊 œ̃n�
 
 ## 예문
 - **Voici le deuxième invité.** — 두 번째 손님이에요.
-- **Le dernier invité : Charles.** — 마지막 손님, 샤를이에요.
+- **La dernière invitée s'appelle Julie.** — 마지막 손님 이름은 쥘리예요.
 
 ## 발음 · 쓰임
 여성형 invitée도 소리는 같아요

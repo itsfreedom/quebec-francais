@@ -19,7 +19,11 @@ meaning_en: "he, it"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Il est étudiant."
+    meaning: "그는 학생이에요."
+  - text: "Il fait froid."
+    meaning: "추워요."
 theme: "Pronoms"
 origin: "base"
 tags: [francisation, word]
@@ -34,6 +38,10 @@ aliases: []
 2. (날씨 · 시간) 그것은
 
 **English** · he, it
+
+## 예문
+- **Il est étudiant.** — 그는 학생이에요.
+- **Il fait froid.** — 추워요.
 
 ---
 📂 주제: [[02 Pronoms|Pronoms]] · 🔤 [[3 Vocabulaire/3 Mots/index#I|사전 I]]

@@ -19,7 +19,9 @@ meaning_en: "channel; chain"
 cognate: "channel"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je regarde une chaîne YouTube en français."
+    meaning: "프랑스어 유튜브 채널을 봐요."
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une chaîne [🔊 yn ʃɛn](Media/une-chaine-b48a42.m4a) · les chaînes [🔊 l
 1. (TV · 유튜브) 채널, 사슬
 
 **English** · channel; chain · ≈ *channel* (비슷한 영어 단어)
+
+## 예문
+- **Je regarde une chaîne YouTube en français.** — 프랑스어 유튜브 채널을 봐요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

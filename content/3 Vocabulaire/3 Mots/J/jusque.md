@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "jusqu'au coin"
-    meaning: "모퉁이까지"
+  - text: "Continuez jusqu'au coin."
+    meaning: "모퉁이까지 계속 가세요."
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · until, up to
 
 ## 예문
-- **jusqu'au coin** — 모퉁이까지
+- **Continuez jusqu'au coin.** — 모퉁이까지 계속 가세요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#J|사전 J]]

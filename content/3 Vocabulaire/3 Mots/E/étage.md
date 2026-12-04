@@ -19,7 +19,9 @@ meaning_en: "floor, storey"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "La bibliothèque est au deuxième étage."
+    meaning: "도서관은 2층에 있어요."
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ l'étage [🔊 letaʒ](Media/l-etage-de3b0e.m4a) · un étage [🔊 œ̃n‿eta�
 1. 층
 
 **English** · floor, storey
+
+## 예문
+- **La bibliothèque est au deuxième étage.** — 도서관은 2층에 있어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

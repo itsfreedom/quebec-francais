@@ -19,7 +19,9 @@ meaning_en: "delay (en retard: late)"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je suis en retard."
+    meaning: "늦었어요."
 theme: "Temps et jours"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["le retard"]
 1. 늦음 (en retard: 늦은)
 
 **English** · delay (en retard: late)
+
+## 예문
+- **Je suis en retard.** — 늦었어요.
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#R|사전 R]]

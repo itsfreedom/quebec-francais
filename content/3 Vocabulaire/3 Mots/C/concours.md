@@ -19,7 +19,9 @@ meaning_en: "competitive exam, contest"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Il prépare un concours."
+    meaning: "그는 시험을 준비해요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un concours [🔊 œ̃ kɔ̃kuʁ](Media/un-concours-905fe7.m4a) · les concours 
 1. (선발) 시험, 대회
 
 **English** · competitive exam, contest
+
+## 예문
+- **Il prépare un concours.** — 그는 시험을 준비해요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

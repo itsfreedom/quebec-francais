@@ -23,7 +23,9 @@ forms:
     meaning: "이것은 ~이다"
     ipa: "sɛ"
     pron_native: ""
-examples: []
+examples:
+  - text: "C'est mon livre."
+    meaning: "이건 내 책이에요."
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ aliases: []
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | c'est | [🔊 sɛ](Media/c-est-019a81.m4a) | 이것은 ~이다 |
+
+## 예문
+- **C'est mon livre.** — 이건 내 책이에요.
 
 ## 발음 · 쓰임
 모음 앞에서 c' ([[02 Élision|Élision]])

@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "livʁøz"
     pron_native: ""
-examples: []
+examples:
+  - text: "Le livreur apporte la pizza."
+    meaning: "배달원이 피자를 가져와요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ un livreur [🔊 œ̃ livʁœʁ](Media/un-livreur-7ea673.m4a) · les livreurs [�
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | livreuse | [🔊 livʁøz](Media/livreuse-85929a.m4a) | 여성형 |
+
+## 예문
+- **Le livreur apporte la pizza.** — 배달원이 피자를 가져와요.
 
 ## 발음 · 쓰임
 남성 → 여성: -eur [œʁ] → **-euse** [øz]

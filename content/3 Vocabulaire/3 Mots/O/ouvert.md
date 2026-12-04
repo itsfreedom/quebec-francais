@@ -19,7 +19,9 @@ meaning_en: "open"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "La bibliothèque est ouverte."
+    meaning: "도서관이 문을 열었어요."
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 열린, 문을 연
 
 **English** · open
+
+## 예문
+- **La bibliothèque est ouverte.** — 도서관이 문을 열었어요.
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#O|사전 O]]

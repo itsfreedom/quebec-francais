@@ -19,7 +19,9 @@ meaning_en: "Malagasy"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Il est malgache."
+    meaning: "그는 마다가스카르 사람이에요."
 theme: "Nationalités et langues"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 마다가스카르 사람
 
 **English** · Malagasy
+
+## 예문
+- **Il est malgache.** — 그는 마다가스카르 사람이에요.
 
 ## 발음 · 쓰임
 -e로 끝나서 남녀 모양이 같아요: il est malgache · elle est malgache

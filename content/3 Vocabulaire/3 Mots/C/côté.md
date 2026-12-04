@@ -19,7 +19,9 @@ meaning_en: "side"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "La salle est à côté de la bibliothèque."
+    meaning: "교실은 도서관 옆에 있어요."
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un côté [🔊 œ̃ kote](Media/un-cote-989ab7.m4a) · les côtés [🔊 le kot
 1. 옆, 쪽 (à côté de: ~ 옆에)
 
 **English** · side
+
+## 예문
+- **La salle est à côté de la bibliothèque.** — 교실은 도서관 옆에 있어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

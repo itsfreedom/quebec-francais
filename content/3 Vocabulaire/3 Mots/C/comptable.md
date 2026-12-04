@@ -19,7 +19,9 @@ meaning_en: "accountant"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Mon mari est comptable."
+    meaning: "내 남편은 회계사예요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un comptable [🔊 œ̃ kɔ̃tabl](Media/un-comptable-a3a9f6.m4a) · une comptab
 1. 회계사
 
 **English** · accountant
+
+## 예문
+- **Mon mari est comptable.** — 내 남편은 회계사예요.
 
 ## 발음 · 쓰임
 p는 읽지 않아요: [kɔ̃tabl]

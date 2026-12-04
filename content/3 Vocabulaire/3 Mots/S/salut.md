@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "Salut, ça va ?"
     meaning: "안녕, 잘 지내?"
+  - text: "Salut, à demain !"
+    meaning: "안녕, 내일 봐!"
 theme: "Salutations"
 origin: "class"
 tags: [francisation, word]
@@ -38,6 +40,7 @@ aliases: []
 
 ## 예문
 - **Salut, ça va ?** — 안녕, 잘 지내?
+- **Salut, à demain !** — 안녕, 내일 봐!
 
 ## 발음 · 쓰임
 u = [y] ([[01 Voyelles orales|Voyelles orales]]), 끝 t 묵음 ([[02 Lettres muettes|Lettres muettes]])

@@ -19,7 +19,11 @@ meaning_en: "informal"
 cognate: "informal"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "« Tu » est informel."
+    meaning: "\"tu\"는 편한 말이에요."
+  - text: "En situation informelle, on dit « C'est quoi votre nom ? »."
+    meaning: "편한 상황에서는 \"C'est quoi votre nom ?\"이라고 해요."
 theme: "Consignes"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +37,10 @@ aliases: []
 1. 편한 (반말)
 
 **English** · informal · ≈ *informal* (비슷한 영어 단어)
+
+## 예문
+- **« Tu » est informel.** — "tu"는 편한 말이에요.
+- **En situation informelle, on dit « C'est quoi votre nom ? ».** — 편한 상황에서는 "C'est quoi votre nom ?"이라고 해요.
 
 ---
 📂 주제: [[18 Consignes|Consignes]] · 🔤 [[3 Vocabulaire/3 Mots/index#I|사전 I]]

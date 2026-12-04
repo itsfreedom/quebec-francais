@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "mekanisjɛn"
     pron_native: ""
-examples: []
+examples:
+  - text: "Il est mécanicien."
+    meaning: "그는 정비사예요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ un mécanicien [🔊 œ̃ mekanisjɛ̃](Media/un-mecanicien-de7a43.m4a) · les m
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | mécanicienne | [🔊 mekanisjɛn](Media/mecanicienne-536b38.m4a) | 여성형 |
+
+## 예문
+- **Il est mécanicien.** — 그는 정비사예요.
 
 ## 발음 · 쓰임
 남성 → 여성: -ien [jɛ̃] → **-ienne** [jɛn]

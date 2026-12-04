@@ -19,7 +19,9 @@ meaning_en: "product"
 cognate: "product"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "C'est un bon produit."
+    meaning: "좋은 제품이에요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un produit [🔊 œ̃ pʁɔdɥi](Media/un-produit-36e6c5.m4a) · les produits [�
 1. 제품
 
 **English** · product · ≈ *product* (비슷한 영어 단어)
+
+## 예문
+- **C'est un bon produit.** — 좋은 제품이에요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

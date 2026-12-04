@@ -23,7 +23,13 @@ forms:
     meaning: "따라 하세요"
     ipa: "ʁepete"
     pron_native: "헤뻬떼"
-examples: []
+examples:
+  - text: "Écoutez et répétez."
+    meaning: "듣고 따라 하세요."
+  - text: "Pouvez-vous répéter, s'il vous plaît ?"
+    meaning: "다시 말해 주시겠어요?"
+  - text: "Excusez-moi, pouvez-vous répéter le numéro ?"
+    meaning: "죄송해요, 번호를 다시 말해 주시겠어요?"
 theme: "Consignes"
 origin: "class"
 tags: [francisation, word]
@@ -44,6 +50,11 @@ aliases: ["repeter"]
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | répétez | [🔊 ʁepete](Media/repetez-ccf1a9.m4a) | 따라 하세요 |
+
+## 예문
+- **Écoutez et répétez.** — 듣고 따라 하세요.
+- **Pouvez-vous répéter, s'il vous plaît ?** — 다시 말해 주시겠어요?
+- **Excusez-moi, pouvez-vous répéter le numéro ?** — 죄송해요, 번호를 다시 말해 주시겠어요?
 
 ---
 📂 주제: [[18 Consignes|Consignes]] · 🔤 [[3 Vocabulaire/3 Mots/index#R|사전 R]]

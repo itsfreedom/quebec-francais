@@ -19,7 +19,9 @@ meaning_en: "present"
 cognate: "present"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je suis présent."
+    meaning: "출석했어요."
 theme: "Classe"
 origin: "class"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ aliases: ["present"]
 2. 현재의
 
 **English** · present · ≈ *present* (비슷한 영어 단어)
+
+## 예문
+- **Je suis présent.** — 출석했어요.
 
 ## 발음 · 쓰임
 출석 부를 때 남자는 présent, 여자는 présente ([[01 Genre des noms|Genre des noms]])

@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "Les métiers"
-    meaning: "직업들 (프린트 제목)"
+  - text: "Quel est votre métier ?"
+    meaning: "직업이 뭐예요?"
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ un métier [🔊 œ̃ metje](Media/un-metier-27bcc9.m4a) · les métiers [🔊 l
 **English** · job, trade
 
 ## 예문
-- **Les métiers** — 직업들 (프린트 제목)
+- **Quel est votre métier ?** — 직업이 뭐예요?
 
 ---
 📂 주제: [[19 Professions|Professions]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]

@@ -19,7 +19,9 @@ meaning_en: "seventy"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Mon grand-père a soixante-dix ans."
+    meaning: "우리 할아버지는 일흔 살이세요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 70
 
 **English** · seventy
+
+## 예문
+- **Mon grand-père a soixante-dix ans.** — 우리 할아버지는 일흔 살이세요.
 
 ## 발음 · 쓰임
 60 + 10

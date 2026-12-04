@@ -19,7 +19,9 @@ meaning_en: "blood"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Il a du sang québécois."
+    meaning: "그는 퀘벡 혈통이에요."
 theme: "Corps"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["le sang"]
 1. 피, 혈통
 
 **English** · blood
+
+## 예문
+- **Il a du sang québécois.** — 그는 퀘벡 혈통이에요.
 
 ---
 📂 주제: [[15 Corps|Corps]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

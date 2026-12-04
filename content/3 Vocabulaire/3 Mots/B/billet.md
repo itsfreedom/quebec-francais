@@ -19,7 +19,9 @@ meaning_en: "ticket; note"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'ai un billet du médecin."
+    meaning: "진단서가 있어요."
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un billet [🔊 œ̃ bijɛ](Media/un-billet-da4507.m4a) · les billets [🔊 le 
 1. 표, 쪽지 (un billet du médecin: 진단서)
 
 **English** · ticket; note
+
+## 예문
+- **J'ai un billet du médecin.** — 진단서가 있어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#B|사전 B]]

@@ -19,7 +19,9 @@ meaning_en: "car"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'ai une auto rouge."
+    meaning: "나는 빨간 자동차가 있어요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ l'auto [🔊 loto](Media/l-auto-e473b1.m4a) · une auto [🔊 ynoto](Media/une-a
 1. 자동차
 
 **English** · car
+
+## 예문
+- **J'ai une auto rouge.** — 나는 빨간 자동차가 있어요.
 
 ## 발음 · 쓰임
 🍁 퀘벡에서 voiture보다 자주 써요

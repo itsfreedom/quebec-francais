@@ -19,7 +19,9 @@ meaning_en: "tea"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je bois du thé."
+    meaning: "차를 마셔요."
 theme: "Nourriture"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["the", "le thé"]
 1. 차 (마시는 차)
 
 **English** · tea
+
+## 예문
+- **Je bois du thé.** — 차를 마셔요.
 
 ## 발음 · 쓰임
 th = [t] ([[01 Consonnes|Consonnes]])

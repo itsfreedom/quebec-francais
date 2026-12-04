@@ -20,8 +20,8 @@ cognate: "dollar"
 faux_ami: ""
 forms: []
 examples:
-  - text: "25 dollars par mois"
-    meaning: "한 달에 25달러"
+  - text: "Ça coûte 25 dollars par mois."
+    meaning: "한 달에 25달러예요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ un dollar [🔊 œ̃ dɔlaʁ](Media/un-dollar-aa01a2.m4a) · les dollars [🔊 l
 **English** · dollar · ≈ *dollar* (비슷한 영어 단어)
 
 ## 예문
-- **25 dollars par mois** — 한 달에 25달러
+- **Ça coûte 25 dollars par mois.** — 한 달에 25달러예요.
 
 ## 발음 · 쓰임
 🍁 구어로 piastre(piasse)라고도 해요

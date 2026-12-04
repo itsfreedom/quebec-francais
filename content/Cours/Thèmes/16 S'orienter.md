@@ -146,7 +146,7 @@ h) Où ____ les toilettes des hommes ?
 > **[Continuez](<3 Vocabulaire/3 Mots/C/continuer.md#snd-continuer-43e72b> "continuer · 계속하다, 계속 가다"). [🔊](Media/continuez-1d66e1.m4a)**
 > **[Allez](<3 Vocabulaire/3 Mots/A/aller.md#snd-allez-b86f54> "aller · 가다") [au](<3 Vocabulaire/3 Mots/A/à.md#snd-au-8bcc25> "à · ~에, ~에서, ~로") [bout](<3 Vocabulaire/3 Mots/B/bout.md#snd-un-bout-3e63e8> "끝 (au bout de: ~ 끝에)"). [🔊](Media/allez-au-bout-0da8e8.m4a)**
 > **[Montez](<3 Vocabulaire/3 Mots/M/monter.md#snd-monter-e51860> "monter · 올라가다"). [🔊](Media/montez-d02042.m4a)**
-> **Descendez. [🔊](Media/descendez-4c91af.m4a)**
+> **[Descendez](<3 Vocabulaire/3 Mots/D/descendre.md#snd-descendre-d8666e> "descendre · 내려가다"). [🔊](Media/descendez-4c91af.m4a)**
 
 > [!abstract]- 번역
 > **Tournez à gauche.** → 왼쪽으로 도세요.

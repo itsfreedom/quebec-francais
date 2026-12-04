@@ -21,7 +21,7 @@ faux_ami: ""
 forms: []
 examples:
   - text: "Le cours se termine à 22 h."
-    meaning: "수업은 10시에 끝나요."
+    meaning: "수업은 밤 10시에 끝나요."
 theme: "Verbes"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: ["se-terminer"]
 **English** · to end
 
 ## 예문
-- **Le cours se termine à 22 h.** — 수업은 10시에 끝나요.
+- **Le cours se termine à 22 h.** — 수업은 밤 10시에 끝나요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

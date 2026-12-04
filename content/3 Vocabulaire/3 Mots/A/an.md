@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "J'ai 7 ans."
     meaning: "나는 7살이에요."
+  - text: "Mon fils a deux ans."
+    meaning: "내 아들은 두 살이에요."
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -39,6 +41,7 @@ l'an [🔊 lɑ̃](Media/l-an-215650.m4a) · un an [🔊 œ̃n‿ɑ̃](Media/un-a
 
 ## 예문
 - **J'ai 7 ans.** — 나는 7살이에요.
+- **Mon fils a deux ans.** — 내 아들은 두 살이에요.
 
 ## 발음 · 쓰임
 an = [ɑ̃] ([[02 Voyelles nasales|Voyelles nasales]]). ans는 année(해)와 같은 뜻

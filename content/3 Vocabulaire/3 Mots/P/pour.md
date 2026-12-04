@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "pour un an"
-    meaning: "1년 동안"
+  - text: "Je suis à Montréal pour un an."
+    meaning: "나는 1년 동안 몬트리올에 있어요."
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -39,7 +39,7 @@ aliases: []
 **English** · for
 
 ## 예문
-- **pour un an** — 1년 동안
+- **Je suis à Montréal pour un an.** — 나는 1년 동안 몬트리올에 있어요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "à la fin de la conversation"
-    meaning: "대화 끝에"
+  - text: "On dit au revoir à la fin de la conversation."
+    meaning: "대화 끝에 작별 인사를 해요."
 theme: "Salutations"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ une fin [🔊 yn fɛ̃](Media/une-fin-8c5735.m4a) · les fins [🔊 le fɛ̃](Me
 **English** · end
 
 ## 예문
-- **à la fin de la conversation** — 대화 끝에
+- **On dit au revoir à la fin de la conversation.** — 대화 끝에 작별 인사를 해요.
 
 ---
 📂 주제: [[01 Salutations|Salutations]] · 🔤 [[3 Vocabulaire/3 Mots/index#F|사전 F]]

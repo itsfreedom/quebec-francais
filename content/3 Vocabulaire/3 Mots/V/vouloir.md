@@ -27,7 +27,11 @@ forms:
     meaning: "그건 ~라는 뜻이다"
     ipa: "sa vø diʁ"
     pron_native: "싸 뵈 디흐"
-examples: []
+examples:
+  - text: "Vous voulez un café ?"
+    meaning: "커피 드실래요?"
+  - text: "Qu'est-ce que ça veut dire ?"
+    meaning: "그게 무슨 뜻이에요?"
 theme: "Verbes"
 origin: "class"
 tags: [francisation, word]
@@ -48,6 +52,10 @@ aliases: []
 |---|---|---|
 | vous voulez | [🔊 vu vule](Media/vous-voulez-b0699e.m4a) | 당신은 원한다 |
 | ça veut dire | [🔊 sa vø diʁ](Media/ca-veut-dire-8add37.m4a) | 그건 ~라는 뜻이다 |
+
+## 예문
+- **Vous voulez un café ?** — 커피 드실래요?
+- **Qu'est-ce que ça veut dire ?** — 그게 무슨 뜻이에요?
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#V|사전 V]]

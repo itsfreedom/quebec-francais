@@ -23,7 +23,11 @@ forms:
     meaning: "잘 보세요"
     ipa: "ɔpsɛʁve"
     pron_native: "옵세흐베"
-examples: []
+examples:
+  - text: "Observez le tableau."
+    meaning: "표를 잘 보세요."
+  - text: "Observez les images."
+    meaning: "그림을 잘 보세요."
 theme: "Consignes"
 origin: "class"
 tags: [francisation, word]
@@ -44,6 +48,10 @@ aliases: []
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | observez | [🔊 ɔpsɛʁve](Media/observez-534a81.m4a) | 잘 보세요 |
+
+## 예문
+- **Observez le tableau.** — 표를 잘 보세요.
+- **Observez les images.** — 그림을 잘 보세요.
 
 ---
 📂 주제: [[18 Consignes|Consignes]] · 🔤 [[3 Vocabulaire/3 Mots/index#O|사전 O]]

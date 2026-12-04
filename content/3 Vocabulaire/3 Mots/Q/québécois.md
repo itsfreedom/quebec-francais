@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "kebekwaz"
     pron_native: "께벡꾸아즈"
-examples: []
+examples:
+  - text: "Elle est québécoise."
+    meaning: "그녀는 퀘벡 사람이에요."
 theme: "Nationalités et langues"
 origin: "class"
 tags: [francisation, word]
@@ -44,6 +46,9 @@ aliases: ["quebecois"]
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | québécoise | [🔊 kebekwaz](Media/quebecoise-c9ee24.m4a) | 여성형 |
+
+## 예문
+- **Elle est québécoise.** — 그녀는 퀘벡 사람이에요.
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

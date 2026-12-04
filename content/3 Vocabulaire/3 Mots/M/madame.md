@@ -19,7 +19,13 @@ meaning_en: "Mrs., madam"
 cognate: "madam"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Bonjour, madame !"
+    meaning: "안녕하세요, 부인!"
+  - text: "Madame Tremblay est professeure."
+    meaning: "트랑블레 씨는 선생님이에요."
+  - text: "Merci, madame."
+    meaning: "고맙습니다, 부인."
 theme: "Salutations"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +39,11 @@ aliases: []
 1. ~씨, 부인 (여성 존칭)
 
 **English** · Mrs., madam · ≈ *madam* (비슷한 영어 단어)
+
+## 예문
+- **Bonjour, madame !** — 안녕하세요, 부인!
+- **Madame Tremblay est professeure.** — 트랑블레 씨는 선생님이에요.
+- **Merci, madame.** — 고맙습니다, 부인.
 
 ## 발음 · 쓰임
 줄임말 **Mme**

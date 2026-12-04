@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "Comme vous le savez …"
-    meaning: "아시다시피 …"
+  - text: "Comme vous le savez, le cours commence à 9 h."
+    meaning: "아시다시피 수업은 9시에 시작해요."
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · as, like
 
 ## 예문
-- **Comme vous le savez …** — 아시다시피 …
+- **Comme vous le savez, le cours commence à 9 h.** — 아시다시피 수업은 9시에 시작해요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

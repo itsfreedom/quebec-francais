@@ -19,7 +19,9 @@ meaning_en: "legally"
 cognate: "legally"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Nous sommes légalement mariés."
+    meaning: "우리는 법적으로 결혼했어요."
 theme: "Formulaires et papiers"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["legalement"]
 1. 법적으로
 
 **English** · legally · ≈ *legally* (비슷한 영어 단어)
+
+## 예문
+- **Nous sommes légalement mariés.** — 우리는 법적으로 결혼했어요.
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#L|사전 L]]

@@ -19,7 +19,9 @@ meaning_en: "faculty (university)"
 cognate: "faculty"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Il étudie à la faculté de médecine."
+    meaning: "그는 의과대학에서 공부해요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une faculté [🔊 yn fakylte](Media/une-faculte-a60dc0.m4a) · les facultés [�
 1. (대학) 단과대학, 학부
 
 **English** · faculty (university) · ≈ *faculty* (비슷한 영어 단어)
+
+## 예문
+- **Il étudie à la faculté de médecine.** — 그는 의과대학에서 공부해요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#F|사전 F]]

@@ -19,7 +19,9 @@ meaning_en: "artist"
 cognate: "artist"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Ma sœur est artiste."
+    meaning: "내 여동생은 예술가예요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ l'artiste [🔊 laʁtist](Media/l-artiste-ff1211.m4a) · un artiste [🔊 œ̃n�
 1. 예술가
 
 **English** · artist · ≈ *artist* (비슷한 영어 단어)
+
+## 예문
+- **Ma sœur est artiste.** — 내 여동생은 예술가예요.
 
 ## 발음 · 쓰임
 남성 → 여성: -e로 끝나면 그대로 (관사만 바꿔요)

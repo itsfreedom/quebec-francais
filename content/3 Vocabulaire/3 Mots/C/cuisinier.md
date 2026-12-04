@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "kɥizinjɛʁ"
     pron_native: ""
-examples: []
+examples:
+  - text: "Elle est cuisinière."
+    meaning: "그녀는 요리사예요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ un cuisinier [🔊 œ̃ kɥizinje](Media/un-cuisinier-f6f355.m4a) · les cuisini
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | cuisinière | [🔊 kɥizinjɛʁ](Media/cuisiniere-3ea4cf.m4a) | 여성형 |
+
+## 예문
+- **Elle est cuisinière.** — 그녀는 요리사예요.
 
 ## 발음 · 쓰임
 남성 → 여성: -er → **-ère** [e] → [ɛʁ]

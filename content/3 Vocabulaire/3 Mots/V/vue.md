@@ -19,7 +19,9 @@ meaning_en: "view, sight"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'aime la vue de ma fenêtre."
+    meaning: "창문으로 보이는 경치가 좋아요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ aliases: ["la vue"]
 2. 경치
 
 **English** · view, sight
+
+## 예문
+- **J'aime la vue de ma fenêtre.** — 창문으로 보이는 경치가 좋아요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#V|사전 V]]

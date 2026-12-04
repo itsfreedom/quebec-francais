@@ -19,7 +19,13 @@ meaning_en: "telephone"
 cognate: "telephone"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Quel est votre numéro de téléphone ?"
+    meaning: "전화번호가 어떻게 되세요?"
+  - text: "Le téléphone sonne."
+    meaning: "전화가 울려요."
+  - text: "On lit le numéro de téléphone chiffre par chiffre."
+    meaning: "전화번호는 숫자 하나씩 읽어요."
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +39,11 @@ un téléphone [🔊 œ̃ telefɔn](Media/un-telephone-bdd741.m4a) · les télé
 1. 전화
 
 **English** · telephone · ≈ *telephone* (비슷한 영어 단어)
+
+## 예문
+- **Quel est votre numéro de téléphone ?** — 전화번호가 어떻게 되세요?
+- **Le téléphone sonne.** — 전화가 울려요.
+- **On lit le numéro de téléphone chiffre par chiffre.** — 전화번호는 숫자 하나씩 읽어요.
 
 ## 발음 · 쓰임
 ph = [f]

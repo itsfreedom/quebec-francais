@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "Cochez la bonne réponse."
     meaning: "맞는 답에 체크하세요."
+  - text: "Écoutez et cochez."
+    meaning: "듣고 체크하세요."
 theme: "Verbes"
 origin: "class"
 tags: [francisation, word]
@@ -38,6 +40,7 @@ aliases: []
 
 ## 예문
 - **Cochez la bonne réponse.** — 맞는 답에 체크하세요.
+- **Écoutez et cochez.** — 듣고 체크하세요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

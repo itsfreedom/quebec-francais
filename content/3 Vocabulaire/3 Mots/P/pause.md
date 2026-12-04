@@ -19,7 +19,9 @@ meaning_en: "break"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "On prend une pause."
+    meaning: "쉬는 시간을 가져요."
 theme: "Temps et jours"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une pause [🔊 yn poz](Media/une-pause-82cb23.m4a) · les pauses [🔊 le poz](
 1. 쉬는 시간
 
 **English** · break
+
+## 예문
+- **On prend une pause.** — 쉬는 시간을 가져요.
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

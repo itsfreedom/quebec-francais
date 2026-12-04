@@ -19,7 +19,9 @@ meaning_en: "our (plural)"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Nos enfants vont à l'école."
+    meaning: "우리 아이들은 학교에 다녀요."
 theme: "Pronoms"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 우리의 (복수 명사 앞)
 
 **English** · our (plural)
+
+## 예문
+- **Nos enfants vont à l'école.** — 우리 아이들은 학교에 다녀요.
 
 ---
 📂 주제: [[02 Pronoms|Pronoms]] · 🔤 [[3 Vocabulaire/3 Mots/index#N|사전 N]]

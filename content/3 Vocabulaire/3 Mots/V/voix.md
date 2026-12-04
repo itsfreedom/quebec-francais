@@ -20,8 +20,8 @@ cognate: "voice"
 faux_ami: ""
 forms: []
 examples:
-  - text: "à voix haute"
-    meaning: "소리 내어"
+  - text: "Lisez à voix haute."
+    meaning: "소리 내어 읽으세요."
 theme: "Consignes"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ une voix [🔊 yn vwa](Media/une-voix-e08ed1.m4a) · les voix [🔊 le vwa](Medi
 **English** · voice · ≈ *voice* (비슷한 영어 단어)
 
 ## 예문
-- **à voix haute** — 소리 내어
+- **Lisez à voix haute.** — 소리 내어 읽으세요.
 
 ## 발음 · 쓰임
 끝 x 묵음 ([[02 Lettres muettes|Lettres muettes]])

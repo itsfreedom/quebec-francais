@@ -19,7 +19,9 @@ meaning_en: "there, to it"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Allons-y !"
+    meaning: "가자!"
 theme: "Pronoms"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 거기에, 그것에 (Allons-y ! 가자!)
 
 **English** · there, to it
+
+## 예문
+- **Allons-y !** — 가자!
 
 ---
 📂 주제: [[02 Pronoms|Pronoms]] · 🔤 [[3 Vocabulaire/3 Mots/index#Y|사전 Y]]

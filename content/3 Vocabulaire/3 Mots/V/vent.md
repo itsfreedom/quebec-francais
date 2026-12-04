@@ -19,7 +19,9 @@ meaning_en: "wind"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Il fait du vent."
+    meaning: "바람이 불어요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["le vent"]
 1. 바람
 
 **English** · wind
+
+## 예문
+- **Il fait du vent.** — 바람이 불어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#V|사전 V]]

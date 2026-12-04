@@ -19,7 +19,9 @@ meaning_en: "photo"
 cognate: "photo"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Regardez la photo."
+    meaning: "사진을 보세요."
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une photo [🔊 yn fɔto](Media/une-photo-d0aa8c.m4a) · les photos [🔊 le fɔ
 1. 사진
 
 **English** · photo · ≈ *photo* (비슷한 영어 단어)
+
+## 예문
+- **Regardez la photo.** — 사진을 보세요.
 
 ## 발음 · 쓰임
 ph = [f] ([[01 Consonnes|Consonnes]])

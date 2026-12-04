@@ -19,7 +19,9 @@ meaning_en: "their (plural)"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Ce sont leurs enfants."
+    meaning: "그들의 아이들이에요."
 theme: "Pronoms"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 그들의 (복수 명사 앞)
 
 **English** · their (plural)
+
+## 예문
+- **Ce sont leurs enfants.** — 그들의 아이들이에요.
 
 ---
 📂 주제: [[02 Pronoms|Pronoms]] · 🔤 [[3 Vocabulaire/3 Mots/index#L|사전 L]]

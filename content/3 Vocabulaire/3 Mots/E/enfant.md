@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "Vous avez des enfants ?"
     meaning: "자녀가 있으세요?"
+  - text: "Oui, j'ai deux enfants."
+    meaning: "네, 아이가 둘 있어요."
 theme: "État civil et famille"
 origin: "class"
 tags: [francisation, word]
@@ -39,6 +41,7 @@ l'enfant [🔊 lɑ̃fɑ̃](Media/l-enfant-6e5b94.m4a) · un enfant [🔊 œ̃n�
 
 ## 예문
 - **Vous avez des enfants ?** — 자녀가 있으세요?
+- **Oui, j'ai deux enfants.** — 네, 아이가 둘 있어요.
 
 ## 발음 · 쓰임
 en = [ɑ̃] 두 번, 끝 t 묵음

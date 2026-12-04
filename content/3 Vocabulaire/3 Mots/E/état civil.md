@@ -20,8 +20,10 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "marié, célibataire, divorcé…"
-    meaning: "기혼, 미혼, 이혼…"
+  - text: "Quel est votre état civil ?"
+    meaning: "결혼 여부가 어떻게 되세요?"
+  - text: "Mon état civil ? Je suis célibataire."
+    meaning: "결혼 여부요? 미혼이에요."
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +39,8 @@ aliases: ["etat-civil", "l'état civil"]
 **English** · marital status
 
 ## 예문
-- **marié, célibataire, divorcé…** — 기혼, 미혼, 이혼…
+- **Quel est votre état civil ?** — 결혼 여부가 어떻게 되세요?
+- **Mon état civil ? Je suis célibataire.** — 결혼 여부요? 미혼이에요.
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

@@ -19,7 +19,9 @@ meaning_en: "period"
 cognate: "period"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "C'est une période difficile."
+    meaning: "힘든 시기예요."
 theme: "Temps et jours"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une période [🔊 yn peʁjɔd](Media/une-periode-00a950.m4a) · les périodes [
 1. 기간
 
 **English** · period · ≈ *period* (비슷한 영어 단어)
+
+## 예문
+- **C'est une période difficile.** — 힘든 시기예요.
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

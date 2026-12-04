@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "25 dollars par mois"
-    meaning: "한 달에 25달러"
+  - text: "J'ai un cours trois fois par semaine."
+    meaning: "일주일에 세 번 수업이 있어요."
 theme: "Mots-outils"
 origin: "class"
 tags: [francisation, word]
@@ -38,7 +38,7 @@ aliases: []
 **English** · by, per
 
 ## 예문
-- **25 dollars par mois** — 한 달에 25달러
+- **J'ai un cours trois fois par semaine.** — 일주일에 세 번 수업이 있어요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

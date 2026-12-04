@@ -19,7 +19,13 @@ meaning_en: "question"
 cognate: "question"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'ai une question."
+    meaning: "질문이 하나 있어요."
+  - text: "Répondez aux questions."
+    meaning: "질문에 대답하세요."
+  - text: "Je pose une question formelle."
+    meaning: "격식 있는 질문을 해요."
 theme: "Consignes"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +39,11 @@ une question [🔊 yn kɛstjɔ̃](Media/une-question-672704.m4a) · les question
 1. 질문
 
 **English** · question · ≈ *question* (비슷한 영어 단어)
+
+## 예문
+- **J'ai une question.** — 질문이 하나 있어요.
+- **Répondez aux questions.** — 질문에 대답하세요.
+- **Je pose une question formelle.** — 격식 있는 질문을 해요.
 
 ---
 📂 주제: [[18 Consignes|Consignes]] · 🔤 [[3 Vocabulaire/3 Mots/index#Q|사전 Q]]

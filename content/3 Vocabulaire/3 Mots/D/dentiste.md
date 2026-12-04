@@ -19,7 +19,9 @@ meaning_en: "dentist"
 cognate: "dentist"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Ma sœur est dentiste."
+    meaning: "내 언니는 치과의사예요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un dentiste [🔊 œ̃ dɑ̃tist](Media/un-dentiste-ce74b3.m4a) · une dentiste 
 1. 치과의사
 
 **English** · dentist · ≈ *dentist* (비슷한 영어 단어)
+
+## 예문
+- **Ma sœur est dentiste.** — 내 언니는 치과의사예요.
 
 ---
 📂 주제: [[19 Professions|Professions]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

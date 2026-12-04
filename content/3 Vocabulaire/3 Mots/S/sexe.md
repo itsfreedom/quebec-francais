@@ -19,7 +19,13 @@ meaning_en: "sex (gender)"
 cognate: "sex"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Cochez votre sexe : F ou M."
+    meaning: "성별에 체크하세요: 여 또는 남."
+  - text: "Quel est le sexe du bébé ?"
+    meaning: "아기 성별이 뭐예요?"
+  - text: "Écrivez votre sexe sur la fiche."
+    meaning: "카드에 성별을 쓰세요."
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +39,11 @@ aliases: ["le sexe"]
 1. 성별
 
 **English** · sex (gender) · ≈ *sex* (비슷한 영어 단어)
+
+## 예문
+- **Cochez votre sexe : F ou M.** — 성별에 체크하세요: 여 또는 남.
+- **Quel est le sexe du bébé ?** — 아기 성별이 뭐예요?
+- **Écrivez votre sexe sur la fiche.** — 카드에 성별을 쓰세요.
 
 ## 발음 · 쓰임
 서류의 성별 칸: M (masculin) / F (féminin)

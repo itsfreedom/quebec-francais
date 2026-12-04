@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "deux mois gratuits"
-    meaning: "두 달 무료"
+  - text: "Les deux premiers mois sont gratuits."
+    meaning: "처음 두 달은 무료예요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · free (no cost)
 
 ## 예문
-- **deux mois gratuits** — 두 달 무료
+- **Les deux premiers mois sont gratuits.** — 처음 두 달은 무료예요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#G|사전 G]]

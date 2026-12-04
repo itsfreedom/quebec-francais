@@ -20,8 +20,8 @@ cognate: "parent"
 faux_ami: ""
 forms: []
 examples:
-  - text: "mes parents"
-    meaning: "내 부모님"
+  - text: "Mes parents habitent à Séoul."
+    meaning: "내 부모님은 서울에 사세요."
 theme: "État civil et famille"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ un parent [🔊 œ̃ paʁɑ̃](Media/un-parent-bbeafc.m4a) · les parents [🔊 
 **English** · parent · ≈ *parent* (비슷한 영어 단어)
 
 ## 예문
-- **mes parents** — 내 부모님
+- **Mes parents habitent à Séoul.** — 내 부모님은 서울에 사세요.
 
 ---
 📂 주제: [[08 État civil et famille|État civil et famille]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

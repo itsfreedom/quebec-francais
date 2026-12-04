@@ -19,7 +19,9 @@ meaning_en: "nickname"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Mon surnom est Jojo."
+    meaning: "내 별명은 조조예요."
 theme: "Personnes"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un surnom [🔊 œ̃ syʁnɔ̃](Media/un-surnom-bf1145.m4a) · les surnoms [🔊
 1. 별명
 
 **English** · nickname
+
+## 예문
+- **Mon surnom est Jojo.** — 내 별명은 조조예요.
 
 ---
 📂 주제: [[07 Personnes|Personnes]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

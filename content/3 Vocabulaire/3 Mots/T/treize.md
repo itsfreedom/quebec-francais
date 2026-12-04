@@ -19,7 +19,9 @@ meaning_en: "thirteen"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Mon fils a treize ans."
+    meaning: "내 아들은 열세 살이에요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 13
 
 **English** · thirteen
+
+## 예문
+- **Mon fils a treize ans.** — 내 아들은 열세 살이에요.
 
 ---
 📂 주제: [[05 Nombres|Nombres]] · 🔤 [[3 Vocabulaire/3 Mots/index#T|사전 T]]

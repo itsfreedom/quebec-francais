@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "dɑ̃søz"
     pron_native: ""
-examples: []
+examples:
+  - text: "Elle est danseuse."
+    meaning: "그녀는 무용수예요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ un danseur [🔊 œ̃ dɑ̃sœʁ](Media/un-danseur-c79421.m4a) · les danseurs [
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | danseuse | [🔊 dɑ̃søz](Media/danseuse-c8497b.m4a) | 여성형 |
+
+## 예문
+- **Elle est danseuse.** — 그녀는 무용수예요.
 
 ## 발음 · 쓰임
 남성 → 여성: -eur [œʁ] → **-euse** [øz]

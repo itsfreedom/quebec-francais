@@ -19,7 +19,11 @@ meaning_en: "to indicate"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Indiquez votre niveau de français."
+    meaning: "프랑스어 수준을 표시하세요."
+  - text: "J'indique que je ne comprends pas."
+    meaning: "이해 못 했다고 알려요."
 theme: "Verbes"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +37,10 @@ aliases: []
 1. 표시하다, 알려 주다
 
 **English** · to indicate
+
+## 예문
+- **Indiquez votre niveau de français.** — 프랑스어 수준을 표시하세요.
+- **J'indique que je ne comprends pas.** — 이해 못 했다고 알려요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#I|사전 I]]

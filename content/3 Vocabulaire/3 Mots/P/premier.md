@@ -24,8 +24,8 @@ forms:
     ipa: "pʁəmjɛʁ"
     pron_native: ""
 examples:
-  - text: "la première invitée"
-    meaning: "첫 번째 (여자) 손님"
+  - text: "La première invitée s'appelle Sophie."
+    meaning: "첫 번째 손님 이름은 소피예요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -47,7 +47,7 @@ aliases: []
 | première | [🔊 pʁəmjɛʁ](Media/premiere-818bbb.m4a) | 여성형 |
 
 ## 예문
-- **la première invitée** — 첫 번째 (여자) 손님
+- **La première invitée s'appelle Sophie.** — 첫 번째 손님 이름은 소피예요.
 
 ## 발음 · 쓰임
 1번째만 특별한 모양 (un → premier)

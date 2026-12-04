@@ -19,7 +19,11 @@ meaning_en: "they"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Ils sont coréens."
+    meaning: "그들은 한국 사람이에요."
+  - text: "Ils habitent à Laval."
+    meaning: "그들은 라발에 살아요."
 theme: "Pronoms"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +37,10 @@ aliases: []
 1. 그들은
 
 **English** · they
+
+## 예문
+- **Ils sont coréens.** — 그들은 한국 사람이에요.
+- **Ils habitent à Laval.** — 그들은 라발에 살아요.
 
 ## 발음 · 쓰임
 끝 s 묵음 ([[02 Lettres muettes|Lettres muettes]])

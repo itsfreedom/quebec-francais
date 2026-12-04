@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "peu importe"
-    meaning: "상관없이"
+  - text: "Peu importe le jour, je suis libre."
+    meaning: "요일 상관없이 시간 돼요."
 theme: "Verbes"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · to matter (peu importe: no matter)
 
 ## 예문
-- **peu importe** — 상관없이
+- **Peu importe le jour, je suis libre.** — 요일 상관없이 시간 돼요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#I|사전 I]]
