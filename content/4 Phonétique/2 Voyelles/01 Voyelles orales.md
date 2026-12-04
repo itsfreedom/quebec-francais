@@ -24,7 +24,7 @@ aliases: [Voyelles orales, 구강 모음, 모음]
 | [ɑ] | [[parler]], [[tâche]], [[passé]] | 뒤쪽 "아" (요즘은 [a]와 거의 구분 안 함) |
 
 > [!tip] 입 벌림 정도 (Aperture)
-> **Fermé** [i y u] → **Mi-fermé** [e ø o] → **Mi-ouvert** [ɛ œ ɔ] → **Ouvert** [a ɑ]
+> **[[fermer|Fermé]]** [i y u] → **Mi-[[fermer|fermé]]** [e ø o] → **Mi-[[ouvert]]** [ɛ œ ɔ] → **[[ouvert|Ouvert]]** [a ɑ]
 > 앞쪽 모음 [i e ɛ a], 같은 위치에서 입술을 동그랗게 하면 [y ø œ], 뒤쪽 모음 [u o ɔ ɑ]
 
 관련: [[02 Voyelles nasales|Voyelles nasales]] · [[03 Voyelles composées|Voyelles composées]] · [[02 Accents|Accents]]

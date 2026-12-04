@@ -23,18 +23,18 @@ aliases: [Consonnes, 자음]
 > [!tip] 주의할 자음
 > - **[ʁ]**: 목 뒤에서 긁는 소리 (영어 r 아님). 한글로는 **ㅎ**에 가깝게 적어요: [[rue]] 휘, [[très]] 트헤, [[bonjour]] 봉주흐
 > - **[ʃ] ch** = "쉬", **[ʒ] j / ge / gi** = 부드러운 "쥐"
-> - **[ɲ] gn** = "뉴" (agneau ≈ 아뇨)
+> - **[ɲ] gn** = "뉴" ([[agneau]] ≈ 아뇨)
 
 ## c와 g는 뒤 글자에 따라 소리가 바뀌어요
 
-| | + a, o, u | + e, i, y |
+| | + [[avoir\|a]], o, u | + e, i, [[y]] |
 |---|---|---|
 | **c** | [k] [[calme]], [[comment]] | [s] [[cinq]], [[merci]] |
 | **g** | [g] [[gâteau]] | [ʒ] [[genou]] |
 
 - **ç** = 항상 [s]: [[ça|ça]], [[français]] (→ [[02 Accents|Accents]])
 - **gu** + e, i = [g]: [[guitare]]
-- **ge** + a, o = [ʒ]: [[manger|mangeons]]
+- **ge** + [[avoir|a]], o = [ʒ]: [[manger|mangeons]]
 
 ## 자주 나오는 자음 묶음
 

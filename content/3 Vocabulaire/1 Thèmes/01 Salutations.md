@@ -9,6 +9,7 @@ aliases: [인사]
 |---|---|---|
 | [[accueillir]] | [🔊 akœjiʁ](Media/accueillir-43d7a6.m4a) | 맞이하다, 맞아들이다 |
 | [[allo]] | [🔊 alo](Media/allo-ce92c2.m4a) | 여보세요, 안녕 (퀘벡 일상 인사) |
+| [[arrivée\|une arrivée]] | [🔊 ynaʁive](Media/une-arrivee-8160b1.m4a) | 도착 · *arrival* |
 | [[au revoir]] | [🔊 o ʁəvwaʁ](Media/au-revoir-9f1c99.m4a) | 안녕히 가세요, 안녕히 계세요 |
 | [[autre]] | [🔊 otʁ](Media/autre-c8f538.m4a) | 다른 |
 | [[bien]] | [🔊 bjɛ̃](Media/bien-67d6c2.m4a) | 잘, 좋게 |
@@ -16,8 +17,10 @@ aliases: [인사]
 | [[bonjour]] | [🔊 bɔ̃ʒuʁ](Media/bonjour-f02368.m4a) | 안녕하세요 (낮 인사) |
 | [[bonsoir]] | [🔊 bɔ̃swaʁ](Media/bonsoir-b9a6d0.m4a) | 안녕하세요 (저녁 인사) |
 | [[comment]] | [🔊 kɔmɑ̃](Media/comment-06d4cd.m4a) | 어떻게 |
+| [[congé\|un congé]] | [🔊 œ̃ kɔ̃ʒe](Media/un-conge-aadd23.m4a) | 휴가, 작별 (prendre congé 작별 인사하다) |
 | [[conversation\|une conversation]] | [🔊 yn kɔ̃vɛʁsasjɔ̃](Media/une-conversation-b9906f.m4a) | 대화 · *conversation* |
 | [[coucou]] | [🔊 kuku](Media/coucou-721a9b.m4a) | 안녕! (아주 친한 사이) |
+| [[départ\|un départ]] | [🔊 œ̃ depaʁ](Media/un-depart-dad6df.m4a) | 출발, 떠남 · *departure* |
 | [[enchanté\|enchanté(e)]] | [🔊 ɑ̃ʃɑ̃te](Media/enchante-fd4027.m4a) | 만나서 반가워요 |
 | [[fin\|une fin]] | [🔊 yn fɛ̃](Media/une-fin-8c5735.m4a) | 끝 |
 | [[finalement]] | [🔊 finalmɑ̃](Media/finalement-c61bad.m4a) | 마침내, 결국 · *finally* |
@@ -32,6 +35,7 @@ aliases: [인사]
 | [[merci]] | [🔊 mɛʁsi](Media/merci-8e105c.m4a) | 고마워요 |
 | [[monsieur]] | [🔊 məsjø](Media/monsieur-d8187c.m4a) | ~씨, 선생님 (남성 존칭) |
 | [[non]] | [🔊 nɔ̃](Media/non-14b8f0.m4a) | 아니요 |
+| [[OK]] | [🔊 oke](Media/ok-e0aa02.m4a) | 좋아요, 알았어요 |
 | [[oui]] | [🔊 wi](Media/oui-b2a5ab.m4a) | 네 |
 | [[pardon]] | [🔊 paʁdɔ̃](Media/pardon-7717fd.m4a) | 죄송해요, 뭐라고요? · *pardon* |
 | [[party\|un party]] | [🔊 œ̃ paʁti](Media/un-party-442e37.m4a) | 파티 · *party* |

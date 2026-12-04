@@ -35,7 +35,7 @@ def fix_common(t):
     t=re.sub(r'(\[\[\d{8}_[^\]|]+)_글자(\.pdf)',r'\1\2',t)   # 글자로 다시 만든 PDF도 원래 이름으로 (아래 run())
     return site_audio(t)
 DLG={'01 Se présenter':'03 Se présenter','02 Au secrétariat':'04 Identité','03 Au centre sportif':'04 Identité','00 Dialogues':''}   # Cours 순서가 바뀌면 같이 (theme.py ORDER)
-EXPL=['20261123 Salutations en québécois']   # 사이트에 올리는 설명 노트 (볼트 5 Cours/설명) — 검토가 끝나면 이름을 더해요
+EXPL=sorted(f[:-3] for f in os.listdir(f'{V}/5 Cours/설명') if f.endswith('.md'))   # 사이트에 올리는 설명 노트 (볼트 5 Cours/설명) — 전부 (2026-12-04 사용자: 올린 걸 보고 고칠게요)
 TEACHER=re.compile(r'(\d{8})_(?:Isabelle|YiLing)_')   # 수업 자료 파일 이름의 선생님 이름
 def run():
     shutil.rmtree(Q,ignore_errors=True); os.makedirs(Q)
@@ -79,6 +79,7 @@ def run():
             pn=pdf.replace('_글자.pdf','.pdf'); src=glob.glob(f'{V}/5 Cours/자료/*/{glob.escape(pn[:-4])}_글자.pdf') or glob.glob(f'{V}/5 Cours/자료/*/{glob.escape(pn)}')
             assert src, f'자료 파일이 없어요: {pdf}'
             shutil.copy(src[0],f'{Q}/Cours/자료/{pn}')
+        t=re.sub(r'\[\[[^\]|]+\.docx\\?\|([^\]]+)\]\]',r'\1 (프린트)',t)   # 선생님 원본 .docx는 사이트에 안 올려요 (글자만, 2026-12-04)
         for f,_ in themes: t=re.sub(r'\[\['+re.escape(f)+r'(?=[\]|#])',(f'[[{f}' if f=='Documents' else f'[[Cours/Thèmes/{f}'),t)   # 주제 링크는 경로를 붙여요 (단어 주제 노트와 이름이 겹칠 수 있어서)
         t=TEACHER.sub(r'\1_',t)
         m=re.search(r'(?m)^title:\s*"?(.*?)"?\s*$',t); title=m.group(1) if m else name[9:]
@@ -96,6 +97,8 @@ def run():
         for n,t,stems in expl:
             for st in stems:
                 d=re.sub(r'(?m)^(\|[^\n]*\[\['+re.escape(st)+r'\.pdf[^\n]*?)\s*\|\s*$',lambda m,n=n:m.group(1)+f' · [[Cours/Documents/{n}\\|📝 Explication]] |',d,count=1)
+            if not stems:   # 프린트 노트 (PDF 없음): 줄 이름 '📄 제목 (프린트)'로 찾아요 (2026-12-04)
+                d=re.sub(r'(?m)^(\|[^\n]*📄 '+re.escape(t)+r' \(프린트\)[^\n]*?)\s*\|\s*$',lambda m,n=n:m.group(1)+f' · [[Cours/Documents/{n}\\|📝 Explication]] |',d,count=1)
         open(f'{Q}/Cours/Documents/Documents.md','w').write(d)
     themes.sort(key=lambda x:x[0]!='Documents')   # 수업 자료 한눈에가 맨 위 (볼트 notes/documents.py, 2026-12-02)
     for f,t in themes: idx+=(f'- [[Documents|{t}]]\n' if f=='Documents' else f'- [[Cours/Thèmes/{f}|{t}]]\n')   # Documents 는 tidy가 Cours/Documents/index 로   # 경로를 붙여요: 같은 이름 노트(4 Phonétique/…/01 Alphabet)와 안 헷갈리게

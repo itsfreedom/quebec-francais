@@ -36,7 +36,7 @@ tags: [francisation, cours]
 
 a. Marie-Claude · b. Stéphane · c. Félix · d. Christiane · e. Sarah · f. Daniel · g. Annie · h. André
 
-> **2. [Écoutez](<3 Vocabulaire/3 Mots/E/écouter.md#snd-ecoutez-1ae2e7> "écouter · 듣다") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") notez.** [🔊](Media/ecoutez-et-notez-7dd808.m4a)
+> **2. [Écoutez](<3 Vocabulaire/3 Mots/E/écouter.md#snd-ecoutez-1ae2e7> "écouter · 듣다") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [notez](<3 Vocabulaire/3 Mots/N/noter.md#snd-notez-c21429> "noter · 적다, 메모하다").** [🔊](Media/ecoutez-et-notez-7dd808.m4a)
 > **[Exemple](<3 Vocabulaire/3 Mots/E/exemple.md#snd-exemple-771f59> "예, 보기") : [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [m'appelle](<3 Vocabulaire/3 Mots/S/s'appeler.md#snd-m-appelle-cd571d> "s'appeler · 이름이 ~이다") Didier. D-I-D-I-E-R.** [🔊](Media/exemple-je-m-appelle-didier-d-i-d-i-e-r-86f22f.m4a)
 
 > [!abstract]- 번역
@@ -137,11 +137,11 @@ a. Marie-Claude · b. Stéphane · c. Félix · d. Christiane · e. Sarah · f. 
 | **[À](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [lundi](<3 Vocabulaire/3 Mots/L/lundi.md#snd-lundi-84191b> "월요일") ! · [À](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [mardi](<3 Vocabulaire/3 Mots/M/mardi.md#snd-mardi-a06ab0> "화요일") !** [🔊](Media/a-lundi-a-mardi-5fc207.m4a) | [a lœ̃di · a maʁdi] · 아 마흐디 | 월요일에 봐요 · 화요일에 봐요 |
 | **[Bonne](<3 Vocabulaire/3 Mots/B/bon.md#snd-bonne-2faefd> "좋은, 맛있는") [journée](<3 Vocabulaire/3 Mots/J/journée.md#snd-journee-ec10f3> "하루, 낮") !** [🔊](Media/bonne-journee-616c24.m4a) | [bɔn ʒuʁne] | 좋은 하루 보내세요 |
 | **[Bonne](<3 Vocabulaire/3 Mots/B/bon.md#snd-bonne-2faefd> "좋은, 맛있는") [soirée](<3 Vocabulaire/3 Mots/S/soirée.md#snd-soiree-d84eb8> "저녁 (시간)") !** [🔊](Media/bonne-soiree-3264b6.m4a) | [bɔn swaʁe] | 좋은 저녁 보내세요 |
-| **[Bon](<3 Vocabulaire/3 Mots/B/bon.md#snd-bon-c7f86e> "좋은, 맛있는") week-end !** [🔊](Media/bon-week-end-2154f1.m4a) | [bɔ̃ wikɛnd] | 주말 잘 보내세요 |
+| **[Bon](<3 Vocabulaire/3 Mots/B/bon.md#snd-bon-c7f86e> "좋은, 맛있는") [week-end](<3 Vocabulaire/3 Mots/W/week-end.md#snd-week-end-9e4dcc> "주말") !** [🔊](Media/bon-week-end-2154f1.m4a) | [bɔ̃ wikɛnd] | 주말 잘 보내세요 |
 | **[À](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") [prochaine](<3 Vocabulaire/3 Mots/P/prochain.md#snd-prochaine-55b5a5> "다음의") !** [🔊](Media/a-la-prochaine-cbc8b0.m4a) | [a la pʁɔʃɛn] | 다음에 봐요 |
 | **[À](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [plus](<3 Vocabulaire/3 Mots/P/plus.md#snd-plus-d7d18c> "(ne … plus) 더 이상 ~않다") ! (–)** [🔊](Media/a-plus-988fce.m4a) | [a plys] | 이따 봐! (반말) |
 | **Salut ! (–)** | [🔊 saly](Media/salut-f36161.m4a) | 안녕! (반말) |
-| **[À](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [ce](<3 Vocabulaire/3 Mots/C/ce.md#snd-ce-9b5394> "이것, 그것") soir !** [🔊](Media/a-ce-soir-3c3bb2.m4a) | [a sə swaʁ] | 오늘 저녁에 봐요 |
+| **[À](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [ce](<3 Vocabulaire/3 Mots/C/ce.md#snd-ce-9b5394> "이것, 그것") [soir](<3 Vocabulaire/3 Mots/S/soir.md#snd-soir-4c0eb0> "저녁") !** [🔊](Media/a-ce-soir-3c3bb2.m4a) | [a sə swaʁ] | 오늘 저녁에 봐요 |
 
 ## 대화
 

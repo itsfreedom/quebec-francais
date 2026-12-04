@@ -8,13 +8,13 @@ section: phonetique
 tags: [francisation, phonetique]
 aliases: [Alphabet, 알파벳]
 ---
-**26글자 = 자음 20개 + 모음 6개 (a, e, i, o, u, y)**
+**26글자 = 자음 20개 + 모음 6개 ([[avoir|a]], e, i, o, u, [[y]])**
 
 대문자 · 소문자 · 필기체 모양: 프린트물 8쪽 → 단어: [[lettre]] · [[consonne]] · [[voyelle]]
 
 | 글자 | 발음 | 글자 | 발음 |
 |---|---|---|---|
-| A | [a] | N | [ɛn] |
+| [[avoir\|A]] | [a] | N | [ɛn] |
 | B | [be] | O | [o] |
 | C | [se] | P | [pe] |
 | D | [de] | Q | [ky] |
@@ -25,7 +25,7 @@ aliases: [Alphabet, 알파벳]
 | I | [i] | V | [ve] |
 | J | [ʒi] | W | [dubləve] |
 | K | [ka] | X | [iks] |
-| L | [ɛl] | Y | [igʁɛk] |
+| L | [ɛl] | [[y\|Y]] | [igʁɛk] |
 | M | [ɛm] | Z | [zɛd] |
 
 > [!tip] 헷갈리는 것
@@ -39,7 +39,7 @@ aliases: [Alphabet, 알파벳]
 | **[a]** | H [aʃ], K [ka] |
 | **[e]** | B, C, D, G, P, T, V, W |
 | **[ɛ]** | F, L, M, N, R, S, Z |
-| **[i]** | J [ʒi], X [iks], Y [igʁɛk] |
+| **[i]** | J [ʒi], X [iks], [[y\|Y]] [igʁɛk] |
 | **[y]** | Q [ky] |
 
 연습지: [[20261118_digne_dattention_1_p8-12.pdf]] (9쪽, 정답은 마지막 쪽)

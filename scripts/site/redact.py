@@ -33,6 +33,8 @@ for path in sys.argv[1:]:
             page.add_redact_annot(r + (-3, -3, 3, 3), fill=(0, 0, 0)); page.apply_redactions(); n += 1
             ocr.append(f'{page.number + 1}쪽 {word}')
         shutil.rmtree(tmp)
+    cut = [p.number for p in d if any(l.strip().lower() == 'corrigé' for l in p.get_text().splitlines()[:4])]   # 정답 쪽 (Corrigé)은 통째로 빼요 (2026-12-04)
+    if cut: d.delete_pages(cut); n += len(cut); print(f'redact {path.split("/")[-1]}: 정답 쪽 {[c + 1 for c in cut]} 뺌')
     left = [p.number + 1 for p in d if any(NAMES.match(clean(w[4])) for w in p.get_text('words'))]
     left += [f'양식 {p.number + 1}' for p in d for wd in (p.widgets() or []) if wd.field_value not in (None, '', 'Off', False)]
     if n:

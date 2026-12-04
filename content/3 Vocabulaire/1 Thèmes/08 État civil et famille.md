@@ -9,6 +9,7 @@ aliases: [결혼 상태·가족·직업]
 
 | 단어 | 발음 | 뜻 |
 |---|---|---|
+| [[bébé\|un bébé]] | [🔊 œ̃ bebe](Media/un-bebe-51847e.m4a) | 아기 |
 | [[blonde\|une blonde]] | [🔊 yn blɔ̃d](Media/une-blonde-9935e2.m4a) | 여자친구 (퀘벡) |
 | [[célébrant\|un(e) célébrant(e)]] | [🔊 œ̃ selebʁɑ̃](Media/un-celebrant-95e64f.m4a) | 주례 (결혼식을 진행하는 사람) · *celebrant* |
 | [[célibataire]] | [🔊 selibatɛʁ](Media/celibataire-f1bc64.m4a) | 미혼의, 싱글 |

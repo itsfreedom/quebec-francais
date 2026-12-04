@@ -12,11 +12,11 @@ aliases: [Voyelles composees, Voyelles composées, 복합 모음]
 
 | 철자 | 소리 | 예시 |
 |---|---|---|
-| **ai, ei** | [ɛ] | [[faire\|fait]], [[français]], [[neige]] |
-| **au, eau** | [o] | [[gâteau]], [[bateau]], [[eau]] |
-| **ou** | [u] | [[nous]], [[bonjour]] |
+| **[[avoir\|ai]], ei** | [ɛ] | [[faire\|fait]], [[français]], [[neige]] |
+| **[[à\|au]], [[eau]]** | [o] | [[gâteau]], [[bateau]], [[eau]] |
+| **[[ou]]** | [u] | [[nous]], [[bonjour]] |
 | **oi** | [wa] | [[moi]], [[trois]], [[bonsoir]] |
-| **eu, œu** | [ø] / [œ] | [[deux]], [[bleu]] / [[neuf]], [[sœur]] |
+| **[[avoir\|eu]], œu** | [ø] / [œ] | [[deux]], [[bleu]] / [[neuf]], [[sœur]] |
 | **ui** | [ɥi] | [[huit]], [[je]] [[être\|suis]] |
 | **ille** | [ij] | [[fille]], [[maquilleur]] |
 
