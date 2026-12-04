@@ -297,3 +297,99 @@ article a.internal[href$=".m4a"] {
 html body :is(h1, h2, h3, h4, h5, h6) {
   font-family: var(--headerFont);
 }
+
+// 대화(설명 노트): 「화자 | 불어 | 🔊」 한 줄씩, 번역은 '번역 보기'를 켜면 줄 밑에 (2026-12-04, fr_interactive.py 12번)
+.callout[data-callout="dialogue"] {
+  --bg: transparent;
+  padding: 0;
+  margin: 0.4rem 0 1.4rem 0 !important;
+  & > .callout-title {
+    display: none;
+  }
+  & > .callout-content > :first-child {
+    margin-top: 0;
+  }
+  & ul {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+  }
+  & li {
+    display: grid;
+    grid-template-columns: 6.5rem minmax(0, 1fr) 1.6rem;
+    column-gap: 0.8rem;
+    align-items: start;
+    padding: 0.4rem 0;
+    margin: 0;
+    border-top: 1px solid #f2f2f2;
+    &:first-child {
+      border-top: 0;
+    }
+    &::marker {
+      content: "";
+    }
+  }
+  & .dl-who {
+    grid-column: 1;
+    font-style: italic;
+    font-size: 0.85rem;
+    padding-top: 0.15rem;
+  }
+  & .dl-fr {
+    grid-column: 2;
+  }
+  & li > a[href$=".m4a"] {
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: end;
+  }
+  & .dl-ko {
+    grid-column: 2;
+    display: none;
+    color: var(--tertiary);
+    font-size: 0.9rem;
+  }
+  & .dl-note {
+    margin: 0 0 0.4rem 0;
+  }
+}
+@media all and ($mobile) {
+  .callout[data-callout="dialogue"] li {
+    grid-template-columns: 4.8rem minmax(0, 1fr) 1.4rem;
+    column-gap: 0.6rem;
+  }
+}
+article:has(.ko-toggle input:checked) .callout[data-callout="dialogue"] .dl-ko {
+  display: block;
+}
+.ko-toggle {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2rem;
+  padding: 0 0.8rem;
+  border: 1px solid #e2e2e2;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  user-select: none;
+  & input {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+  }
+  & .kt-on {
+    display: none;
+  }
+  &:has(input:checked) {
+    background: var(--dark);
+    color: var(--light);
+    border-color: var(--dark);
+    & .kt-on { display: inline; }
+    & .kt-off { display: none; }
+  }
+  &:has(input:focus-visible) {
+    outline: 2px solid var(--dark);
+    outline-offset: 2px;
+  }
+}
