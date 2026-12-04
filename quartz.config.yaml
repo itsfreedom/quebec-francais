@@ -15,30 +15,33 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Schibsted Grotesk
-      body: Noto Sans KR
+      header:
+        name: Poppins
+        weights: [400, 500, 600]
+        includeItalic: true
+      body: Gothic A1
       code: IBM Plex Mono
     colors:
       lightMode:
-        light: "#45484e"
-        lightgray: "#5a5e65"
-        gray: "#a3a8b0"
-        darkgray: "#e4e6e9"
-        dark: "#f5f6f7"
-        secondary: "#9cc7f0"
-        tertiary: "#b9d7a8"
-        highlight: rgba(255, 255, 255, 0.07)
-        textHighlight: "#e8c65a55"
+        light: "#ffffff"
+        lightgray: "#ebebeb"
+        gray: "#9a9a9a"
+        darkgray: "#3a3a3a"
+        dark: "#222222"
+        secondary: "#222222"
+        tertiary: "#6f6f6f"
+        highlight: rgba(0, 0, 0, 0.04)
+        textHighlight: "#fff3b0"
       darkMode:
-        light: "#45484e"
-        lightgray: "#5a5e65"
-        gray: "#a3a8b0"
-        darkgray: "#e4e6e9"
-        dark: "#f5f6f7"
-        secondary: "#9cc7f0"
-        tertiary: "#b9d7a8"
-        highlight: rgba(255, 255, 255, 0.07)
-        textHighlight: "#e8c65a55"
+        light: "#ffffff"
+        lightgray: "#ebebeb"
+        gray: "#9a9a9a"
+        darkgray: "#3a3a3a"
+        dark: "#222222"
+        secondary: "#222222"
+        tertiary: "#6f6f6f"
+        highlight: rgba(0, 0, 0, 0.04)
+        textHighlight: "#fff3b0"
   links:
     markdownLinkResolution: shortest
     openLinksInNewTab: true

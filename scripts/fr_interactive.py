@@ -128,6 +128,9 @@ def sound(seg, sid, spoken=None):
 def segments(s, hints=()):
     out = []; i = 0; low = norm(s)
     while i < len(s):
+        m = re.match(r'</?[A-Za-z][^<>]*>', s[i:])   # HTML 태그(<font color=…> <i>)는 그대로: 안의 글자를 단어로 잇지 않음 (2026-12-04)
+        if m:
+            out.append((m.group(0), None, None)); i += len(m.group(0)); continue
         hit = None
         for ph, sid in PHRASE.items():
             if low.startswith(ph, i) and (i == 0 or not low[i-1].isalpha()) and (i + len(ph) >= len(s) or not low[i+len(ph)].isalpha()):
@@ -242,6 +245,53 @@ PLAIN = r"[^\[\]\n|*`]+?"
 LINK = r"\(Media/([^)\s]+\.m4a)\)"
 def is_sentence(t):
     return bool(re.search(r'[?.!…]$', t.strip())) or len(t.split()) >= 3
+
+DL_LINE = re.compile(r'^> <font color=(#[0-9A-Fa-f]{3,8})><i>(.*?)</i></font>\s*:\s*(.*?)\s*$')
+KO_LINE = re.compile(r'^> \*([^*\n]+)\*\s*:\s*(.*?)\s*$')
+DL_SND = re.compile(r'\s*(\[🔊\]\(Media/[^)\s]+\))\s*$')
+def dialogue_rows(body):
+    """> <font color=#…><i>화자</i></font> : 불어 [🔊](소리)  줄들 + 바로 뒤 > [!abstract]- 번역 상자
+    → > [!dialogue] 상자 속 목록 (화자 | 불어 | 🔊, 그 밑에 숨은 번역). 번역 줄 수가 안 맞으면 번역 상자는 그대로."""
+    L = body.split('\n'); out = []; i = 0; made = False
+    while i < len(L):
+        if not DL_LINE.match(L[i]):
+            out.append(L[i]); i += 1; continue
+        j = i
+        while j < len(L) and DL_LINE.match(L[j]): j += 1
+        if j < len(L) and L[j].startswith('>'):   # 화자 없는 줄이 섞인 대화는 그대로
+            out.extend(L[i:j]); i = j; continue
+        rows = [DL_LINE.match(l).groups() for l in L[i:j]]
+        k = j
+        while k < len(L) and not L[k].strip(): k += 1
+        ko, notes, end = None, [], j
+        if k < len(L) and re.match(r'^> \[!abstract\][-+]? 번역\s*$', L[k]):
+            e = k + 1; tl = []
+            while e < len(L) and L[e].startswith('>'): tl.append(L[e]); e += 1
+            said = [KO_LINE.match(t) for t in tl]
+            if sum(1 for m in said if m) == len(rows):
+                ko = [m.group(2) for m in said if m]
+                notes = [t[1:].strip() for t, m in zip(tl, said) if not m and t[1:].strip()]
+                end = e
+        out.append('> [!dialogue]')
+        for nt in notes:
+            out.append(f'> <p class="dl-ko dl-note">{nt}</p>')
+            out.append('>')
+        for n, (col, who, fr) in enumerate(rows):
+            who = re.sub(r'\[([^\]]*)\]\((?:<[^>]*>|[^)\s]*)(?: "[^"]*")?\)', r'\1', who)   # 화자 이름표는 글자만 (줄마다 링크가 들쭉날쭉해서)
+            snd = ''
+            m = DL_SND.search(fr)
+            if m: snd = ' ' + m.group(1); fr = fr[:m.start()]
+            line = f'> - <span class="dl-who" style="color:{col}">{who}</span><span class="dl-fr">{fr}</span>{snd}'
+            if ko: line += f'<span class="dl-ko">{ko[n]}</span>'
+            out.append(line)
+        made = made or bool(ko)
+        i = end
+    if made:   # 번역 보기 버튼: "## 대화" 제목 바로 밑 (없으면 첫 대화 위)
+        btn = '<label class="ko-toggle"><input type="checkbox" aria-label="번역 보기"><span class="kt-off">번역 보기</span><span class="kt-on">번역 숨기기</span></label>'
+        h = next((n for n, l in enumerate(out) if re.match(r'^## .*대화', l)), None)
+        if h is None: h = next(n for n, l in enumerate(out) if l == '> [!dialogue]') - 1
+        out[h+1:h+1] = ['', btn, '']
+    return '\n'.join(out)
 
 def transform(t):
     fm, body = frontmatter(t)
@@ -372,6 +422,8 @@ def transform(t):
             out.append(cur)
         return '\n'.join(out)
     body = table_gap(body)
+    # 12) 설명 노트 대화: 「화자 | 불어 | 🔊」 한 줄씩 + 번역은 줄 밑에 (번역 보기 버튼 하나로 켜고 끔) — 2026-12-04
+    body = dialogue_rows(body)
     # 8) 한글 발음 표기 빼기 (소리로 들으니까 · 발음기호는 그대로)
     body = strip_hangul(body)
     return head + body
