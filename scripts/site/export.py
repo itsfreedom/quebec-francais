@@ -37,7 +37,7 @@ def fix_common(t):
 DLG={'01 Se présenter':'03 Se présenter','02 Au secrétariat':'04 Identité','03 Au centre sportif':'04 Identité','00 Dialogues':''}   # Cours 순서가 바뀌면 같이 (theme.py ORDER)
 EXPLP={os.path.basename(f)[:-3]:f for f in glob.glob(f'{V}/5 Cours/설명/**/*.md',recursive=True)}; EXPL=sorted(EXPLP)   # 설명/<선생님>/ 폴더 (2026-12-04)   # 사이트에 올리는 설명 노트 (볼트 5 Cours/설명) — 전부 (2026-12-04 사용자: 올린 걸 보고 고칠게요)
 TEACHER=re.compile(r'(\d{8})_(?:Isabelle|YiLing)_')
-TEACHER_HEAD={}   # 사이트 Documents 표 제목: 볼트 선생님 이름 → 사이트에 보일 이름 (비어 있으면 그대로)   # 수업 자료 파일 이름의 선생님 이름
+TEACHER_HEAD={'Isabelle':'Cours A','Yi-ling':'Cours B','Yiling':'Cours B'}   # 사이트 Documents 표 제목: 볼트 선생님 이름 → 사이트에 보일 이름 (비어 있으면 그대로)   # 수업 자료 파일 이름의 선생님 이름
 def run():
     shutil.rmtree(Q,ignore_errors=True); os.makedirs(Q)
     for folder in ['1 Grammaire','3 Vocabulaire','4 Phonétique','6 Agir pour interagir']:   # 2 Dialogues는 안 보내요: 대화는 Cours 주제 페이지 대화 칸에 (2026-11-29)   # 6: 교재 정리 (md만, 묶음 PDF는 안 올려요)
@@ -117,7 +117,7 @@ def run():
     for p in glob.glob(f'{Q}/**/*.md',recursive=True):   # 본문 속 선생님 이름 빼기 (2026-12-04: 설명 노트 source 칸 '이링 선생님 프린트' 등). 표 제목은 TEACHER_HEAD
         s=open(p).read(); s2=re.sub(r'(?:이링|이사벨) 선생님','선생님',s); s2=re.sub(r' (?:이링|이사벨)(?=[)\]])','',s2); s2=re.sub(r' ?\[\[[^\]|]*\|(?:이링|이사벨)\]\]','',s2)
         if s2!=s: open(p,'w').write(s2)
-    leak=[p for p in glob.glob(f'{Q}/**/*.md',recursive=True) if (re.search(r'junhyung|준형|\bkye\b|계준형',open(p).read(),re.I) or TEACHER.search(open(p).read()))]
+    leak=[p for p in glob.glob(f'{Q}/**/*.md',recursive=True) if (re.search(r'junhyung|준형|\bkye\b|계준형|isabelle|yi-?ling',open(p).read(),re.I) or TEACHER.search(open(p).read()))]
     print('pages',len(glob.glob(f'{Q}/**/*.md',recursive=True)),'leaks',leak)
 if __name__=='__main__':
     run()

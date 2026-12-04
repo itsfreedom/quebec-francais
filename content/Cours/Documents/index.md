@@ -5,7 +5,7 @@ tags: [francisation, cours]
 ---
 수업 자료 17개를 선생님별로 나누고, 쉬운 자료가 위에 오게 놓았어요. 📄 자료는 새 창으로 열리고, 📝 는 그 자료의 설명 노트예요.
 
-## Isabelle
+## Cours A
 
 | 자료 | 설명 | 테마 | 날짜 |
 | --- | --- | --- | --- |
@@ -16,7 +16,7 @@ tags: [francisation, cours]
 | [[11 Être et avoir\|📄 Être et avoir (프린트)]] | [[Cours/Documents/06 Être et avoir\|📝 Être et avoir]] | [[11 Être et avoir\|11 · Être et avoir]] | 11/18 |
 | [[04 Identité\|📄 Questions d'identité (프린트)]] | [[Cours/Documents/07 Questions d'identité\|📝 Questions d'identité]] | [[04 Identité\|04 · Identité]] · [[09 Jours et mois\|09 · Jours et mois]] · [[11 Être et avoir\|11 · Être et avoir]] | 11/18 |
 
-## Yi-ling
+## Cours B
 
 | 자료 | 설명 | 테마 | 날짜 |
 | --- | --- | --- | --- |
