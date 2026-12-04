@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "J'ai arrêté."
-    meaning: "그만뒀어요."
+  - text: "J'ai arrêté de fumer."
+    meaning: "담배를 끊었어요."
 theme: "Verbes"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: ["arreter"]
 **English** · to stop, to quit
 
 ## 예문
-- **J'ai arrêté.** — 그만뒀어요.
+- **J'ai arrêté de fumer.** — 담배를 끊었어요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]

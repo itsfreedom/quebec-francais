@@ -19,7 +19,11 @@ meaning_en: "your (formal)"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Quel est votre nom ?"
+    meaning: "이름이 어떻게 되세요?"
+  - text: "Écrivez votre adresse."
+    meaning: "주소를 쓰세요."
 theme: "Pronoms"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +37,10 @@ aliases: []
 1. 당신의
 
 **English** · your (formal)
+
+## 예문
+- **Quel est votre nom ?** — 이름이 어떻게 되세요?
+- **Écrivez votre adresse.** — 주소를 쓰세요.
 
 ---
 📂 주제: [[02 Pronoms|Pronoms]] · 🔤 [[3 Vocabulaire/3 Mots/index#V|사전 V]]

@@ -1,7 +1,7 @@
 ---
 title: "Questions d'identité"
 type: explication
-source: "Questions d'identité (이사벨 선생님 프린트 2장)"
+source: "Questions d'identité (선생님 프린트 2장)"
 themes: ["04 Identité", "05 Nationalité", "06 Langues", "08 État civil", "09 Jours et mois", "11 Être et avoir"]
 tags: [francisation, cours, explication]
 ---
@@ -14,9 +14,6 @@ tags: [francisation, cours, explication]
 - **[être](<3 Vocabulaire/3 Mots/E/être.md#snd-etre-1e529d> "~이다, 있다")** = 정체 · 상태 · 장소: **[Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [malade](<3 Vocabulaire/3 Mots/M/malade.md#snd-malade-72f0ec> "아픈").** [🔊](Media/je-suis-malade-94918b.m4a) / **[avoir](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avoir-f6d928> "가지다, 있다")** = 소유 · 나이 · 느낌: **[J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [faim](<3 Vocabulaire/3 Mots/F/faim.md#snd-faim-23b2dd> "배고픔").** [🔊](Media/j-ai-faim-0b3d1e.m4a)
 
 📎 **수업 자료**: 📄 Questions d'identité (프린트) · 테마: [[Cours/Thèmes/04 Identité|04 · Identité]] · [[Cours/Thèmes/05 Nationalité|05 · Nationalité]] · [[Cours/Thèmes/06 Langues|06 · Langues]] · [[Cours/Thèmes/08 État civil|08 · État civil]] · [[Cours/Thèmes/09 Jours et mois|09 · Jours et mois]] · [[Cours/Thèmes/11 Être et avoir|11 · Être et avoir]]
-
-> [!warning] 개인정보는 바꿨어요
-> 프린트의 실제 주소와 나이 예문은 빼고, 주소는 만든 예로 바꿨어요. 선생님 이름 예문은 **[Elle](<3 Vocabulaire/3 Mots/E/elle.md#snd-elle-1aec34> "그녀는") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [professeure](<3 Vocabulaire/3 Mots/P/professeur.md#snd-professeure-6c1c1e> "선생님, 교수").** 로 썼어요.
 
 ## Questions d'identité générales
 

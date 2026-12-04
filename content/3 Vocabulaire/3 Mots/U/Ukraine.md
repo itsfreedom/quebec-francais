@@ -19,7 +19,9 @@ meaning_en: "Ukraine"
 cognate: "Ukraine"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je viens d'Ukraine."
+    meaning: "나는 우크라이나에서 왔어요."
 theme: "Pays du monde"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["ukraine", "l'Ukraine"]
 1. 우크라이나
 
 **English** · Ukraine · ≈ *Ukraine* (비슷한 영어 단어)
+
+## 예문
+- **Je viens d'Ukraine.** — 나는 우크라이나에서 왔어요.
 
 ---
 📂 주제: [[09 Pays du monde|Pays du monde]] · 🔤 [[3 Vocabulaire/3 Mots/index#U|사전 U]]

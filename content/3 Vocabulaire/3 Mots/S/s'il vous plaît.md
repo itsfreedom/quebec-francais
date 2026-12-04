@@ -19,7 +19,13 @@ meaning_en: "please"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Votre nom, s'il vous plaît ?"
+    meaning: "이름이 어떻게 되세요?"
+  - text: "Répétez, s'il vous plaît."
+    meaning: "다시 말해 주세요."
+  - text: "Lentement, s'il vous plaît."
+    meaning: "천천히 말해 주세요."
 theme: "Salutations"
 origin: "class"
 tags: [francisation, word]
@@ -34,6 +40,11 @@ aliases: ["sil-vous-plait"]
 2. ~해 주세요
 
 **English** · please
+
+## 예문
+- **Votre nom, s'il vous plaît ?** — 이름이 어떻게 되세요?
+- **Répétez, s'il vous plaît.** — 다시 말해 주세요.
+- **Lentement, s'il vous plaît.** — 천천히 말해 주세요.
 
 ## 발음 · 쓰임
 친한 사이에는 s'il te plaît

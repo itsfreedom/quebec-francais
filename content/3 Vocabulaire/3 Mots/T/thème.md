@@ -19,7 +19,9 @@ meaning_en: "theme, topic"
 cognate: "theme"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Quel est le thème de la leçon ?"
+    meaning: "수업 주제가 뭐예요?"
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un thème [🔊 œ̃ tɛm](Media/un-theme-036454.m4a) · les thèmes [🔊 le t�
 1. 주제
 
 **English** · theme, topic · ≈ *theme* (비슷한 영어 단어)
+
+## 예문
+- **Quel est le thème de la leçon ?** — 수업 주제가 뭐예요?
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#T|사전 T]]

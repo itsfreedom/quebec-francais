@@ -20,8 +20,10 @@ cognate: "family"
 faux_ami: ""
 forms: []
 examples:
-  - text: "le nom de famille"
-    meaning: "성"
+  - text: "Quel est votre nom de famille ?"
+    meaning: "성이 뭐예요?"
+  - text: "Mon nom de famille s'écrit K-I-M."
+    meaning: "내 성은 K-I-M으로 써요."
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +39,8 @@ une famille [🔊 yn famij](Media/une-famille-3fadf8.m4a) · les familles [🔊 
 **English** · family · ≈ *family* (비슷한 영어 단어)
 
 ## 예문
-- **le nom de famille** — 성
+- **Quel est votre nom de famille ?** — 성이 뭐예요?
+- **Mon nom de famille s'écrit K-I-M.** — 내 성은 K-I-M으로 써요.
 
 ## 발음 · 쓰임
 ille = [ij] ([[03 Voyelles composées|Voyelles composées]])

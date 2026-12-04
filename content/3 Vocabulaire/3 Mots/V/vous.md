@@ -22,6 +22,10 @@ forms: []
 examples:
   - text: "Et vous ?"
     meaning: "당신은요?"
+  - text: "Vous êtes étudiant ?"
+    meaning: "학생이세요?"
+  - text: "Vous parlez français ?"
+    meaning: "프랑스어 하세요?"
 theme: "Pronoms"
 origin: "class"
 tags: [francisation, word]
@@ -39,6 +43,8 @@ aliases: []
 
 ## 예문
 - **Et vous ?** — 당신은요?
+- **Vous êtes étudiant ?** — 학생이세요?
+- **Vous parlez français ?** — 프랑스어 하세요?
 
 ## 발음 · 쓰임
 모음 앞에서 [z] 리에종: vous‿avez ([[01 Liaison|Liaison]])

@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "une belle maison"
-    meaning: "예쁜 집"
+  - text: "C'est une belle maison."
+    meaning: "예쁜 집이에요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -38,7 +38,7 @@ aliases: []
 **English** · beautiful, handsome
 
 ## 예문
-- **une belle maison** — 예쁜 집
+- **C'est une belle maison.** — 예쁜 집이에요.
 
 ## 발음 · 쓰임
 여성형 belle [bɛl]

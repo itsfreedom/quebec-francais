@@ -20,8 +20,8 @@ cognate: "verbal"
 faux_ami: ""
 forms: []
 examples:
-  - text: "les temps verbaux"
-    meaning: "시제들"
+  - text: "Apprenez les temps verbaux."
+    meaning: "시제를 배우세요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · verbal · ≈ *verbal* (비슷한 영어 단어)
 
 ## 예문
-- **les temps verbaux** — 시제들
+- **Apprenez les temps verbaux.** — 시제를 배우세요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#V|사전 V]]

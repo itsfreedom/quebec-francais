@@ -19,7 +19,13 @@ meaning_en: "three"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'ai trois enfants."
+    meaning: "나는 아이가 셋 있어요."
+  - text: "Il y a trois accents."
+    meaning: "악센트가 세 개 있어요."
+  - text: "Le cours coûte trois cents dollars."
+    meaning: "수업료는 300달러예요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +39,11 @@ aliases: []
 1. 3
 
 **English** · three
+
+## 예문
+- **J'ai trois enfants.** — 나는 아이가 셋 있어요.
+- **Il y a trois accents.** — 악센트가 세 개 있어요.
+- **Le cours coûte trois cents dollars.** — 수업료는 300달러예요.
 
 ---
 📂 주제: [[05 Nombres|Nombres]] · 🔤 [[3 Vocabulaire/3 Mots/index#T|사전 T]]

@@ -19,7 +19,11 @@ meaning_en: "identity"
 cognate: "identity"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Montrez une pièce d'identité."
+    meaning: "신분증을 보여 주세요."
+  - text: "Remplissez la fiche d'identité."
+    meaning: "신상 카드를 채우세요."
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -34,6 +38,10 @@ aliases: ["identite", "l'identité"]
 2. 정체
 
 **English** · identity · ≈ *identity* (비슷한 영어 단어)
+
+## 예문
+- **Montrez une pièce d'identité.** — 신분증을 보여 주세요.
+- **Remplissez la fiche d'identité.** — 신상 카드를 채우세요.
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#I|사전 I]]

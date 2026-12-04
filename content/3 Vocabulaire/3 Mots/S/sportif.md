@@ -19,7 +19,9 @@ meaning_en: "athletic, sporty"
 cognate: "sporty"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Mon frère est sportif."
+    meaning: "내 남동생은 운동을 좋아해요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ aliases: []
 2. 운동을 좋아하는
 
 **English** · athletic, sporty · ≈ *sporty* (비슷한 영어 단어)
+
+## 예문
+- **Mon frère est sportif.** — 내 남동생은 운동을 좋아해요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

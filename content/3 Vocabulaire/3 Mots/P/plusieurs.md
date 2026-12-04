@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "plusieurs expressions"
-    meaning: "여러 표현"
+  - text: "J'apprends plusieurs expressions."
+    meaning: "여러 표현을 배워요."
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · several
 
 ## 예문
-- **plusieurs expressions** — 여러 표현
+- **J'apprends plusieurs expressions.** — 여러 표현을 배워요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "e tréma"
-    meaning: "ë"
+  - text: "Le mot « Noël » a un tréma."
+    meaning: "\"Noël\"에는 트레마가 있어요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ un tréma [🔊 œ̃ tʁema](Media/un-trema-5f52e2.m4a) · les trémas [🔊 le 
 **English** · diaeresis (umlaut)
 
 ## 예문
-- **e tréma** — ë
+- **Le mot « Noël » a un tréma.** — "Noël"에는 트레마가 있어요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#T|사전 T]]

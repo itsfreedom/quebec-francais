@@ -19,7 +19,9 @@ meaning_en: "fourteen"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Ma fille a quatorze ans."
+    meaning: "내 딸은 열네 살이에요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 14
 
 **English** · fourteen
+
+## 예문
+- **Ma fille a quatorze ans.** — 내 딸은 열네 살이에요.
 
 ---
 📂 주제: [[05 Nombres|Nombres]] · 🔤 [[3 Vocabulaire/3 Mots/index#Q|사전 Q]]

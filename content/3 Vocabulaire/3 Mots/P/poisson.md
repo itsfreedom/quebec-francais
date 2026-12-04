@@ -19,7 +19,9 @@ meaning_en: "fish"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'aime le poisson."
+    meaning: "나는 생선을 좋아해요."
 theme: "Nourriture"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un poisson [🔊 œ̃ pwasɔ̃](Media/un-poisson-9bfa5c.m4a) · les poissons [�
 1. 생선, 물고기
 
 **English** · fish
+
+## 예문
+- **J'aime le poisson.** — 나는 생선을 좋아해요.
 
 ## 발음 · 쓰임
 ss = [s] · 모음 사이 s 하나는 [z] (poison [pwazɔ̃] 독)

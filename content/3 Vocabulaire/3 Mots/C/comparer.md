@@ -19,7 +19,9 @@ meaning_en: "to compare"
 cognate: "compare"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Comparez vos réponses."
+    meaning: "답을 비교해 보세요."
 theme: "Consignes"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 비교하다
 
 **English** · to compare · ≈ *compare* (비슷한 영어 단어)
+
+## 예문
+- **Comparez vos réponses.** — 답을 비교해 보세요.
 
 ---
 📂 주제: [[18 Consignes|Consignes]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

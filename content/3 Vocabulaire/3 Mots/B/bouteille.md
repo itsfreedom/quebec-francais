@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "une bouteille d'eau"
-    meaning: "물 한 병"
+  - text: "J'ai une bouteille d'eau."
+    meaning: "물 한 병이 있어요."
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ une bouteille [🔊 yn butɛj](Media/une-bouteille-3dea17.m4a) · les bouteilles
 **English** · bottle
 
 ## 예문
-- **une bouteille d'eau** — 물 한 병
+- **J'ai une bouteille d'eau.** — 물 한 병이 있어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#B|사전 B]]

@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "kybɛn"
     pron_native: ""
-examples: []
+examples:
+  - text: "Il est cubain."
+    meaning: "그는 쿠바 사람이에요."
 theme: "Nationalités et langues"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ aliases: []
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | cubaine | [🔊 kybɛn](Media/cubaine-186abe.m4a) | 여성형 |
+
+## 예문
+- **Il est cubain.** — 그는 쿠바 사람이에요.
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

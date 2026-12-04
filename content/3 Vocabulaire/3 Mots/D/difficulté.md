@@ -19,7 +19,9 @@ meaning_en: "difficulty"
 cognate: "difficulty"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'ai des difficultés avec la prononciation."
+    meaning: "발음이 어려워요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une difficulté [🔊 yn difikylte](Media/une-difficulte-8a1215.m4a) · les diff
 1. 어려움
 
 **English** · difficulty · ≈ *difficulty* (비슷한 영어 단어)
+
+## 예문
+- **J'ai des difficultés avec la prononciation.** — 발음이 어려워요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "ɛ̃fiʁmjɛʁ"
     pron_native: ""
-examples: []
+examples:
+  - text: "Elle est infirmière à l'hôpital."
+    meaning: "그녀는 병원 간호사예요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ l'infirmier [🔊 lɛ̃fiʁmje](Media/l-infirmier-bcaeee.m4a) · un infirmier [�
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | infirmière | [🔊 ɛ̃fiʁmjɛʁ](Media/infirmiere-edea64.m4a) | 여성형 |
+
+## 예문
+- **Elle est infirmière à l'hôpital.** — 그녀는 병원 간호사예요.
 
 ## 발음 · 쓰임
 남성 → 여성: -er → **-ère** [e] → [ɛʁ]

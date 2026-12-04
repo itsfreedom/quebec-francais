@@ -19,7 +19,9 @@ meaning_en: "darling, dear"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Bonne nuit, ma chérie !"
+    meaning: "잘 자, 자기야!"
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["cheri"]
 1. 사랑하는 (Chérie ! 자기야!)
 
 **English** · darling, dear
+
+## 예문
+- **Bonne nuit, ma chérie !** — 잘 자, 자기야!
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

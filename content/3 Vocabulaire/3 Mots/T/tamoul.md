@@ -19,7 +19,9 @@ meaning_en: "Tamil"
 cognate: "Tamil"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Il parle tamoul."
+    meaning: "그는 타밀어를 해요."
 theme: "Nationalités et langues"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["le tamoul"]
 1. 타밀어
 
 **English** · Tamil · ≈ *Tamil* (비슷한 영어 단어)
+
+## 예문
+- **Il parle tamoul.** — 그는 타밀어를 해요.
 
 ## 발음 · 쓰임
 언어 이름은 남성 명사, 소문자: Je parle tamoul.

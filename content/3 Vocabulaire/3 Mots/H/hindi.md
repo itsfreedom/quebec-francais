@@ -19,7 +19,9 @@ meaning_en: "Hindi"
 cognate: "Hindi"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Il parle hindi."
+    meaning: "그는 힌디어를 해요."
 theme: "Nationalités et langues"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["le hindi"]
 1. 힌디어
 
 **English** · Hindi · ≈ *Hindi* (비슷한 영어 단어)
+
+## 예문
+- **Il parle hindi.** — 그는 힌디어를 해요.
 
 ## 발음 · 쓰임
 언어 이름은 남성 명사, 소문자: Je parle hindi.

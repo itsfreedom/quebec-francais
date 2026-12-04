@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "Si vous vous absentez …"
-    meaning: "결석하면 …"
+  - text: "Si vous vous absentez, appelez le secrétariat."
+    meaning: "결석하면 사무실에 전화하세요."
 theme: "Verbes"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: ["s-absenter"]
 **English** · to be absent
 
 ## 예문
-- **Si vous vous absentez …** — 결석하면 …
+- **Si vous vous absentez, appelez le secrétariat.** — 결석하면 사무실에 전화하세요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

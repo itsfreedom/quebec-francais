@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "le numéro de porte"
-    meaning: "번지 (건물 번호)"
+  - text: "Fermez la porte."
+    meaning: "문을 닫으세요."
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ une porte [🔊 yn pɔʁt](Media/une-porte-c9f5ae.m4a) · les portes [🔊 le p�
 **English** · door
 
 ## 예문
-- **le numéro de porte** — 번지 (건물 번호)
+- **Fermez la porte.** — 문을 닫으세요.
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

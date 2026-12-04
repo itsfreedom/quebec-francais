@@ -19,7 +19,9 @@ meaning_en: "to contact"
 cognate: "contact"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Vous pouvez me contacter par courriel."
+    meaning: "이메일로 저에게 연락하셔도 돼요."
 theme: "Verbes"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 연락하다
 
 **English** · to contact · ≈ *contact* (비슷한 영어 단어)
+
+## 예문
+- **Vous pouvez me contacter par courriel.** — 이메일로 저에게 연락하셔도 돼요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

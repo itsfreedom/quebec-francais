@@ -19,7 +19,9 @@ meaning_en: "car"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'ai une voiture."
+    meaning: "나는 자동차가 있어요."
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une voiture [🔊 yn vwatyʁ](Media/une-voiture-20f9fb.m4a) · les voitures [�
 1. 자동차
 
 **English** · car
+
+## 예문
+- **J'ai une voiture.** — 나는 자동차가 있어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#V|사전 V]]

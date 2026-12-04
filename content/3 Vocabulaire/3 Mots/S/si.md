@@ -19,7 +19,9 @@ meaning_en: "if"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Si tu veux, on va au parc."
+    meaning: "원하면 공원에 가자."
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 만약 ~면
 
 **English** · if
+
+## 예문
+- **Si tu veux, on va au parc.** — 원하면 공원에 가자.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

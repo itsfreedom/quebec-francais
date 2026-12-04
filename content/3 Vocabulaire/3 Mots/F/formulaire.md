@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "le formulaire d'inscription"
-    meaning: "등록 신청서"
+  - text: "Remplissez le formulaire d'inscription."
+    meaning: "등록 신청서를 채우세요."
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -38,7 +38,7 @@ un formulaire [🔊 œ̃ fɔʁmylɛʁ](Media/un-formulaire-21b53a.m4a) · les fo
 **English** · form
 
 ## 예문
-- **le formulaire d'inscription** — 등록 신청서
+- **Remplissez le formulaire d'inscription.** — 등록 신청서를 채우세요.
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#F|사전 F]]

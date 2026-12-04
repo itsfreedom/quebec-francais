@@ -20,8 +20,8 @@ cognate: "experience"
 faux_ami: ""
 forms: []
 examples:
-  - text: "neuf ans d'expérience"
-    meaning: "경력 9년"
+  - text: "J'ai neuf ans d'expérience."
+    meaning: "나는 경력이 9년이에요."
 theme: "Professions"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ une expérience [🔊 ynɛkspeʁjɑ̃s](Media/une-experience-e78a00.m4a) · les 
 **English** · experience · ≈ *experience* (비슷한 영어 단어)
 
 ## 예문
-- **neuf ans d'expérience** — 경력 9년
+- **J'ai neuf ans d'expérience.** — 나는 경력이 9년이에요.
 
 ---
 📂 주제: [[19 Professions|Professions]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

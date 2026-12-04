@@ -7,6 +7,7 @@ title: "L"
 - [[3 Vocabulaire/3 Mots/L/laotien|laotien]]
 - [[3 Vocabulaire/3 Mots/L/le|le]]
 - [[3 Vocabulaire/3 Mots/L/lent|lent]]
+- [[3 Vocabulaire/3 Mots/L/lentement|lentement]]
 - [[3 Vocabulaire/3 Mots/L/les|les]]
 - [[3 Vocabulaire/3 Mots/L/lettre|lettre]]
 - [[3 Vocabulaire/3 Mots/L/leur|leur]]

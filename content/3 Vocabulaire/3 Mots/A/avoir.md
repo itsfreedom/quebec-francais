@@ -51,7 +51,17 @@ forms:
     meaning: "그들은 가지고 있다"
     ipa: "ilzɔ̃"
     pron_native: "일종"
-examples: []
+examples:
+  - text: "J'ai un frère."
+    meaning: "나는 남자 형제가 한 명 있어요."
+  - text: "Tu as un crayon ?"
+    meaning: "너 연필 있어?"
+  - text: "Avez-vous des enfants ?"
+    meaning: "자녀가 있으세요?"
+  - text: "Nous avons un cours demain."
+    meaning: "우리는 내일 수업이 있어요."
+  - text: "Ils ont deux chats."
+    meaning: "그들은 고양이 두 마리가 있어요."
 theme: "Verbes"
 origin: "class"
 tags: [francisation, word]
@@ -79,6 +89,13 @@ aliases: []
 | il a | [🔊 il a](Media/il-a-3bc667.m4a) | 그는 가지고 있다 |
 | vous avez | [🔊 vuzave](Media/vous-avez-2d7f88.m4a) | 당신은 가지고 있다 |
 | ils ont | [🔊 ilzɔ̃](Media/ils-ont-e0f766.m4a) | 그들은 가지고 있다 |
+
+## 예문
+- **J'ai un frère.** — 나는 남자 형제가 한 명 있어요.
+- **Tu as un crayon ?** — 너 연필 있어?
+- **Avez-vous des enfants ?** — 자녀가 있으세요?
+- **Nous avons un cours demain.** — 우리는 내일 수업이 있어요.
+- **Ils ont deux chats.** — 그들은 고양이 두 마리가 있어요.
 
 ## 발음 · 쓰임
 nous‿avons은 이어 읽어요 ([[01 Liaison|Liaison]]). avoir + 과거분사 = 과거 ([[03 Temps verbaux|Temps verbaux]])

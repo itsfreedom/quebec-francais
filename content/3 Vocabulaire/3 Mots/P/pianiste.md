@@ -19,7 +19,9 @@ meaning_en: "pianist"
 cognate: "pianist"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Il est pianiste."
+    meaning: "그는 피아니스트예요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un pianiste [🔊 œ̃ pjanist](Media/un-pianiste-b8c731.m4a) · une pianiste [�
 1. 피아니스트
 
 **English** · pianist · ≈ *pianist* (비슷한 영어 단어)
+
+## 예문
+- **Il est pianiste.** — 그는 피아니스트예요.
 
 ## 발음 · 쓰임
 남성 → 여성: -e로 끝나면 그대로 (관사만 바꿔요)

@@ -19,7 +19,9 @@ meaning_en: "same; -self"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Très bien, et vous-même ?"
+    meaning: "잘 지내요, 당신은요?"
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["meme"]
 1. 같은, ~ 자신 (Très bien, vous-même ? 잘 지내요, 당신은요?)
 
 **English** · same; -self
+
+## 예문
+- **Très bien, et vous-même ?** — 잘 지내요, 당신은요?
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]

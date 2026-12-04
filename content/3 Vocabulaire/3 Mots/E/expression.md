@@ -19,9 +19,13 @@ meaning_en: "expression"
 cognate: "expression"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Apprenez cette expression."
+    meaning: "이 표현을 배우세요."
+  - text: "Voici les expressions pour dire qu'on ne comprend pas."
+    meaning: "못 알아들었을 때 쓰는 표현이에요."
 theme: "Classe"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: ["une expression"]
 ---
@@ -34,6 +38,9 @@ une expression [🔊 ynɛkspʁesjɔ̃](Media/une-expression-f21304.m4a) · les e
 
 **English** · expression · ≈ *expression* (비슷한 영어 단어)
 
+## 예문
+- **Apprenez cette expression.** — 이 표현을 배우세요.
+- **Voici les expressions pour dire qu'on ne comprend pas.** — 못 알아들었을 때 쓰는 표현이에요.
+
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]
-📌 기본 단어

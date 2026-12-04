@@ -20,8 +20,8 @@ cognate: "class"
 faux_ami: ""
 forms: []
 examples:
-  - text: "le fonctionnement de la classe"
-    meaning: "수업 운영 방식"
+  - text: "Il y a quinze élèves dans la classe."
+    meaning: "반에 학생이 열다섯 명 있어요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ une classe [🔊 yn klas](Media/une-classe-89da80.m4a) · les classes [🔊 le k
 **English** · class, classroom · ≈ *class* (비슷한 영어 단어)
 
 ## 예문
-- **le fonctionnement de la classe** — 수업 운영 방식
+- **Il y a quinze élèves dans la classe.** — 반에 학생이 열다섯 명 있어요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

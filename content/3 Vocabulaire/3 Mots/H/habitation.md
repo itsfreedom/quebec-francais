@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "le type d'habitation"
-    meaning: "주거 형태"
+  - text: "Quel est votre type d'habitation ?"
+    meaning: "주거 형태가 어떻게 되세요?"
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -38,7 +38,7 @@ l'habitation [🔊 labitasjɔ̃](Media/l-habitation-7e3dba.m4a) · une habitatio
 **English** · dwelling, housing
 
 ## 예문
-- **le type d'habitation** — 주거 형태
+- **Quel est votre type d'habitation ?** — 주거 형태가 어떻게 되세요?
 
 ## 발음 · 쓰임
 h는 소리 없어요

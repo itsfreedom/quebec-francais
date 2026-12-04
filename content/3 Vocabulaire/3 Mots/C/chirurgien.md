@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "ʃiʁyʁʒjɛn"
     pron_native: ""
-examples: []
+examples:
+  - text: "Elle est chirurgienne."
+    meaning: "그녀는 외과 의사예요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ un chirurgien [🔊 œ̃ ʃiʁyʁʒjɛ̃](Media/un-chirurgien-96c0cb.m4a) · les
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | chirurgienne | [🔊 ʃiʁyʁʒjɛn](Media/chirurgienne-c68104.m4a) | 여성형 |
+
+## 예문
+- **Elle est chirurgienne.** — 그녀는 외과 의사예요.
 
 ## 발음 · 쓰임
 남성 → 여성: -ien [jɛ̃] → **-ienne** [jɛn]

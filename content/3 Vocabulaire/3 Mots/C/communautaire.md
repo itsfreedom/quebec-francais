@@ -19,7 +19,9 @@ meaning_en: "community (adj.)"
 cognate: "community"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je vais au centre communautaire."
+    meaning: "주민 센터에 가요."
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 지역 사회의 (centre communautaire 주민 센터)
 
 **English** · community (adj.) · ≈ *community* (비슷한 영어 단어)
+
+## 예문
+- **Je vais au centre communautaire.** — 주민 센터에 가요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

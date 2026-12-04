@@ -20,8 +20,8 @@ cognate: "arrival"
 faux_ami: ""
 forms: []
 examples:
-  - text: "saluer à l'arrivée"
-    meaning: "만날 때 인사하다"
+  - text: "On se salue à l'arrivée."
+    meaning: "도착할 때 서로 인사해요."
 theme: "Salutations"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ une arrivée [🔊 ynaʁive](Media/une-arrivee-8160b1.m4a) · les arrivées [�
 **English** · arrival · ≈ *arrival* (비슷한 영어 단어)
 
 ## 예문
-- **saluer à l'arrivée** — 만날 때 인사하다
+- **On se salue à l'arrivée.** — 도착할 때 서로 인사해요.
 
 ---
 📂 주제: [[01 Salutations|Salutations]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]

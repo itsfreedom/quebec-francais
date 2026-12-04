@@ -19,7 +19,9 @@ meaning_en: "secretary"
 cognate: "secretary"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "La secrétaire est au bureau."
+    meaning: "사무 직원은 사무실에 있어요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ un secrétaire [🔊 œ̃ səkʁetɛʁ](Media/un-secretaire-973b77.m4a) · une s
 2. 사무 직원
 
 **English** · secretary · ≈ *secretary* (비슷한 영어 단어)
+
+## 예문
+- **La secrétaire est au bureau.** — 사무 직원은 사무실에 있어요.
 
 ---
 📂 주제: [[19 Professions|Professions]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

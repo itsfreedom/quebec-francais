@@ -19,7 +19,9 @@ meaning_en: "quiet, calm"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Mon quartier est tranquille."
+    meaning: "우리 동네는 조용해요."
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 조용한, 평온한
 
 **English** · quiet, calm
+
+## 예문
+- **Mon quartier est tranquille.** — 우리 동네는 조용해요.
 
 ## 발음 · 쓰임
 ille인데 [il]로 읽는 예외 (ville, mille와 같이)

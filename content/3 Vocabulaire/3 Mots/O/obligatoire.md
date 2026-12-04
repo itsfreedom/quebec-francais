@@ -19,7 +19,9 @@ meaning_en: "mandatory"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "La présence est obligatoire."
+    meaning: "출석은 의무예요."
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 꼭 해야 하는, 의무인
 
 **English** · mandatory
+
+## 예문
+- **La présence est obligatoire.** — 출석은 의무예요.
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#O|사전 O]]

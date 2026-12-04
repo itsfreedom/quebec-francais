@@ -19,7 +19,9 @@ meaning_en: "mathematics"
 cognate: "mathematics"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'aime les mathématiques."
+    meaning: "나는 수학을 좋아해요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ les mathématiques [🔊 le matematik](Media/les-mathematiques-a2c27b.m4a) · de
 1. 수학
 
 **English** · mathematics · ≈ *mathematics* (비슷한 영어 단어)
+
+## 예문
+- **J'aime les mathématiques.** — 나는 수학을 좋아해요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]

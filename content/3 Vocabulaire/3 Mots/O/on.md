@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "Comment on dit … en français ?"
-    meaning: "…를 불어로 어떻게 말해요?"
+  - text: "Comment on dit « merci » en coréen ?"
+    meaning: "\"merci\"를 한국어로 어떻게 말해요?"
 theme: "Pronoms"
 origin: "base"
 tags: [francisation, word]
@@ -38,7 +38,7 @@ aliases: []
 **English** · we, one, people
 
 ## 예문
-- **Comment on dit … en français ?** — …를 불어로 어떻게 말해요?
+- **Comment on dit « merci » en coréen ?** — "merci"를 한국어로 어떻게 말해요?
 
 ---
 📂 주제: [[02 Pronoms|Pronoms]] · 🔤 [[3 Vocabulaire/3 Mots/index#O|사전 O]]

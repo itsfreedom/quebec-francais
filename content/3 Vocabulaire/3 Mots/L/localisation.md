@@ -19,7 +19,9 @@ meaning_en: "location"
 cognate: "location"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Apprenez la localisation des salles."
+    meaning: "교실 위치를 익히세요."
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une localisation [🔊 yn lɔkalizasjɔ̃](Media/une-localisation-b616cb.m4a) ·
 1. 위치, 위치 찾기
 
 **English** · location · ≈ *location* (비슷한 영어 단어)
+
+## 예문
+- **Apprenez la localisation des salles.** — 교실 위치를 익히세요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#L|사전 L]]

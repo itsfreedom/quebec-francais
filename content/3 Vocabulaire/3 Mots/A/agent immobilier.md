@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "aʒɑ̃t imɔbiljɛʁ"
     pron_native: ""
-examples: []
+examples:
+  - text: "Elle est agente immobilière à Montréal."
+    meaning: "그녀는 몬트리올에서 부동산 중개인이에요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ l'agent immobilier [🔊 laʒɑ̃ imɔbilje](Media/l-agent-immobilier-49473d.m4a
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | agente immobilière | [🔊 aʒɑ̃t imɔbiljɛʁ](Media/agente-immobiliere-af32ce.m4a) | 여성형 |
+
+## 예문
+- **Elle est agente immobilière à Montréal.** — 그녀는 몬트리올에서 부동산 중개인이에요.
 
 ## 발음 · 쓰임
 남성 → 여성: 끝에 **-e** (끝 자음을 읽어요)

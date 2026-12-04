@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "une deuxième fois"
-    meaning: "두 번째로"
+  - text: "Écoutez une deuxième fois."
+    meaning: "한 번 더 들으세요."
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ une fois [🔊 yn fwa](Media/une-fois-196d84.m4a) · les fois [🔊 le fwa](Medi
 **English** · time (occurrence)
 
 ## 예문
-- **une deuxième fois** — 두 번째로
+- **Écoutez une deuxième fois.** — 한 번 더 들으세요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#F|사전 F]]

@@ -19,7 +19,9 @@ meaning_en: "essential"
 cognate: "essential"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "C'est essentiel pour la vie à Montréal."
+    meaning: "몬트리올 생활에 꼭 필요해요."
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 아주 중요한, 꼭 필요한
 
 **English** · essential · ≈ *essential* (비슷한 영어 단어)
+
+## 예문
+- **C'est essentiel pour la vie à Montréal.** — 몬트리올 생활에 꼭 필요해요.
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

@@ -9,6 +9,7 @@ title: "I"
 - [[3 Vocabulaire/3 Mots/I/ils|ils]]
 - [[3 Vocabulaire/3 Mots/I/image|image]]
 - [[3 Vocabulaire/3 Mots/I/immeuble|immeuble]]
+- [[3 Vocabulaire/3 Mots/I/impoli|impoli]]
 - [[3 Vocabulaire/3 Mots/I/important|important]]
 - [[3 Vocabulaire/3 Mots/I/importer|importer]]
 - [[3 Vocabulaire/3 Mots/I/impératif|impératif]]

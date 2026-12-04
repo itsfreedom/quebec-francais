@@ -20,8 +20,8 @@ cognate: "corridor"
 faux_ami: ""
 forms: []
 examples:
-  - text: "au milieu du corridor"
-    meaning: "복도 가운데에"
+  - text: "Les toilettes sont au milieu du corridor."
+    meaning: "화장실은 복도 가운데에 있어요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ un corridor [🔊 œ̃ kɔʁidɔʁ](Media/un-corridor-2f15a5.m4a) · les corrido
 **English** · corridor, hallway · ≈ *corridor* (비슷한 영어 단어)
 
 ## 예문
-- **au milieu du corridor** — 복도 가운데에
+- **Les toilettes sont au milieu du corridor.** — 화장실은 복도 가운데에 있어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

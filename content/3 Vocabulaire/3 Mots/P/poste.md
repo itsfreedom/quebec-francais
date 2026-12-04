@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: "post"
 forms: []
 examples:
-  - text: "418 657-2600, poste 119"
-    meaning: "내선 119"
+  - text: "Appelez le 418 657-2600, poste 119."
+    meaning: "418 657-2600, 내선 119로 전화하세요."
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -40,7 +40,7 @@ un poste [🔊 œ̃ pɔst](Media/un-poste-8b4fbd.m4a) · les postes [🔊 le pɔ
 > 여기서는 우편 · 기둥이 아니라 **(전화) 내선 번호**
 
 ## 예문
-- **418 657-2600, poste 119** — 내선 119
+- **Appelez le 418 657-2600, poste 119.** — 418 657-2600, 내선 119로 전화하세요.
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

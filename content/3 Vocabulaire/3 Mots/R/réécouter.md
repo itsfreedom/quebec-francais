@@ -22,8 +22,10 @@ forms: []
 examples:
   - text: "Réécoutez et cochez."
     meaning: "다시 듣고 체크하세요."
+  - text: "Réécoutez et répondez."
+    meaning: "다시 듣고 대답하세요."
 theme: "Classe"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: ["reecouter"]
 ---
@@ -38,7 +40,7 @@ aliases: ["reecouter"]
 
 ## 예문
 - **Réécoutez et cochez.** — 다시 듣고 체크하세요.
+- **Réécoutez et répondez.** — 다시 듣고 대답하세요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#R|사전 R]]
-📌 기본 단어

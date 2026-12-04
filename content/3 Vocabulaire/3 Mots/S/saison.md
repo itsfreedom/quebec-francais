@@ -20,8 +20,8 @@ cognate: "season"
 faux_ami: ""
 forms: []
 examples:
-  - text: "les quatre saisons"
-    meaning: "사계절"
+  - text: "Il y a quatre saisons au Québec."
+    meaning: "퀘벡에는 사계절이 있어요."
 theme: "Temps et jours"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ une saison [🔊 yn sɛzɔ̃](Media/une-saison-f47038.m4a) · les saisons [🔊 
 **English** · season · ≈ *season* (비슷한 영어 단어)
 
 ## 예문
-- **les quatre saisons** — 사계절
+- **Il y a quatre saisons au Québec.** — 퀘벡에는 사계절이 있어요.
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

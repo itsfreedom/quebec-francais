@@ -19,7 +19,9 @@ meaning_en: "morning"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je bois un café le matin."
+    meaning: "아침에 커피를 마셔요."
 theme: "Temps et jours"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["le matin"]
 1. 아침
 
 **English** · morning
+
+## 예문
+- **Je bois un café le matin.** — 아침에 커피를 마셔요.
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]

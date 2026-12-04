@@ -19,7 +19,9 @@ meaning_en: "after"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "On mange après le cours."
+    meaning: "수업 끝나고 밥 먹어요."
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["apres"]
 1. ~ 뒤에, ~ 후에
 
 **English** · after
+
+## 예문
+- **On mange après le cours.** — 수업 끝나고 밥 먹어요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]

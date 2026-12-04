@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "jusqu'à la rue Ontario"
-    meaning: "온타리오 거리까지"
+  - text: "Allez jusqu'à la rue Ontario."
+    meaning: "온타리오 거리까지 가세요."
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: ["jusqua"]
 **English** · until, up to
 
 ## 예문
-- **jusqu'à la rue Ontario** — 온타리오 거리까지
+- **Allez jusqu'à la rue Ontario.** — 온타리오 거리까지 가세요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#J|사전 J]]

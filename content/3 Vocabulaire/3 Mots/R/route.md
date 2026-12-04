@@ -19,7 +19,9 @@ meaning_en: "road, route"
 cognate: "route"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'habite sur la route 138."
+    meaning: "나는 138번 도로에 살아요."
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ une route [🔊 yn ʁut](Media/une-route-89b952.m4a) · les routes [🔊 le ʁut
 2. 길
 
 **English** · road, route · ≈ *route* (비슷한 영어 단어)
+
+## 예문
+- **J'habite sur la route 138.** — 나는 138번 도로에 살아요.
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#R|사전 R]]

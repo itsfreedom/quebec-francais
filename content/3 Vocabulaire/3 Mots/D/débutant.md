@@ -19,7 +19,9 @@ meaning_en: "beginner"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je suis débutant en français."
+    meaning: "나는 프랑스어 초보자예요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un débutant [🔊 œ̃ debytɑ̃](Media/un-debutant-1f44d3.m4a) · les débutan
 1. 초보자
 
 **English** · beginner
+
+## 예문
+- **Je suis débutant en français.** — 나는 프랑스어 초보자예요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

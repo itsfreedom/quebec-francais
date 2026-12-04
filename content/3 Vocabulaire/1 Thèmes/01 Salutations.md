@@ -25,6 +25,7 @@ aliases: [인사]
 | [[fin\|une fin]] | [🔊 yn fɛ̃](Media/une-fin-8c5735.m4a) | 끝 |
 | [[finalement]] | [🔊 finalmɑ̃](Media/finalement-c61bad.m4a) | 마침내, 결국 · *finally* |
 | [[genre\|un genre]] | [🔊 œ̃ ʒɑ̃ʁ](Media/un-genre-f6de35.m4a) | (문법) 성, 종류 · *gender* |
+| [[hein]] | [🔊 ɛ̃](Media/hein-817bc3.m4a) | 응? 뭐? (편한 말) |
 | [[hôte\|un hôte / une hôtesse]] | [🔊 œ̃n‿ot](Media/un-hote-682d2d.m4a) | (손님을 맞는) 주인, 호스트 · *host* |
 | [[invité\|un(e) invité(e)]] | [🔊 œ̃n‿ɛ̃vite](Media/un-invite-6ae7c8.m4a) | 손님, 초대받은 사람 |
 | [[jeu\|un jeu]] | [🔊 œ̃ ʒø](Media/un-jeu-5def41.m4a) | 놀이, 게임 |

@@ -16,6 +16,7 @@ aliases: [서류 작성]
 | [[âge\|l'âge]] (m.) | [🔊 lɑʒ](Media/l-age-88a520.m4a) | 나이 · *age* |
 | [[an\|un an]] | [🔊 œ̃n‿ɑ̃](Media/un-an-4e5605.m4a) | 해, 살 (나이) |
 | [[appartement\|un appartement]] | [🔊 œ̃n‿apaʁtəmɑ̃](Media/un-appartement-464654.m4a) | 아파트 (한 세대), 집 호수 · *apartment* |
+| [[arobas\|un arobas]] | [🔊 œ̃n‿aʁɔbas](Media/un-arobas-55a1fe.m4a) | 골뱅이 기호 @ |
 | [[arrondissement\|un arrondissement]] | [🔊 œ̃n‿aʁɔ̃dismɑ̃](Media/un-arrondissement-205e13.m4a) | (도시의) 구, 행정 구역 |
 | [[avenue\|une avenue]] | [🔊 ynavny](Media/une-avenue-6dc1b6.m4a) | 대로, ~가(街) · *avenue* |
 | [[boulevard\|un boulevard]] | [🔊 œ̃ bulvaʁ](Media/un-boulevard-ab4bb8.m4a) | 대로, 큰길 · *boulevard* |

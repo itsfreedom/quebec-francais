@@ -19,7 +19,9 @@ meaning_en: "right (side)"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "La salle est à droite."
+    meaning: "교실은 오른쪽에 있어요."
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["la droite"]
 1. 오른쪽 (à droite: 오른쪽에)
 
 **English** · right (side)
+
+## 예문
+- **La salle est à droite.** — 교실은 오른쪽에 있어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

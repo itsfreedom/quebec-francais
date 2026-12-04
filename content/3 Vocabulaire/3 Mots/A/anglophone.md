@@ -19,7 +19,9 @@ meaning_en: "English-speaking"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Mon voisin est anglophone."
+    meaning: "내 이웃은 영어를 쓰는 사람이에요."
 theme: "Personnes"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 영어를 쓰는 (사람)
 
 **English** · English-speaking
+
+## 예문
+- **Mon voisin est anglophone.** — 내 이웃은 영어를 쓰는 사람이에요.
 
 ---
 📂 주제: [[07 Personnes|Personnes]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]

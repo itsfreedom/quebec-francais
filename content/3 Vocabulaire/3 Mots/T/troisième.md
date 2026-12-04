@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "la troisième invitée"
-    meaning: "세 번째 (여자) 손님"
+  - text: "Voici la troisième invitée."
+    meaning: "세 번째 손님이에요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: ["troisieme"]
 **English** · third
 
 ## 예문
-- **la troisième invitée** — 세 번째 (여자) 손님
+- **Voici la troisième invitée.** — 세 번째 손님이에요.
 
 ## 발음 · 쓰임
 trois → troisième (s = [z])

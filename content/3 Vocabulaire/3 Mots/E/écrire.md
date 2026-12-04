@@ -28,6 +28,8 @@ forms:
     ipa: "sa sekʁi"
     pron_native: "싸 쎄크히"
 examples:
+  - text: "Écrivez votre nom."
+    meaning: "이름을 쓰세요."
   - text: "Comment ça s'écrit ?"
     meaning: "그거 어떻게 써요?"
 theme: "Verbes"
@@ -52,6 +54,7 @@ aliases: ["ecrire"]
 | ça s'écrit | [🔊 sa sekʁi](Media/ca-s-ecrit-0ff182.m4a) | 그건 ~라고 쓴다 |
 
 ## 예문
+- **Écrivez votre nom.** — 이름을 쓰세요.
 - **Comment ça s'écrit ?** — 그거 어떻게 써요?
 
 ---

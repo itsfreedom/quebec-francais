@@ -19,7 +19,9 @@ meaning_en: "popular"
 cognate: "popular"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "C'est un nom populaire."
+    meaning: "흔한 이름이에요."
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 인기 있는, 흔한
 
 **English** · popular · ≈ *popular* (비슷한 영어 단어)
+
+## 예문
+- **C'est un nom populaire.** — 흔한 이름이에요.
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

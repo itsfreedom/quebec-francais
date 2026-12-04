@@ -19,7 +19,9 @@ meaning_en: "on, about"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Le livre est sur la table."
+    meaning: "책이 탁자 위에 있어요."
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ aliases: []
 2. ~에 대해
 
 **English** · on, about
+
+## 예문
+- **Le livre est sur la table.** — 책이 탁자 위에 있어요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

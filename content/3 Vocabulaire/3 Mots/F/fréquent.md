@@ -19,7 +19,9 @@ meaning_en: "frequent"
 cognate: "frequent"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Ce mot est fréquent."
+    meaning: "이 단어는 자주 나와요."
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["frequent"]
 1. 자주 있는
 
 **English** · frequent · ≈ *frequent* (비슷한 영어 단어)
+
+## 예문
+- **Ce mot est fréquent.** — 이 단어는 자주 나와요.
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#F|사전 F]]

@@ -19,7 +19,9 @@ meaning_en: "elevator"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je prends l'ascenseur."
+    meaning: "엘리베이터를 타요."
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ l'ascenseur [🔊 lasɑ̃sœʁ](Media/l-ascenseur-b50e7a.m4a) · un ascenseur [�
 1. 엘리베이터
 
 **English** · elevator
+
+## 예문
+- **Je prends l'ascenseur.** — 엘리베이터를 타요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]

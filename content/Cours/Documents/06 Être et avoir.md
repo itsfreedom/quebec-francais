@@ -1,7 +1,7 @@
 ---
 title: "Être et avoir"
 type: explication
-source: "Être et avoir (이사벨 선생님 프린트)"
+source: "Être et avoir (선생님 프린트)"
 themes: ["11 Être et avoir", "04 Identité"]
 tags: [francisation, cours, explication]
 ---

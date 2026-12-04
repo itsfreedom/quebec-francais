@@ -19,7 +19,9 @@ meaning_en: "site, website"
 cognate: "site"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Allez sur le site de l'école."
+    meaning: "학교 사이트에 들어가세요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ un site [🔊 œ̃ sit](Media/un-site-cd9073.m4a) · les sites [🔊 le sit](Med
 2. 장소
 
 **English** · site, website · ≈ *site* (비슷한 영어 단어)
+
+## 예문
+- **Allez sur le site de l'école.** — 학교 사이트에 들어가세요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

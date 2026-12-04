@@ -20,8 +20,8 @@ cognate: "departure"
 faux_ami: ""
 forms: []
 examples:
-  - text: "saluer au départ"
-    meaning: "헤어질 때 인사하다"
+  - text: "On se salue au départ."
+    meaning: "헤어질 때 서로 인사해요."
 theme: "Salutations"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ un départ [🔊 œ̃ depaʁ](Media/un-depart-dad6df.m4a) · les départs [🔊 
 **English** · departure · ≈ *departure* (비슷한 영어 단어)
 
 ## 예문
-- **saluer au départ** — 헤어질 때 인사하다
+- **On se salue au départ.** — 헤어질 때 서로 인사해요.
 
 ---
 📂 주제: [[01 Salutations|Salutations]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

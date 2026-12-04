@@ -19,7 +19,9 @@ meaning_en: "florist"
 cognate: "florist"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Ma sœur est fleuriste."
+    meaning: "내 언니는 꽃집 주인이에요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un fleuriste [🔊 œ̃ flœʁist](Media/un-fleuriste-08858e.m4a) · une fleuris
 1. 꽃집 주인, 플로리스트
 
 **English** · florist · ≈ *florist* (비슷한 영어 단어)
+
+## 예문
+- **Ma sœur est fleuriste.** — 내 언니는 꽃집 주인이에요.
 
 ## 발음 · 쓰임
 남성 → 여성: -e로 끝나면 그대로 (관사만 바꿔요)

@@ -19,7 +19,9 @@ meaning_en: "makeup artist"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Elle est maquilleuse."
+    meaning: "그녀는 메이크업 아티스트예요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un maquilleur [🔊 œ̃ makijœʁ](Media/un-maquilleur-3316a1.m4a) · les maqui
 1. 메이크업 아티스트
 
 **English** · makeup artist
+
+## 예문
+- **Elle est maquilleuse.** — 그녀는 메이크업 아티스트예요.
 
 ---
 📂 주제: [[19 Professions|Professions]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]

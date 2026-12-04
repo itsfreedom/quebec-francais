@@ -19,7 +19,9 @@ meaning_en: "when"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Quand est ton anniversaire ?"
+    meaning: "네 생일은 언제야?"
 theme: "Mots-outils"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 언제
 
 **English** · when
+
+## 예문
+- **Quand est ton anniversaire ?** — 네 생일은 언제야?
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#Q|사전 Q]]

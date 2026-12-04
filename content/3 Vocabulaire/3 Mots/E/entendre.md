@@ -19,7 +19,9 @@ meaning_en: "to hear"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je n'entends pas bien."
+    meaning: "잘 안 들려요."
 theme: "Verbes"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 듣다, 들리다
 
 **English** · to hear
+
+## 예문
+- **Je n'entends pas bien.** — 잘 안 들려요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

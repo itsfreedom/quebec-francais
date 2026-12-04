@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "le cours d'aquarelle"
-    meaning: "수채화 수업"
+  - text: "Je suis un cours d'aquarelle."
+    meaning: "나는 수채화 수업을 들어요."
 theme: "Classe"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: ["l'aquarelle"]
 **English** · watercolour
 
 ## 예문
-- **le cours d'aquarelle** — 수채화 수업
+- **Je suis un cours d'aquarelle.** — 나는 수채화 수업을 들어요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]

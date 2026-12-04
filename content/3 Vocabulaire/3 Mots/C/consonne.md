@@ -19,7 +19,9 @@ meaning_en: "consonant"
 cognate: "consonant"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "« B » est une consonne."
+    meaning: "\"b\"는 자음이에요."
 theme: "Classe"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une consonne [🔊 yn kɔ̃sɔn](Media/une-consonne-74f671.m4a) · les consonnes
 1. 자음
 
 **English** · consonant · ≈ *consonant* (비슷한 영어 단어)
+
+## 예문
+- **« B » est une consonne.** — "b"는 자음이에요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

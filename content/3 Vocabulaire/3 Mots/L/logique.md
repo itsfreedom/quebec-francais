@@ -19,7 +19,9 @@ meaning_en: "logic"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Il y a une logique dans la grammaire."
+    meaning: "문법에는 논리가 있어요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une logique [🔊 yn lɔʒik](Media/une-logique-204dce.m4a) · les logiques [�
 1. 논리
 
 **English** · logic
+
+## 예문
+- **Il y a une logique dans la grammaire.** — 문법에는 논리가 있어요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#L|사전 L]]

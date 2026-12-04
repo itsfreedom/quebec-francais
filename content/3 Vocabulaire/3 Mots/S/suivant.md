@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "les mots suivants"
-    meaning: "다음 단어들"
+  - text: "Lisez les mots suivants."
+    meaning: "다음 단어들을 읽으세요."
 theme: "Consignes"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · following
 
 ## 예문
-- **les mots suivants** — 다음 단어들
+- **Lisez les mots suivants.** — 다음 단어들을 읽으세요.
 
 ---
 📂 주제: [[18 Consignes|Consignes]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

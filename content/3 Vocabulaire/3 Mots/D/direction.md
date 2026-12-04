@@ -19,7 +19,9 @@ meaning_en: "direction"
 cognate: "direction"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je demande la direction de la gare."
+    meaning: "기차역 가는 길을 물어요."
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une direction [🔊 yn diʁɛksjɔ̃](Media/une-direction-73ece7.m4a) · les dir
 1. 방향, 길 안내
 
 **English** · direction · ≈ *direction* (비슷한 영어 단어)
+
+## 예문
+- **Je demande la direction de la gare.** — 기차역 가는 길을 물어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

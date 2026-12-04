@@ -19,7 +19,9 @@ meaning_en: "correspondence, link"
 cognate: "correspondence"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Regardez la correspondance à la page 10."
+    meaning: "10쪽의 대응표를 보세요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une correspondance [🔊 yn kɔʁɛspɔ̃dɑ̃s](Media/une-correspondance-0610f7
 1. 대응, 연결 (교재 쪽 안내)
 
 **English** · correspondence, link · ≈ *correspondence* (비슷한 영어 단어)
+
+## 예문
+- **Regardez la correspondance à la page 10.** — 10쪽의 대응표를 보세요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

@@ -20,8 +20,8 @@ cognate: "base"
 faux_ami: ""
 forms: []
 examples:
-  - text: "la base de la grammaire"
-    meaning: "문법의 기초"
+  - text: "C'est la base de la grammaire."
+    meaning: "이게 문법의 기초예요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ une base [🔊 yn baz](Media/une-base-5fdd23.m4a) · les bases [🔊 le baz](Med
 **English** · base, basis · ≈ *base* (비슷한 영어 단어)
 
 ## 예문
-- **la base de la grammaire** — 문법의 기초
+- **C'est la base de la grammaire.** — 이게 문법의 기초예요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#B|사전 B]]

@@ -19,7 +19,9 @@ meaning_en: "to designate, to mean"
 cognate: "designate"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Ce mot désigne une personne."
+    meaning: "이 단어는 사람을 가리켜요."
 theme: "Verbes"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["designer"]
 1. 가리키다, 뜻하다
 
 **English** · to designate, to mean · ≈ *designate* (비슷한 영어 단어)
+
+## 예문
+- **Ce mot désigne une personne.** — 이 단어는 사람을 가리켜요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

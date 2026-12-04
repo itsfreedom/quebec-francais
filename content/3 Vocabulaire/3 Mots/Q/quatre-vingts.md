@@ -19,7 +19,9 @@ meaning_en: "eighty"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Ça coûte quatre-vingts dollars."
+    meaning: "80달러예요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 80
 
 **English** · eighty
+
+## 예문
+- **Ça coûte quatre-vingts dollars.** — 80달러예요.
 
 ## 발음 · 쓰임
 4 × 20

@@ -19,7 +19,9 @@ meaning_en: "special"
 cognate: "special"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "C'est un jour spécial."
+    meaning: "특별한 날이에요."
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["special"]
 1. 특별한
 
 **English** · special · ≈ *special* (비슷한 영어 단어)
+
+## 예문
+- **C'est un jour spécial.** — 특별한 날이에요.
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

@@ -19,7 +19,9 @@ meaning_en: "thing"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'ai une chose à dire."
+    meaning: "할 말이 하나 있어요."
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une chose [🔊 yn ʃoz](Media/une-chose-a426ae.m4a) · les choses [🔊 le ʃoz
 1. 것, 일
 
 **English** · thing
+
+## 예문
+- **J'ai une chose à dire.** — 할 말이 하나 있어요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

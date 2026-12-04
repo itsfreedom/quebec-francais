@@ -19,7 +19,9 @@ meaning_en: "widowed"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Elle est veuve."
+    meaning: "그녀는 배우자를 잃었어요."
 theme: "État civil et famille"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 배우자를 잃은 (사별한)
 
 **English** · widowed
+
+## 예문
+- **Elle est veuve.** — 그녀는 배우자를 잃었어요.
 
 ## 발음 · 쓰임
 여성형 veuve [vœv]

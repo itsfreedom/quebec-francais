@@ -19,7 +19,11 @@ meaning_en: "good"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "C'est un bon café."
+    meaning: "맛있는 커피예요."
+  - text: "Bonne journée !"
+    meaning: "좋은 하루 보내세요!"
 theme: "Adjectifs"
 origin: "class"
 tags: [francisation, word]
@@ -34,6 +38,10 @@ aliases: []
 2. 맛있는
 
 **English** · good
+
+## 예문
+- **C'est un bon café.** — 맛있는 커피예요.
+- **Bonne journée !** — 좋은 하루 보내세요!
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#B|사전 B]]

@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "au printemps"
-    meaning: "봄에"
+  - text: "Au printemps, il fait doux."
+    meaning: "봄에는 날씨가 포근해요."
 theme: "Temps et jours"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ un printemps [🔊 œ̃ pʁɛ̃tɑ̃](Media/un-printemps-5854ab.m4a) · les prin
 **English** · spring
 
 ## 예문
-- **au printemps** — 봄에
+- **Au printemps, il fait doux.** — 봄에는 날씨가 포근해요.
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

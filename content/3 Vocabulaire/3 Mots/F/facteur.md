@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "faktʁis"
     pron_native: ""
-examples: []
+examples:
+  - text: "Le facteur apporte le courrier."
+    meaning: "우편집배원이 우편물을 가져와요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -46,6 +48,9 @@ un facteur [🔊 œ̃ faktœʁ](Media/un-facteur-f24d89.m4a) · les facteurs [�
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | factrice | [🔊 faktʁis](Media/factrice-9782ee.m4a) | 여성형 |
+
+## 예문
+- **Le facteur apporte le courrier.** — 우편집배원이 우편물을 가져와요.
 
 ## 발음 · 쓰임
 남성 → 여성: -teur → **-trice** [tʁis]

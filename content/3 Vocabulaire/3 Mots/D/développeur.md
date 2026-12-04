@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "devlɔpøz"
     pron_native: ""
-examples: []
+examples:
+  - text: "Elle est développeuse web."
+    meaning: "그녀는 웹 개발자예요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ un développeur [🔊 œ̃ devlɔpœʁ](Media/un-developpeur-94169e.m4a) · les 
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | développeuse | [🔊 devlɔpøz](Media/developpeuse-38cde0.m4a) | 여성형 |
+
+## 예문
+- **Elle est développeuse web.** — 그녀는 웹 개발자예요.
 
 ## 발음 · 쓰임
 남성 → 여성: -eur [œʁ] → **-euse** [øz]

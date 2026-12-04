@@ -1,7 +1,7 @@
 ---
 title: "Inscription, éducation"
 type: explication
-source: "FIA330-1 Éducation, inscription (이사벨 선생님 학습지)"
+source: "FIA330-1 Éducation, inscription (선생님 학습지)"
 themes: ["04 Identité", "11 Être et avoir", "10 Nombres", "09 Jours et mois", "08 État civil", "05 Nationalité", "06 Langues"]
 tags: [francisation, cours, explication]
 ---
@@ -16,7 +16,7 @@ tags: [francisation, cours, explication]
 📎 **수업 자료**: [[20261120_FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf|📄 Inscription, éducation]] · 테마: [[Cours/Thèmes/04 Identité|04 · Identité]] · [[Cours/Thèmes/11 Être et avoir|11 · Être et avoir]] · [[Cours/Thèmes/10 Nombres|10 · Nombres]] · [[Cours/Thèmes/09 Jours et mois|09 · Jours et mois]] · [[Cours/Thèmes/08 État civil|08 · État civil]] · [[Cours/Thèmes/05 Nationalité|05 · Nationalité]] · [[Cours/Thèmes/06 Langues|06 · Langues]]
 
 > [!warning] 바꾼 곳
-> 학습지 속 이메일 주소는 만든 주소(pcaron@[exemple](<3 Vocabulaire/3 Mots/E/exemple.md#snd-exemple-771f59> "예, 보기").com)로 바꿨어요. [Américain](<3 Vocabulaire/3 Mots/A/américain.md#snd-americain-7540fa> "미국 사람") / ~~[Américain](<3 Vocabulaire/3 Mots/A/américain.md#snd-americain-7540fa> "미국 사람")~~ → **[Américaine](<3 Vocabulaire/3 Mots/A/américain.md#snd-americaine-c107cb> "미국 사람")** (여성형 고침)
+> 학습지 속 이메일 주소는 만든 주소(pcaron@[exemple](<3 Vocabulaire/3 Mots/E/exemple.md#snd-exemple-771f59> "예, 보기").com)로 바꿨어요.
 
 ## Mise en situation
 

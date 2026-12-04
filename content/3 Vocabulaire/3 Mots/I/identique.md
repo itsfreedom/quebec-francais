@@ -19,7 +19,9 @@ meaning_en: "identical"
 cognate: "identical"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Les deux mots sont identiques."
+    meaning: "두 단어는 똑같아요."
 theme: "Consignes"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 똑같은
 
 **English** · identical · ≈ *identical* (비슷한 영어 단어)
+
+## 예문
+- **Les deux mots sont identiques.** — 두 단어는 똑같아요.
 
 ## 발음 · 쓰임
 en = [ɑ̃] ([[02 Voyelles nasales|Voyelles nasales]]), qu = [k]

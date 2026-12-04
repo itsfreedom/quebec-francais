@@ -19,7 +19,9 @@ meaning_en: "avenue"
 cognate: "avenue"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'habite sur l'avenue du Parc."
+    meaning: "나는 파르크 대로에 살아요."
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ l'avenue [🔊 lavny](Media/l-avenue-2e4cb4.m4a) · une avenue [🔊 ynavny](Med
 2. ~가(街)
 
 **English** · avenue · ≈ *avenue* (비슷한 영어 단어)
+
+## 예문
+- **J'habite sur l'avenue du Parc.** — 나는 파르크 대로에 살아요.
 
 ## 발음 · 쓰임
 줄임말 **av.**

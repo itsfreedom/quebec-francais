@@ -20,8 +20,8 @@ cognate: "grave"
 faux_ami: ""
 forms: []
 examples:
-  - text: "e accent grave"
-    meaning: "è"
+  - text: "Le « è » a un accent grave."
+    meaning: "\"è\"에는 악센트 그라브가 있어요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -38,7 +38,7 @@ aliases: []
 **English** · grave (accent); serious · ≈ *grave* (비슷한 영어 단어)
 
 ## 예문
-- **e accent grave** — è
+- **Le « è » a un accent grave.** — "è"에는 악센트 그라브가 있어요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#G|사전 G]]

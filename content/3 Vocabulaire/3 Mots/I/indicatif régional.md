@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "514, 438 (Montréal)"
-    meaning: "몬트리올 지역 번호"
+  - text: "L'indicatif régional de Montréal est 514."
+    meaning: "몬트리올 지역 번호는 514예요."
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ l'indicatif régional [🔊 lɛ̃dikatif ʁeʒjɔnal](Media/l-indicatif-regional
 **English** · area code
 
 ## 예문
-- **514, 438 (Montréal)** — 몬트리올 지역 번호
+- **L'indicatif régional de Montréal est 514.** — 몬트리올 지역 번호는 514예요.
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#I|사전 I]]

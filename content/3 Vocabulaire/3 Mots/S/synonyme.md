@@ -19,7 +19,9 @@ meaning_en: "synonym"
 cognate: "synonym"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "« Auto » est un synonyme de « voiture »."
+    meaning: "\"auto\"는 \"voiture\"와 같은 뜻이에요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un synonyme [🔊 œ̃ sinɔnim](Media/un-synonyme-318c3f.m4a) · les synonymes 
 1. 같은 뜻의 말, 동의어
 
 **English** · synonym · ≈ *synonym* (비슷한 영어 단어)
+
+## 예문
+- **« Auto » est un synonyme de « voiture ».** — "auto"는 "voiture"와 같은 뜻이에요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

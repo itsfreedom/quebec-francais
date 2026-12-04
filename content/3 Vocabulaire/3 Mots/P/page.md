@@ -20,8 +20,8 @@ cognate: "page"
 faux_ami: ""
 forms: []
 examples:
-  - text: "pages 16 à 23"
-    meaning: "16쪽부터 23쪽까지"
+  - text: "Lisez les pages 16 à 23."
+    meaning: "16쪽부터 23쪽까지 읽으세요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ une page [🔊 yn paʒ](Media/une-page-0fe4e2.m4a) · les pages [🔊 le paʒ](M
 **English** · page · ≈ *page* (비슷한 영어 단어)
 
 ## 예문
-- **pages 16 à 23** — 16쪽부터 23쪽까지
+- **Lisez les pages 16 à 23.** — 16쪽부터 23쪽까지 읽으세요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

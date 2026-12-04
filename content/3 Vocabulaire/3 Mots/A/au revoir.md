@@ -19,7 +19,9 @@ meaning_en: "goodbye"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Au revoir, à demain !"
+    meaning: "안녕히 가세요, 내일 봐요!"
 theme: "Salutations"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["au-revoir"]
 1. 안녕히 가세요, 안녕히 계세요
 
 **English** · goodbye
+
+## 예문
+- **Au revoir, à demain !** — 안녕히 가세요, 내일 봐요!
 
 ## 발음 · 쓰임
 문장 카드: [[Au revoir !]]

@@ -19,7 +19,9 @@ meaning_en: "emergency"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Où est la sortie d'urgence ?"
+    meaning: "비상구가 어디 있어요?"
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une urgence [🔊 ynyʁʒɑ̃s](Media/une-urgence-1f0150.m4a) · les urgences [�
 1. 비상, 응급 (sortie d'urgence 비상구)
 
 **English** · emergency
+
+## 예문
+- **Où est la sortie d'urgence ?** — 비상구가 어디 있어요?
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#U|사전 U]]

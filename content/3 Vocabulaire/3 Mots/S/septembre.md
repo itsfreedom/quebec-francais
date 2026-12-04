@@ -19,7 +19,9 @@ meaning_en: "September"
 cognate: "September"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "L'école commence en septembre."
+    meaning: "학교는 9월에 시작해요."
 theme: "Temps et jours"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 9월
 
 **English** · September · ≈ *September* (비슷한 영어 단어)
+
+## 예문
+- **L'école commence en septembre.** — 학교는 9월에 시작해요.
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

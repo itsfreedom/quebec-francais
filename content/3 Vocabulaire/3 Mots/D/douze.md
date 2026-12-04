@@ -19,7 +19,9 @@ meaning_en: "twelve"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Mon fils a douze ans."
+    meaning: "내 아들은 열두 살이에요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 12
 
 **English** · twelve
+
+## 예문
+- **Mon fils a douze ans.** — 내 아들은 열두 살이에요.
 
 ---
 📂 주제: [[05 Nombres|Nombres]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

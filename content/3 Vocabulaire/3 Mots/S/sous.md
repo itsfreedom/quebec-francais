@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "sous la table"
-    meaning: "탁자 아래에"
+  - text: "Le chat est sous la table."
+    meaning: "고양이가 탁자 아래에 있어요."
 theme: "Mots-outils"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · under
 
 ## 예문
-- **sous la table** — 탁자 아래에
+- **Le chat est sous la table.** — 고양이가 탁자 아래에 있어요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

@@ -19,7 +19,9 @@ meaning_en: "problem"
 cognate: "problem"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Pas de problème !"
+    meaning: "문제없어요!"
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un problème [🔊 œ̃ pʁɔblɛm](Media/un-probleme-75c15a.m4a) · les problè
 1. 문제
 
 **English** · problem · ≈ *problem* (비슷한 영어 단어)
+
+## 예문
+- **Pas de problème !** — 문제없어요!
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

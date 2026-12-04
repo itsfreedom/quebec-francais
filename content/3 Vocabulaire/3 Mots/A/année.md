@@ -19,7 +19,9 @@ meaning_en: "year"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'habite à Montréal depuis une année."
+    meaning: "몬트리올에 산 지 1년 됐어요."
 theme: "Temps et jours"
 origin: "class"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ l'année [🔊 lane](Media/l-annee-12e824.m4a) · une année [🔊 ynane](Media/
 2. 년
 
 **English** · year
+
+## 예문
+- **J'habite à Montréal depuis une année.** — 몬트리올에 산 지 1년 됐어요.
 
 ## 발음 · 쓰임
 [[an]]과 같은 뜻 (기간을 강조할 때 année)

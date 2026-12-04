@@ -19,7 +19,9 @@ meaning_en: "knee"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'ai mal au genou."
+    meaning: "무릎이 아파요."
 theme: "Corps"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un genou [🔊 œ̃ ʒənu](Media/un-genou-6cd528.m4a) · les genous [🔊 le ʒ
 1. 무릎
 
 **English** · knee
+
+## 예문
+- **J'ai mal au genou.** — 무릎이 아파요.
 
 ---
 📂 주제: [[15 Corps|Corps]] · 🔤 [[3 Vocabulaire/3 Mots/index#G|사전 G]]

@@ -19,7 +19,11 @@ meaning_en: "Miss"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Bonjour, mademoiselle !"
+    meaning: "안녕하세요, 아가씨!"
+  - text: "Mademoiselle, votre nom, s'il vous plaît ?"
+    meaning: "아가씨, 이름이 어떻게 되세요?"
 theme: "Salutations"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +37,10 @@ aliases: []
 1. 아가씨 (젊은 여성 존칭)
 
 **English** · Miss
+
+## 예문
+- **Bonjour, mademoiselle !** — 안녕하세요, 아가씨!
+- **Mademoiselle, votre nom, s'il vous plaît ?** — 아가씨, 이름이 어떻게 되세요?
 
 ## 발음 · 쓰임
 요즘은 나이와 상관없이 madame을 더 많이 써요

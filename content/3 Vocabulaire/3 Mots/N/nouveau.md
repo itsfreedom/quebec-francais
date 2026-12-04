@@ -19,7 +19,9 @@ meaning_en: "new"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'ai un nouveau livre."
+    meaning: "새 책이 있어요."
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 새로운 (à nouveau 다시)
 
 **English** · new
+
+## 예문
+- **J'ai un nouveau livre.** — 새 책이 있어요.
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#N|사전 N]]

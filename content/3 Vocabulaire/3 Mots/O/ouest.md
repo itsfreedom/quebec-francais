@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "avenue Laurier Ouest"
-    meaning: "로리에 서쪽 길"
+  - text: "J'habite sur l'avenue Laurier Ouest."
+    meaning: "나는 로리에 대로 서쪽에 살아요."
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: ["l'ouest"]
 **English** · west
 
 ## 예문
-- **avenue Laurier Ouest** — 로리에 서쪽 길
+- **J'habite sur l'avenue Laurier Ouest.** — 나는 로리에 대로 서쪽에 살아요.
 
 ## 발음 · 쓰임
 t를 읽어요. est(동쪽)도 [ɛst]

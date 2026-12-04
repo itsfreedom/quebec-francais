@@ -89,4 +89,5 @@ title: "S"
 - [[3 Vocabulaire/3 Mots/S/syrien|syrien]]
 - [[3 Vocabulaire/3 Mots/S/système|système]]
 - [[3 Vocabulaire/3 Mots/S/séparé|séparé]]
+- [[3 Vocabulaire/3 Mots/S/séparément|séparément]]
 - [[3 Vocabulaire/3 Mots/S/sœur|sœur]]

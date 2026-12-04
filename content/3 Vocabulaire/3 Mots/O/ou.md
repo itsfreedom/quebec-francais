@@ -19,7 +19,9 @@ meaning_en: "or"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Tu veux du thé ou du café ?"
+    meaning: "차 마실래, 커피 마실래?"
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ aliases: []
 2. 아니면
 
 **English** · or
+
+## 예문
+- **Tu veux du thé ou du café ?** — 차 마실래, 커피 마실래?
 
 ## 발음 · 쓰임
 où(어디)와 소리가 같아요

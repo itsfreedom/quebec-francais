@@ -19,7 +19,9 @@ meaning_en: "candy"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "L'enfant mange un bonbon."
+    meaning: "아이가 사탕을 먹어요."
 theme: "Nourriture"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un bonbon [🔊 œ̃ bɔ̃bɔ̃](Media/un-bonbon-3201bf.m4a) · les bonbons [�
 1. 사탕
 
 **English** · candy
+
+## 예문
+- **L'enfant mange un bonbon.** — 아이가 사탕을 먹어요.
 
 ---
 📂 주제: [[16 Nourriture|Nourriture]] · 🔤 [[3 Vocabulaire/3 Mots/index#B|사전 B]]

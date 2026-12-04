@@ -19,7 +19,11 @@ meaning_en: "yes"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Oui, je parle français."
+    meaning: "네, 프랑스어를 해요."
+  - text: "Oui, je suis marié."
+    meaning: "네, 결혼했어요."
 theme: "Salutations"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +37,10 @@ aliases: []
 1. 네
 
 **English** · yes
+
+## 예문
+- **Oui, je parle français.** — 네, 프랑스어를 해요.
+- **Oui, je suis marié.** — 네, 결혼했어요.
 
 ---
 📂 주제: [[01 Salutations|Salutations]] · 🔤 [[3 Vocabulaire/3 Mots/index#O|사전 O]]

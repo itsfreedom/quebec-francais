@@ -19,7 +19,9 @@ meaning_en: "recording"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Écoutez l'enregistrement."
+    meaning: "녹음을 들으세요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un enregistrement [🔊 œ̃n‿ɑ̃ʁəʒistʁəmɑ̃](Media/un-enregistrement-
 1. 녹음
 
 **English** · recording
+
+## 예문
+- **Écoutez l'enregistrement.** — 녹음을 들으세요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

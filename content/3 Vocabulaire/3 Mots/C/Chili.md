@@ -19,7 +19,9 @@ meaning_en: "Chile"
 cognate: "Chile"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je viens du Chili."
+    meaning: "나는 칠레에서 왔어요."
 theme: "Pays du monde"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["chili", "le Chili"]
 1. 칠레
 
 **English** · Chile · ≈ *Chile* (비슷한 영어 단어)
+
+## 예문
+- **Je viens du Chili.** — 나는 칠레에서 왔어요.
 
 ---
 📂 주제: [[09 Pays du monde|Pays du monde]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

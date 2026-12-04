@@ -19,7 +19,9 @@ meaning_en: "hat"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Il porte un chapeau."
+    meaning: "그는 모자를 써요."
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un chapeau [🔊 œ̃ ʃapo](Media/un-chapeau-5f07dc.m4a) · les chapeaux [🔊 
 1. 모자
 
 **English** · hat
+
+## 예문
+- **Il porte un chapeau.** — 그는 모자를 써요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

@@ -19,7 +19,9 @@ meaning_en: "computer"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'ai un ordinateur portable."
+    meaning: "나는 노트북이 있어요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ l'ordinateur [🔊 lɔʁdinatœʁ](Media/l-ordinateur-c12ec3.m4a) · un ordinate
 1. 컴퓨터
 
 **English** · computer
+
+## 예문
+- **J'ai un ordinateur portable.** — 나는 노트북이 있어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#O|사전 O]]

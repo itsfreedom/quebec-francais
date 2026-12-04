@@ -20,8 +20,8 @@ cognate: "alphabet"
 faux_ami: ""
 forms: []
 examples:
-  - text: "les lettres de l'alphabet"
-    meaning: "알파벳 글자"
+  - text: "L'alphabet français a 26 lettres."
+    meaning: "프랑스어 알파벳은 26글자예요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ un alphabet [🔊 œ̃n‿alfabɛ](Media/un-alphabet-5e6483.m4a) · les alphabet
 **English** · alphabet · ≈ *alphabet* (비슷한 영어 단어)
 
 ## 예문
-- **les lettres de l'alphabet** — 알파벳 글자
+- **L'alphabet français a 26 lettres.** — 프랑스어 알파벳은 26글자예요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]

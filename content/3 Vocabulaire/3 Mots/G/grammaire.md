@@ -19,7 +19,9 @@ meaning_en: "grammar"
 cognate: "grammar"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'étudie la grammaire."
+    meaning: "문법을 공부해요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une grammaire [🔊 yn ɡʁamɛʁ](Media/une-grammaire-39e6ec.m4a) · les gramma
 1. 문법
 
 **English** · grammar · ≈ *grammar* (비슷한 영어 단어)
+
+## 예문
+- **J'étudie la grammaire.** — 문법을 공부해요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#G|사전 G]]

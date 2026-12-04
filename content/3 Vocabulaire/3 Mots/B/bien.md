@@ -22,8 +22,8 @@ forms: []
 examples:
   - text: "Ça va bien."
     meaning: "잘 지내요."
-  - text: "Très bien !"
-    meaning: "아주 좋아요!"
+  - text: "Très bien, merci !"
+    meaning: "아주 좋아요, 고마워요!"
 theme: "Salutations"
 origin: "class"
 tags: [francisation, word]
@@ -41,7 +41,7 @@ aliases: []
 
 ## 예문
 - **Ça va bien.** — 잘 지내요.
-- **Très bien !** — 아주 좋아요!
+- **Très bien, merci !** — 아주 좋아요, 고마워요!
 
 ## 발음 · 쓰임
 i = [j] ([[04 Semi-consonnes|반자음]]), -ien = [ɛ̃] ([[02 Voyelles nasales|Voyelles nasales]])

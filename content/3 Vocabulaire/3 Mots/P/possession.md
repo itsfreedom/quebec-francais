@@ -19,7 +19,9 @@ meaning_en: "possession"
 cognate: "possession"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "« Mon livre » exprime la possession."
+    meaning: "\"mon livre\"는 소유를 나타내요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une possession [🔊 yn pɔsesjɔ̃](Media/une-possession-2b5656.m4a) · les pos
 1. 소유
 
 **English** · possession · ≈ *possession* (비슷한 영어 단어)
+
+## 예문
+- **« Mon livre » exprime la possession.** — "mon livre"는 소유를 나타내요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

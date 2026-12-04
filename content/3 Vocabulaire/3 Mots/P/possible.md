@@ -20,8 +20,8 @@ cognate: "possible"
 faux_ami: ""
 forms: []
 examples:
-  - text: "Il est possible de grouper."
-    meaning: "묶을 수 있어요."
+  - text: "Il est possible de grouper les mots."
+    meaning: "단어를 묶을 수 있어요."
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · possible · ≈ *possible* (비슷한 영어 단어)
 
 ## 예문
-- **Il est possible de grouper.** — 묶을 수 있어요.
+- **Il est possible de grouper les mots.** — 단어를 묶을 수 있어요.
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

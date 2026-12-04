@@ -19,7 +19,9 @@ meaning_en: "imperative"
 cognate: "imperative"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "« Écoutez » est à l'impératif."
+    meaning: "\"écoutez\"는 명령형이에요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un impératif [🔊 œ̃n‿ɛ̃peʁatif](Media/un-imperatif-9ee427.m4a) · les 
 1. 명령형
 
 **English** · imperative · ≈ *imperative* (비슷한 영어 단어)
+
+## 예문
+- **« Écoutez » est à l'impératif.** — "écoutez"는 명령형이에요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#I|사전 I]]

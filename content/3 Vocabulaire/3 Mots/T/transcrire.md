@@ -23,7 +23,9 @@ forms:
     meaning: "옮겨 적으세요"
     ipa: "tʁɑ̃skʁive"
     pron_native: "트헝스크히베"
-examples: []
+examples:
+  - text: "Transcrivez le dialogue."
+    meaning: "대화를 옮겨 적으세요."
 theme: "Consignes"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ aliases: []
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | transcrivez | [🔊 tʁɑ̃skʁive](Media/transcrivez-0ef34b.m4a) | 옮겨 적으세요 |
+
+## 예문
+- **Transcrivez le dialogue.** — 대화를 옮겨 적으세요.
 
 ## 발음 · 쓰임
 명령형 → [[04 Impératif|Impératif]]

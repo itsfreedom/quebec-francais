@@ -19,7 +19,9 @@ meaning_en: "animal"
 cognate: "animal"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Le chat est un animal."
+    meaning: "고양이는 동물이에요."
 theme: "Animaux"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ l'animal [🔊 lanimal](Media/l-animal-e08ab0.m4a) · un animal [🔊 œ̃n‿an
 1. 동물 (복수 animaux)
 
 **English** · animal · ≈ *animal* (비슷한 영어 단어)
+
+## 예문
+- **Le chat est un animal.** — 고양이는 동물이에요.
 
 ---
 📂 주제: [[20 Animaux|Animaux]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]

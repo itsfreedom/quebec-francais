@@ -19,7 +19,9 @@ meaning_en: "determiner"
 cognate: "determiner"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "« Mon » est un déterminant."
+    meaning: "\"mon\"은 한정사예요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un déterminant [🔊 œ̃ detɛʁminɑ̃](Media/un-determinant-5ae625.m4a) · l
 1. 한정사 (관사 등)
 
 **English** · determiner · ≈ *determiner* (비슷한 영어 단어)
+
+## 예문
+- **« Mon » est un déterminant.** — "mon"은 한정사예요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

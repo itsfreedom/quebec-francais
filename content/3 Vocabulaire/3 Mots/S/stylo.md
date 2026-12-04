@@ -19,7 +19,9 @@ meaning_en: "pen"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'écris avec un stylo."
+    meaning: "볼펜으로 써요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un stylo [🔊 œ̃ stilo](Media/un-stylo-74a669.m4a) · les stylos [🔊 le sti
 1. 펜, 볼펜
 
 **English** · pen
+
+## 예문
+- **J'écris avec un stylo.** — 볼펜으로 써요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

@@ -19,7 +19,9 @@ meaning_en: "throat"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'ai mal à la gorge."
+    meaning: "목이 아파요."
 theme: "Corps"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une gorge [🔊 yn ɡɔʁʒ](Media/une-gorge-e70528.m4a) · les gorges [🔊 le 
 1. 목 (목구멍)
 
 **English** · throat
+
+## 예문
+- **J'ai mal à la gorge.** — 목이 아파요.
 
 ---
 📂 주제: [[15 Corps|Corps]] · 🔤 [[3 Vocabulaire/3 Mots/index#G|사전 G]]

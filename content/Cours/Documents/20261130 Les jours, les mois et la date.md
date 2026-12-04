@@ -1,7 +1,7 @@
 ---
 title: "Les jours, les mois et la date"
 type: explication
-source: "Jours-mois-date (이링 선생님 프린트 · Guide visuel pour débutants A1)"
+source: "Jours-mois-date (선생님 프린트 · Guide visuel pour débutants A1)"
 themes: ["09 Jours et mois", "10 Nombres"]
 tags: [francisation, cours, explication]
 ---

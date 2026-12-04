@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "un abonnement annuel"
-    meaning: "연간 회원권"
+  - text: "J'ai un abonnement annuel au gym."
+    meaning: "나는 헬스장 연간 회원권이 있어요."
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -38,7 +38,7 @@ l'abonnement [🔊 labɔnmɑ̃](Media/l-abonnement-0653b0.m4a) · un abonnement 
 **English** · membership, subscription
 
 ## 예문
-- **un abonnement annuel** — 연간 회원권
+- **J'ai un abonnement annuel au gym.** — 나는 헬스장 연간 회원권이 있어요.
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]

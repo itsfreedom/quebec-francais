@@ -19,7 +19,9 @@ meaning_en: "half"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Mon fils a quatre ans et demi."
+    meaning: "내 아들은 네 살 반이에요."
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 반 (quatre ans et demi: 4살 반)
 
 **English** · half
+
+## 예문
+- **Mon fils a quatre ans et demi.** — 내 아들은 네 살 반이에요.
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

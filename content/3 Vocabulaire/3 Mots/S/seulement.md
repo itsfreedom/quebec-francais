@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "masculin seulement"
-    meaning: "남성형만"
+  - text: "Ce mot existe au masculin seulement."
+    meaning: "이 단어는 남성형만 있어요."
 theme: "Mots-outils"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · only
 
 ## 예문
-- **masculin seulement** — 남성형만
+- **Ce mot existe au masculin seulement.** — 이 단어는 남성형만 있어요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

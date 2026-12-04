@@ -19,7 +19,9 @@ meaning_en: "sister"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'ai une sœur."
+    meaning: "나는 여자 형제가 한 명 있어요."
 theme: "Personnes"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une sœur [🔊 yn sœʁ](Media/une-sur-f8bb08.m4a) · les sœurs [🔊 le sœʁ
 1. 자매 (언니·누나·여동생)
 
 **English** · sister
+
+## 예문
+- **J'ai une sœur.** — 나는 여자 형제가 한 명 있어요.
 
 ---
 📂 주제: [[07 Personnes|Personnes]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

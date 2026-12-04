@@ -19,7 +19,9 @@ meaning_en: "yellow"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Le soleil est jaune."
+    meaning: "해는 노란색이에요."
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 노란
 
 **English** · yellow
+
+## 예문
+- **Le soleil est jaune.** — 해는 노란색이에요.
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#J|사전 J]]

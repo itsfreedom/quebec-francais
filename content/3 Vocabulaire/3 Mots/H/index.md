@@ -6,6 +6,7 @@ title: "H"
 - [[3 Vocabulaire/3 Mots/H/haut|haut]]
 - [[3 Vocabulaire/3 Mots/H/Haïti|Haïti]]
 - [[3 Vocabulaire/3 Mots/H/haïtien|haïtien]]
+- [[3 Vocabulaire/3 Mots/H/hein|hein]]
 - [[3 Vocabulaire/3 Mots/H/heure|heure]]
 - [[3 Vocabulaire/3 Mots/H/heureux|heureux]]
 - [[3 Vocabulaire/3 Mots/H/hier|hier]]

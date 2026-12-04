@@ -1,7 +1,7 @@
 ---
 title: "Éducation, orientation"
 type: explication
-source: "FIA330-1 Éducation · Orientation (이사벨 선생님 학습지)"
+source: "FIA330-1 Éducation · Orientation (선생님 학습지)"
 themes: ["16 S'orienter", "15 En classe"]
 tags: [francisation, cours, explication]
 ---
@@ -154,9 +154,6 @@ e) [Où](<3 Vocabulaire/3 Mots/O/où.md#snd-ou-5ac527> "어디") [est](<3 Vocabu
 
 > [!abstract]- 번역
 > 순서는 수 + "-ième": 두 번째 문 · 세 번째 문 … 첫 번째 문은 [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") [première](<3 Vocabulaire/3 Mots/P/premier.md#snd-premiere-818bbb> "첫 번째의") [porte](<3 Vocabulaire/3 Mots/P/porte.md#snd-porte-295c6e> "문") · 마지막 문은 [dernière](<3 Vocabulaire/3 Mots/D/dernier.md#snd-derniere-1c0a97> "마지막의"): 왼쪽 마지막 문
-
-> [!warning] 문장 고침
-> 학습지의 "[Pour](<3 Vocabulaire/3 Mots/P/pour.md#snd-pour-37670f> "~을 위해, ~동안, ~로") [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") [porte](<3 Vocabulaire/3 Mots/P/porte.md#snd-porte-295c6e> "문") ~~[avant](<3 Vocabulaire/3 Mots/A/avant.md#snd-avant-a5dba9> "~ 전에, ~ 앞에") [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") [fin](<3 Vocabulaire/3 Mots/F/fin.md#snd-fin-d79695> "끝")~~" → 뜻이 분명하게 "[Pour](<3 Vocabulaire/3 Mots/P/pour.md#snd-pour-37670f> "~을 위해, ~동안, ~로") [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") **[dernière](<3 Vocabulaire/3 Mots/D/dernier.md#snd-derniere-1c0a97> "마지막의")** [porte](<3 Vocabulaire/3 Mots/P/porte.md#snd-porte-295c6e> "문")"로 썼어요.
 
 3. [Écoute](<3 Vocabulaire/3 Mots/E/écouter.md#snd-ecouter-170290> "écouter · 듣다") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [écris](<3 Vocabulaire/3 Mots/E/écrire.md#snd-ecrire-91ceb2> "écrire · 쓰다") [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [numéro](<3 Vocabulaire/3 Mots/N/numéro.md#snd-numero-391d87> "번호") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") [phrase](<3 Vocabulaire/3 Mots/P/phrase.md#snd-une-phrase-0f9a1c> "문장") [sur](<3 Vocabulaire/3 Mots/S/sur.md#snd-sur-a587b1> "~위에, ~에 대해") [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") [bonne](<3 Vocabulaire/3 Mots/B/bon.md#snd-bonne-2faefd> "좋은, 맛있는") [porte](<3 Vocabulaire/3 Mots/P/porte.md#snd-porte-295c6e> "문"). [Attention](<3 Vocabulaire/3 Mots/A/attention.md#snd-attention-4c4a9f> "주의 (Attention ! 조심!)") ! [Certaines](<3 Vocabulaire/3 Mots/C/certain.md#snd-certain-efe6b2> "certain(e) · 어떤 (certains 몇몇), 확실한") [portes](<3 Vocabulaire/3 Mots/P/porte.md#snd-une-porte-c9f5ae> "une porte · 문") [ont](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ont-826371> "avoir · 가지다, 있다") [deux](<3 Vocabulaire/3 Mots/D/deux.md#snd-deux-f83815> "2") [numéros](<3 Vocabulaire/3 Mots/N/numéro.md#snd-numeros-2001e1> "un numéro · 번호"). [🔊](Media/3-ecoute-et-ecris-le-numero-de-la-phrase-79c6e4.m4a)
 

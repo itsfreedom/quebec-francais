@@ -20,8 +20,8 @@ cognate: "marriage"
 faux_ami: ""
 forms: []
 examples:
-  - text: "un mariage civil ou religieux"
-    meaning: "민법상 결혼이나 종교식 결혼"
+  - text: "Ils ont un mariage civil."
+    meaning: "그들은 민법상 결혼을 했어요."
 theme: "État civil et famille"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ un mariage [🔊 œ̃ maʁjaʒ](Media/un-mariage-686b11.m4a) · les mariages [�
 **English** · marriage, wedding · ≈ *marriage* (비슷한 영어 단어)
 
 ## 예문
-- **un mariage civil ou religieux** — 민법상 결혼이나 종교식 결혼
+- **Ils ont un mariage civil.** — 그들은 민법상 결혼을 했어요.
 
 ---
 📂 주제: [[08 État civil et famille|État civil et famille]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]

@@ -19,7 +19,9 @@ meaning_en: "she"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Elle s'appelle Marie."
+    meaning: "그녀의 이름은 마리예요."
 theme: "Pronoms"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 그녀는
 
 **English** · she
+
+## 예문
+- **Elle s'appelle Marie.** — 그녀의 이름은 마리예요.
 
 ---
 📂 주제: [[02 Pronoms|Pronoms]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

@@ -19,7 +19,9 @@ meaning_en: "Friday"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Le vendredi, je vais au cinéma."
+    meaning: "금요일에는 영화관에 가요."
 theme: "Temps et jours"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["le vendredi"]
 1. 금요일
 
 **English** · Friday
+
+## 예문
+- **Le vendredi, je vais au cinéma.** — 금요일에는 영화관에 가요.
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#V|사전 V]]

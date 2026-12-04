@@ -19,7 +19,13 @@ meaning_en: "of, from"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je viens de Corée."
+    meaning: "나는 한국에서 왔어요."
+  - text: "C'est le livre de Marie."
+    meaning: "마리의 책이에요."
+  - text: "Je suis le frère de Paul."
+    meaning: "나는 폴의 형이에요."
 theme: "Mots-outils"
 origin: "class"
 tags: [francisation, word]
@@ -34,6 +40,11 @@ aliases: []
 2. ~의
 
 **English** · of, from
+
+## 예문
+- **Je viens de Corée.** — 나는 한국에서 왔어요.
+- **C'est le livre de Marie.** — 마리의 책이에요.
+- **Je suis le frère de Paul.** — 나는 폴의 형이에요.
 
 ## 발음 · 쓰임
 de + le = du, de + la = de la, 모음 앞 de l' / d' ([[01 Pays et prépositions|Pays et prépositions]])

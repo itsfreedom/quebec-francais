@@ -20,8 +20,8 @@ cognate: "nasal"
 faux_ami: ""
 forms: []
 examples:
-  - text: "les voyelles nasales"
-    meaning: "콧소리 모음"
+  - text: "Le français a des voyelles nasales."
+    meaning: "프랑스어에는 콧소리 모음이 있어요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · nasal · ≈ *nasal* (비슷한 영어 단어)
 
 ## 예문
-- **les voyelles nasales** — 콧소리 모음
+- **Le français a des voyelles nasales.** — 프랑스어에는 콧소리 모음이 있어요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#N|사전 N]]

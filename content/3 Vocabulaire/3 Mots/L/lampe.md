@@ -19,7 +19,9 @@ meaning_en: "lamp"
 cognate: "lamp"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "La lampe est sur le bureau."
+    meaning: "전등이 책상 위에 있어요."
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une lampe [🔊 yn lɑ̃p](Media/une-lampe-21d732.m4a) · les lampes [🔊 le l�
 1. 전등, 램프
 
 **English** · lamp · ≈ *lamp* (비슷한 영어 단어)
+
+## 예문
+- **La lampe est sur le bureau.** — 전등이 책상 위에 있어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#L|사전 L]]

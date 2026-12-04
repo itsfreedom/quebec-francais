@@ -19,7 +19,9 @@ meaning_en: "your (plural, informal)"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Ce sont tes livres ?"
+    meaning: "이거 네 책이야?"
 theme: "Pronoms"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 너의 (복수 명사 앞)
 
 **English** · your (plural, informal)
+
+## 예문
+- **Ce sont tes livres ?** — 이거 네 책이야?
 
 ---
 📂 주제: [[02 Pronoms|Pronoms]] · 🔤 [[3 Vocabulaire/3 Mots/index#T|사전 T]]

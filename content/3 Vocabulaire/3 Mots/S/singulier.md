@@ -20,8 +20,8 @@ cognate: "singular"
 faux_ami: ""
 forms: []
 examples:
-  - text: "au singulier"
-    meaning: "단수로"
+  - text: "Écrivez le mot au singulier."
+    meaning: "단어를 단수로 쓰세요."
 theme: "Classe"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ un singulier [🔊 œ̃ sɛ̃ɡylje](Media/un-singulier-ed47a5.m4a) · les singu
 **English** · singular · ≈ *singular* (비슷한 영어 단어)
 
 ## 예문
-- **au singulier** — 단수로
+- **Écrivez le mot au singulier.** — 단어를 단수로 쓰세요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

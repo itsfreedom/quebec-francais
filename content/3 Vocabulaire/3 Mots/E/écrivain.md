@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "ekʁivɛn"
     pron_native: ""
-examples: []
+examples:
+  - text: "Elle est écrivaine."
+    meaning: "그녀는 작가예요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ l'écrivain [🔊 lekʁivɛ̃](Media/l-ecrivain-74e5c2.m4a) · un écrivain [�
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | écrivaine | [🔊 ekʁivɛn](Media/ecrivaine-0023ec.m4a) | 여성형 |
+
+## 예문
+- **Elle est écrivaine.** — 그녀는 작가예요.
 
 ## 발음 · 쓰임
 남성 → 여성: 끝에 **-e** (끝 자음을 읽어요)

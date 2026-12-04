@@ -19,7 +19,9 @@ meaning_en: "image, picture"
 cognate: "image"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Regardez l'image."
+    meaning: "그림을 보세요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une image [🔊 ynimaʒ](Media/une-image-a2b705.m4a) · les images [🔊 lez‿i
 1. 그림, 사진
 
 **English** · image, picture · ≈ *image* (비슷한 영어 단어)
+
+## 예문
+- **Regardez l'image.** — 그림을 보세요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#I|사전 I]]

@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "son nom"
-    meaning: "그(녀)의 이름"
+  - text: "Son nom est Paul."
+    meaning: "그의 이름은 폴이에요."
 theme: "Pronoms"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · his, her, its
 
 ## 예문
-- **son nom** — 그(녀)의 이름
+- **Son nom est Paul.** — 그의 이름은 폴이에요.
 
 ---
 📂 주제: [[02 Pronoms|Pronoms]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

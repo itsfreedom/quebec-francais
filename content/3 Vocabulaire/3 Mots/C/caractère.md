@@ -20,8 +20,8 @@ cognate: "character"
 faux_ami: ""
 forms: []
 examples:
-  - text: "les caractères spéciaux"
-    meaning: "특수 문자"
+  - text: "Évitez les caractères spéciaux."
+    meaning: "특수 문자는 피하세요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -38,7 +38,7 @@ un caractère [🔊 œ̃ kaʁaktɛʁ](Media/un-caractere-8ee9ed.m4a) · les cara
 **English** · character (letter); personality · ≈ *character* (비슷한 영어 단어)
 
 ## 예문
-- **les caractères spéciaux** — 특수 문자
+- **Évitez les caractères spéciaux.** — 특수 문자는 피하세요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

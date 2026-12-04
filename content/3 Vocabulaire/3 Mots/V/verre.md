@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "« Santé ! » avec votre verre"
-    meaning: "잔을 들고 \"건배!\""
+  - text: "Levez votre verre : santé !"
+    meaning: "잔을 드세요: 건배!"
 theme: "Salutations"
 origin: "class"
 tags: [francisation, word]
@@ -38,7 +38,7 @@ un verre [🔊 œ̃ vɛʁ](Media/un-verre-65298f.m4a) · les verres [🔊 le vɛ
 **English** · glass
 
 ## 예문
-- **« Santé ! » avec votre verre** — 잔을 들고 "건배!"
+- **Levez votre verre : santé !** — 잔을 드세요: 건배!
 
 ---
 📂 주제: [[01 Salutations|Salutations]] · 🔤 [[3 Vocabulaire/3 Mots/index#V|사전 V]]

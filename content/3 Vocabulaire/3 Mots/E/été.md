@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "en été"
-    meaning: "여름에"
+  - text: "En été, il fait chaud."
+    meaning: "여름에는 더워요."
 theme: "Temps et jours"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ l'été [🔊 lete](Media/l-ete-4d30ac.m4a) · un été [🔊 œ̃n‿ete](Media
 **English** · summer
 
 ## 예문
-- **en été** — 여름에
+- **En été, il fait chaud.** — 여름에는 더워요.
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

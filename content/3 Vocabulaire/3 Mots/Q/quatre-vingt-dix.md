@@ -19,7 +19,9 @@ meaning_en: "ninety"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Mon grand-père a quatre-vingt-dix ans."
+    meaning: "우리 할아버지는 아흔 살이세요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 90
 
 **English** · ninety
+
+## 예문
+- **Mon grand-père a quatre-vingt-dix ans.** — 우리 할아버지는 아흔 살이세요.
 
 ## 발음 · 쓰임
 4 × 20 + 10

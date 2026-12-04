@@ -22,6 +22,10 @@ forms: []
 examples:
   - text: "Ça va bien, merci."
     meaning: "잘 지내요, 고마워요."
+  - text: "Merci beaucoup !"
+    meaning: "정말 고마워요!"
+  - text: "Merci pour le café."
+    meaning: "커피 고마워요."
 theme: "Salutations"
 origin: "class"
 tags: [francisation, word]
@@ -38,6 +42,8 @@ aliases: []
 
 ## 예문
 - **Ça va bien, merci.** — 잘 지내요, 고마워요.
+- **Merci beaucoup !** — 정말 고마워요!
+- **Merci pour le café.** — 커피 고마워요.
 
 ---
 📂 주제: [[01 Salutations|Salutations]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]

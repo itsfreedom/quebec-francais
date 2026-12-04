@@ -19,7 +19,9 @@ meaning_en: "dog"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'ai un petit chien."
+    meaning: "나는 작은 개가 있어요."
 theme: "Animaux"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un chien [🔊 œ̃ ʃjɛ̃](Media/un-chien-81a9d0.m4a) · les chiens [🔊 le �
 1. 개
 
 **English** · dog
+
+## 예문
+- **J'ai un petit chien.** — 나는 작은 개가 있어요.
 
 ---
 📂 주제: [[20 Animaux|Animaux]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

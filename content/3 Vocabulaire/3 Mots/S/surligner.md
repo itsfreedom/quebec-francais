@@ -23,7 +23,11 @@ forms:
     meaning: "칠하세요"
     ipa: "syʁliɲe"
     pron_native: "쉬흐리녜"
-examples: []
+examples:
+  - text: "Surlignez les mots importants."
+    meaning: "중요한 단어를 형광펜으로 칠하세요."
+  - text: "Surlignez les verbes en jaune."
+    meaning: "동사를 노란색으로 칠하세요."
 theme: "Consignes"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +47,10 @@ aliases: []
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | surlignez | [🔊 syʁliɲe](Media/surlignez-937232.m4a) | 칠하세요 |
+
+## 예문
+- **Surlignez les mots importants.** — 중요한 단어를 형광펜으로 칠하세요.
+- **Surlignez les verbes en jaune.** — 동사를 노란색으로 칠하세요.
 
 ## 발음 · 쓰임
 gn = [ɲ]

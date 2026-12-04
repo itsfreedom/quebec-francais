@@ -19,7 +19,9 @@ meaning_en: "first, firstly"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Premièrement, lisez la question."
+    meaning: "먼저 질문을 읽으세요."
 theme: "Mots-outils"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["premierement"]
 1. 먼저, 첫째로
 
 **English** · first, firstly
+
+## 예문
+- **Premièrement, lisez la question.** — 먼저 질문을 읽으세요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

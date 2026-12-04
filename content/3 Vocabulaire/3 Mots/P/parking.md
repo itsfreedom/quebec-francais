@@ -19,7 +19,9 @@ meaning_en: "parking lot"
 cognate: "parking lot"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Le parking est derrière l'école."
+    meaning: "주차장은 학교 뒤에 있어요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un parking [🔊 œ̃ paʁkiŋ](Media/un-parking-9f38cb.m4a) · les parkings [�
 1. 주차장
 
 **English** · parking lot · ≈ *parking lot* (비슷한 영어 단어)
+
+## 예문
+- **Le parking est derrière l'école.** — 주차장은 학교 뒤에 있어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

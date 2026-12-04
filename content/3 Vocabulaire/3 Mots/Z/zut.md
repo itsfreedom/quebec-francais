@@ -19,7 +19,9 @@ meaning_en: "darn!"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Zut, j'ai oublié mon livre !"
+    meaning: "이런, 책을 깜빡했어요!"
 theme: "Salutations"
 origin: "class"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ aliases: []
 2. 아이참! (가벼운 감탄)
 
 **English** · darn!
+
+## 예문
+- **Zut, j'ai oublié mon livre !** — 이런, 책을 깜빡했어요!
 
 ---
 📂 주제: [[01 Salutations|Salutations]] · 🔤 [[3 Vocabulaire/3 Mots/index#Z|사전 Z]]

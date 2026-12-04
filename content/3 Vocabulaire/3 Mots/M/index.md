@@ -56,6 +56,7 @@ title: "M"
 - [[3 Vocabulaire/3 Mots/M/mètre|mètre]]
 - [[3 Vocabulaire/3 Mots/M/mécanicien|mécanicien]]
 - [[3 Vocabulaire/3 Mots/M/médecin|médecin]]
+- [[3 Vocabulaire/3 Mots/M/mémo|mémo]]
 - [[3 Vocabulaire/3 Mots/M/mémoire|mémoire]]
 - [[3 Vocabulaire/3 Mots/M/mémoriser|mémoriser]]
 - [[3 Vocabulaire/3 Mots/M/ménage|ménage]]

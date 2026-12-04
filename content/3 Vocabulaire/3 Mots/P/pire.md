@@ -21,7 +21,7 @@ faux_ami: ""
 forms: []
 examples:
   - text: "Pas pire !"
-    meaning: "괜찮아, 나쁘지 않아 (퀘벡)"
+    meaning: "나쁘지 않아!"
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · worse
 
 ## 예문
-- **Pas pire !** — 괜찮아, 나쁘지 않아 (퀘벡)
+- **Pas pire !** — 나쁘지 않아!
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

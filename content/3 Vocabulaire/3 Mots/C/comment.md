@@ -24,6 +24,8 @@ examples:
     meaning: "어떻게 지내요?"
   - text: "Comment tu t'appelles ?"
     meaning: "이름이 뭐야?"
+  - text: "Comment ça s'écrit ?"
+    meaning: "그거 어떻게 써요?"
 theme: "Salutations"
 origin: "class"
 tags: [francisation, word]
@@ -41,6 +43,7 @@ aliases: []
 ## 예문
 - **Comment ça va ?** — 어떻게 지내요?
 - **Comment tu t'appelles ?** — 이름이 뭐야?
+- **Comment ça s'écrit ?** — 그거 어떻게 써요?
 
 ## 발음 · 쓰임
 ent = [[02 Voyelles nasales|비모음]] [ɑ̃], 끝 t 묵음 ([[02 Lettres muettes|Lettres muettes]])

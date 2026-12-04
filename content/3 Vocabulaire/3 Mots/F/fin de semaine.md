@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "en fin de semaine"
-    meaning: "주말에"
+  - text: "En fin de semaine, je vais au parc."
+    meaning: "주말에 공원에 가요."
 theme: "Temps et jours"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ une fin de semaine [🔊 yn fɛ̃ d(ə) səmɛn](Media/une-fin-de-semaine-1e3c9e
 **English** · weekend (Quebec)
 
 ## 예문
-- **en fin de semaine** — 주말에
+- **En fin de semaine, je vais au parc.** — 주말에 공원에 가요.
 
 ## 발음 · 쓰임
 🍁 퀘벡에서는 week-end 대신 fin de semaine을 많이 써요

@@ -19,7 +19,9 @@ meaning_en: "really"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "C'est vraiment beau."
+    meaning: "정말 아름다워요."
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 정말
 
 **English** · really
+
+## 예문
+- **C'est vraiment beau.** — 정말 아름다워요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#V|사전 V]]

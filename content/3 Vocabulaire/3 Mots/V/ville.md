@@ -19,7 +19,11 @@ meaning_en: "city"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'habite dans une grande ville."
+    meaning: "나는 큰 도시에 살아요."
+  - text: "Montréal est une belle ville."
+    meaning: "몬트리올은 아름다운 도시예요."
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +37,10 @@ une ville [🔊 yn vil](Media/une-ville-5b2815.m4a) · les villes [🔊 le vil](
 1. 도시
 
 **English** · city
+
+## 예문
+- **J'habite dans une grande ville.** — 나는 큰 도시에 살아요.
+- **Montréal est une belle ville.** — 몬트리올은 아름다운 도시예요.
 
 ## 발음 · 쓰임
 ille 예외: [il] ([[03 Voyelles composées|Voyelles composées]])

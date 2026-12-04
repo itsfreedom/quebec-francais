@@ -19,7 +19,11 @@ meaning_en: "formal"
 cognate: "formal"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "« Vous » est formel."
+    meaning: "\"vous\"는 격식 있는 말이에요."
+  - text: "En situation formelle, on dit « Quel est votre nom ? »."
+    meaning: "격식 있는 상황에서는 \"Quel est votre nom ?\"이라고 해요."
 theme: "Consignes"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +37,10 @@ aliases: []
 1. 격식 있는 (존댓말)
 
 **English** · formal · ≈ *formal* (비슷한 영어 단어)
+
+## 예문
+- **« Vous » est formel.** — "vous"는 격식 있는 말이에요.
+- **En situation formelle, on dit « Quel est votre nom ? ».** — 격식 있는 상황에서는 "Quel est votre nom ?"이라고 해요.
 
 ## 발음 · 쓰임
 반대말 informel → [[02 Tu et vous|Tu et vous]]

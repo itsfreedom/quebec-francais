@@ -19,7 +19,9 @@ meaning_en: "conjugation"
 cognate: "conjugation"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "La conjugaison d'« être » est difficile."
+    meaning: "\"être\"의 활용은 어려워요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une conjugaison [🔊 yn kɔ̃ʒyɡɛzɔ̃](Media/une-conjugaison-de0432.m4a) ·
 1. (동사) 활용
 
 **English** · conjugation · ≈ *conjugation* (비슷한 영어 단어)
+
+## 예문
+- **La conjugaison d'« être » est difficile.** — "être"의 활용은 어려워요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

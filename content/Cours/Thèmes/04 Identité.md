@@ -11,7 +11,7 @@ tags: [francisation, cours]
 - 이름은 철자로 말해요 (épeler): K-I-M.
 - 서류에서는 존댓말 vous.
 
-📎 **수업 자료**: [[20261119_FIA330-1_Inscription_cahier.pdf|📄 FIA330-1_Inscription_cahier.pdf]] · [[20261120_FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf|📄 FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf]] · [[20261118_digne_dattention_1_p8-12.pdf|📄 digne_dattention_1_p8-12.pdf]] · [[20261203_Questions.pdf|📄 Questions.pdf]]
+📎 **수업 자료**: [[20261119_FIA330-1_Inscription_cahier.pdf|📄 FIA330-1_Inscription_cahier.pdf]] · [[20261120_FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf|📄 FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf]] · [[20261118_digne_dattention_1_p8-12.pdf|📄 digne_dattention_1_p8-12.pdf]] · [[20261203_Questions.pdf|📄 Questions.pdf]] · [[20261204_Infos-personnelles.pdf|📄 Infos-personnelles.pdf]]
 
 ## 연습
 

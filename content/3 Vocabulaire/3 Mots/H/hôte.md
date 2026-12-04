@@ -24,8 +24,8 @@ forms:
     ipa: "otɛs"
     pron_native: ""
 examples:
-  - text: "Saluer l'hôte ou l'hôtesse."
-    meaning: "주인에게 인사하기."
+  - text: "L'hôtesse accueille les invités."
+    meaning: "안주인이 손님들을 맞이해요."
 theme: "Salutations"
 origin: "class"
 tags: [francisation, word]
@@ -47,7 +47,7 @@ l'hôte [🔊 lot](Media/l-hote-67f984.m4a) · un hôte [🔊 œ̃n‿ot](Media/
 | hôtesse | [🔊 otɛs](Media/hotesse-c37a08.m4a) | 여성형 |
 
 ## 예문
-- **Saluer l'hôte ou l'hôtesse.** — 주인에게 인사하기.
+- **L'hôtesse accueille les invités.** — 안주인이 손님들을 맞이해요.
 
 ## 발음 · 쓰임
 h는 읽지 않아요 → l'hôte. ô = 닫힌 [o]

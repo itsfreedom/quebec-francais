@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "Accueillir des invités à la porte."
-    meaning: "문에서 손님을 맞이하기."
+  - text: "L'hôte accueille les invités à la porte."
+    meaning: "주인이 문에서 손님들을 맞이해요."
 theme: "Salutations"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · to welcome
 
 ## 예문
-- **Accueillir des invités à la porte.** — 문에서 손님을 맞이하기.
+- **L'hôte accueille les invités à la porte.** — 주인이 문에서 손님들을 맞이해요.
 
 ## 발음 · 쓰임
 cc = [k], -ueill- = [œj]

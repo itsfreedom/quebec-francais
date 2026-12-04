@@ -19,7 +19,9 @@ meaning_en: "filmmaker"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Il est cinéaste."
+    meaning: "그는 영화감독이에요."
 theme: "Professions"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un cinéaste [🔊 œ̃ sineast](Media/un-cineaste-2648c5.m4a) · une cinéaste 
 1. 영화감독, 영화인
 
 **English** · filmmaker
+
+## 예문
+- **Il est cinéaste.** — 그는 영화감독이에요.
 
 ---
 📂 주제: [[19 Professions|Professions]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

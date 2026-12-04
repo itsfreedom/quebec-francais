@@ -19,7 +19,9 @@ meaning_en: "guitar"
 cognate: "guitar"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je joue de la guitare."
+    meaning: "나는 기타를 쳐요."
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une guitare [🔊 yn ɡitaʁ](Media/une-guitare-4a8b4b.m4a) · les guitares [�
 1. 기타 (악기)
 
 **English** · guitar · ≈ *guitar* (비슷한 영어 단어)
+
+## 예문
+- **Je joue de la guitare.** — 나는 기타를 쳐요.
 
 ## 발음 · 쓰임
 gu + i = [ɡ] (u는 읽지 않아요)

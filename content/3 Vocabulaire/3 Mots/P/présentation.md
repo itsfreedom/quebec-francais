@@ -20,8 +20,8 @@ cognate: "presentation"
 faux_ami: ""
 forms: []
 examples:
-  - text: "Présentations"
-    meaning: "소개하기"
+  - text: "On fait les présentations."
+    meaning: "서로 소개해요."
 theme: "Classe"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ une présentation [🔊 yn pʁezɑ̃tasjɔ̃](Media/une-presentation-263c39.m4a)
 **English** · introduction, presentation · ≈ *presentation* (비슷한 영어 단어)
 
 ## 예문
-- **Présentations** — 소개하기
+- **On fait les présentations.** — 서로 소개해요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

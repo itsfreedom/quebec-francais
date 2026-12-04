@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "la dixième porte"
-    meaning: "열 번째 문"
+  - text: "C'est la dixième porte."
+    meaning: "열 번째 문이에요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: ["dixieme"]
 **English** · tenth
 
 ## 예문
-- **la dixième porte** — 열 번째 문
+- **C'est la dixième porte.** — 열 번째 문이에요.
 
 ## 발음 · 쓰임
 dix → dixième (x = [z])

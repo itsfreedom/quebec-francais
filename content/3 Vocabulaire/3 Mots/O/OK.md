@@ -19,7 +19,9 @@ meaning_en: "OK"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "OK, on commence !"
+    meaning: "좋아요, 시작해요!"
 theme: "Salutations"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["ok"]
 1. 좋아요, 알았어요
 
 **English** · OK
+
+## 예문
+- **OK, on commence !** — 좋아요, 시작해요!
 
 ---
 📂 주제: [[01 Salutations|Salutations]] · 🔤 [[3 Vocabulaire/3 Mots/index#O|사전 O]]

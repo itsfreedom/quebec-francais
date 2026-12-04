@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "la salle de classe"
-    meaning: "교실"
+  - text: "La salle de classe est au deuxième étage."
+    meaning: "교실은 2층에 있어요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ une salle [🔊 yn sal](Media/une-salle-18a1ca.m4a) · les salles [🔊 le sal](
 **English** · room
 
 ## 예문
-- **la salle de classe** — 교실
+- **La salle de classe est au deuxième étage.** — 교실은 2층에 있어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

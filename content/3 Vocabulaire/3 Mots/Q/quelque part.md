@@ -19,7 +19,9 @@ meaning_en: "somewhere"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'ai mis mes clés quelque part."
+    meaning: "열쇠를 어딘가에 뒀어요."
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["quelque-part"]
 1. 어딘가에
 
 **English** · somewhere
+
+## 예문
+- **J'ai mis mes clés quelque part.** — 열쇠를 어딘가에 뒀어요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#Q|사전 Q]]

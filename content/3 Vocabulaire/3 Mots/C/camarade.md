@@ -19,7 +19,9 @@ meaning_en: "classmate, friend"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "C'est mon camarade de classe."
+    meaning: "그는 내 반 친구예요."
 theme: "Personnes"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un camarade [🔊 œ̃ kamaʁad](Media/un-camarade-b4cb28.m4a) · une camarade [
 1. 친구, 동료 (camarade de classe 반 친구)
 
 **English** · classmate, friend
+
+## 예문
+- **C'est mon camarade de classe.** — 그는 내 반 친구예요.
 
 ---
 📂 주제: [[07 Personnes|Personnes]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

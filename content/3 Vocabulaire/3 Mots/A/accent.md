@@ -20,8 +20,10 @@ cognate: "accent"
 faux_ami: ""
 forms: []
 examples:
-  - text: "e accent aigu = é"
-    meaning: "악센트 테귀 붙은 e"
+  - text: "Le mot « café » a un accent aigu."
+    meaning: "\"café\"에는 악센트 테귀가 있어요."
+  - text: "Elle a l'accent québécois."
+    meaning: "그녀는 퀘벡 억양이 있어요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -38,7 +40,8 @@ un accent [🔊 œ̃n‿aksɑ̃](Media/un-accent-cfc0da.m4a) · les accents [�
 **English** · accent (mark); accent (speech) · ≈ *accent* (비슷한 영어 단어)
 
 ## 예문
-- **e accent aigu = é** — 악센트 테귀 붙은 e
+- **Le mot « café » a un accent aigu.** — "café"에는 악센트 테귀가 있어요.
+- **Elle a l'accent québécois.** — 그녀는 퀘벡 억양이 있어요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]

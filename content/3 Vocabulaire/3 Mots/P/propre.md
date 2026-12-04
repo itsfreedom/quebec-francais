@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "votre propre fiche"
-    meaning: "내 카드"
+  - text: "Remplissez votre propre fiche."
+    meaning: "자기 카드를 채우세요."
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -38,7 +38,7 @@ aliases: []
 **English** · own; clean
 
 ## 예문
-- **votre propre fiche** — 내 카드
+- **Remplissez votre propre fiche.** — 자기 카드를 채우세요.
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

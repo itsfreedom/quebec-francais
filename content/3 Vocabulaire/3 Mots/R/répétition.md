@@ -19,7 +19,9 @@ meaning_en: "repetition"
 cognate: "repetition"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "La répétition aide à apprendre."
+    meaning: "반복은 배우는 데 도움이 돼요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une répétition [🔊 yn ʁepetisjɔ̃](Media/une-repetition-4197c2.m4a) · les
 1. 반복
 
 **English** · repetition · ≈ *repetition* (비슷한 영어 단어)
+
+## 예문
+- **La répétition aide à apprendre.** — 반복은 배우는 데 도움이 돼요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#R|사전 R]]

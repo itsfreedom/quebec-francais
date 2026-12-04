@@ -19,7 +19,9 @@ meaning_en: "July"
 cognate: "July"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Il fait chaud en juillet."
+    meaning: "7월에는 더워요."
 theme: "Temps et jours"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 7월
 
 **English** · July · ≈ *July* (비슷한 영어 단어)
+
+## 예문
+- **Il fait chaud en juillet.** — 7월에는 더워요.
 
 ## 발음 · 쓰임
 ill = [ij] ([[03 Voyelles composées|Voyelles composées]])

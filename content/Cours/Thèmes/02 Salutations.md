@@ -87,7 +87,7 @@ a. Marie-Claude · b. Stéphane · c. Félix · d. Christiane · e. Sarah · f. 
 | **[Comment](<3 Vocabulaire/3 Mots/C/comment.md#snd-comment-06d4cd> "어떻게") [ça](<3 Vocabulaire/3 Mots/C/ça.md#snd-ca-25596d> "그것, 이것") [va](<3 Vocabulaire/3 Mots/A/aller.md#snd-va-43b1cc> "aller · 가다") ?** [🔊](Media/comment-ca-va-0b1616.m4a) | [kɔmɑ̃ sa va] | 어떻게 지내? |
 | **[Ça](<3 Vocabulaire/3 Mots/C/ça.md#snd-ca-25596d> "그것, 이것") [va](<3 Vocabulaire/3 Mots/A/aller.md#snd-va-43b1cc> "aller · 가다") ?** [🔊](Media/ca-va-a0b5e6.m4a) | [sa va] | 잘 지내? |
 | **[Comment](<3 Vocabulaire/3 Mots/C/comment.md#snd-comment-06d4cd> "어떻게") [vas](<3 Vocabulaire/3 Mots/A/aller.md#snd-vas-233692> "aller · 가다")-[tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") ?** [🔊](Media/comment-vas-tu-f8ca96.m4a) | [kɔmɑ̃ va ty] | 어떻게 지내? (반말) |
-| **[Comment](<3 Vocabulaire/3 Mots/C/comment.md#snd-comment-06d4cd> "어떻게") [allez](<3 Vocabulaire/3 Mots/A/aller.md#snd-allez-b86f54> "aller · 가다")-[vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") ?** [🔊](Media/comment-allez-vous-f63146.m4a) | [kɔmɑ̃t‿ale vu] | 어떻게 지내세요? (존댓말) |
+| **[Comment](<3 Vocabulaire/3 Mots/C/comment.md#snd-comment-06d4cd> "어떻게") [allez-vous](<3 Vocabulaire/3 Mots/A/aller.md#snd-aller-299d26> "aller · 가다") ?** [🔊](Media/comment-allez-vous-f63146.m4a) | [kɔmɑ̃t‿ale vu] | 어떻게 지내세요? (존댓말) |
 
 | 대답 | 발음 | 뜻 |
 |---|---|---|
@@ -111,7 +111,7 @@ a. Marie-Claude · b. Stéphane · c. Félix · d. Christiane · e. Sarah · f. 
 | **[Bonjour](<3 Vocabulaire/3 Mots/B/bonjour.md#snd-bonjour-f02368> "안녕하세요 (낮 인사)") [madame](<3 Vocabulaire/3 Mots/M/madame.md#snd-madame-43ee1d> "~씨, 부인 (여성 존칭)") !** [🔊](Media/bonjour-madame-1f91f0.m4a) | [bɔ̃ʒuʁ madam] | 안녕하세요 (여성에게) |
 | **[Bonjour](<3 Vocabulaire/3 Mots/B/bonjour.md#snd-bonjour-f02368> "안녕하세요 (낮 인사)") [mademoiselle](<3 Vocabulaire/3 Mots/M/mademoiselle.md#snd-mademoiselle-b7d84e> "아가씨 (젊은 여성 존칭)") !** [🔊](Media/bonjour-mademoiselle-e8d7b0.m4a) | [bɔ̃ʒuʁ madmwazɛl] | 안녕하세요 (젊은 여성에게) |
 | **[Bonsoir](<3 Vocabulaire/3 Mots/B/bonsoir.md#snd-bonsoir-b9a6d0> "안녕하세요 (저녁 인사)") [monsieur](<3 Vocabulaire/3 Mots/M/monsieur.md#snd-monsieur-d8187c> "~씨, 선생님 (남성 존칭)") !** [🔊](Media/bonsoir-monsieur-18fe38.m4a) | [bɔ̃swaʁ məsjø] | 안녕하세요 (저녁, 남성에게) |
-| **[Comment](<3 Vocabulaire/3 Mots/C/comment.md#snd-comment-06d4cd> "어떻게") [allez](<3 Vocabulaire/3 Mots/A/aller.md#snd-allez-b86f54> "aller · 가다")-[vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") ?** [🔊](Media/comment-allez-vous-f63146.m4a) | [kɔmɑ̃t‿ale vu] | 어떻게 지내세요? |
+| **[Comment](<3 Vocabulaire/3 Mots/C/comment.md#snd-comment-06d4cd> "어떻게") [allez-vous](<3 Vocabulaire/3 Mots/A/aller.md#snd-aller-299d26> "aller · 가다") ?** [🔊](Media/comment-allez-vous-f63146.m4a) | [kɔmɑ̃t‿ale vu] | 어떻게 지내세요? |
 | **[Vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") [allez](<3 Vocabulaire/3 Mots/A/aller.md#snd-allez-b86f54> "aller · 가다") [bien](<3 Vocabulaire/3 Mots/B/bien.md#snd-bien-67d6c2> "잘, 좋게") ?** [🔊](Media/vous-allez-bien-0cb789.m4a) | [vuz‿ale bjɛ̃] | 잘 지내세요? |
 | **[Et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") ?** [🔊](Media/et-vous-0a5731.m4a) | [e vu] | 당신은요? |
 

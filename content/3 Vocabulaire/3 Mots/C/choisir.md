@@ -23,7 +23,9 @@ forms:
     meaning: "고르세요"
     ipa: "ʃwazise"
     pron_native: "슈아지쎄"
-examples: []
+examples:
+  - text: "Choisissez la bonne réponse."
+    meaning: "맞는 답을 고르세요."
 theme: "Consignes"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ aliases: []
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | choisissez | [🔊 ʃwazise](Media/choisissez-ee66de.m4a) | 고르세요 |
+
+## 예문
+- **Choisissez la bonne réponse.** — 맞는 답을 고르세요.
 
 ## 발음 · 쓰임
 명령형 → [[04 Impératif|Impératif]]

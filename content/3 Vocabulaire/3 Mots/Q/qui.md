@@ -19,7 +19,9 @@ meaning_en: "who"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Qui est-ce ?"
+    meaning: "누구예요?"
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ aliases: []
 2. ~하는 (사람)
 
 **English** · who
+
+## 예문
+- **Qui est-ce ?** — 누구예요?
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#Q|사전 Q]]

@@ -19,7 +19,9 @@ meaning_en: "hotel"
 cognate: "hotel"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "L'hôtel est au centre-ville."
+    meaning: "호텔은 시내에 있어요."
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ l'hôtel [🔊 lotɛl](Media/l-hotel-a5bcc7.m4a) · un hôtel [🔊 œ̃n‿otɛ
 1. 호텔
 
 **English** · hotel · ≈ *hotel* (비슷한 영어 단어)
+
+## 예문
+- **L'hôtel est au centre-ville.** — 호텔은 시내에 있어요.
 
 ## 발음 · 쓰임
 h는 소리 없어요 ([[02 Lettres muettes|Lettres muettes]])

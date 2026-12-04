@@ -19,7 +19,9 @@ meaning_en: "table, chart; board"
 cognate: "table"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Complétez le tableau."
+    meaning: "표를 채우세요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ un tableau [🔊 œ̃ tablo](Media/un-tableau-031f83.m4a) · les tableaux [🔊 
 2. 칠판
 
 **English** · table, chart; board · ≈ *table* (비슷한 영어 단어)
+
+## 예문
+- **Complétez le tableau.** — 표를 채우세요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#T|사전 T]]

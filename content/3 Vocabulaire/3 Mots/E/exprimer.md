@@ -19,7 +19,9 @@ meaning_en: "to express"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'exprime mes émotions."
+    meaning: "내 감정을 표현해요."
 theme: "Verbes"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 나타내다, 표현하다
 
 **English** · to express
+
+## 예문
+- **J'exprime mes émotions.** — 내 감정을 표현해요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

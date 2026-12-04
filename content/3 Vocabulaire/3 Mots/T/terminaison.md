@@ -19,7 +19,9 @@ meaning_en: "ending"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Regardez la terminaison du mot."
+    meaning: "단어의 끝 모양을 보세요."
 theme: "Classe"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une terminaison [🔊 yn tɛʁminɛzɔ̃](Media/une-terminaison-983764.m4a) · l
 1. (단어의) 끝 모양, 어미
 
 **English** · ending
+
+## 예문
+- **Regardez la terminaison du mot.** — 단어의 끝 모양을 보세요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#T|사전 T]]

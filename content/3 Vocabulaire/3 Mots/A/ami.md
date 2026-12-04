@@ -19,7 +19,9 @@ meaning_en: "friend"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Paul est mon ami."
+    meaning: "폴은 내 친구예요."
 theme: "Personnes"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ l'ami [🔊 lami](Media/l-ami-7a34fa.m4a) · un ami [🔊 œ̃n‿ami](Media/un-
 1. 친구
 
 **English** · friend
+
+## 예문
+- **Paul est mon ami.** — 폴은 내 친구예요.
 
 ---
 📂 주제: [[07 Personnes|Personnes]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]

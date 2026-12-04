@@ -19,7 +19,9 @@ meaning_en: "oneself, himself, herself"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Il se lève à 7 h."
+    meaning: "그는 7시에 일어나요."
 theme: "Pronoms"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 자기를, 자기에게 (모음 앞 s')
 
 **English** · oneself, himself, herself
+
+## 예문
+- **Il se lève à 7 h.** — 그는 7시에 일어나요.
 
 ---
 📂 주제: [[02 Pronoms|Pronoms]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

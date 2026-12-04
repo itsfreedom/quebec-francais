@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "à l'aide d'une flèche"
-    meaning: "화살표를 이용해서"
+  - text: "Je trace une ligne à l'aide d'une flèche."
+    meaning: "화살표를 이용해서 선을 그어요."
 theme: "Consignes"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: ["l'aide"]
 **English** · help
 
 ## 예문
-- **à l'aide d'une flèche** — 화살표를 이용해서
+- **Je trace une ligne à l'aide d'une flèche.** — 화살표를 이용해서 선을 그어요.
 
 ## 발음 · 쓰임
 à l'aide de ~ = ~을 이용해서

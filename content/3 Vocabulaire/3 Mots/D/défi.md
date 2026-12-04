@@ -19,7 +19,9 @@ meaning_en: "challenge"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Apprendre le français, c'est un défi."
+    meaning: "프랑스어를 배우는 건 도전이에요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un défi [🔊 œ̃ defi](Media/un-defi-9f9819.m4a) · les défis [🔊 le defi]
 1. 도전
 
 **English** · challenge
+
+## 예문
+- **Apprendre le français, c'est un défi.** — 프랑스어를 배우는 건 도전이에요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

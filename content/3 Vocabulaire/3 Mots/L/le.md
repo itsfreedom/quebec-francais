@@ -19,7 +19,9 @@ meaning_en: "the (masc.)"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Le livre est sur la table."
+    meaning: "책이 탁자 위에 있어요."
 theme: "Mots-outils"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 그 (남성 정관사)
 
 **English** · the (masc.)
+
+## 예문
+- **Le livre est sur la table.** — 책이 탁자 위에 있어요.
 
 ## 발음 · 쓰임
 모음 앞에서 l' ([[02 Élision|Élision]])

@@ -19,7 +19,9 @@ meaning_en: "pronunciation"
 cognate: "pronunciation"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "La prononciation est difficile."
+    meaning: "발음이 어려워요."
 theme: "Consignes"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["la prononciation"]
 1. 발음
 
 **English** · pronunciation · ≈ *pronunciation* (비슷한 영어 단어)
+
+## 예문
+- **La prononciation est difficile.** — 발음이 어려워요.
 
 ## 발음 · 쓰임
 -tion = [sjɔ̃]

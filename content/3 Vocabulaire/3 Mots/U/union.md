@@ -20,8 +20,8 @@ cognate: "union"
 faux_ami: ""
 forms: []
 examples:
-  - text: "une union de fait (union libre)"
-    meaning: "사실혼"
+  - text: "Ils vivent en union de fait."
+    meaning: "그들은 사실혼 관계로 살아요."
 theme: "État civil et famille"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ l'union [🔊 lynjɔ̃](Media/l-union-80e2b3.m4a) · une union [🔊 ynynjɔ̃](
 **English** · union · ≈ *union* (비슷한 영어 단어)
 
 ## 예문
-- **une union de fait (union libre)** — 사실혼
+- **Ils vivent en union de fait.** — 그들은 사실혼 관계로 살아요.
 
 ---
 📂 주제: [[08 État civil et famille|État civil et famille]] · 🔤 [[3 Vocabulaire/3 Mots/index#U|사전 U]]

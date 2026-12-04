@@ -19,9 +19,13 @@ meaning_en: "symbol"
 cognate: "symbol"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Regardez le symbole."
+    meaning: "기호를 보세요."
+  - text: "Le symbole @ se dit « arobas »."
+    meaning: "@ 기호는 \"아로바스\"라고 해요."
 theme: "Classe"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: ["un symbole"]
 ---
@@ -34,6 +38,9 @@ un symbole [🔊 œ̃ sɛ̃bɔl](Media/un-symbole-f7b01f.m4a) · les symboles [�
 
 **English** · symbol · ≈ *symbol* (비슷한 영어 단어)
 
+## 예문
+- **Regardez le symbole.** — 기호를 보세요.
+- **Le symbole @ se dit « arobas ».** — @ 기호는 "아로바스"라고 해요.
+
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]
-📌 기본 단어

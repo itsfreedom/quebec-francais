@@ -19,7 +19,11 @@ meaning_en: "March"
 cognate: "March"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Mon anniversaire est en mars."
+    meaning: "내 생일은 3월이에요."
+  - text: "Le printemps commence en mars."
+    meaning: "봄은 3월에 시작해요."
 theme: "Temps et jours"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +37,10 @@ aliases: []
 1. 3월
 
 **English** · March · ≈ *March* (비슷한 영어 단어)
+
+## 예문
+- **Mon anniversaire est en mars.** — 내 생일은 3월이에요.
+- **Le printemps commence en mars.** — 봄은 3월에 시작해요.
 
 ## 발음 · 쓰임
 끝 s를 읽어요 (예외)

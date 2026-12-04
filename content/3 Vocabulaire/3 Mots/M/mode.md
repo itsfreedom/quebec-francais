@@ -19,7 +19,9 @@ meaning_en: "fashion"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'aime la mode."
+    meaning: "나는 패션을 좋아해요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ aliases: ["la mode"]
 2. 유행
 
 **English** · fashion
+
+## 예문
+- **J'aime la mode.** — 나는 패션을 좋아해요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]

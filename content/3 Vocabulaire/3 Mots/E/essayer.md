@@ -19,7 +19,9 @@ meaning_en: "to try"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'essaie de parler français."
+    meaning: "프랑스어로 말하려고 해 봐요."
 theme: "Verbes"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 해 보다
 
 **English** · to try
+
+## 예문
+- **J'essaie de parler français.** — 프랑스어로 말하려고 해 봐요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

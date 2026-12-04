@@ -19,7 +19,9 @@ meaning_en: "subject, topic"
 cognate: "subject"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Quel est le sujet du texte ?"
+    meaning: "글의 주제가 뭐예요?"
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ un sujet [🔊 œ̃ syʒɛ](Media/un-sujet-8a2bee.m4a) · les sujets [🔊 le sy
 2. 주어
 
 **English** · subject, topic · ≈ *subject* (비슷한 영어 단어)
+
+## 예문
+- **Quel est le sujet du texte ?** — 글의 주제가 뭐예요?
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

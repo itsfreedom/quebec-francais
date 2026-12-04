@@ -23,7 +23,9 @@ forms:
     meaning: "우리는 먹어요"
     ipa: "nu mɑ̃ʒɔ̃"
     pron_native: ""
-examples: []
+examples:
+  - text: "Nous mangeons à midi."
+    meaning: "우리는 정오에 먹어요."
 theme: "Verbes"
 origin: "base"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ aliases: []
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | nous mangeons | [🔊 nu mɑ̃ʒɔ̃](Media/nous-mangeons-710539.m4a) | 우리는 먹어요 |
+
+## 예문
+- **Nous mangeons à midi.** — 우리는 정오에 먹어요.
 
 ## 발음 · 쓰임
 nous mangeons: g 뒤에 e를 넣어 [ʒ] 소리를 지켜요

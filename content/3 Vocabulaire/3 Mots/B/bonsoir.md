@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "Bonsoir, tout le monde !"
     meaning: "모두들 안녕하세요"
+  - text: "Bonsoir, madame. Ça va ?"
+    meaning: "안녕하세요, 부인. 잘 지내세요?"
 theme: "Salutations"
 origin: "class"
 tags: [francisation, word]
@@ -38,6 +40,7 @@ aliases: []
 
 ## 예문
 - **Bonsoir, tout le monde !** — 모두들 안녕하세요
+- **Bonsoir, madame. Ça va ?** — 안녕하세요, 부인. 잘 지내세요?
 
 ## 발음 · 쓰임
 oi = [wa] ([[03 Voyelles composées|복합 모음]]), 끝 r은 읽어요 ([[02 Lettres muettes|CaReFuL]])

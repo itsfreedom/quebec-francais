@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "vɑ̃døz"
     pron_native: ""
-examples: []
+examples:
+  - text: "Elle est vendeuse."
+    meaning: "그녀는 판매원이에요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ un vendeur [🔊 œ̃ vɑ̃dœʁ](Media/un-vendeur-c25849.m4a) · les vendeurs [
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | vendeuse | [🔊 vɑ̃døz](Media/vendeuse-59b07e.m4a) | 여성형 |
+
+## 예문
+- **Elle est vendeuse.** — 그녀는 판매원이에요.
 
 ## 발음 · 쓰임
 남성 → 여성: -eur [œʁ] → **-euse** [øz]

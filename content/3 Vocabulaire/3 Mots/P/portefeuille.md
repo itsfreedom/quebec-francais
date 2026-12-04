@@ -19,7 +19,9 @@ meaning_en: "wallet"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'ai perdu mon portefeuille."
+    meaning: "지갑을 잃어버렸어요."
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un portefeuille [🔊 œ̃ pɔʁtəfœj](Media/un-portefeuille-0d4d93.m4a) · le
 1. 지갑
 
 **English** · wallet
+
+## 예문
+- **J'ai perdu mon portefeuille.** — 지갑을 잃어버렸어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

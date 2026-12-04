@@ -19,7 +19,9 @@ meaning_en: "wheat"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Le pain est fait avec du blé."
+    meaning: "빵은 밀로 만들어요."
 theme: "Nourriture"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["ble", "le blé"]
 1. 밀
 
 **English** · wheat
+
+## 예문
+- **Le pain est fait avec du blé.** — 빵은 밀로 만들어요.
 
 ---
 📂 주제: [[16 Nourriture|Nourriture]] · 🔤 [[3 Vocabulaire/3 Mots/index#B|사전 B]]

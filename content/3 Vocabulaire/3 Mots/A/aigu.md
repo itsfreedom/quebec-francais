@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "e accent aigu"
-    meaning: "é"
+  - text: "Le « é » a un accent aigu."
+    meaning: "\"é\"에는 악센트 테귀가 있어요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · acute (accent)
 
 ## 예문
-- **e accent aigu** — é
+- **Le « é » a un accent aigu.** — "é"에는 악센트 테귀가 있어요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]

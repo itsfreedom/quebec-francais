@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "ɛ̃djɛn"
     pron_native: "앵디엔"
-examples: []
+examples:
+  - text: "Elle est indienne."
+    meaning: "그녀는 인도 사람이에요."
 theme: "Nationalités et langues"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ aliases: []
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | indienne | [🔊 ɛ̃djɛn](Media/indienne-53f627.m4a) | 여성형 |
+
+## 예문
+- **Elle est indienne.** — 그녀는 인도 사람이에요.
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

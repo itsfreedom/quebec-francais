@@ -19,7 +19,9 @@ meaning_en: "Wednesday"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'ai un cours le mercredi."
+    meaning: "수요일에 수업이 있어요."
 theme: "Temps et jours"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["le mercredi"]
 1. 수요일
 
 **English** · Wednesday
+
+## 예문
+- **J'ai un cours le mercredi.** — 수요일에 수업이 있어요.
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]

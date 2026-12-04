@@ -13,6 +13,7 @@ aliases: [형용사]
 | [[calme]] | [🔊 kalm](Media/calme-cb2a43.m4a) | 차분한, 조용한 · *calm* |
 | [[capable]] | [🔊 kapabl](Media/capable-bb3e0d.m4a) | ~할 수 있는 · *able* |
 | [[chéri\|chéri(e)]] | [🔊 ʃeʁi](Media/cheri-2886ef.m4a) | 사랑하는 (Chérie ! 자기야!) |
+| [[commercial\|commercial(e)]] | [🔊 kɔmɛʁsjal](Media/commercial-df2375.m4a) | 상업의 (a commercial: @) |
 | [[complet\|complet / complète]] | [🔊 kɔ̃plɛ](Media/complet-20796c.m4a) | 완전한, 전부의 · *complete* |
 | [[composé\|composé(e)]] | [🔊 kɔ̃poze](Media/compose-30bd33.m4a) | 복합의, 합쳐진 (passé composé 복합 과거) · *compound* |
 | [[content\|content(e)]] | [🔊 kɔ̃tɑ̃](Media/content-9a0364.m4a) | 기쁜, 만족한 |
@@ -34,6 +35,7 @@ aliases: [형용사]
 | [[grand\|grand(e)]] | [🔊 ɡʁɑ̃](Media/grand-662f00.m4a) | 큰, (키가) 큰 (Quand je serai grande: 내가 크면) |
 | [[haut\|haut(e)]] | [🔊 o](Media/haut-3ebb3f.m4a) | 높은 (à voix haute 큰 소리로) |
 | [[heureux\|heureux / heureuse]] | [🔊 øʁø](Media/heureux-c26042.m4a) | 행복한 |
+| [[impoli\|impoli(e)]] | [🔊 ɛ̃pɔli](Media/impoli-63a22a.m4a) | 무례한, 예의 없는 |
 | [[important\|important(e)]] | [🔊 ɛ̃pɔʁtɑ̃](Media/important-48818f.m4a) | 중요한 · *important* |
 | [[intelligent\|intelligent(e)]] | [🔊 ɛ̃teliʒɑ̃](Media/intelligent-598981.m4a) | 똑똑한 · *intelligent* |
 | [[jaune]] | [🔊 ʒon](Media/jaune-892b2d.m4a) | 노란 |

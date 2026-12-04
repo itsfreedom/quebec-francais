@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "Êtes-vous marié ?"
     meaning: "결혼하셨어요?"
+  - text: "Je suis mariée."
+    meaning: "나는 결혼했어요."
 theme: "État civil et famille"
 origin: "class"
 tags: [francisation, word]
@@ -38,6 +40,7 @@ aliases: ["marie"]
 
 ## 예문
 - **Êtes-vous marié ?** — 결혼하셨어요?
+- **Je suis mariée.** — 나는 결혼했어요.
 
 ## 발음 · 쓰임
 여자는 mariée. 발음은 같아요

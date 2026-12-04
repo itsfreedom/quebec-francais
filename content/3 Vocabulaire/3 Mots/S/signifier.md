@@ -19,7 +19,9 @@ meaning_en: "to mean"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Que signifie ce mot ?"
+    meaning: "이 단어는 무슨 뜻이에요?"
 theme: "Verbes"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 뜻하다
 
 **English** · to mean
+
+## 예문
+- **Que signifie ce mot ?** — 이 단어는 무슨 뜻이에요?
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

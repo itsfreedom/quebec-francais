@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "Saluer l'hôte."
-    meaning: "주인에게 인사하기."
+  - text: "Je salue l'hôte."
+    meaning: "주인에게 인사해요."
 theme: "Salutations"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · to greet
 
 ## 예문
-- **Saluer l'hôte.** — 주인에게 인사하기.
+- **Je salue l'hôte.** — 주인에게 인사해요.
 
 ---
 📂 주제: [[01 Salutations|Salutations]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

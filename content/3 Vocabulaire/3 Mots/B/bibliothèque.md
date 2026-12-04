@@ -19,7 +19,9 @@ meaning_en: "library"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "La bibliothèque est au deuxième étage."
+    meaning: "도서관은 2층에 있어요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une bibliothèque [🔊 yn biblijɔtɛk](Media/une-bibliotheque-e75318.m4a) · l
 1. 도서관
 
 **English** · library
+
+## 예문
+- **La bibliothèque est au deuxième étage.** — 도서관은 2층에 있어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#B|사전 B]]

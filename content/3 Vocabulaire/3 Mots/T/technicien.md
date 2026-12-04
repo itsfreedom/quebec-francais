@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "tɛknisjɛn"
     pron_native: ""
-examples: []
+examples:
+  - text: "Il est technicien."
+    meaning: "그는 기술자예요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ un technicien [🔊 œ̃ tɛknisjɛ̃](Media/un-technicien-6c502b.m4a) · les te
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | technicienne | [🔊 tɛknisjɛn](Media/technicienne-e5eab9.m4a) | 여성형 |
+
+## 예문
+- **Il est technicien.** — 그는 기술자예요.
 
 ## 발음 · 쓰임
 남성 → 여성: -ien [jɛ̃] → **-ienne** [jɛn]

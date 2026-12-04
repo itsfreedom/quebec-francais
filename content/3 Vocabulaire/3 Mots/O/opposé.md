@@ -19,7 +19,9 @@ meaning_en: "opposite"
 cognate: "opposite"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Quel est le mot opposé ?"
+    meaning: "반대말이 뭐예요?"
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["oppose"]
 1. 반대의 (sexe opposé 이성)
 
 **English** · opposite · ≈ *opposite* (비슷한 영어 단어)
+
+## 예문
+- **Quel est le mot opposé ?** — 반대말이 뭐예요?
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#O|사전 O]]

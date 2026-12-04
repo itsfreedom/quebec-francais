@@ -19,7 +19,9 @@ meaning_en: "divorced"
 cognate: "divorced"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je suis divorcé."
+    meaning: "나는 이혼했어요."
 theme: "État civil et famille"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["divorce"]
 1. 이혼한
 
 **English** · divorced · ≈ *divorced* (비슷한 영어 단어)
+
+## 예문
+- **Je suis divorcé.** — 나는 이혼했어요.
 
 ---
 📂 주제: [[08 État civil et famille|État civil et famille]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

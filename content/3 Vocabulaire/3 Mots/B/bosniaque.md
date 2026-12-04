@@ -19,7 +19,9 @@ meaning_en: "Bosnian"
 cognate: "Bosnian"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Il est bosniaque."
+    meaning: "그는 보스니아 사람이에요."
 theme: "Nationalités et langues"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 보스니아 사람
 
 **English** · Bosnian · ≈ *Bosnian* (비슷한 영어 단어)
+
+## 예문
+- **Il est bosniaque.** — 그는 보스니아 사람이에요.
 
 ## 발음 · 쓰임
 -e로 끝나서 남녀 모양이 같아요: il est bosniaque · elle est bosniaque

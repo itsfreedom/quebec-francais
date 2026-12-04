@@ -19,7 +19,9 @@ meaning_en: "dialogue"
 cognate: "dialogue"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Écoutez le dialogue."
+    meaning: "대화를 들으세요."
 theme: "Consignes"
 origin: "class"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ un dialogue [🔊 œ̃ djalɔɡ](Media/un-dialogue-e8ebdb.m4a) · les dialogues 
 2. 대화문
 
 **English** · dialogue · ≈ *dialogue* (비슷한 영어 단어)
+
+## 예문
+- **Écoutez le dialogue.** — 대화를 들으세요.
 
 ---
 📂 주제: [[18 Consignes|Consignes]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

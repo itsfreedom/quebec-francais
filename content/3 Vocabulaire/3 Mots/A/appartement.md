@@ -19,7 +19,9 @@ meaning_en: "apartment"
 cognate: "apartment"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'habite dans un appartement."
+    meaning: "나는 아파트에 살아요."
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ l'appartement [🔊 lapaʁtəmɑ̃](Media/l-appartement-1c91e0.m4a) · un appart
 2. 집 호수
 
 **English** · apartment · ≈ *apartment* (비슷한 영어 단어)
+
+## 예문
+- **J'habite dans un appartement.** — 나는 아파트에 살아요.
 
 ## 발음 · 쓰임
 줄임말 **app.**

@@ -19,7 +19,9 @@ meaning_en: "intelligent"
 cognate: "intelligent"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Ta fille est intelligente."
+    meaning: "네 딸은 똑똑해."
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 똑똑한
 
 **English** · intelligent · ≈ *intelligent* (비슷한 영어 단어)
+
+## 예문
+- **Ta fille est intelligente.** — 네 딸은 똑똑해.
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#I|사전 I]]

@@ -19,7 +19,9 @@ meaning_en: "gradually"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'apprends progressivement."
+    meaning: "조금씩 배워요."
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 조금씩, 점점
 
 **English** · gradually
+
+## 예문
+- **J'apprends progressivement.** — 조금씩 배워요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

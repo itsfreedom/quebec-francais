@@ -19,7 +19,9 @@ meaning_en: "physiotherapist"
 cognate: "physiotherapist"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je vais chez la physiothérapeute."
+    meaning: "물리치료사에게 가요."
 theme: "Professions"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un physiothérapeute [🔊 œ̃ fizjoteʁapøt](Media/un-physiotherapeute-9d9cc8
 1. 물리치료사
 
 **English** · physiotherapist · ≈ *physiotherapist* (비슷한 영어 단어)
+
+## 예문
+- **Je vais chez la physiothérapeute.** — 물리치료사에게 가요.
 
 ---
 📂 주제: [[19 Professions|Professions]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

@@ -21,7 +21,7 @@ aliases: [Interrogation, Phrase interrogative, 의문문, 질문하기, est-ce q
 | 의문사 | 뜻 | 예 |
 |---|---|---|
 | [[où]] | 어디 | [[de\|D']][[où]] [[venir\|viens]]-[[tu]]? · [[où\|Où]] [[habiter\|habites]]-[[tu]]? · [[où\|Où]] [[ça]]? |
-| [[comment]] | 어떻게 | [[comment\|Comment]] [[ça]] [[aller\|va]]? · [[comment\|Comment]] [[aller\|allez]]-[[vous]]? |
+| [[comment]] | 어떻게 | [[comment\|Comment]] [[ça]] [[aller\|va]]? · [[comment\|Comment]] [[aller\|allez-vous]]? |
 | [[quand]] | 언제 | [[quand\|Quand]] [[je]] [[être\|serai]] [[grand\|grande]] … (~할 때) |
 | [[pourquoi]] | 왜 | [[et\|Et]] [[pourquoi]]? → **[[parce que\|Parce que]]** [[je\|j']][[aimer\|aime]] [[les]] [[mathématiques]]. |
 | [[quel]] · [[quel\|quelle]] | 어떤, 무슨 | [[quel\|Quel]] [[être\|est]] [[ton]] [[nom]]? · [[quel\|Quelle]] [[être\|est]] [[ton\|ta]] [[pointure]]? → [[03 Quel et quelle\|Quel et quelle]] |

@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "otɛs də lɛʁ"
     pron_native: ""
-examples: []
+examples:
+  - text: "Elle est hôtesse de l'air."
+    meaning: "그녀는 승무원이에요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ l'hôte de l'air [🔊 lot də lɛʁ](Media/l-hote-de-l-air-601baa.m4a) · un h�
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | hôtesse de l'air | [🔊 otɛs də lɛʁ](Media/hotesse-de-l-air-66b1ad.m4a) | 여성형 |
+
+## 예문
+- **Elle est hôtesse de l'air.** — 그녀는 승무원이에요.
 
 ## 발음 · 쓰임
 요즘은 agent / agente de bord라고도 해요

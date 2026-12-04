@@ -19,7 +19,9 @@ meaning_en: "egg"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je mange un œuf."
+    meaning: "달걀을 먹어요."
 theme: "Nourriture"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ l'œuf [🔊 lœf](Media/l-uf-ece0fa.m4a) · un œuf [🔊 œ̃n‿œf](Media/un
 1. 달걀
 
 **English** · egg
+
+## 예문
+- **Je mange un œuf.** — 달걀을 먹어요.
 
 ---
 📂 주제: [[16 Nourriture|Nourriture]] · 🔤 [[3 Vocabulaire/3 Mots/index#O|사전 O]]

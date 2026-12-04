@@ -19,7 +19,9 @@ meaning_en: "veterinarian"
 cognate: "veterinarian"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Elle est vétérinaire."
+    meaning: "그녀는 수의사예요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un vétérinaire [🔊 œ̃ veteʁinɛʁ](Media/un-veterinaire-3f40f5.m4a) · un
 1. 수의사
 
 **English** · veterinarian · ≈ *veterinarian* (비슷한 영어 단어)
+
+## 예문
+- **Elle est vétérinaire.** — 그녀는 수의사예요.
 
 ## 발음 · 쓰임
 남성 → 여성: -e로 끝나면 그대로 (관사만 바꿔요)

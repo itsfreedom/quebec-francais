@@ -19,7 +19,9 @@ meaning_en: "song"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'écoute une chanson québécoise."
+    meaning: "퀘벡 노래를 들어요."
 theme: "Classe"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une chanson [🔊 yn ʃɑ̃sɔ̃](Media/une-chanson-e1a095.m4a) · les chansons 
 1. 노래
 
 **English** · song
+
+## 예문
+- **J'écoute une chanson québécoise.** — 퀘벡 노래를 들어요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

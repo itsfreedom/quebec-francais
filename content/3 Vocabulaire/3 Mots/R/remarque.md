@@ -19,7 +19,9 @@ meaning_en: "remark, note"
 cognate: "remark"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Lisez la remarque."
+    meaning: "참고 사항을 읽으세요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une remarque [🔊 yn ʁəmaʁk](Media/une-remarque-1a4dd1.m4a) · les remarques
 1. 참고, 주의할 점
 
 **English** · remark, note · ≈ *remark* (비슷한 영어 단어)
+
+## 예문
+- **Lisez la remarque.** — 참고 사항을 읽으세요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#R|사전 R]]

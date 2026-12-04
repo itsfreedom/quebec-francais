@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "en hiver"
-    meaning: "겨울에"
+  - text: "En hiver, il neige beaucoup."
+    meaning: "겨울에는 눈이 많이 와요."
 theme: "Temps et jours"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ l'hiver [🔊 livɛʁ](Media/l-hiver-41129d.m4a) · un hiver [🔊 œ̃n‿ivɛ�
 **English** · winter
 
 ## 예문
-- **en hiver** — 겨울에
+- **En hiver, il neige beaucoup.** — 겨울에는 눈이 많이 와요.
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#H|사전 H]]

@@ -19,7 +19,9 @@ meaning_en: "grammatical"
 cognate: "grammatical"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "C'est une règle grammaticale."
+    meaning: "문법 규칙이에요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 문법의
 
 **English** · grammatical · ≈ *grammatical* (비슷한 영어 단어)
+
+## 예문
+- **C'est une règle grammaticale.** — 문법 규칙이에요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#G|사전 G]]

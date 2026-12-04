@@ -19,7 +19,9 @@ meaning_en: "fire extinguisher"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "L'extincteur est dans le corridor."
+    meaning: "소화기는 복도에 있어요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un extincteur [🔊 œ̃n‿ɛkstɛ̃ktœʁ](Media/un-extincteur-dfe169.m4a) · 
 1. 소화기
 
 **English** · fire extinguisher
+
+## 예문
+- **L'extincteur est dans le corridor.** — 소화기는 복도에 있어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

@@ -19,7 +19,9 @@ meaning_en: "establishment, institution"
 cognate: "establishment"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "L'établissement ouvre à 8 h."
+    meaning: "그 기관은 8시에 문을 열어요."
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un établissement [🔊 œ̃n‿etablismɑ̃](Media/un-etablissement-fe3456.m4a)
 1. 기관, 건물 (학교 · 회사 등)
 
 **English** · establishment, institution · ≈ *establishment* (비슷한 영어 단어)
+
+## 예문
+- **L'établissement ouvre à 8 h.** — 그 기관은 8시에 문을 열어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

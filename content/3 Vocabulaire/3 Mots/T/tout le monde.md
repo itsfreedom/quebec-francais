@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "Tout le monde : Santé !"
-    meaning: "모두: 건배!"
+  - text: "Santé, tout le monde !"
+    meaning: "모두 건배!"
 theme: "Salutations"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: ["tout-le-monde"]
 **English** · everyone
 
 ## 예문
-- **Tout le monde : Santé !** — 모두: 건배!
+- **Santé, tout le monde !** — 모두 건배!
 
 ---
 📂 주제: [[01 Salutations|Salutations]] · 🔤 [[3 Vocabulaire/3 Mots/index#T|사전 T]]

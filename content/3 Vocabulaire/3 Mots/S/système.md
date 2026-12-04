@@ -19,7 +19,9 @@ meaning_en: "system"
 cognate: "system"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Le système scolaire est différent."
+    meaning: "학교 제도가 달라요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un système [🔊 œ̃ sistɛm](Media/un-systeme-5df84a.m4a) · les systèmes [�
 1. 체계, 시스템
 
 **English** · system · ≈ *system* (비슷한 영어 단어)
+
+## 예문
+- **Le système scolaire est différent.** — 학교 제도가 달라요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

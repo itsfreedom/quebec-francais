@@ -19,7 +19,9 @@ meaning_en: "next"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "À la semaine prochaine !"
+    meaning: "다음 주에 봐요!"
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 다음의
 
 **English** · next
+
+## 예문
+- **À la semaine prochaine !** — 다음 주에 봐요!
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

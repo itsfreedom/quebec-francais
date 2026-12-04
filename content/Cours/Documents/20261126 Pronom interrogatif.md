@@ -1,7 +1,7 @@
 ---
 title: "Pronom interrogatif"
 type: explication
-source: "Pronom interrogatif (이링 선생님 프린트)"
+source: "Pronom interrogatif (선생님 프린트)"
 themes: ["13 Quel", "14 Possessifs", "11 Être et avoir", "12 Verbes en -er"]
 tags: [francisation, cours, explication]
 ---

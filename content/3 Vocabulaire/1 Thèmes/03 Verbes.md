@@ -69,6 +69,7 @@ aliases: [동사]
 | [[monter]] | [🔊 mɔ̃te](Media/monter-e51860.m4a) | 올라가다 |
 | [[naître]] | [🔊 nɛtʁ](Media/naitre-34e8d8.m4a) | 태어나다 |
 | [[nommer]] | [🔊 nɔme](Media/nommer-45420e.m4a) | 이름을 대다, 부르다 |
+| [[obtenir]] | [🔊 ɔptəniʁ](Media/obtenir-9d2aad.m4a) | 얻다, 받다 |
 | [[ouvrir]] | [🔊 uvʁiʁ](Media/ouvrir-970254.m4a) | 열다 |
 | [[parler]] | [🔊 paʁle](Media/parler-4cecc2.m4a) | 말하다 |
 | [[partir]] | [🔊 paʁtiʁ](Media/partir-cf5f1c.m4a) | 떠나다, 출발하다 |

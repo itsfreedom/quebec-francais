@@ -32,10 +32,8 @@ forms:
     ipa: "vu vu pʁezɑ̃te"
     pron_native: ""
 examples:
-  - text: "Se présenter"
-    meaning: "자기소개 (11/18 대화 제목)"
-  - text: "Vous vous présentez dans une école de langue pour vous inscrire."
-    meaning: "등록하려고 어학원에서 자기소개를 해요."
+  - text: "Je me présente : je m'appelle Paul."
+    meaning: "제 소개를 할게요. 제 이름은 폴이에요."
 theme: "Verbes"
 origin: "class"
 tags: [francisation, word]
@@ -59,8 +57,7 @@ aliases: ["se-presenter"]
 | vous vous présentez | [🔊 vu vu pʁezɑ̃te](Media/vous-vous-presentez-0b09f2.m4a) | 당신은 자기소개를 해요 |
 
 ## 예문
-- **Se présenter** — 자기소개 (11/18 대화 제목)
-- **Vous vous présentez dans une école de langue pour vous inscrire.** — 등록하려고 어학원에서 자기소개를 해요.
+- **Je me présente : je m'appelle Paul.** — 제 소개를 할게요. 제 이름은 폴이에요.
 
 ## 발음 · 쓰임
 s 하나는 모음 사이에서 [z]: présenter [pʁezɑ̃te]

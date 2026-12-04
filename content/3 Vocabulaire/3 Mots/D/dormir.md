@@ -23,7 +23,9 @@ forms:
     meaning: "그가 자다"
     ipa: "il dɔʁ"
     pron_native: "일 도흐"
-examples: []
+examples:
+  - text: "Il dort bien."
+    meaning: "그는 잘 자요."
 theme: "Verbes"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ aliases: []
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | il dort | [🔊 il dɔʁ](Media/il-dort-1258f0.m4a) | 그가 자다 |
+
+## 예문
+- **Il dort bien.** — 그는 잘 자요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

@@ -20,8 +20,8 @@ cognate: "liaison"
 faux_ami: ""
 forms: []
 examples:
-  - text: "deux‿ans : liaison en [z]"
-    meaning: "deux‿ans: [z]로 이어 읽기"
+  - text: "Dans « deux ans », on fait une liaison en [z]."
+    meaning: "\"deux ans\"에서는 [z]로 리에종을 해요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ une liaison [🔊 yn ljɛzɔ̃](Media/une-liaison-929c3a.m4a) · les liaisons [�
 **English** · liaison · ≈ *liaison* (비슷한 영어 단어)
 
 ## 예문
-- **deux‿ans : liaison en [z]** — deux‿ans: [z]로 이어 읽기
+- **Dans « deux ans », on fait une liaison en [z].** — "deux ans"에서는 [z]로 리에종을 해요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#L|사전 L]]

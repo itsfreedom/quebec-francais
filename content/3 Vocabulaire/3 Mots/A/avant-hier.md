@@ -19,7 +19,9 @@ meaning_en: "the day before yesterday"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je suis arrivé avant-hier."
+    meaning: "나는 그저께 도착했어요."
 theme: "Temps et jours"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 그저께
 
 **English** · the day before yesterday
+
+## 예문
+- **Je suis arrivé avant-hier.** — 나는 그저께 도착했어요.
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]

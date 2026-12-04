@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: "actual"
 forms: []
 examples:
-  - text: "l'adresse actuelle"
-    meaning: "현재 주소"
+  - text: "Quelle est votre adresse actuelle ?"
+    meaning: "현재 주소가 어떻게 되세요?"
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -40,7 +40,7 @@ aliases: []
 > 영어 actual(실제의)이 아니라 **현재의**. '실제로'는 en fait / réellement
 
 ## 예문
-- **l'adresse actuelle** — 현재 주소
+- **Quelle est votre adresse actuelle ?** — 현재 주소가 어떻게 되세요?
 
 ## 발음 · 쓰임
 '실제의'가 아니라 '지금의'라는 뜻

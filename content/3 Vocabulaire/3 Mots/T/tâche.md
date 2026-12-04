@@ -19,7 +19,9 @@ meaning_en: "task"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'ai une tâche à faire."
+    meaning: "할 일이 하나 있어요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ une tâche [🔊 yn tɑʃ](Media/une-tache-e05e73.m4a) · les tâches [🔊 le t
 2. 과제
 
 **English** · task
+
+## 예문
+- **J'ai une tâche à faire.** — 할 일이 하나 있어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#T|사전 T]]

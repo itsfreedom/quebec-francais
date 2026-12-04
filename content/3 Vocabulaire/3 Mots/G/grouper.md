@@ -19,7 +19,9 @@ meaning_en: "to group"
 cognate: "group"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Groupez les mots par thème."
+    meaning: "단어를 주제별로 묶으세요."
 theme: "Verbes"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 묶다
 
 **English** · to group · ≈ *group* (비슷한 영어 단어)
+
+## 예문
+- **Groupez les mots par thème.** — 단어를 주제별로 묶으세요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#G|사전 G]]

@@ -19,7 +19,9 @@ meaning_en: "adjective"
 cognate: "adjective"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "« Grand » est un adjectif."
+    meaning: "\"grand\"은 형용사예요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un adjectif [🔊 œ̃n‿adʒɛktif](Media/un-adjectif-78972b.m4a) · les adjec
 1. 형용사
 
 **English** · adjective · ≈ *adjective* (비슷한 영어 단어)
+
+## 예문
+- **« Grand » est un adjectif.** — "grand"은 형용사예요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]

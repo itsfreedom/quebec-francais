@@ -23,7 +23,9 @@ forms:
     meaning: "놓으세요"
     ipa: "plase"
     pron_native: "쁠라세"
-examples: []
+examples:
+  - text: "Placez les mots dans le tableau."
+    meaning: "단어를 표에 놓으세요."
 theme: "Consignes"
 origin: "class"
 tags: [francisation, word]
@@ -44,6 +46,9 @@ aliases: []
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | placez | [🔊 plase](Media/placez-a27cfd.m4a) | 놓으세요 |
+
+## 예문
+- **Placez les mots dans le tableau.** — 단어를 표에 놓으세요.
 
 ---
 📂 주제: [[18 Consignes|Consignes]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

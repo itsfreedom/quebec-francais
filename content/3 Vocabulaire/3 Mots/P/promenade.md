@@ -20,8 +20,8 @@ cognate: "promenade"
 faux_ami: ""
 forms: []
 examples:
-  - text: "24, promenade Sussex"
-    meaning: "서섹스 길 24번지"
+  - text: "J'habite au 24, promenade Sussex."
+    meaning: "나는 서섹스 길 24번지에 살아요."
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -38,7 +38,7 @@ une promenade [🔊 yn pʁɔmnad](Media/une-promenade-699377.m4a) · les promena
 **English** · promenade, walk · ≈ *promenade* (비슷한 영어 단어)
 
 ## 예문
-- **24, promenade Sussex** — 서섹스 길 24번지
+- **J'habite au 24, promenade Sussex.** — 나는 서섹스 길 24번지에 살아요.
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

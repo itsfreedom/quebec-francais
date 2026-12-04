@@ -19,7 +19,9 @@ meaning_en: "below (ci-dessous)"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Lisez le texte ci-dessous."
+    meaning: "아래 글을 읽으세요."
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 아래에 (ci-dessous 아래의)
 
 **English** · below (ci-dessous)
+
+## 예문
+- **Lisez le texte ci-dessous.** — 아래 글을 읽으세요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

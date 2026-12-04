@@ -19,7 +19,9 @@ meaning_en: "neighbour"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Mon voisin est gentil."
+    meaning: "내 이웃은 친절해요."
 theme: "Personnes"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un voisin [🔊 œ̃ vwazɛ̃](Media/un-voisin-735c52.m4a) · les voisins [🔊 
 1. 이웃
 
 **English** · neighbour
+
+## 예문
+- **Mon voisin est gentil.** — 내 이웃은 친절해요.
 
 ---
 📂 주제: [[07 Personnes|Personnes]] · 🔤 [[3 Vocabulaire/3 Mots/index#V|사전 V]]

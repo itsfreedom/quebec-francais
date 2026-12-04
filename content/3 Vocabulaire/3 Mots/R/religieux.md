@@ -19,7 +19,9 @@ meaning_en: "religious"
 cognate: "religious"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Ils ont un mariage religieux."
+    meaning: "그들은 종교식 결혼을 했어요."
 theme: "État civil et famille"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 종교의, 종교적인
 
 **English** · religious · ≈ *religious* (비슷한 영어 단어)
+
+## 예문
+- **Ils ont un mariage religieux.** — 그들은 종교식 결혼을 했어요.
 
 ---
 📂 주제: [[08 État civil et famille|État civil et famille]] · 🔤 [[3 Vocabulaire/3 Mots/index#R|사전 R]]

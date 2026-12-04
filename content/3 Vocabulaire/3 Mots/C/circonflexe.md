@@ -20,8 +20,8 @@ cognate: "circumflex"
 faux_ami: ""
 forms: []
 examples:
-  - text: "e accent circonflexe"
-    meaning: "ê"
+  - text: "Le « ê » a un accent circonflexe."
+    meaning: "\"ê\"에는 악센트 시르콩플렉스가 있어요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · circumflex · ≈ *circumflex* (비슷한 영어 단어)
 
 ## 예문
-- **e accent circonflexe** — ê
+- **Le « ê » a un accent circonflexe.** — "ê"에는 악센트 시르콩플렉스가 있어요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

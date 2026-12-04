@@ -19,7 +19,9 @@ meaning_en: "peace"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je veux la paix."
+    meaning: "나는 평화를 원해요."
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une paix [🔊 yn pɛ](Media/une-paix-346edf.m4a) · les paix [🔊 le pɛ](Medi
 1. 평화
 
 **English** · peace
+
+## 예문
+- **Je veux la paix.** — 나는 평화를 원해요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

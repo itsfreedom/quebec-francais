@@ -19,7 +19,9 @@ meaning_en: "idea"
 cognate: "idea"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "C'est une bonne idée !"
+    meaning: "좋은 생각이에요!"
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une idée [🔊 ynide](Media/une-idee-930bbc.m4a) · les idées [🔊 lez‿ide]
 1. 생각, 아이디어
 
 **English** · idea · ≈ *idea* (비슷한 영어 단어)
+
+## 예문
+- **C'est une bonne idée !** — 좋은 생각이에요!
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#I|사전 I]]

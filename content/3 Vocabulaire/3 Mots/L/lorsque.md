@@ -19,7 +19,9 @@ meaning_en: "when"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Lorsque j'arrive, je dis bonjour."
+    meaning: "도착할 때 인사해요."
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. ~할 때
 
 **English** · when
+
+## 예문
+- **Lorsque j'arrive, je dis bonjour.** — 도착할 때 인사해요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#L|사전 L]]

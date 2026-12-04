@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "iʁanjɛn"
     pron_native: "이하니엔"
-examples: []
+examples:
+  - text: "Il est iranien."
+    meaning: "그는 이란 사람이에요."
 theme: "Nationalités et langues"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ aliases: []
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | iranienne | [🔊 iʁanjɛn](Media/iranienne-9001fe.m4a) | 여성형 |
+
+## 예문
+- **Il est iranien.** — 그는 이란 사람이에요.
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

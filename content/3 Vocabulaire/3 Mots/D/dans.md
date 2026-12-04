@@ -19,7 +19,9 @@ meaning_en: "in"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Le livre est dans mon sac."
+    meaning: "책은 내 가방 안에 있어요."
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ aliases: []
 2. ~에
 
 **English** · in
+
+## 예문
+- **Le livre est dans mon sac.** — 책은 내 가방 안에 있어요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

@@ -19,7 +19,9 @@ meaning_en: "specialist"
 cognate: "specialist"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je vais voir un spécialiste."
+    meaning: "전문의를 만나러 가요."
 theme: "Professions"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un spécialiste [🔊 œ̃ spesjalist](Media/un-specialiste-9a99e8.m4a) · une s
 1. 전문의, 전문가
 
 **English** · specialist · ≈ *specialist* (비슷한 영어 단어)
+
+## 예문
+- **Je vais voir un spécialiste.** — 전문의를 만나러 가요.
 
 ---
 📂 주제: [[19 Professions|Professions]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

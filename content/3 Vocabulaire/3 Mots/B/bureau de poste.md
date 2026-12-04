@@ -19,7 +19,9 @@ meaning_en: "post office"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Où est le bureau de poste ?"
+    meaning: "우체국이 어디 있어요?"
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["bureau-de-poste", "le bureau de poste"]
 1. 우체국
 
 **English** · post office
+
+## 예문
+- **Où est le bureau de poste ?** — 우체국이 어디 있어요?
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#B|사전 B]]

@@ -19,7 +19,9 @@ meaning_en: "visual"
 cognate: "visual"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'ai une bonne mémoire visuelle."
+    meaning: "나는 눈으로 보는 기억력이 좋아요."
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 눈으로 보는, 시각의
 
 **English** · visual · ≈ *visual* (비슷한 영어 단어)
+
+## 예문
+- **J'ai une bonne mémoire visuelle.** — 나는 눈으로 보는 기억력이 좋아요.
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#V|사전 V]]

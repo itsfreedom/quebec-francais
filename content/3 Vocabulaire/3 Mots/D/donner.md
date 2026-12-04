@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "Donner son nom."
-    meaning: "이름을 말하기."
+  - text: "Je donne mon nom à la secrétaire."
+    meaning: "비서에게 내 이름을 말해요."
 theme: "Verbes"
 origin: "base"
 tags: [francisation, word]
@@ -38,7 +38,7 @@ aliases: []
 **English** · to give
 
 ## 예문
-- **Donner son nom.** — 이름을 말하기.
+- **Je donne mon nom à la secrétaire.** — 비서에게 내 이름을 말해요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

@@ -19,7 +19,11 @@ meaning_en: "January"
 cognate: "January"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Mon anniversaire est en janvier."
+    meaning: "내 생일은 1월이에요."
+  - text: "Le cours commence le 8 janvier."
+    meaning: "수업은 1월 8일에 시작해요."
 theme: "Temps et jours"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +37,10 @@ aliases: []
 1. 1월
 
 **English** · January · ≈ *January* (비슷한 영어 단어)
+
+## 예문
+- **Mon anniversaire est en janvier.** — 내 생일은 1월이에요.
+- **Le cours commence le 8 janvier.** — 수업은 1월 8일에 시작해요.
 
 ## 발음 · 쓰임
 달 이름은 소문자로 써요 ([[06 Temps et jours#📌 날짜 말하는 법|날짜 말하는 법]])

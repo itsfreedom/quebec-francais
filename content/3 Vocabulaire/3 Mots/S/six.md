@@ -19,7 +19,13 @@ meaning_en: "six"
 cognate: "six"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'ai six ans."
+    meaning: "나는 여섯 살이에요."
+  - text: "Le cours finit à six heures."
+    meaning: "수업은 6시에 끝나요."
+  - text: "Il y a six chaises."
+    meaning: "의자가 여섯 개 있어요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +39,11 @@ aliases: []
 1. 6
 
 **English** · six · ≈ *six* (비슷한 영어 단어)
+
+## 예문
+- **J'ai six ans.** — 나는 여섯 살이에요.
+- **Le cours finit à six heures.** — 수업은 6시에 끝나요.
+- **Il y a six chaises.** — 의자가 여섯 개 있어요.
 
 ---
 📂 주제: [[05 Nombres|Nombres]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

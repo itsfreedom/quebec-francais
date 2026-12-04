@@ -19,7 +19,9 @@ meaning_en: "monthly"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "L'abonnement mensuel coûte 25 dollars."
+    meaning: "월간 회원권은 25달러예요."
 theme: "Temps et jours"
 origin: "class"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ aliases: []
 2. 월간
 
 **English** · monthly
+
+## 예문
+- **L'abonnement mensuel coûte 25 dollars.** — 월간 회원권은 25달러예요.
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]

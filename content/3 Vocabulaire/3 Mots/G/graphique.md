@@ -20,8 +20,8 @@ cognate: "graphic"
 faux_ami: ""
 forms: []
 examples:
-  - text: "prononciation et graphique"
-    meaning: "발음과 표기"
+  - text: "Comparez la prononciation et la forme graphique."
+    meaning: "발음과 표기를 비교하세요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · graphic, written · ≈ *graphic* (비슷한 영어 단어)
 
 ## 예문
-- **prononciation et graphique** — 발음과 표기
+- **Comparez la prononciation et la forme graphique.** — 발음과 표기를 비교하세요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#G|사전 G]]

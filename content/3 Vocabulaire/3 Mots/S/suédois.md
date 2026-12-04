@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "sɥedwaz"
     pron_native: ""
-examples: []
+examples:
+  - text: "Il est suédois."
+    meaning: "그는 스웨덴 사람이에요."
 theme: "Nationalités et langues"
 origin: "class"
 tags: [francisation, word]
@@ -44,6 +46,9 @@ aliases: ["suedois"]
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | suédoise | [🔊 sɥedwaz](Media/suedoise-0f3d72.m4a) | 여성형 |
+
+## 예문
+- **Il est suédois.** — 그는 스웨덴 사람이에요.
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

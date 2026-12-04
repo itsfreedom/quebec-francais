@@ -19,7 +19,9 @@ meaning_en: "agent"
 cognate: "agent"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "L'agent répond au téléphone."
+    meaning: "직원이 전화를 받아요."
 theme: "Professions"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un agent [🔊 œ̃n‿aʒɑ̃](Media/un-agent-e4a650.m4a) · les agents [🔊 l
 1. 직원, 중개인, 요원
 
 **English** · agent · ≈ *agent* (비슷한 영어 단어)
+
+## 예문
+- **L'agent répond au téléphone.** — 직원이 전화를 받아요.
 
 ---
 📂 주제: [[19 Professions|Professions]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]

@@ -19,7 +19,9 @@ meaning_en: "irregular"
 cognate: "irregular"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "« Être » est un verbe irrégulier."
+    meaning: "\"être\"는 불규칙 동사예요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["irregulier"]
 1. 불규칙한
 
 **English** · irregular · ≈ *irregular* (비슷한 영어 단어)
+
+## 예문
+- **« Être » est un verbe irrégulier.** — "être"는 불규칙 동사예요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#I|사전 I]]

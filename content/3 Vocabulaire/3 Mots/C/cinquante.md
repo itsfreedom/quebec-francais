@@ -19,7 +19,9 @@ meaning_en: "fifty"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Mon père a cinquante ans."
+    meaning: "우리 아버지는 쉰 살이에요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 50
 
 **English** · fifty
+
+## 예문
+- **Mon père a cinquante ans.** — 우리 아버지는 쉰 살이에요.
 
 ---
 📂 주제: [[05 Nombres|Nombres]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

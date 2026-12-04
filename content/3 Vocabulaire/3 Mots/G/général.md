@@ -19,7 +19,9 @@ meaning_en: "general"
 cognate: "general"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "En général, je me lève à 7 h."
+    meaning: "보통 7시에 일어나요."
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["general"]
 1. 일반적인 (en général 보통)
 
 **English** · general · ≈ *general* (비슷한 영어 단어)
+
+## 예문
+- **En général, je me lève à 7 h.** — 보통 7시에 일어나요.
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#G|사전 G]]

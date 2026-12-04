@@ -19,7 +19,9 @@ meaning_en: "generally"
 cognate: "generally"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Généralement, le cours finit à midi."
+    meaning: "보통 수업은 정오에 끝나요."
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["generalement"]
 1. 보통, 일반적으로
 
 **English** · generally · ≈ *generally* (비슷한 영어 단어)
+
+## 예문
+- **Généralement, le cours finit à midi.** — 보통 수업은 정오에 끝나요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#G|사전 G]]

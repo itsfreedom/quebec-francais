@@ -20,8 +20,8 @@ cognate: "regular"
 faux_ami: ""
 forms: []
 examples:
-  - text: "un verbe régulier"
-    meaning: "규칙 동사"
+  - text: "« Parler » est un verbe régulier."
+    meaning: "\"parler\"는 규칙 동사예요."
 theme: "Classe"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: ["regulier"]
 **English** · regular · ≈ *regular* (비슷한 영어 단어)
 
 ## 예문
-- **un verbe régulier** — 규칙 동사
+- **« Parler » est un verbe régulier.** — "parler"는 규칙 동사예요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#R|사전 R]]

@@ -19,7 +19,9 @@ meaning_en: "far"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "L'école est loin de chez moi."
+    meaning: "학교는 우리 집에서 멀어요."
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 멀리 (plus loin 더 나아가)
 
 **English** · far
+
+## 예문
+- **L'école est loin de chez moi.** — 학교는 우리 집에서 멀어요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#L|사전 L]]

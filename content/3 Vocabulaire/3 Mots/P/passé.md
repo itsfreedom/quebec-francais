@@ -19,7 +19,9 @@ meaning_en: "past, last"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "La semaine passée, j'étais malade."
+    meaning: "지난주에 나는 아팠어요."
 theme: "Adjectifs"
 origin: "class"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ aliases: ["passe"]
 2. 과거의
 
 **English** · past, last
+
+## 예문
+- **La semaine passée, j'étais malade.** — 지난주에 나는 아팠어요.
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

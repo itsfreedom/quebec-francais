@@ -19,9 +19,13 @@ meaning_en: "February"
 cognate: "February"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Il fait très froid en février."
+    meaning: "2월에는 아주 추워요."
+  - text: "Je suis né le 22 février."
+    meaning: "나는 2월 22일에 태어났어요."
 theme: "Temps et jours"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: ["fevrier"]
 ---
@@ -34,6 +38,9 @@ aliases: ["fevrier"]
 
 **English** · February · ≈ *February* (비슷한 영어 단어)
 
+## 예문
+- **Il fait très froid en février.** — 2월에는 아주 추워요.
+- **Je suis né le 22 février.** — 나는 2월 22일에 태어났어요.
+
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#F|사전 F]]
-📌 기본 단어

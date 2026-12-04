@@ -20,8 +20,8 @@ cognate: "role"
 faux_ami: ""
 forms: []
 examples:
-  - text: "un jeu de rôles"
-    meaning: "역할극"
+  - text: "On fait un jeu de rôles."
+    meaning: "역할극을 해요."
 theme: "Salutations"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ un rôle [🔊 œ̃ ʁol](Media/un-role-48b228.m4a) · les rôles [🔊 le ʁol]
 **English** · role · ≈ *role* (비슷한 영어 단어)
 
 ## 예문
-- **un jeu de rôles** — 역할극
+- **On fait un jeu de rôles.** — 역할극을 해요.
 
 ---
 📂 주제: [[01 Salutations|Salutations]] · 🔤 [[3 Vocabulaire/3 Mots/index#R|사전 R]]

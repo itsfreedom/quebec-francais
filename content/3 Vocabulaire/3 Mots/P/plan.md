@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "le plan de l'école"
-    meaning: "학교 평면도"
+  - text: "Regardez le plan de l'école."
+    meaning: "학교 평면도를 보세요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ un plan [🔊 œ̃ plɑ̃](Media/un-plan-49d4fd.m4a) · les plans [🔊 le plɑ�
 **English** · floor plan, map
 
 ## 예문
-- **le plan de l'école** — 학교 평면도
+- **Regardez le plan de l'école.** — 학교 평면도를 보세요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

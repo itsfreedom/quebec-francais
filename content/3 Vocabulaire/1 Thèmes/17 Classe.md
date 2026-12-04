@@ -36,6 +36,7 @@ aliases: [수업 용어]
 | [[consonne\|une consonne]] | [🔊 yn kɔ̃sɔn](Media/une-consonne-74f671.m4a) | 자음 · *consonant* |
 | [[correspondance\|une correspondance]] | [🔊 yn kɔʁɛspɔ̃dɑ̃s](Media/une-correspondance-0610f7.m4a) | 대응, 연결 (교재 쪽 안내) · *correspondence* |
 | [[cours\|un cours]] | [🔊 œ̃ kuʁ](Media/un-cours-031b13.m4a) | 수업, 강의 |
+| [[culture\|une culture]] | [🔊 yn kyltyʁ](Media/une-culture-8ae427.m4a) | 문화 |
 | [[cursive\|une cursive]] | [🔊 yn kyʁsiv](Media/une-cursive-49abef.m4a) | 필기체, 흘림체 · *cursive* |
 | [[débutant\|un(e) débutant(e)]] | [🔊 œ̃ debytɑ̃](Media/un-debutant-1f44d3.m4a) | 초보자 |
 | [[défi\|un défi]] | [🔊 œ̃ defi](Media/un-defi-9f9819.m4a) | 도전 |
@@ -80,6 +81,7 @@ aliases: [수업 용어]
 | [[majuscule\|une majuscule]] | [🔊 yn maʒyskyl](Media/une-majuscule-d805e9.m4a) | 대문자 |
 | [[masculin\|masculin(e)]] | [🔊 maskylɛ̃](Media/masculin-2eb8b6.m4a) | 남성의 · *masculine* |
 | [[mathématiques\|des mathématiques]] (f.) | [🔊 de matematik](Media/des-mathematiques-92d0dd.m4a) | 수학 · *mathematics* |
+| [[mémo\|un mémo]] | [🔊 œ̃ memo](Media/un-memo-8c1bdb.m4a) | 메모, 정리 상자 |
 | [[mémoire\|une mémoire]] | [🔊 yn memwaʁ](Media/une-memoire-585855.m4a) | 기억 (aide-mémoire 정리표) · *memory* |
 | [[méthode\|une méthode]] | [🔊 yn metɔd](Media/une-methode-7e3cf3.m4a) | 방법; 교재 (méthode Par ici) · *method* |
 | [[minuscule\|une minuscule]] | [🔊 yn minyskyl](Media/une-minuscule-783ab5.m4a) | 소문자 |

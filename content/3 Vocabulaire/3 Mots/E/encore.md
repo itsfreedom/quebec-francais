@@ -19,7 +19,9 @@ meaning_en: "still, again"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je suis encore étudiant."
+    meaning: "나는 아직 학생이에요."
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 아직, 또
 
 **English** · still, again
+
+## 예문
+- **Je suis encore étudiant.** — 나는 아직 학생이에요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

@@ -19,7 +19,9 @@ meaning_en: "funny"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Mon ami est drôle."
+    meaning: "내 친구는 웃겨요."
 theme: "Adjectifs"
 origin: "class"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ aliases: ["drole"]
 2. 재미있는
 
 **English** · funny
+
+## 예문
+- **Mon ami est drôle.** — 내 친구는 웃겨요.
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

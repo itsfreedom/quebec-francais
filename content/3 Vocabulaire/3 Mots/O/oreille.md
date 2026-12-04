@@ -21,7 +21,7 @@ faux_ami: ""
 forms: []
 examples:
   - text: "Ouvrez l'oreille !"
-    meaning: "귀를 열어요! (잘 들어 보세요)"
+    meaning: "잘 들어 보세요!"
 theme: "Corps"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ une oreille [🔊 ynɔʁɛj](Media/une-oreille-2ad353.m4a) · les oreilles [🔊
 **English** · ear
 
 ## 예문
-- **Ouvrez l'oreille !** — 귀를 열어요! (잘 들어 보세요)
+- **Ouvrez l'oreille !** — 잘 들어 보세요!
 
 ---
 📂 주제: [[15 Corps|Corps]] · 🔤 [[3 Vocabulaire/3 Mots/index#O|사전 O]]

@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "kesjɛʁ"
     pron_native: ""
-examples: []
+examples:
+  - text: "Elle est caissière au supermarché."
+    meaning: "그녀는 슈퍼마켓 계산원이에요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ un caissier [🔊 œ̃ kesje](Media/un-caissier-73dbf8.m4a) · les caissiers [�
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | caissière | [🔊 kesjɛʁ](Media/caissiere-50ed9f.m4a) | 여성형 |
+
+## 예문
+- **Elle est caissière au supermarché.** — 그녀는 슈퍼마켓 계산원이에요.
 
 ## 발음 · 쓰임
 남성 → 여성: -er → **-ère** [e] → [ɛʁ]

@@ -19,7 +19,9 @@ meaning_en: "Mandarin (Chinese)"
 cognate: "Mandarin"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je parle mandarin."
+    meaning: "나는 중국어를 해요."
 theme: "Nationalités et langues"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["le mandarin"]
 1. 중국어 (표준어)
 
 **English** · Mandarin (Chinese) · ≈ *Mandarin* (비슷한 영어 단어)
+
+## 예문
+- **Je parle mandarin.** — 나는 중국어를 해요.
 
 ---
 📂 주제: [[10 Nationalités et langues|Nationalités et langues]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]

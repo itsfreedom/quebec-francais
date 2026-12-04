@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "le quatrième invité"
-    meaning: "네 번째 손님"
+  - text: "Voici le quatrième invité."
+    meaning: "네 번째 손님이에요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: ["quatrieme"]
 **English** · fourth
 
 ## 예문
-- **le quatrième invité** — 네 번째 손님
+- **Voici le quatrième invité.** — 네 번째 손님이에요.
 
 ## 발음 · 쓰임
 quatre → quatrième (끝 e를 빼고 -ième)

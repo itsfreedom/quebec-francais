@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "Non, merci."
     meaning: "아니요, 괜찮아요."
+  - text: "Non, je ne suis pas marié."
+    meaning: "아니요, 결혼 안 했어요."
 theme: "Salutations"
 origin: "class"
 tags: [francisation, word]
@@ -38,6 +40,7 @@ aliases: []
 
 ## 예문
 - **Non, merci.** — 아니요, 괜찮아요.
+- **Non, je ne suis pas marié.** — 아니요, 결혼 안 했어요.
 
 ## 발음 · 쓰임
 on = [[02 Voyelles nasales|비모음]] [ɔ̃]

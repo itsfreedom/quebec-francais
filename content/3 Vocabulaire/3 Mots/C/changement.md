@@ -20,8 +20,8 @@ cognate: "change"
 faux_ami: ""
 forms: []
 examples:
-  - text: "pas de changement"
-    meaning: "바뀌지 않음"
+  - text: "Il n'y a pas de changement au masculin."
+    meaning: "남성형은 바뀌지 않아요."
 theme: "Classe"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ un changement [🔊 œ̃ ʃɑ̃ʒmɑ̃](Media/un-changement-14782e.m4a) · les c
 **English** · change · ≈ *change* (비슷한 영어 단어)
 
 ## 예문
-- **pas de changement** — 바뀌지 않음
+- **Il n'y a pas de changement au masculin.** — 남성형은 바뀌지 않아요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

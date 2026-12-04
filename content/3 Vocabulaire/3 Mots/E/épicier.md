@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "episjɛʁ"
     pron_native: ""
-examples: []
+examples:
+  - text: "Mon oncle est épicier."
+    meaning: "우리 삼촌은 식료품 가게 주인이에요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ l'épicier [🔊 lepisje](Media/l-epicier-4bfe57.m4a) · un épicier [🔊 œ̃n
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | épicière | [🔊 episjɛʁ](Media/epiciere-437c98.m4a) | 여성형 |
+
+## 예문
+- **Mon oncle est épicier.** — 우리 삼촌은 식료품 가게 주인이에요.
 
 ## 발음 · 쓰임
 남성 → 여성: -er → **-ère** [e] → [ɛʁ]

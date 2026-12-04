@@ -19,7 +19,9 @@ meaning_en: "pencil"
 cognate: ""
 faux_ami: "crayon"
 forms: []
-examples: []
+examples:
+  - text: "J'écris avec un crayon."
+    meaning: "연필로 써요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -36,6 +38,9 @@ un crayon [🔊 œ̃ kʁɛjɔ̃](Media/un-crayon-2b77b7.m4a) · les crayons [�
 
 > [!warning] 가짜 친구 (faux ami) · ≠ crayon
 > 영어 crayon(크레용)이 아니라 **연필**. 크레용은 crayon de cire
+
+## 예문
+- **J'écris avec un crayon.** — 연필로 써요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

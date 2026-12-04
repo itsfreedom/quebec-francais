@@ -19,7 +19,9 @@ meaning_en: "object"
 cognate: "object"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Nommez les objets de la classe."
+    meaning: "교실 물건 이름을 말하세요."
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un objet [🔊 œ̃n‿ɔbʒɛ](Media/un-objet-8bc6b8.m4a) · les objets [🔊 l
 1. 물건
 
 **English** · object · ≈ *object* (비슷한 영어 단어)
+
+## 예문
+- **Nommez les objets de la classe.** — 교실 물건 이름을 말하세요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#O|사전 O]]

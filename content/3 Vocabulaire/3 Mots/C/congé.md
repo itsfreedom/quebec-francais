@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "prendre congé"
-    meaning: "작별 인사하다"
+  - text: "Je prends congé de mes amis."
+    meaning: "친구들에게 작별 인사를 해요."
 theme: "Salutations"
 origin: "base"
 tags: [francisation, word]
@@ -38,7 +38,7 @@ un congé [🔊 œ̃ kɔ̃ʒe](Media/un-conge-aadd23.m4a) · les congés [🔊 l
 **English** · leave; time off
 
 ## 예문
-- **prendre congé** — 작별 인사하다
+- **Je prends congé de mes amis.** — 친구들에게 작별 인사를 해요.
 
 ---
 📂 주제: [[01 Salutations|Salutations]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

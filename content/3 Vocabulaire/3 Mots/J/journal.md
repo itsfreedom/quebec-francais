@@ -19,7 +19,9 @@ meaning_en: "newspaper"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je lis le journal."
+    meaning: "신문을 읽어요."
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un journal [🔊 œ̃ ʒuʁnal](Media/un-journal-ea1362.m4a) · les journaux [�
 1. 신문 (복수 journaux)
 
 **English** · newspaper
+
+## 예문
+- **Je lis le journal.** — 신문을 읽어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#J|사전 J]]

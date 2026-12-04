@@ -20,10 +20,12 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "demander comment ça va"
-    meaning: "안부를 묻다"
+  - text: "Je demande comment ça va."
+    meaning: "안부를 물어요."
+  - text: "Est-ce impoli de demander son âge ?"
+    meaning: "나이를 묻는 건 무례한가요?"
 theme: "Verbes"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
@@ -37,8 +39,8 @@ aliases: []
 **English** · to ask
 
 ## 예문
-- **demander comment ça va** — 안부를 묻다
+- **Je demande comment ça va.** — 안부를 물어요.
+- **Est-ce impoli de demander son âge ?** — 나이를 묻는 건 무례한가요?
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]
-📌 기본 단어

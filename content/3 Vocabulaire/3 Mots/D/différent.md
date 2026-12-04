@@ -19,7 +19,9 @@ meaning_en: "different"
 cognate: "different"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Les deux mots sont différents."
+    meaning: "두 단어는 달라요."
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["different"]
 1. 다른
 
 **English** · different · ≈ *different* (비슷한 영어 단어)
+
+## 예문
+- **Les deux mots sont différents.** — 두 단어는 달라요.
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

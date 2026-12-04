@@ -19,7 +19,9 @@ meaning_en: "smoking room"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Il n'y a pas de fumoir à l'école."
+    meaning: "학교에는 흡연실이 없어요."
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un fumoir [🔊 œ̃ fymwaʁ](Media/un-fumoir-bfcf00.m4a) · les fumoirs [🔊 l
 1. 흡연실
 
 **English** · smoking room
+
+## 예문
+- **Il n'y a pas de fumoir à l'école.** — 학교에는 흡연실이 없어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#F|사전 F]]

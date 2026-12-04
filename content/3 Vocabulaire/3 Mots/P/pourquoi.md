@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "Et pourquoi ?"
-    meaning: "왜?"
+  - text: "Pourquoi tu apprends le français ?"
+    meaning: "왜 프랑스어를 배워?"
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · why
 
 ## 예문
-- **Et pourquoi ?** — 왜?
+- **Pourquoi tu apprends le français ?** — 왜 프랑스어를 배워?
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

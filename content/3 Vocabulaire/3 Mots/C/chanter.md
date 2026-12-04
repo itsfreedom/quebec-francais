@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "chanter → chanteur → chanteuse"
-    meaning: "노래하다 → 가수"
+  - text: "J'aime chanter."
+    meaning: "나는 노래하는 걸 좋아해요."
 theme: "Verbes"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · to sing
 
 ## 예문
-- **chanter → chanteur → chanteuse** — 노래하다 → 가수
+- **J'aime chanter.** — 나는 노래하는 걸 좋아해요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

@@ -1,7 +1,7 @@
 ---
 title: "Les chiffres et les nombres"
 type: explication
-source: "Nombres (이링 선생님 슬라이드, Unité P3 · Donner ses coordonnées)"
+source: "Nombres (선생님 슬라이드, Unité P3 · Donner ses coordonnées)"
 themes: ["10 Nombres", "04 Identité"]
 tags: [francisation, cours, explication]
 ---
@@ -14,9 +14,6 @@ tags: [francisation, cours, explication]
 - 전화번호는 3 · 3 · 4자리: **418 657-2600** [🔊](Media/quatre-un-huit-six-cinq-sept-vingt-six-z-730147.m4a)
 
 📎 **수업 자료**: [[20261120_Nombres.pdf|📄 Nombres]] · 테마: [[Cours/Thèmes/10 Nombres|10 · Nombres]] · [[Cours/Thèmes/04 Identité|04 · Identité]]
-
-> [!warning] 철자 고침
-> 99 ~~[quatre-vingt-dix](<3 Vocabulaire/3 Mots/Q/quatre-vingt-dix.md#snd-quatre-vingt-dix-4e532d> "90") [neuf](<3 Vocabulaire/3 Mots/N/neuf.md#snd-neuf-dc0b8b> "9")~~ → **[quatre](<3 Vocabulaire/3 Mots/Q/quatre.md#snd-quatre-2c862e> "4")-[vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20")-[dix](<3 Vocabulaire/3 Mots/D/dix.md#snd-dix-569c81> "10")-[neuf](<3 Vocabulaire/3 Mots/N/neuf.md#snd-neuf-dc0b8b> "9")** · 333 ~~[trois](<3 Vocabulaire/3 Mots/T/trois.md#snd-trois-df8091> "3") [cent](<3 Vocabulaire/3 Mots/C/cent.md#snd-cent-2d95b1> "100") [trente](<3 Vocabulaire/3 Mots/T/trente.md#snd-trente-9b61ba> "30") [trois](<3 Vocabulaire/3 Mots/T/trois.md#snd-trois-df8091> "3")~~ → **[trois](<3 Vocabulaire/3 Mots/T/trois.md#snd-trois-df8091> "3") [cent](<3 Vocabulaire/3 Mots/C/cent.md#snd-cent-2d95b1> "100") [trente](<3 Vocabulaire/3 Mots/T/trente.md#snd-trente-9b61ba> "30")-[trois](<3 Vocabulaire/3 Mots/T/trois.md#snd-trois-df8091> "3")**
 
 ## Le défi
 

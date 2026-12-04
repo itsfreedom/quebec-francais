@@ -23,7 +23,13 @@ forms:
     meaning: "대답하세요"
     ipa: "ʁepɔ̃de"
     pron_native: "헤뽕데"
-examples: []
+examples:
+  - text: "Répondez aux questions."
+    meaning: "질문에 대답하세요."
+  - text: "Je réponds en français."
+    meaning: "프랑스어로 대답해요."
+  - text: "Réécoutez et répondez aux questions."
+    meaning: "다시 듣고 질문에 대답하세요."
 theme: "Consignes"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +49,11 @@ aliases: ["repondre"]
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | répondez | [🔊 ʁepɔ̃de](Media/repondez-f08112.m4a) | 대답하세요 |
+
+## 예문
+- **Répondez aux questions.** — 질문에 대답하세요.
+- **Je réponds en français.** — 프랑스어로 대답해요.
+- **Réécoutez et répondez aux questions.** — 다시 듣고 질문에 대답하세요.
 
 ---
 📂 주제: [[18 Consignes|Consignes]] · 🔤 [[3 Vocabulaire/3 Mots/index#R|사전 R]]

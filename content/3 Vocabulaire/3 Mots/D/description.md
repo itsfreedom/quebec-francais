@@ -19,7 +19,9 @@ meaning_en: "description"
 cognate: "description"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Lisez la description."
+    meaning: "설명을 읽으세요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une description [🔊 yn dɛskʁipsjɔ̃](Media/une-description-0dd056.m4a) · l
 1. 묘사, 설명
 
 **English** · description · ≈ *description* (비슷한 영어 단어)
+
+## 예문
+- **Lisez la description.** — 설명을 읽으세요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

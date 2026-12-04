@@ -19,7 +19,9 @@ meaning_en: "table"
 cognate: "table"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Le livre est sur la table."
+    meaning: "책이 탁자 위에 있어요."
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une table [🔊 yn tabl](Media/une-table-2d17f6.m4a) · les tables [🔊 le tabl
 1. 탁자, 테이블
 
 **English** · table · ≈ *table* (비슷한 영어 단어)
+
+## 예문
+- **Le livre est sur la table.** — 책이 탁자 위에 있어요.
 
 ## 발음 · 쓰임
 끝 e는 읽지 않아요 ([[02 Lettres muettes|Lettres muettes]])

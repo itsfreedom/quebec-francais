@@ -23,7 +23,9 @@ forms:
     meaning: "여기를 클릭하세요"
     ipa: "klike isi"
     pron_native: "끌리께 이씨"
-examples: []
+examples:
+  - text: "Cliquez ici."
+    meaning: "여기를 클릭하세요."
 theme: "Consignes"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ aliases: []
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | cliquez ici | [🔊 klike isi](Media/cliquez-ici-72b24e.m4a) | 여기를 클릭하세요 |
+
+## 예문
+- **Cliquez ici.** — 여기를 클릭하세요.
 
 ---
 📂 주제: [[18 Consignes|Consignes]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

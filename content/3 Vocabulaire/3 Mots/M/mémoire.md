@@ -19,7 +19,9 @@ meaning_en: "memory"
 cognate: "memory"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Voici un aide-mémoire pour la grammaire."
+    meaning: "문법 정리표예요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une mémoire [🔊 yn memwaʁ](Media/une-memoire-585855.m4a) · les mémoires [�
 1. 기억 (aide-mémoire 정리표)
 
 **English** · memory · ≈ *memory* (비슷한 영어 단어)
+
+## 예문
+- **Voici un aide-mémoire pour la grammaire.** — 문법 정리표예요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]

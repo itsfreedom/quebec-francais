@@ -19,7 +19,9 @@ meaning_en: "course, class"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Le cours de français commence à 9 h."
+    meaning: "프랑스어 수업은 9시에 시작해요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un cours [🔊 œ̃ kuʁ](Media/un-cours-031b13.m4a) · les cours [🔊 le kuʁ]
 1. 수업, 강의
 
 **English** · course, class
+
+## 예문
+- **Le cours de français commence à 9 h.** — 프랑스어 수업은 9시에 시작해요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

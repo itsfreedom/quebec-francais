@@ -19,7 +19,9 @@ meaning_en: "observation"
 cognate: "observation"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Faites une observation."
+    meaning: "관찰해 보세요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une observation [🔊 ynɔpsɛʁvasjɔ̃](Media/une-observation-ac6c55.m4a) · l
 1. 관찰
 
 **English** · observation · ≈ *observation* (비슷한 영어 단어)
+
+## 예문
+- **Faites une observation.** — 관찰해 보세요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#O|사전 O]]

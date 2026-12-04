@@ -19,7 +19,9 @@ meaning_en: "cat"
 cognate: "cat"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'ai un chat noir."
+    meaning: "나는 검은 고양이가 있어요."
 theme: "Animaux"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un chat [🔊 œ̃ ʃa](Media/un-chat-d5f1e5.m4a) · les chats [🔊 le ʃa](Med
 1. 고양이
 
 **English** · cat · ≈ *cat* (비슷한 영어 단어)
+
+## 예문
+- **J'ai un chat noir.** — 나는 검은 고양이가 있어요.
 
 ---
 📂 주제: [[20 Animaux|Animaux]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

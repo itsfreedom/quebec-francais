@@ -19,7 +19,9 @@ meaning_en: "eleven"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Mon fils a onze ans."
+    meaning: "내 아들은 열한 살이에요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 11
 
 **English** · eleven
+
+## 예문
+- **Mon fils a onze ans.** — 내 아들은 열한 살이에요.
 
 ---
 📂 주제: [[05 Nombres|Nombres]] · 🔤 [[3 Vocabulaire/3 Mots/index#O|사전 O]]

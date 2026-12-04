@@ -19,7 +19,9 @@ meaning_en: "stairs"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je prends l'escalier."
+    meaning: "계단으로 가요."
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ l'escalier [🔊 lɛskalje](Media/l-escalier-7dc879.m4a) · un escalier [🔊 œ
 1. 계단
 
 **English** · stairs
+
+## 예문
+- **Je prends l'escalier.** — 계단으로 가요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

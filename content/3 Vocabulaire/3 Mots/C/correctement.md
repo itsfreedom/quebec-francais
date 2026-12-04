@@ -19,7 +19,9 @@ meaning_en: "correctly"
 cognate: "correctly"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Prononcez correctement."
+    meaning: "바르게 발음하세요."
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 바르게
 
 **English** · correctly · ≈ *correctly* (비슷한 영어 단어)
+
+## 예문
+- **Prononcez correctement.** — 바르게 발음하세요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

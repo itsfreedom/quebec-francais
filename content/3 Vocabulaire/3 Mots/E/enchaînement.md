@@ -19,7 +19,9 @@ meaning_en: "linking (enchaînement)"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Dans « il a », on fait un enchaînement."
+    meaning: "\"il a\"에서는 앙셴망을 해요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un enchaînement [🔊 œ̃n‿ɑ̃ʃɛnmɑ̃](Media/un-enchainement-ad38f8.m4a)
 1. 앙셴망 (끝 자음을 다음 모음에 붙여 읽기)
 
 **English** · linking (enchaînement)
+
+## 예문
+- **Dans « il a », on fait un enchaînement.** — "il a"에서는 앙셴망을 해요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

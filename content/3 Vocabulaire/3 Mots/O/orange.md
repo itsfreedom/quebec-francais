@@ -20,8 +20,8 @@ cognate: "orange"
 faux_ami: ""
 forms: []
 examples:
-  - text: "une bouteille orange"
-    meaning: "주황색 병"
+  - text: "La bouteille est orange."
+    meaning: "병이 주황색이에요."
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · orange (colour) · ≈ *orange* (비슷한 영어 단어)
 
 ## 예문
-- **une bouteille orange** — 주황색 병
+- **La bouteille est orange.** — 병이 주황색이에요.
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#O|사전 O]]

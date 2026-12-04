@@ -23,7 +23,9 @@ forms:
     meaning: "보세요"
     ipa: "ʁəɡaʁde"
     pron_native: "흐가흐데"
-examples: []
+examples:
+  - text: "Regardez l'image."
+    meaning: "그림을 보세요."
 theme: "Consignes"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ aliases: []
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | regardez | [🔊 ʁəɡaʁde](Media/regardez-79ad3a.m4a) | 보세요 |
+
+## 예문
+- **Regardez l'image.** — 그림을 보세요.
 
 ## 발음 · 쓰임
 명령형 → [[04 Impératif|Impératif]]

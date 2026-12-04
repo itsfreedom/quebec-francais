@@ -19,7 +19,9 @@ meaning_en: "June"
 cognate: "June"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "L'école finit en juin."
+    meaning: "학교는 6월에 끝나요."
 theme: "Temps et jours"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 6월
 
 **English** · June · ≈ *June* (비슷한 영어 단어)
+
+## 예문
+- **L'école finit en juin.** — 학교는 6월에 끝나요.
 
 ## 발음 · 쓰임
 ui = [ɥi]의 반자음 + in [ɛ̃] ([[04 Semi-consonnes|Semi-consonnes]])

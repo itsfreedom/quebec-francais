@@ -20,10 +20,12 @@ cognate: "familiar"
 faux_ami: ""
 forms: []
 examples:
-  - text: "le registre familier"
-    meaning: "편한 말투"
+  - text: "« Salut » est familier."
+    meaning: "\"salut\"는 편한 말이에요."
+  - text: "« Hein ? » est une expression familière."
+    meaning: "\"Hein ?\"은 편한 말이에요."
 theme: "Adjectifs"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
@@ -37,8 +39,8 @@ aliases: []
 **English** · familiar, informal · ≈ *familiar* (비슷한 영어 단어)
 
 ## 예문
-- **le registre familier** — 편한 말투
+- **« Salut » est familier.** — "salut"는 편한 말이에요.
+- **« Hein ? » est une expression familière.** — "Hein ?"은 편한 말이에요.
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#F|사전 F]]
-📌 기본 단어

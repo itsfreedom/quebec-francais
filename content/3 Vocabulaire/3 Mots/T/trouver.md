@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "On trouve souvent un adjectif."
-    meaning: "보통 형용사가 와요."
+  - text: "Je ne trouve pas mon stylo."
+    meaning: "볼펜을 못 찾겠어요."
 theme: "Verbes"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · to find
 
 ## 예문
-- **On trouve souvent un adjectif.** — 보통 형용사가 와요.
+- **Je ne trouve pas mon stylo.** — 볼펜을 못 찾겠어요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#T|사전 T]]

@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "uvʁijɛʁ"
     pron_native: ""
-examples: []
+examples:
+  - text: "Il est ouvrier dans une usine."
+    meaning: "그는 공장 노동자예요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ l'ouvrier [🔊 luvʁije](Media/l-ouvrier-69ca6d.m4a) · un ouvrier [🔊 œ̃n�
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | ouvrière | [🔊 uvʁijɛʁ](Media/ouvriere-2526e4.m4a) | 여성형 |
+
+## 예문
+- **Il est ouvrier dans une usine.** — 그는 공장 노동자예요.
 
 ## 발음 · 쓰임
 남성 → 여성: -er → **-ère** [e] → [ɛʁ]

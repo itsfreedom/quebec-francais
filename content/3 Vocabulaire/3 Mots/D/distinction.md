@@ -19,7 +19,9 @@ meaning_en: "distinction"
 cognate: "distinction"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "On fait la distinction entre « tu » et « vous »."
+    meaning: "\"tu\"와 \"vous\"를 구분해요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une distinction [🔊 yn distɛ̃ksjɔ̃](Media/une-distinction-0033d2.m4a) · l
 1. 구분
 
 **English** · distinction · ≈ *distinction* (비슷한 영어 단어)
+
+## 예문
+- **On fait la distinction entre « tu » et « vous ».** — "tu"와 "vous"를 구분해요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "vos frères et vos sœurs"
-    meaning: "당신의 형제자매"
+  - text: "Avez-vous des frères et des sœurs ?"
+    meaning: "형제자매가 있으세요?"
 theme: "État civil et famille"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ un frère [🔊 œ̃ fʁɛʁ](Media/un-frere-619283.m4a) · les frères [🔊 le
 **English** · brother
 
 ## 예문
-- **vos frères et vos sœurs** — 당신의 형제자매
+- **Avez-vous des frères et des sœurs ?** — 형제자매가 있으세요?
 
 ## 발음 · 쓰임
 [[sœur|sœur]]와 짝

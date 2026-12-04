@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "Lieux : à la porte, sur la terrasse"
-    meaning: "장소: 문 앞, 테라스"
+  - text: "On se salue à la porte ou sur la terrasse : ce sont les lieux."
+    meaning: "문 앞이나 테라스에서 인사해요: 이게 장소예요."
 theme: "Salutations"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ un lieu [🔊 œ̃ ljø](Media/un-lieu-9b0c47.m4a) · les lieux [🔊 le ljø](M
 **English** · place
 
 ## 예문
-- **Lieux : à la porte, sur la terrasse** — 장소: 문 앞, 테라스
+- **On se salue à la porte ou sur la terrasse : ce sont les lieux.** — 문 앞이나 테라스에서 인사해요: 이게 장소예요.
 
 ## 발음 · 쓰임
 복수는 lieux (-x)

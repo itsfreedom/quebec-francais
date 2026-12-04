@@ -19,7 +19,9 @@ meaning_en: "name, designation"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "« Madame » est une appellation polie."
+    meaning: "\"madame\"은 공손한 호칭이에요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une appellation [🔊 ynapelasjɔ̃](Media/une-appellation-9daaed.m4a) · les ap
 1. 이름, 부르는 말
 
 **English** · name, designation
+
+## 예문
+- **« Madame » est une appellation polie.** — "madame"은 공손한 호칭이에요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]

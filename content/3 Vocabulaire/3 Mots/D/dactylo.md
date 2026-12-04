@@ -19,7 +19,9 @@ meaning_en: "typist"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Ma grand-mère était dactylo."
+    meaning: "우리 할머니는 타자수였어요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un dactylo [🔊 œ̃ daktilo](Media/un-dactylo-72fe5e.m4a) · une dactylo [🔊
 1. 타자수 (옛 직업)
 
 **English** · typist
+
+## 예문
+- **Ma grand-mère était dactylo.** — 우리 할머니는 타자수였어요.
 
 ## 발음 · 쓰임
 dactylographe의 줄임말 (타자기 시절 직업)

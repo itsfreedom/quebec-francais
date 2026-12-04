@@ -20,8 +20,8 @@ cognate: "complete"
 faux_ami: ""
 forms: []
 examples:
-  - text: "son nom au complet"
-    meaning: "이름 전체"
+  - text: "Écrivez votre nom au complet."
+    meaning: "이름을 전부 쓰세요."
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · complete, full · ≈ *complete* (비슷한 영어 단어)
 
 ## 예문
-- **son nom au complet** — 이름 전체
+- **Écrivez votre nom au complet.** — 이름을 전부 쓰세요.
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

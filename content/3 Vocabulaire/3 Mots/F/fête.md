@@ -19,7 +19,9 @@ meaning_en: "party; (Québec) birthday"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Ma date de fête est le 3 mars."
+    meaning: "내 생일은 3월 3일이에요."
 theme: "Temps et jours"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une fête [🔊 yn fɛt](Media/une-fete-3f317c.m4a) · les fêtes [🔊 le fɛt]
 1. 파티, 축제 · 🍁 생일 (ma date de fête)
 
 **English** · party; (Québec) birthday
+
+## 예문
+- **Ma date de fête est le 3 mars.** — 내 생일은 3월 3일이에요.
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#F|사전 F]]

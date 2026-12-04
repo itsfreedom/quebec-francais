@@ -19,7 +19,9 @@ meaning_en: "swimming pool"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "La piscine est au sous-sol."
+    meaning: "수영장은 지하에 있어요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une piscine [🔊 yn pisin](Media/une-piscine-5a3ba6.m4a) · les piscines [🔊 
 1. 수영장
 
 **English** · swimming pool
+
+## 예문
+- **La piscine est au sous-sol.** — 수영장은 지하에 있어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

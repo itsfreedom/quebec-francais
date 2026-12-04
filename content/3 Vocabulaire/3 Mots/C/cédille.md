@@ -20,8 +20,8 @@ cognate: "cedilla"
 faux_ami: ""
 forms: []
 examples:
-  - text: "c cédille"
-    meaning: "ç"
+  - text: "Le mot « ça » a une cédille."
+    meaning: "\"ça\"에는 세디유가 있어요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ une cédille [🔊 yn sedij](Media/une-cedille-45ca3c.m4a) · les cédilles [�
 **English** · cedilla · ≈ *cedilla* (비슷한 영어 단어)
 
 ## 예문
-- **c cédille** — ç
+- **Le mot « ça » a une cédille.** — "ça"에는 세디유가 있어요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

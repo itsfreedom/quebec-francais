@@ -19,7 +19,15 @@ meaning_en: "name, last name"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Quel est votre nom ?"
+    meaning: "이름이 어떻게 되세요?"
+  - text: "Écrivez votre nom sur la fiche."
+    meaning: "카드에 이름을 쓰세요."
+  - text: "Mon nom de famille est Kim."
+    meaning: "내 성은 김이에요."
+  - text: "C'est quoi votre nom ?"
+    meaning: "이름이 뭐예요?"
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +41,12 @@ un nom [🔊 œ̃ nɔ̃](Media/un-nom-3fe218.m4a) · les noms [🔊 le nɔ̃](Me
 1. 이름
 
 **English** · name, last name
+
+## 예문
+- **Quel est votre nom ?** — 이름이 어떻게 되세요?
+- **Écrivez votre nom sur la fiche.** — 카드에 이름을 쓰세요.
+- **Mon nom de famille est Kim.** — 내 성은 김이에요.
+- **C'est quoi votre nom ?** — 이름이 뭐예요?
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#N|사전 N]]

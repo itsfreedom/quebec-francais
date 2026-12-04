@@ -19,7 +19,9 @@ meaning_en: "preposition"
 cognate: "preposition"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "« À » est une préposition."
+    meaning: "\"à\"는 전치사예요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une préposition [🔊 yn pʁepozisjɔ̃](Media/une-preposition-97f51e.m4a) · l
 1. (문법) 전치사 (à, de, en …)
 
 **English** · preposition · ≈ *preposition* (비슷한 영어 단어)
+
+## 예문
+- **« À » est une préposition.** — "à"는 전치사예요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

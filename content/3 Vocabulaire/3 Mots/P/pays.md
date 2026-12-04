@@ -22,6 +22,10 @@ forms: []
 examples:
   - text: "De quel pays tu viens ?"
     meaning: "어느 나라에서 왔어?"
+  - text: "Le Canada est un grand pays."
+    meaning: "캐나다는 큰 나라예요."
+  - text: "Quel est votre pays d'origine ?"
+    meaning: "출신 국가가 어디예요?"
 theme: "Pays du monde"
 origin: "class"
 tags: [francisation, word]
@@ -38,6 +42,8 @@ un pays [🔊 œ̃ pei](Media/un-pays-0a3c21.m4a) · les pays [🔊 le pei](Medi
 
 ## 예문
 - **De quel pays tu viens ?** — 어느 나라에서 왔어?
+- **Le Canada est un grand pays.** — 캐나다는 큰 나라예요.
+- **Quel est votre pays d'origine ?** — 출신 국가가 어디예요?
 
 ---
 📂 주제: [[09 Pays du monde|Pays du monde]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

@@ -19,7 +19,9 @@ meaning_en: "feminine"
 cognate: "feminine"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "« Maison » est un mot féminin."
+    meaning: "\"maison\"은 여성 명사예요."
 theme: "Classe"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["feminin"]
 1. 여성의
 
 **English** · feminine · ≈ *feminine* (비슷한 영어 단어)
+
+## 예문
+- **« Maison » est un mot féminin.** — "maison"은 여성 명사예요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#F|사전 F]]

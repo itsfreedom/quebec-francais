@@ -19,7 +19,9 @@ meaning_en: "region"
 cognate: "region"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'habite dans la région de Montréal."
+    meaning: "나는 몬트리올 지역에 살아요."
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une région [🔊 yn ʁeʒjɔ̃](Media/une-region-8084ab.m4a) · les régions [�
 1. 지역
 
 **English** · region · ≈ *region* (비슷한 영어 단어)
+
+## 예문
+- **J'habite dans la région de Montréal.** — 나는 몬트리올 지역에 살아요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#R|사전 R]]

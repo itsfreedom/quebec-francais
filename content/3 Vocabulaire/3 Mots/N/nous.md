@@ -19,7 +19,11 @@ meaning_en: "we"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Nous sommes étudiants."
+    meaning: "우리는 학생이에요."
+  - text: "Nous habitons à Montréal."
+    meaning: "우리는 몬트리올에 살아요."
 theme: "Pronoms"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +37,10 @@ aliases: []
 1. 우리는
 
 **English** · we
+
+## 예문
+- **Nous sommes étudiants.** — 우리는 학생이에요.
+- **Nous habitons à Montréal.** — 우리는 몬트리올에 살아요.
 
 ## 발음 · 쓰임
 끝 s 묵음, 모음 앞에서 [z] ([[01 Liaison|Liaison]])

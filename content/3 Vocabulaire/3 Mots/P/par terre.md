@@ -19,7 +19,9 @@ meaning_en: "on the floor"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Le sac est par terre."
+    meaning: "가방이 바닥에 있어요."
 theme: "Mots-outils"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["par-terre"]
 1. 바닥에
 
 **English** · on the floor
+
+## 예문
+- **Le sac est par terre.** — 가방이 바닥에 있어요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

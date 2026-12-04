@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "les toilettes des hommes"
-    meaning: "남자 화장실"
+  - text: "Les toilettes des hommes sont à gauche."
+    meaning: "남자 화장실은 왼쪽에 있어요."
 theme: "Personnes"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ un homme [🔊 œ̃n‿ɔm](Media/un-homme-27d22b.m4a) · les hommes [🔊 lez�
 **English** · man
 
 ## 예문
-- **les toilettes des hommes** — 남자 화장실
+- **Les toilettes des hommes sont à gauche.** — 남자 화장실은 왼쪽에 있어요.
 
 ---
 📂 주제: [[07 Personnes|Personnes]] · 🔤 [[3 Vocabulaire/3 Mots/index#H|사전 H]]

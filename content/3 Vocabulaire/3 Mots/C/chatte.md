@@ -19,7 +19,9 @@ meaning_en: "(female) cat"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Ma chatte s'appelle Minou."
+    meaning: "내 암고양이 이름은 미누예요."
 theme: "Animaux"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une chatte [🔊 yn ʃat](Media/une-chatte-b8f12f.m4a) · les chattes [🔊 le �
 1. 암고양이
 
 **English** · (female) cat
+
+## 예문
+- **Ma chatte s'appelle Minou.** — 내 암고양이 이름은 미누예요.
 
 ---
 📂 주제: [[20 Animaux|Animaux]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

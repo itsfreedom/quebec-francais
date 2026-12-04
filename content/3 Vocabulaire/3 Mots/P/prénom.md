@@ -19,7 +19,13 @@ meaning_en: "first name"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Quel est votre prénom ?"
+    meaning: "이름이 뭐예요?"
+  - text: "Mon prénom est Paul."
+    meaning: "내 이름은 폴이에요."
+  - text: "Votre prénom, s'il vous plaît ?"
+    meaning: "이름이 어떻게 되세요?"
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +39,11 @@ un prénom [🔊 œ̃ pʁenɔ̃](Media/un-prenom-a205eb.m4a) · les prénoms [�
 1. 이름 (성을 뺀 이름)
 
 **English** · first name
+
+## 예문
+- **Quel est votre prénom ?** — 이름이 뭐예요?
+- **Mon prénom est Paul.** — 내 이름은 폴이에요.
+- **Votre prénom, s'il vous plaît ?** — 이름이 어떻게 되세요?
 
 ## 발음 · 쓰임
 nom de famille = 성. 질문의 nom은 보통 전체 이름 ([[nom]])

@@ -87,7 +87,7 @@ tags: [francisation, cours]
 |---|---|---|---|
 | | Jordanie | | |
 
-> [!tip] 이사벨 선생님 필기에는 *de la Corée*였는데, 교재처럼 여성 나라 앞에서는 관사 없이 **de Corée**가 보통이에요.
+> [!tip] 선생님 필기에는 *de la Corée*였는데, 교재처럼 여성 나라 앞에서는 관사 없이 **de Corée**가 보통이에요.
 
 ### 2. Nationalité · 국적
 

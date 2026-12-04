@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "en majuscules"
-    meaning: "대문자로"
+  - text: "Écrivez votre nom en majuscules."
+    meaning: "이름을 대문자로 쓰세요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ une majuscule [🔊 yn maʒyskyl](Media/une-majuscule-d805e9.m4a) · les majuscu
 **English** · capital letter
 
 ## 예문
-- **en majuscules** — 대문자로
+- **Écrivez votre nom en majuscules.** — 이름을 대문자로 쓰세요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]

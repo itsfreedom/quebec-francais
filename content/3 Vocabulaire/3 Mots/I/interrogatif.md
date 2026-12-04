@@ -20,8 +20,8 @@ cognate: "interrogative"
 faux_ami: ""
 forms: []
 examples:
-  - text: "les adjectifs interrogatifs"
-    meaning: "의문 형용사"
+  - text: "« Quel » est un adjectif interrogatif."
+    meaning: "\"quel\"은 의문 형용사예요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · interrogative · ≈ *interrogative* (비슷한 영어 단어)
 
 ## 예문
-- **les adjectifs interrogatifs** — 의문 형용사
+- **« Quel » est un adjectif interrogatif.** — "quel"은 의문 형용사예요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#I|사전 I]]

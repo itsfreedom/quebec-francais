@@ -19,7 +19,9 @@ meaning_en: "to conjugate"
 cognate: "conjugate"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Conjuguez le verbe « avoir »."
+    meaning: "\"avoir\" 동사를 활용하세요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. (동사를) 활용하다
 
 **English** · to conjugate · ≈ *conjugate* (비슷한 영어 단어)
+
+## 예문
+- **Conjuguez le verbe « avoir ».** — "avoir" 동사를 활용하세요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

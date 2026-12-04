@@ -19,7 +19,9 @@ meaning_en: "me, to me"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Il me parle en français."
+    meaning: "그는 나에게 프랑스어로 말해요."
 theme: "Pronoms"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 나를, 나에게 (모음 앞 m')
 
 **English** · me, to me
+
+## 예문
+- **Il me parle en français.** — 그는 나에게 프랑스어로 말해요.
 
 ---
 📂 주제: [[02 Pronoms|Pronoms]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]

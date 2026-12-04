@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "avɔkat"
     pron_native: ""
-examples: []
+examples:
+  - text: "Elle est avocate."
+    meaning: "그녀는 변호사예요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ l'avocat [🔊 lavɔka](Media/l-avocat-121bfe.m4a) · un avocat [🔊 œ̃n‿av
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | avocate | [🔊 avɔkat](Media/avocate-5a9666.m4a) | 여성형 |
+
+## 예문
+- **Elle est avocate.** — 그녀는 변호사예요.
 
 ## 발음 · 쓰임
 남성 → 여성: 끝에 **-e** (끝 자음을 읽어요)

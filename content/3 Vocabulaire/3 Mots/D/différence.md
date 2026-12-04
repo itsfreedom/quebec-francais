@@ -19,7 +19,9 @@ meaning_en: "difference"
 cognate: "difference"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Quelle est la différence entre « tu » et « vous » ?"
+    meaning: "\"tu\"와 \"vous\"는 뭐가 달라요?"
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une différence [🔊 yn difeʁɑ̃s](Media/une-difference-a2fc2b.m4a) · les di
 1. 차이
 
 **English** · difference · ≈ *difference* (비슷한 영어 단어)
+
+## 예문
+- **Quelle est la différence entre « tu » et « vous » ?** — "tu"와 "vous"는 뭐가 달라요?
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

@@ -19,7 +19,9 @@ meaning_en: "learner"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Les apprenants écoutent le professeur."
+    meaning: "학습자들이 선생님 말을 들어요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un apprenant [🔊 œ̃n‿apʁənɑ̃](Media/un-apprenant-d40069.m4a) · les ap
 1. 배우는 사람, 학습자
 
 **English** · learner
+
+## 예문
+- **Les apprenants écoutent le professeur.** — 학습자들이 선생님 말을 들어요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]

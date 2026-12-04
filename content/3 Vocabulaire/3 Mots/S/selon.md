@@ -19,7 +19,9 @@ meaning_en: "according to"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Selon le professeur, c'est facile."
+    meaning: "선생님 말로는 쉬워요."
 theme: "Consignes"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. ~에 따라
 
 **English** · according to
+
+## 예문
+- **Selon le professeur, c'est facile.** — 선생님 말로는 쉬워요.
 
 ---
 📂 주제: [[18 Consignes|Consignes]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

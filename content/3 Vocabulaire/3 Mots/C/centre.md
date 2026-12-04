@@ -20,8 +20,8 @@ cognate: "centre"
 faux_ami: ""
 forms: []
 examples:
-  - text: "le centre sportif"
-    meaning: "스포츠 센터"
+  - text: "Je vais au centre sportif."
+    meaning: "스포츠 센터에 가요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -38,7 +38,7 @@ un centre [🔊 œ̃ sɑ̃tʁ](Media/un-centre-e26118.m4a) · les centres [🔊 
 **English** · centre · ≈ *centre* (비슷한 영어 단어)
 
 ## 예문
-- **le centre sportif** — 스포츠 센터
+- **Je vais au centre sportif.** — 스포츠 센터에 가요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

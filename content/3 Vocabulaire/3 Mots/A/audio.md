@@ -19,7 +19,9 @@ meaning_en: "audio"
 cognate: "audio"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Écoutez le document audio."
+    meaning: "오디오 자료를 들으세요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 소리의, 오디오
 
 **English** · audio · ≈ *audio* (비슷한 영어 단어)
+
+## 예문
+- **Écoutez le document audio.** — 오디오 자료를 들으세요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]

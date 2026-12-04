@@ -19,7 +19,11 @@ meaning_en: "Spanish"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je parle espagnol."
+    meaning: "나는 스페인어를 해요."
+  - text: "Ma langue maternelle est l'espagnol."
+    meaning: "내 모국어는 스페인어예요."
 theme: "Pays du monde"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +37,10 @@ aliases: ["l'espagnol"]
 1. 스페인어
 
 **English** · Spanish
+
+## 예문
+- **Je parle espagnol.** — 나는 스페인어를 해요.
+- **Ma langue maternelle est l'espagnol.** — 내 모국어는 스페인어예요.
 
 ---
 📂 주제: [[09 Pays du monde|Pays du monde]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

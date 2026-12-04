@@ -19,7 +19,9 @@ meaning_en: "nothing"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je ne comprends rien."
+    meaning: "아무것도 이해가 안 돼요."
 theme: "Mots-outils"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 아무것도 (없다)
 
 **English** · nothing
+
+## 예문
+- **Je ne comprends rien.** — 아무것도 이해가 안 돼요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#R|사전 R]]

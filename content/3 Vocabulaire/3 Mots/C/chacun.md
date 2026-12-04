@@ -19,7 +19,9 @@ meaning_en: "each one"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Chacun dit son nom."
+    meaning: "각자 자기 이름을 말해요."
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 각자, 하나하나
 
 **English** · each one
+
+## 예문
+- **Chacun dit son nom.** — 각자 자기 이름을 말해요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

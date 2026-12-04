@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "Ouvrez l'oreille !"
-    meaning: "귀를 열어요! (잘 들어 보세요)"
+  - text: "Ouvrez votre livre."
+    meaning: "책을 펴세요."
 theme: "Verbes"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · to open
 
 ## 예문
-- **Ouvrez l'oreille !** — 귀를 열어요! (잘 들어 보세요)
+- **Ouvrez votre livre.** — 책을 펴세요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#O|사전 O]]

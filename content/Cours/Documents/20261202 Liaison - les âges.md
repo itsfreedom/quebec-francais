@@ -1,7 +1,7 @@
 ---
 title: "Liaison : les âges"
 type: explication
-source: "Liaison-ages (이링 선생님 프린트)"
+source: "Liaison-ages (선생님 프린트)"
 themes: ["10 Nombres", "11 Être et avoir"]
 tags: [francisation, cours, explication]
 ---

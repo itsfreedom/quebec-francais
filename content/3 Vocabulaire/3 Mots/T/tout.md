@@ -19,7 +19,9 @@ meaning_en: "all, everything"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Tout va bien."
+    meaning: "모두 괜찮아요."
 theme: "Mots-outils"
 origin: "class"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ aliases: []
 2. 전부
 
 **English** · all, everything
+
+## 예문
+- **Tout va bien.** — 모두 괜찮아요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#T|사전 T]]

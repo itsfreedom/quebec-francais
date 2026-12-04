@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "Nom de l'élève"
-    meaning: "학생 이름"
+  - text: "Écrivez le nom de l'élève."
+    meaning: "학생 이름을 쓰세요."
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ l'élève [🔊 lelɛv](Media/l-eleve-bef501.m4a) · un élève [🔊 œ̃n‿el
 **English** · student, pupil
 
 ## 예문
-- **Nom de l'élève** — 학생 이름
+- **Écrivez le nom de l'élève.** — 학생 이름을 쓰세요.
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

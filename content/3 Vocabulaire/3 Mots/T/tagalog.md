@@ -19,7 +19,9 @@ meaning_en: "Tagalog"
 cognate: "Tagalog"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Elle parle tagalog."
+    meaning: "그녀는 타갈로그어를 해요."
 theme: "Nationalités et langues"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["le tagalog"]
 1. 타갈로그어 (필리핀)
 
 **English** · Tagalog · ≈ *Tagalog* (비슷한 영어 단어)
+
+## 예문
+- **Elle parle tagalog.** — 그녀는 타갈로그어를 해요.
 
 ## 발음 · 쓰임
 언어 이름은 남성 명사, 소문자: Je parle tagalog.

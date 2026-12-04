@@ -19,7 +19,9 @@ meaning_en: "quickly"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Vous parlez trop vite."
+    meaning: "말이 너무 빨라요."
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 빨리
 
 **English** · quickly
+
+## 예문
+- **Vous parlez trop vite.** — 말이 너무 빨라요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#V|사전 V]]

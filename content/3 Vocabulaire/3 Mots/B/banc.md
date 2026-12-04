@@ -19,7 +19,9 @@ meaning_en: "bench"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je m'assois sur le banc."
+    meaning: "벤치에 앉아요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un banc [🔊 œ̃ bɑ̃](Media/un-banc-ef0508.m4a) · les bancs [🔊 le bɑ̃]
 1. 벤치
 
 **English** · bench
+
+## 예문
+- **Je m'assois sur le banc.** — 벤치에 앉아요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#B|사전 B]]

@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "ɛ̃fɔʁmatisjɛn"
     pron_native: ""
-examples: []
+examples:
+  - text: "Il est informaticien."
+    meaning: "그는 IT 전문가예요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ l'informaticien [🔊 lɛ̃fɔʁmatisjɛ̃](Media/l-informaticien-b13c64.m4a) ·
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | informaticienne | [🔊 ɛ̃fɔʁmatisjɛn](Media/informaticienne-679d6b.m4a) | 여성형 |
+
+## 예문
+- **Il est informaticien.** — 그는 IT 전문가예요.
 
 ## 발음 · 쓰임
 남성 → 여성: -ien [jɛ̃] → **-ienne** [jɛn]

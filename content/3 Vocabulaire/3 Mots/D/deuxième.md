@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "le deuxième invité"
-    meaning: "두 번째 손님"
+  - text: "Voici le deuxième invité."
+    meaning: "두 번째 손님이에요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: ["deuxieme"]
 **English** · second
 
 ## 예문
-- **le deuxième invité** — 두 번째 손님
+- **Voici le deuxième invité.** — 두 번째 손님이에요.
 
 ## 발음 · 쓰임
 숫자 + **-ième**: deux → deuxième (x = [z])

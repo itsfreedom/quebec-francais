@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "Ça va très bien."
     meaning: "아주 잘 지내요."
+  - text: "Le français est très beau."
+    meaning: "프랑스어는 아주 아름다워요."
 theme: "Mots-outils"
 origin: "class"
 tags: [francisation, word]
@@ -39,6 +41,7 @@ aliases: ["tres"]
 
 ## 예문
 - **Ça va très bien.** — 아주 잘 지내요.
+- **Le français est très beau.** — 프랑스어는 아주 아름다워요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#T|사전 T]]

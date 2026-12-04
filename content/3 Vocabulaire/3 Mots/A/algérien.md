@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "alʒeʁjɛn"
     pron_native: ""
-examples: []
+examples:
+  - text: "Il est algérien et sa femme est algérienne."
+    meaning: "그는 알제리 사람이고 그의 아내도 알제리 사람이에요."
 theme: "Nationalités et langues"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ aliases: ["algerien"]
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | algérienne | [🔊 alʒeʁjɛn](Media/algerienne-7e51d0.m4a) | 여성형 |
+
+## 예문
+- **Il est algérien et sa femme est algérienne.** — 그는 알제리 사람이고 그의 아내도 알제리 사람이에요.
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

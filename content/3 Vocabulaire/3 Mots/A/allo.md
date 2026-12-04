@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "Allo ! Comment ça va ?"
     meaning: "안녕! 어떻게 지내?"
+  - text: "Allo, Marie ! Tu vas bien ?"
+    meaning: "안녕, 마리! 잘 지내?"
 theme: "Salutations"
 origin: "class"
 tags: [francisation, word]
@@ -39,6 +41,7 @@ aliases: []
 
 ## 예문
 - **Allo ! Comment ça va ?** — 안녕! 어떻게 지내?
+- **Allo, Marie ! Tu vas bien ?** — 안녕, 마리! 잘 지내?
 
 ## 발음 · 쓰임
 닫힌 [o]. [[05 Accent québécois|퀘벡]]에서 인사로 많이 써요

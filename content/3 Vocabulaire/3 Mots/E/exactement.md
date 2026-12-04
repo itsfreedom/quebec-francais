@@ -19,7 +19,9 @@ meaning_en: "exactly"
 cognate: "exactly"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "C'est exactement ça."
+    meaning: "바로 그거예요."
 theme: "Mots-outils"
 origin: "class"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ aliases: []
 2. 맞아요
 
 **English** · exactly · ≈ *exactly* (비슷한 영어 단어)
+
+## 예문
+- **C'est exactement ça.** — 바로 그거예요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

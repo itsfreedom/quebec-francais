@@ -20,8 +20,8 @@ cognate: "family"
 faux_ami: ""
 forms: []
 examples:
-  - text: "la situation familiale"
-    meaning: "가족 상황"
+  - text: "Quelle est votre situation familiale ?"
+    meaning: "가족 상황이 어떻게 되세요?"
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · family (adj.) · ≈ *family* (비슷한 영어 단어)
 
 ## 예문
-- **la situation familiale** — 가족 상황
+- **Quelle est votre situation familiale ?** — 가족 상황이 어떻게 되세요?
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#F|사전 F]]

@@ -19,7 +19,9 @@ meaning_en: "yesterday"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Hier, j'étais à l'école."
+    meaning: "어제 나는 학교에 있었어요."
 theme: "Temps et jours"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 어제
 
 **English** · yesterday
+
+## 예문
+- **Hier, j'étais à l'école.** — 어제 나는 학교에 있었어요.
 
 ## 발음 · 쓰임
 h 묵음 ([[02 Lettres muettes|Lettres muettes]])

@@ -22,8 +22,8 @@ forms: []
 examples:
   - text: "Je parle un peu français."
     meaning: "프랑스어를 조금 해요."
-  - text: "un petit peu"
-    meaning: "아주 조금"
+  - text: "Je parle un petit peu anglais."
+    meaning: "영어를 아주 조금 해요."
 theme: "Mots-outils"
 origin: "class"
 tags: [francisation, word]
@@ -40,7 +40,7 @@ aliases: []
 
 ## 예문
 - **Je parle un peu français.** — 프랑스어를 조금 해요.
-- **un petit peu** — 아주 조금
+- **Je parle un petit peu anglais.** — 영어를 아주 조금 해요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

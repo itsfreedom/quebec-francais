@@ -19,7 +19,9 @@ meaning_en: "element"
 cognate: "element"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Il manque un élément."
+    meaning: "요소 하나가 빠졌어요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un élément [🔊 œ̃n‿elemɑ̃](Media/un-element-79a798.m4a) · les éléme
 1. 요소
 
 **English** · element · ≈ *element* (비슷한 영어 단어)
+
+## 예문
+- **Il manque un élément.** — 요소 하나가 빠졌어요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

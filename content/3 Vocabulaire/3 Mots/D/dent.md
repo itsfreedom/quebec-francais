@@ -19,7 +19,9 @@ meaning_en: "tooth"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'ai mal aux dents."
+    meaning: "이가 아파요."
 theme: "Corps"
 origin: "class"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ une dent [🔊 yn dɑ̃](Media/une-dent-fcf8c6.m4a) · les dents [🔊 le dɑ̃]
 2. 치아
 
 **English** · tooth
+
+## 예문
+- **J'ai mal aux dents.** — 이가 아파요.
 
 ---
 📂 주제: [[15 Corps|Corps]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

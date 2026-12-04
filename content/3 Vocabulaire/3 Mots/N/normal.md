@@ -19,9 +19,13 @@ meaning_en: "normal"
 cognate: "normal"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "C'est normal."
+    meaning: "당연해요."
+  - text: "Dans votre culture, dire son âge, c'est normal ?"
+    meaning: "당신 문화에서는 나이를 말하는 게 보통이에요?"
 theme: "Adjectifs"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
@@ -34,6 +38,9 @@ aliases: []
 
 **English** · normal · ≈ *normal* (비슷한 영어 단어)
 
+## 예문
+- **C'est normal.** — 당연해요.
+- **Dans votre culture, dire son âge, c'est normal ?** — 당신 문화에서는 나이를 말하는 게 보통이에요?
+
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#N|사전 N]]
-📌 기본 단어

@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "par mois"
-    meaning: "한 달에"
+  - text: "Ça coûte 25 dollars par mois."
+    meaning: "한 달에 25달러예요."
 theme: "Temps et jours"
 origin: "class"
 tags: [francisation, word]
@@ -38,7 +38,7 @@ un mois [🔊 œ̃ mwa](Media/un-mois-8376b3.m4a) · les mois [🔊 le mwa](Medi
 **English** · month
 
 ## 예문
-- **par mois** — 한 달에
+- **Ça coûte 25 dollars par mois.** — 한 달에 25달러예요.
 
 ## 발음 · 쓰임
 끝 s 묵음

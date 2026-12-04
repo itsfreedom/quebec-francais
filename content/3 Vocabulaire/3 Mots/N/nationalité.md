@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "Quelle est votre nationalité ?"
     meaning: "국적이 어떻게 되세요?"
+  - text: "Quelle est votre nationalité ? Je suis coréenne."
+    meaning: "국적이 뭐예요? 한국 사람이에요."
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -38,6 +40,7 @@ une nationalité [🔊 yn nasjɔnalite](Media/une-nationalite-6da5ef.m4a) · les
 
 ## 예문
 - **Quelle est votre nationalité ?** — 국적이 어떻게 되세요?
+- **Quelle est votre nationalité ? Je suis coréenne.** — 국적이 뭐예요? 한국 사람이에요.
 
 ## 발음 · 쓰임
 -tion·-tio의 t = [s] → [[01 Nationalités|Nationalités]]

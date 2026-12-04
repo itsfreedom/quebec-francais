@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "aktʁis"
     pron_native: ""
-examples: []
+examples:
+  - text: "Mon frère est acteur et ma sœur est actrice."
+    meaning: "내 남동생은 배우이고 여동생도 배우예요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ l'acteur [🔊 laktœʁ](Media/l-acteur-5b10f3.m4a) · un acteur [🔊 œ̃n‿a
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | actrice | [🔊 aktʁis](Media/actrice-0fe13c.m4a) | 여성형 |
+
+## 예문
+- **Mon frère est acteur et ma sœur est actrice.** — 내 남동생은 배우이고 여동생도 배우예요.
 
 ## 발음 · 쓰임
 남성 → 여성: -teur → **-trice** [tʁis]

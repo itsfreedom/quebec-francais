@@ -20,8 +20,12 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "le numéro de téléphone"
-    meaning: "전화번호"
+  - text: "Quel est votre numéro de téléphone ?"
+    meaning: "전화번호가 어떻게 되세요?"
+  - text: "Mon numéro d'appartement est 5."
+    meaning: "우리 집 호수는 5호예요."
+  - text: "Votre numéro de téléphone ?"
+    meaning: "전화번호요?"
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +41,9 @@ un numéro [🔊 œ̃ nymeʁo](Media/un-numero-51f314.m4a) · les numéros [🔊
 **English** · number
 
 ## 예문
-- **le numéro de téléphone** — 전화번호
+- **Quel est votre numéro de téléphone ?** — 전화번호가 어떻게 되세요?
+- **Mon numéro d'appartement est 5.** — 우리 집 호수는 5호예요.
+- **Votre numéro de téléphone ?** — 전화번호요?
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#N|사전 N]]

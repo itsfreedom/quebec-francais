@@ -19,7 +19,9 @@ meaning_en: "they (fem.)"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Elles sont étudiantes."
+    meaning: "그녀들은 학생이에요."
 theme: "Pronoms"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 그녀들은, 그것들은 (여성 복수)
 
 **English** · they (fem.)
+
+## 예문
+- **Elles sont étudiantes.** — 그녀들은 학생이에요.
 
 ## 발음 · 쓰임
 elle와 소리가 같아요

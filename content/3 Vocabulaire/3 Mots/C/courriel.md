@@ -19,7 +19,11 @@ meaning_en: "email"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Quelle est votre adresse courriel ?"
+    meaning: "이메일 주소가 어떻게 되세요?"
+  - text: "Le symbole @ est dans l'adresse courriel."
+    meaning: "@ 기호는 이메일 주소에 있어요."
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +37,10 @@ un courriel [🔊 œ̃ kuʁjɛl](Media/un-courriel-72d3b9.m4a) · les courriels 
 1. 이메일
 
 **English** · email
+
+## 예문
+- **Quelle est votre adresse courriel ?** — 이메일 주소가 어떻게 되세요?
+- **Le symbole @ est dans l'adresse courriel.** — @ 기호는 이메일 주소에 있어요.
 
 ## 발음 · 쓰임
 🍁 퀘벡에서 e-mail 대신 쓰는 말

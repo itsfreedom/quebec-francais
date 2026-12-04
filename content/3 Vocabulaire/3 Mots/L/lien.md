@@ -20,8 +20,8 @@ cognate: "link"
 faux_ami: ""
 forms: []
 examples:
-  - text: "un lien de vidéo"
-    meaning: "영상 링크"
+  - text: "Cliquez sur le lien de la vidéo."
+    meaning: "영상 링크를 클릭하세요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ un lien [🔊 œ̃ ljɛ̃](Media/un-lien-2110b3.m4a) · les liens [🔊 le ljɛ�
 **English** · link · ≈ *link* (비슷한 영어 단어)
 
 ## 예문
-- **un lien de vidéo** — 영상 링크
+- **Cliquez sur le lien de la vidéo.** — 영상 링크를 클릭하세요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#L|사전 L]]

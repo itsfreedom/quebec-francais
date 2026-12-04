@@ -19,7 +19,9 @@ meaning_en: "future"
 cognate: "future"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je vais parler français : c'est le futur proche."
+    meaning: "\"Je vais parler français\"는 가까운 미래예요."
 theme: "Temps et jours"
 origin: "base"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ un futur [🔊 œ̃ fytyʁ](Media/un-futur-a7a19f.m4a) · les futurs [🔊 le fy
 2. (문법) 미래 시제 (futur proche 가까운 미래)
 
 **English** · future · ≈ *future* (비슷한 영어 단어)
+
+## 예문
+- **Je vais parler français : c'est le futur proche.** — "Je vais parler français"는 가까운 미래예요.
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#F|사전 F]]

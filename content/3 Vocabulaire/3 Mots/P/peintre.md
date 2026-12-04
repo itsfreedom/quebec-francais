@@ -19,7 +19,9 @@ meaning_en: "painter"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Mon père est peintre."
+    meaning: "우리 아버지는 화가예요."
 theme: "Professions"
 origin: "base"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ un peintre [🔊 œ̃ pɛ̃tʁ](Media/un-peintre-647db5.m4a) · une peintre [�
 2. 페인트공
 
 **English** · painter
+
+## 예문
+- **Mon père est peintre.** — 우리 아버지는 화가예요.
 
 ---
 📂 주제: [[19 Professions|Professions]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "être = l'état"
-    meaning: "être = 상태"
+  - text: "« Être » exprime un état."
+    meaning: "\"être\"는 상태를 나타내요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ un état [🔊 œ̃n‿eta](Media/un-etat-e78cb1.m4a) · les états [🔊 lez‿
 **English** · state, condition
 
 ## 예문
-- **être = l'état** — être = 상태
+- **« Être » exprime un état.** — "être"는 상태를 나타내요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

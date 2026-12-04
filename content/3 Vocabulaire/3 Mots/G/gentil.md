@@ -19,7 +19,9 @@ meaning_en: "kind, nice"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Mon professeur est gentil."
+    meaning: "우리 선생님은 친절해요."
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 친절한, 착한
 
 **English** · kind, nice
+
+## 예문
+- **Mon professeur est gentil.** — 우리 선생님은 친절해요.
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#G|사전 G]]

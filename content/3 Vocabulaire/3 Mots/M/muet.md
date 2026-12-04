@@ -20,8 +20,8 @@ cognate: "mute"
 faux_ami: ""
 forms: []
 examples:
-  - text: "une consonne muette"
-    meaning: "소리 안 나는 자음"
+  - text: "Dans « petit », le « t » final est muet."
+    meaning: "\"petit\"에서 끝 \"t\"는 소리가 안 나요."
 theme: "Adjectifs"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · silent, mute · ≈ *mute* (비슷한 영어 단어)
 
 ## 예문
-- **une consonne muette** — 소리 안 나는 자음
+- **Dans « petit », le « t » final est muet.** — "petit"에서 끝 "t"는 소리가 안 나요.
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]

@@ -19,7 +19,9 @@ meaning_en: "Ukrainian"
 cognate: "Ukrainian"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Elle est ukrainienne."
+    meaning: "그녀는 우크라이나 사람이에요."
 theme: "Nationalités et langues"
 origin: "base"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ aliases: []
 2. 우크라이나어
 
 **English** · Ukrainian · ≈ *Ukrainian* (비슷한 영어 단어)
+
+## 예문
+- **Elle est ukrainienne.** — 그녀는 우크라이나 사람이에요.
 
 ---
 📂 주제: [[10 Nationalités et langues|Nationalités et langues]] · 🔤 [[3 Vocabulaire/3 Mots/index#U|사전 U]]

@@ -20,8 +20,10 @@ cognate: "date"
 faux_ami: ""
 forms: []
 examples:
-  - text: "la date de naissance"
-    meaning: "생년월일"
+  - text: "Quelle est votre date de naissance ?"
+    meaning: "생년월일이 어떻게 되세요?"
+  - text: "Ma date de naissance est le 22 février 1971."
+    meaning: "내 생년월일은 1971년 2월 22일이에요."
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +39,8 @@ une date [🔊 yn dat](Media/une-date-ff5be7.m4a) · les dates [🔊 le dat](Med
 **English** · date · ≈ *date* (비슷한 영어 단어)
 
 ## 예문
-- **la date de naissance** — 생년월일
+- **Quelle est votre date de naissance ?** — 생년월일이 어떻게 되세요?
+- **Ma date de naissance est le 22 février 1971.** — 내 생년월일은 1971년 2월 22일이에요.
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

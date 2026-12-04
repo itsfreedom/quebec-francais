@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "mon horloge"
-    meaning: "내 시계 (ma ❌)"
+  - text: "Mon horloge est en retard."
+    meaning: "내 시계가 늦어요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ l'horloge [🔊 lɔʁlɔʒ](Media/l-horloge-908e01.m4a) · une horloge [🔊 yn�
 **English** · clock
 
 ## 예문
-- **mon horloge** — 내 시계 (ma ❌)
+- **Mon horloge est en retard.** — 내 시계가 늦어요.
 
 ## 발음 · 쓰임
 h를 읽지 않아요 → 여성인데 mon horloge

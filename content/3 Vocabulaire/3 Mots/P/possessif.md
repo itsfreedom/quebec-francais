@@ -19,7 +19,9 @@ meaning_en: "possessive"
 cognate: "possessive"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "« Mon » est un adjectif possessif."
+    meaning: "\"mon\"은 소유 형용사예요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 소유의 (소유 형용사)
 
 **English** · possessive · ≈ *possessive* (비슷한 영어 단어)
+
+## 예문
+- **« Mon » est un adjectif possessif.** — "mon"은 소유 형용사예요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

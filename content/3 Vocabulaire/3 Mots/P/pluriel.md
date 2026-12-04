@@ -20,8 +20,8 @@ cognate: "plural"
 faux_ami: ""
 forms: []
 examples:
-  - text: "au pluriel"
-    meaning: "복수로"
+  - text: "Écrivez le mot au pluriel."
+    meaning: "단어를 복수로 쓰세요."
 theme: "Classe"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ un pluriel [🔊 œ̃ plyʁjɛl](Media/un-pluriel-4615f3.m4a) · les pluriels [�
 **English** · plural · ≈ *plural* (비슷한 영어 단어)
 
 ## 예문
-- **au pluriel** — 복수로
+- **Écrivez le mot au pluriel.** — 단어를 복수로 쓰세요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

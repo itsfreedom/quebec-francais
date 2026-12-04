@@ -19,7 +19,9 @@ meaning_en: "Slovenian"
 cognate: "Slovenian"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Elle est slovène."
+    meaning: "그녀는 슬로베니아 사람이에요."
 theme: "Nationalités et langues"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["slovene"]
 1. 슬로베니아 사람
 
 **English** · Slovenian · ≈ *Slovenian* (비슷한 영어 단어)
+
+## 예문
+- **Elle est slovène.** — 그녀는 슬로베니아 사람이에요.
 
 ## 발음 · 쓰임
 -e로 끝나서 남녀 모양이 같아요: il est slovène · elle est slovène

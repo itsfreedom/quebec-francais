@@ -19,7 +19,9 @@ meaning_en: "French-language training (Quebec)"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je suis un cours de francisation."
+    meaning: "나는 프랑시자시옹 수업을 들어요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une francisation [🔊 yn fʁɑ̃sizasjɔ̃](Media/une-francisation-dd71c3.m4a) 
 1. (이민자를 위한) 프랑스어 교육
 
 **English** · French-language training (Quebec)
+
+## 예문
+- **Je suis un cours de francisation.** — 나는 프랑시자시옹 수업을 들어요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#F|사전 F]]

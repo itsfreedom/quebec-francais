@@ -19,7 +19,9 @@ meaning_en: "number"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Écrivez le nombre en lettres."
+    meaning: "수를 글자로 쓰세요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un nombre [🔊 œ̃ nɔ̃bʁ](Media/un-nombre-cb0865.m4a) · les nombres [🔊 
 1. 수
 
 **English** · number
+
+## 예문
+- **Écrivez le nombre en lettres.** — 수를 글자로 쓰세요.
 
 ---
 📂 주제: [[05 Nombres|Nombres]] · 🔤 [[3 Vocabulaire/3 Mots/index#N|사전 N]]

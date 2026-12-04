@@ -19,7 +19,9 @@ meaning_en: "then, next"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Ensuite, tournez à droite."
+    meaning: "그다음에 오른쪽으로 도세요."
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 그다음에
 
 **English** · then, next
+
+## 예문
+- **Ensuite, tournez à droite.** — 그다음에 오른쪽으로 도세요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

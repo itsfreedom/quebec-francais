@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "les consonnes soulignées"
-    meaning: "밑줄 친 자음"
+  - text: "Prononcez les consonnes soulignées."
+    meaning: "밑줄 친 자음을 발음하세요."
 theme: "Verbes"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · to underline
 
 ## 예문
-- **les consonnes soulignées** — 밑줄 친 자음
+- **Prononcez les consonnes soulignées.** — 밑줄 친 자음을 발음하세요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

@@ -19,7 +19,9 @@ meaning_en: "bachelor's degree (Québec)"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Elle fait un bac à l'université."
+    meaning: "그녀는 대학에서 학사 과정을 해요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un bac [🔊 œ̃ bak](Media/un-bac-f7672f.m4a) · les bacs [🔊 le bak](Media/
 1. 🍁 학사 과정 (대학)
 
 **English** · bachelor's degree (Québec)
+
+## 예문
+- **Elle fait un bac à l'université.** — 그녀는 대학에서 학사 과정을 해요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#B|사전 B]]

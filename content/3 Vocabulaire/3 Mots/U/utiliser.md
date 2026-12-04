@@ -20,10 +20,12 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "un verbe utilisé à l'oral"
-    meaning: "말할 때 쓰는 동사"
+  - text: "On utilise ce verbe à l'oral."
+    meaning: "이 동사는 말할 때 써요."
+  - text: "On utilise « tu » avec les amis."
+    meaning: "친구에게는 \"tu\"를 써요."
 theme: "Verbes"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
@@ -37,8 +39,8 @@ aliases: []
 **English** · to use
 
 ## 예문
-- **un verbe utilisé à l'oral** — 말할 때 쓰는 동사
+- **On utilise ce verbe à l'oral.** — 이 동사는 말할 때 써요.
+- **On utilise « tu » avec les amis.** — 친구에게는 "tu"를 써요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#U|사전 U]]
-📌 기본 단어

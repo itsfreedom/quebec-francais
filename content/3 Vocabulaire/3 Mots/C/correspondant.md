@@ -19,7 +19,9 @@ meaning_en: "corresponding"
 cognate: "corresponding"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Écrivez le mot correspondant."
+    meaning: "알맞은 단어를 쓰세요."
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 알맞은, 해당하는
 
 **English** · corresponding · ≈ *corresponding* (비슷한 영어 단어)
+
+## 예문
+- **Écrivez le mot correspondant.** — 알맞은 단어를 쓰세요.
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

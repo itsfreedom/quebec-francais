@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "3 semi-consonnes"
-    meaning: "반자음 3개"
+  - text: "Le français a trois semi-consonnes."
+    meaning: "프랑스어에는 반자음이 3개 있어요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ une semi-consonne [🔊 yn səmikɔ̃sɔn](Media/une-semi-consonne-f49e7b.m4a) �
 **English** · semivowel, glide
 
 ## 예문
-- **3 semi-consonnes** — 반자음 3개
+- **Le français a trois semi-consonnes.** — 프랑스어에는 반자음이 3개 있어요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

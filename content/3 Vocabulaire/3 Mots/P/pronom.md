@@ -19,7 +19,9 @@ meaning_en: "pronoun"
 cognate: "pronoun"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "« Il » est un pronom."
+    meaning: "\"il\"은 대명사예요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un pronom [🔊 œ̃ pʁɔnɔ̃](Media/un-pronom-b52777.m4a) · les pronoms [�
 1. 대명사
 
 **English** · pronoun · ≈ *pronoun* (비슷한 영어 단어)
+
+## 예문
+- **« Il » est un pronom.** — "il"은 대명사예요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

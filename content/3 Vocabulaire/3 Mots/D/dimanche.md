@@ -19,7 +19,9 @@ meaning_en: "Sunday"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Le dimanche, je me repose."
+    meaning: "일요일에는 쉬어요."
 theme: "Temps et jours"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["le dimanche"]
 1. 일요일
 
 **English** · Sunday
+
+## 예문
+- **Le dimanche, je me repose.** — 일요일에는 쉬어요.
 
 ## 발음 · 쓰임
 an = [ɑ̃] ([[02 Voyelles nasales|Voyelles nasales]]), ch = [ʃ]

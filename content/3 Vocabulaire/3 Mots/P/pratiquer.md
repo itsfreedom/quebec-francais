@@ -23,7 +23,9 @@ forms:
     meaning: "연습하세요"
     ipa: "pʁatike"
     pron_native: "프하띠께"
-examples: []
+examples:
+  - text: "Pratiquez avec votre partenaire."
+    meaning: "짝과 함께 연습하세요."
 theme: "Consignes"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ aliases: []
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | pratiquez | [🔊 pʁatike](Media/pratiquez-f94779.m4a) | 연습하세요 |
+
+## 예문
+- **Pratiquez avec votre partenaire.** — 짝과 함께 연습하세요.
 
 ## 발음 · 쓰임
 명령형 → [[04 Impératif|Impératif]]

@@ -19,9 +19,13 @@ meaning_en: "oral, spoken"
 cognate: "oral"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "À l'oral, on dit « tu »."
+    meaning: "말할 때는 \"tu\"라고 해요."
+  - text: "On utilise « Hein ? » à l'oral."
+    meaning: "\"Hein ?\"은 말할 때 써요."
 theme: "Classe"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
@@ -34,6 +38,9 @@ aliases: []
 
 **English** · oral, spoken · ≈ *oral* (비슷한 영어 단어)
 
+## 예문
+- **À l'oral, on dit « tu ».** — 말할 때는 "tu"라고 해요.
+- **On utilise « Hein ? » à l'oral.** — "Hein ?"은 말할 때 써요.
+
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#O|사전 O]]
-📌 기본 단어

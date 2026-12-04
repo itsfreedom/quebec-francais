@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "les autres invités"
-    meaning: "다른 손님들"
+  - text: "Je salue les autres invités."
+    meaning: "다른 손님들에게 인사해요."
 theme: "Salutations"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · other
 
 ## 예문
-- **les autres invités** — 다른 손님들
+- **Je salue les autres invités.** — 다른 손님들에게 인사해요.
 
 ---
 📂 주제: [[01 Salutations|Salutations]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]

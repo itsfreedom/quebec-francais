@@ -19,7 +19,9 @@ meaning_en: "that, what"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Qu'est-ce que c'est ?"
+    meaning: "이게 뭐예요?"
 theme: "Mots-outils"
 origin: "class"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ aliases: []
 2. 무엇
 
 **English** · that, what
+
+## 예문
+- **Qu'est-ce que c'est ?** — 이게 뭐예요?
 
 ## 발음 · 쓰임
 모음 앞에서 qu' ([[02 Élision|Élision]])

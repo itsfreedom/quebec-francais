@@ -19,7 +19,9 @@ meaning_en: "simple"
 cognate: "simple"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "C'est simple."
+    meaning: "간단해요."
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 간단한, 쉬운
 
 **English** · simple · ≈ *simple* (비슷한 영어 단어)
+
+## 예문
+- **C'est simple.** — 간단해요.
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

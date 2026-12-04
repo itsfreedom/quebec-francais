@@ -19,7 +19,9 @@ meaning_en: "episode"
 cognate: "episode"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Regardez l'épisode 3."
+    meaning: "3회를 보세요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un épisode [🔊 œ̃n‿epizɔd](Media/un-episode-5f6e3c.m4a) · les épisodes
 1. (교재 · 드라마의) 회, 에피소드
 
 **English** · episode · ≈ *episode* (비슷한 영어 단어)
+
+## 예문
+- **Regardez l'épisode 3.** — 3회를 보세요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

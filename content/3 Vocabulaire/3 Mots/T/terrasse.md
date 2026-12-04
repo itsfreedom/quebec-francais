@@ -20,8 +20,8 @@ cognate: "terrace"
 faux_ami: ""
 forms: []
 examples:
-  - text: "sur la terrasse"
-    meaning: "테라스에서"
+  - text: "On se salue sur la terrasse."
+    meaning: "테라스에서 서로 인사해요."
 theme: "Salutations"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ une terrasse [🔊 yn tɛʁas](Media/une-terrasse-e1040c.m4a) · les terrasses [
 **English** · terrace, patio · ≈ *terrace* (비슷한 영어 단어)
 
 ## 예문
-- **sur la terrasse** — 테라스에서
+- **On se salue sur la terrasse.** — 테라스에서 서로 인사해요.
 
 ---
 📂 주제: [[01 Salutations|Salutations]] · 🔤 [[3 Vocabulaire/3 Mots/index#T|사전 T]]

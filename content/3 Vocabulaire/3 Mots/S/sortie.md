@@ -19,7 +19,9 @@ meaning_en: "exit"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Où est la sortie ?"
+    meaning: "출구가 어디예요?"
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une sortie [🔊 yn sɔʁti](Media/une-sortie-8c6dc3.m4a) · les sorties [🔊 l
 1. 출구
 
 **English** · exit
+
+## 예문
+- **Où est la sortie ?** — 출구가 어디예요?
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

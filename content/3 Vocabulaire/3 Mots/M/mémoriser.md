@@ -19,7 +19,9 @@ meaning_en: "to memorize"
 cognate: "memorize"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je mémorise les mots."
+    meaning: "단어를 외워요."
 theme: "Verbes"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["memoriser"]
 1. 외우다
 
 **English** · to memorize · ≈ *memorize* (비슷한 영어 단어)
+
+## 예문
+- **Je mémorise les mots.** — 단어를 외워요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]

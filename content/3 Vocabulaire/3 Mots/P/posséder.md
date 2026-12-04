@@ -19,7 +19,9 @@ meaning_en: "to own, to possess"
 cognate: "possess"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je possède une auto."
+    meaning: "나는 자동차가 있어요."
 theme: "Verbes"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["posseder"]
 1. 가지다, 소유하다
 
 **English** · to own, to possess · ≈ *possess* (비슷한 영어 단어)
+
+## 예문
+- **Je possède une auto.** — 나는 자동차가 있어요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

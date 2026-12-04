@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "ʒapɔnɛz"
     pron_native: ""
-examples: []
+examples:
+  - text: "Elle est japonaise."
+    meaning: "그녀는 일본 사람이에요."
 theme: "Nationalités et langues"
 origin: "class"
 tags: [francisation, word]
@@ -44,6 +46,9 @@ aliases: []
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | japonaise | [🔊 ʒapɔnɛz](Media/japonaise-4281b8.m4a) | 여성형 |
+
+## 예문
+- **Elle est japonaise.** — 그녀는 일본 사람이에요.
 
 ## 발음 · 쓰임
 국적 남성형 → 여성형 규칙: [[01 Nationalités|Nationalités]]

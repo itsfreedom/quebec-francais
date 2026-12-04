@@ -19,7 +19,9 @@ meaning_en: "park"
 cognate: "park"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je vais au parc."
+    meaning: "공원에 가요."
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un parc [🔊 œ̃ paʁk](Media/un-parc-24e515.m4a) · les parcs [🔊 le paʁk]
 1. 공원
 
 **English** · park · ≈ *park* (비슷한 영어 단어)
+
+## 예문
+- **Je vais au parc.** — 공원에 가요.
 
 ## 발음 · 쓰임
 끝 c를 읽어요 (CaReFuL · [[02 Lettres muettes|Lettres muettes]])

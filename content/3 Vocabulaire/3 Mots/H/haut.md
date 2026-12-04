@@ -19,7 +19,9 @@ meaning_en: "high (à voix haute: aloud)"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Lisez à voix haute."
+    meaning: "큰 소리로 읽으세요."
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 높은 (à voix haute 큰 소리로)
 
 **English** · high (à voix haute: aloud)
+
+## 예문
+- **Lisez à voix haute.** — 큰 소리로 읽으세요.
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#H|사전 H]]

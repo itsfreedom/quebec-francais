@@ -19,7 +19,9 @@ meaning_en: "use, usage"
 cognate: "use"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Ce mot est d'usage courant."
+    meaning: "이 단어는 흔히 써요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un usage [🔊 œ̃n‿yzaʒ](Media/un-usage-33f8db.m4a) · les usages [🔊 lez
 1. 사용, 쓰임
 
 **English** · use, usage · ≈ *use* (비슷한 영어 단어)
+
+## 예문
+- **Ce mot est d'usage courant.** — 이 단어는 흔히 써요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#U|사전 U]]

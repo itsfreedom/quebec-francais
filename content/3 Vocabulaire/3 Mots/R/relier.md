@@ -23,7 +23,11 @@ forms:
     meaning: "이으세요 (명령)"
     ipa: "ʁəlje"
     pron_native: "흘리에"
-examples: []
+examples:
+  - text: "Reliez les mots aux images."
+    meaning: "단어와 그림을 이으세요."
+  - text: "Reliez les questions et les réponses."
+    meaning: "질문과 대답을 이으세요."
 theme: "Consignes"
 origin: "class"
 tags: [francisation, word]
@@ -44,6 +48,10 @@ aliases: []
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | reliez | [🔊 ʁəlje](Media/reliez-017ab5.m4a) | 이으세요 (명령) |
+
+## 예문
+- **Reliez les mots aux images.** — 단어와 그림을 이으세요.
+- **Reliez les questions et les réponses.** — 질문과 대답을 이으세요.
 
 ## 발음 · 쓰임
 명령형 → [[04 Impératif|Impératif]]

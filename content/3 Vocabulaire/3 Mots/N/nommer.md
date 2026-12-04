@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "Nommer les saisons."
-    meaning: "계절 이름을 말하기."
+  - text: "Nommez les quatre saisons."
+    meaning: "사계절 이름을 말하세요."
 theme: "Verbes"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · to name
 
 ## 예문
-- **Nommer les saisons.** — 계절 이름을 말하기.
+- **Nommez les quatre saisons.** — 사계절 이름을 말하세요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#N|사전 N]]

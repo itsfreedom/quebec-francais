@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "reconnaitre une demande"
-    meaning: "묻는 말을 알아듣다"
+  - text: "Je reconnais une demande."
+    meaning: "묻는 말을 알아들어요."
 theme: "Verbes"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: ["reconnaitre"]
 **English** · to recognize
 
 ## 예문
-- **reconnaitre une demande** — 묻는 말을 알아듣다
+- **Je reconnais une demande.** — 묻는 말을 알아들어요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#R|사전 R]]

@@ -19,7 +19,9 @@ meaning_en: "boss"
 cognate: ""
 faux_ami: "patron"
 forms: []
-examples: []
+examples:
+  - text: "Mon patron est gentil."
+    meaning: "내 상사는 친절해요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -37,6 +39,9 @@ un patron [🔊 œ̃ patʁɔ̃](Media/un-patron-37b5e1.m4a) · les patrons [🔊
 
 > [!warning] 가짜 친구 (faux ami) · ≠ patron
 > 영어 patron(후원자 · 단골)이 아니라 **사장, 상사**
+
+## 예문
+- **Mon patron est gentil.** — 내 상사는 친절해요.
 
 ---
 📂 주제: [[19 Professions|Professions]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

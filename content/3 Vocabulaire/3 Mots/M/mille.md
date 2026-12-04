@@ -19,7 +19,9 @@ meaning_en: "thousand"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Ça coûte mille dollars."
+    meaning: "천 달러예요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 1000
 
 **English** · thousand
+
+## 예문
+- **Ça coûte mille dollars.** — 천 달러예요.
 
 ## 발음 · 쓰임
 ll = [l] (예외)

@@ -19,7 +19,9 @@ meaning_en: "to find (again)"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'ai retrouvé mes clés."
+    meaning: "열쇠를 다시 찾았어요."
 theme: "Verbes"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 다시 찾다, 찾아내다
 
 **English** · to find (again)
+
+## 예문
+- **J'ai retrouvé mes clés.** — 열쇠를 다시 찾았어요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#R|사전 R]]

@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "construire des phrases"
-    meaning: "문장을 만들다"
+  - text: "Je construis des phrases simples."
+    meaning: "나는 쉬운 문장을 만들어요."
 theme: "Verbes"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · to build
 
 ## 예문
-- **construire des phrases** — 문장을 만들다
+- **Je construis des phrases simples.** — 나는 쉬운 문장을 만들어요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

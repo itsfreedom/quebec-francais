@@ -19,7 +19,9 @@ meaning_en: "activity"
 cognate: "activity"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Faites l'activité avec votre partenaire."
+    meaning: "짝과 함께 활동을 하세요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ l'activité [🔊 laktivite](Media/l-activite-c20d67.m4a) · une activité [🔊
 1. 활동
 
 **English** · activity · ≈ *activity* (비슷한 영어 단어)
+
+## 예문
+- **Faites l'activité avec votre partenaire.** — 짝과 함께 활동을 하세요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]

@@ -19,7 +19,9 @@ meaning_en: "student"
 cognate: "student"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je suis étudiant à l'université."
+    meaning: "나는 대학생이에요."
 theme: "État civil et famille"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ l'étudiant [🔊 letydjɑ̃](Media/l-etudiant-c2d9e8.m4a) · un étudiant [🔊
 1. 학생 (대학생)
 
 **English** · student · ≈ *student* (비슷한 영어 단어)
+
+## 예문
+- **Je suis étudiant à l'université.** — 나는 대학생이에요.
 
 ## 발음 · 쓰임
 여성형 étudiante [etydjɑ̃t]

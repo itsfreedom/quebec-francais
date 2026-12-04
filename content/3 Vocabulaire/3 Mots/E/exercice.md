@@ -19,7 +19,9 @@ meaning_en: "exercise"
 cognate: "exercise"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Faites l'exercice à la page 5."
+    meaning: "5쪽 연습 문제를 하세요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un exercice [🔊 œ̃n‿ɛɡzɛʁsis](Media/un-exercice-e388a8.m4a) · les exe
 1. 연습 문제
 
 **English** · exercise · ≈ *exercise* (비슷한 영어 단어)
+
+## 예문
+- **Faites l'exercice à la page 5.** — 5쪽 연습 문제를 하세요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

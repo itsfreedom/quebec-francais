@@ -19,7 +19,9 @@ meaning_en: "birthday"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Mon anniversaire est le 5 mai."
+    meaning: "내 생일은 5월 5일이에요."
 theme: "Temps et jours"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ l'anniversaire [🔊 lanivɛʁsɛʁ](Media/l-anniversaire-44b4ce.m4a) · un anni
 1. 생일
 
 **English** · birthday
+
+## 예문
+- **Mon anniversaire est le 5 mai.** — 내 생일은 5월 5일이에요.
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]

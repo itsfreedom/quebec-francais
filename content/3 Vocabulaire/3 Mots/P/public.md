@@ -19,7 +19,9 @@ meaning_en: "public"
 cognate: "public"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "C'est une école publique."
+    meaning: "공립 학교예요."
 theme: "Adjectifs"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: []
 1. 공공의
 
 **English** · public · ≈ *public* (비슷한 영어 단어)
+
+## 예문
+- **C'est une école publique.** — 공립 학교예요.
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

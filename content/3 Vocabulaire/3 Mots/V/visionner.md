@@ -23,7 +23,9 @@ forms:
     meaning: "(영상을) 보세요"
     ipa: "vizjɔne"
     pron_native: "비지오네"
-examples: []
+examples:
+  - text: "Visionnez la vidéo."
+    meaning: "영상을 보세요."
 theme: "Consignes"
 origin: "class"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ aliases: []
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | visionnez | [🔊 vizjɔne](Media/visionnez-678ea6.m4a) | (영상을) 보세요 |
+
+## 예문
+- **Visionnez la vidéo.** — 영상을 보세요.
 
 ## 발음 · 쓰임
 명령형 → [[04 Impératif|Impératif]]

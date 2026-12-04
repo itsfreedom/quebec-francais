@@ -19,7 +19,9 @@ meaning_en: "survey"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "On fait une enquête dans la classe."
+    meaning: "반에서 설문 조사를 해요."
 theme: "Classe"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une enquête [🔊 ynɑ̃kɛt](Media/une-enquete-503836.m4a) · les enquêtes [�
 1. 설문 조사, 조사
 
 **English** · survey
+
+## 예문
+- **On fait une enquête dans la classe.** — 반에서 설문 조사를 해요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

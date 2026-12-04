@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "devant l'édifice"
-    meaning: "건물 앞에서"
+  - text: "Je vous attends devant l'édifice."
+    meaning: "건물 앞에서 기다릴게요."
 theme: "Mots-outils"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ aliases: []
 **English** · in front of
 
 ## 예문
-- **devant l'édifice** — 건물 앞에서
+- **Je vous attends devant l'édifice.** — 건물 앞에서 기다릴게요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

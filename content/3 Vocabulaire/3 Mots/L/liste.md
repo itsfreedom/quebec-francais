@@ -19,7 +19,9 @@ meaning_en: "list"
 cognate: "list"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Écrivez une liste de mots."
+    meaning: "단어 목록을 쓰세요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une liste [🔊 yn list](Media/une-liste-6d39f1.m4a) · les listes [🔊 le list
 1. 목록
 
 **English** · list · ≈ *list* (비슷한 영어 단어)
+
+## 예문
+- **Écrivez une liste de mots.** — 단어 목록을 쓰세요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#L|사전 L]]

@@ -19,7 +19,11 @@ meaning_en: "language"
 cognate: "language"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Quelle langue parlez-vous ?"
+    meaning: "어떤 언어를 하세요?"
+  - text: "Le français est une belle langue."
+    meaning: "프랑스어는 아름다운 언어예요."
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +37,10 @@ une langue [🔊 yn lɑ̃ɡ](Media/une-langue-882f02.m4a) · les langues [🔊 l
 1. 언어
 
 **English** · language · ≈ *language* (비슷한 영어 단어)
+
+## 예문
+- **Quelle langue parlez-vous ?** — 어떤 언어를 하세요?
+- **Le français est une belle langue.** — 프랑스어는 아름다운 언어예요.
 
 ## 발음 · 쓰임
 an = [ɑ̃], gue = [ɡ]

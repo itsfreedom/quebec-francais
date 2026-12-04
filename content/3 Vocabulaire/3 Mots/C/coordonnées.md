@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "Donner ses coordonnées"
-    meaning: "내 연락처 말하기"
+  - text: "Je donne mes coordonnées à la secrétaire."
+    meaning: "비서에게 내 연락처를 알려 줘요."
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ les coordonnées [🔊 le kɔɔʁdɔne](Media/les-coordonnees-52504b.m4a) · des
 **English** · contact details
 
 ## 예문
-- **Donner ses coordonnées** — 내 연락처 말하기
+- **Je donne mes coordonnées à la secrétaire.** — 비서에게 내 연락처를 알려 줘요.
 
 ## 발음 · 쓰임
 늘 복수로 써요

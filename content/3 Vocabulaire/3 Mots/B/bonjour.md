@@ -22,6 +22,10 @@ forms: []
 examples:
   - text: "Bonjour, madame !"
     meaning: "안녕하세요 (여성에게)"
+  - text: "Bonjour, je m'appelle Paul."
+    meaning: "안녕하세요, 제 이름은 폴이에요."
+  - text: "Bonjour, c'est pour l'inscription."
+    meaning: "안녕하세요, 등록하러 왔어요."
 theme: "Salutations"
 origin: "class"
 tags: [francisation, word]
@@ -38,6 +42,8 @@ aliases: []
 
 ## 예문
 - **Bonjour, madame !** — 안녕하세요 (여성에게)
+- **Bonjour, je m'appelle Paul.** — 안녕하세요, 제 이름은 폴이에요.
+- **Bonjour, c'est pour l'inscription.** — 안녕하세요, 등록하러 왔어요.
 
 ## 발음 · 쓰임
 on = [[02 Voyelles nasales|비모음]] [ɔ̃], ou = [u] ([[03 Voyelles composées|복합 모음]]), 끝 r은 읽어요 ([[02 Lettres muettes|CaReFuL]])

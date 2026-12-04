@@ -19,7 +19,9 @@ meaning_en: "emotion"
 cognate: "emotion"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je montre mes émotions."
+    meaning: "내 감정을 보여 줘요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une émotion [🔊 ynemosjɔ̃](Media/une-emotion-f5e2ae.m4a) · les émotions [
 1. 감정
 
 **English** · emotion · ≈ *emotion* (비슷한 영어 단어)
+
+## 예문
+- **Je montre mes émotions.** — 내 감정을 보여 줘요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

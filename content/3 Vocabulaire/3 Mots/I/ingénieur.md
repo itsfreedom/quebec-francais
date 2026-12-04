@@ -19,7 +19,9 @@ meaning_en: "engineer"
 cognate: "engineer"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Je suis ingénieur."
+    meaning: "나는 엔지니어예요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ l'ingénieur [🔊 lɛ̃ʒenjœʁ](Media/l-ingenieur-2370d6.m4a) · un ingénieu
 1. 엔지니어
 
 **English** · engineer · ≈ *engineer* (비슷한 영어 단어)
+
+## 예문
+- **Je suis ingénieur.** — 나는 엔지니어예요.
 
 ---
 📂 주제: [[19 Professions|Professions]] · 🔤 [[3 Vocabulaire/3 Mots/index#I|사전 I]]

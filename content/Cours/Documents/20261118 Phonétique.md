@@ -1,7 +1,7 @@
 ---
 title: "Phonétique"
 type: explication
-source: "Phonetique.pdf (이링 선생님 슬라이드)"
+source: "Phonetique.pdf (선생님 슬라이드)"
 themes: ["01 Alphabet", "10 Nombres"]
 tags: [francisation, cours, explication]
 ---

@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "au bon endroit"
-    meaning: "알맞은 자리에"
+  - text: "Mettez le mot au bon endroit."
+    meaning: "단어를 알맞은 자리에 넣으세요."
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ un endroit [🔊 œ̃n‿ɑ̃dʁwa](Media/un-endroit-059d5d.m4a) · les endroits
 **English** · place, spot
 
 ## 예문
-- **au bon endroit** — 알맞은 자리에
+- **Mettez le mot au bon endroit.** — 단어를 알맞은 자리에 넣으세요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

@@ -19,7 +19,9 @@ meaning_en: "guide"
 cognate: "guide"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Lisez le guide de l'étudiant."
+    meaning: "학생 안내서를 읽으세요."
 theme: "Classe"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un guide [🔊 œ̃ ɡid](Media/un-guide-7c5961.m4a) · les guides [🔊 le ɡid
 1. 안내서, 안내인
 
 **English** · guide · ≈ *guide* (비슷한 영어 단어)
+
+## 예문
+- **Lisez le guide de l'étudiant.** — 학생 안내서를 읽으세요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#G|사전 G]]

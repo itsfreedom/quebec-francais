@@ -20,10 +20,12 @@ cognate: "personal"
 faux_ami: ""
 forms: []
 examples:
-  - text: "les renseignements personnels"
-    meaning: "개인 정보"
+  - text: "Écrivez vos renseignements personnels."
+    meaning: "개인 정보를 쓰세요."
+  - text: "Ce sont des questions personnelles."
+    meaning: "개인적인 질문이에요."
 theme: "Formulaires et papiers"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
@@ -37,8 +39,8 @@ aliases: []
 **English** · personal · ≈ *personal* (비슷한 영어 단어)
 
 ## 예문
-- **les renseignements personnels** — 개인 정보
+- **Écrivez vos renseignements personnels.** — 개인 정보를 쓰세요.
+- **Ce sont des questions personnelles.** — 개인적인 질문이에요.
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]
-📌 기본 단어

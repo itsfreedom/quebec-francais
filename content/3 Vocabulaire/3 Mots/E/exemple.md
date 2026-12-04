@@ -19,7 +19,13 @@ meaning_en: "example"
 cognate: "example"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Lisez l'exemple."
+    meaning: "예를 읽으세요."
+  - text: "Par exemple, on dit « bonjour »."
+    meaning: "예를 들어 \"bonjour\"라고 말해요."
+  - text: "Lisez l'exemple avant de répondre."
+    meaning: "대답하기 전에 예를 읽으세요."
 theme: "Consignes"
 origin: "class"
 tags: [francisation, word]
@@ -34,6 +40,11 @@ l'exemple [🔊 lɛɡzɑ̃pl](Media/l-exemple-3a059d.m4a) · un exemple [🔊 œ
 2. 보기
 
 **English** · example · ≈ *example* (비슷한 영어 단어)
+
+## 예문
+- **Lisez l'exemple.** — 예를 읽으세요.
+- **Par exemple, on dit « bonjour ».** — 예를 들어 "bonjour"라고 말해요.
+- **Lisez l'exemple avant de répondre.** — 대답하기 전에 예를 읽으세요.
 
 ## 발음 · 쓰임
 ex = [ɛɡz], em = [ɑ̃]

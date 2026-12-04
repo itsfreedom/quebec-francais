@@ -19,7 +19,9 @@ meaning_en: "chocolate"
 cognate: "chocolate"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'aime le chocolat."
+    meaning: "나는 초콜릿을 좋아해요."
 theme: "Nourriture"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["le chocolat"]
 1. 초콜릿
 
 **English** · chocolate · ≈ *chocolate* (비슷한 영어 단어)
+
+## 예문
+- **J'aime le chocolat.** — 나는 초콜릿을 좋아해요.
 
 ---
 📂 주제: [[16 Nourriture|Nourriture]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

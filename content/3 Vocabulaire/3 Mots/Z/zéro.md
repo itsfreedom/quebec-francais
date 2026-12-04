@@ -19,7 +19,9 @@ meaning_en: "zero"
 cognate: "zero"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Mon numéro commence par zéro."
+    meaning: "내 번호는 0으로 시작해요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ aliases: ["zero"]
 1. 0
 
 **English** · zero · ≈ *zero* (비슷한 영어 단어)
+
+## 예문
+- **Mon numéro commence par zéro.** — 내 번호는 0으로 시작해요.
 
 ---
 📂 주제: [[05 Nombres|Nombres]] · 🔤 [[3 Vocabulaire/3 Mots/index#Z|사전 Z]]

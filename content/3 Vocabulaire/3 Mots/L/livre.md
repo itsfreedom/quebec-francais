@@ -19,7 +19,9 @@ meaning_en: "book"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'ai un livre de français."
+    meaning: "프랑스어 책이 있어요."
 theme: "Lieux et objets"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ un livre [🔊 œ̃ livʁ](Media/un-livre-60ea94.m4a) · les livres [🔊 le liv
 1. 책
 
 **English** · book
+
+## 예문
+- **J'ai un livre de français.** — 프랑스어 책이 있어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#L|사전 L]]

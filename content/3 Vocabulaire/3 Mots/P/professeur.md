@@ -19,7 +19,9 @@ meaning_en: "teacher, professor"
 cognate: "professor"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Mon professeur est québécois."
+    meaning: "우리 선생님은 퀘벡 사람이에요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ un professeur [🔊 œ̃ pʁɔfesœʁ](Media/un-professeur-87a7e0.m4a) · les pr
 2. 교수
 
 **English** · teacher, professor · ≈ *professor* (비슷한 영어 단어)
+
+## 예문
+- **Mon professeur est québécois.** — 우리 선생님은 퀘벡 사람이에요.
 
 ## 발음 · 쓰임
 🍁 퀘벡에서는 여성형 professeure를 써요. 발음은 같아요

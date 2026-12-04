@@ -11,6 +11,7 @@ aliases: [작은 단어]
 |---|---|---|
 | [[à]] | [🔊 a](Media/a-c9759c.m4a) | ~에, ~에서, ~로 |
 | [[absolument]] | [🔊 apsɔlymɑ̃](Media/absolument-e1d87f.m4a) | 물론이죠, 완전히 · *absolutely* |
+| [[ailleurs]] | [🔊 ajœʁ](Media/ailleurs-4ef38f.m4a) | 다른 곳에서 |
 | [[alors]] | [🔊 alɔʁ](Media/alors-8af32f.m4a) | 그럼, 자 |
 | [[après]] | [🔊 apʁɛ](Media/apres-1b4815.m4a) | ~ 뒤에, ~ 후에 |
 | [[au moins]] | [🔊 o mwɛ̃](Media/au-moins-0e6297.m4a) | 적어도, 최소한 |
@@ -61,6 +62,7 @@ aliases: [작은 단어]
 | [[là]] | [🔊 la](Media/la-7c9ac3.m4a) | 거기, 저기 |
 | [[là-bas]] | [🔊 laba](Media/la-bas-01f95f.m4a) | 저기, 저쪽에 |
 | [[le\|le / la]] | [🔊 lə](Media/le-d91805.m4a) | 그 (남성 정관사) |
+| [[lentement]] | [🔊 lɑ̃tmɑ̃](Media/lentement-f7816d.m4a) | 천천히 |
 | [[les]] | [🔊 le](Media/les-3f816a.m4a) | 그 (복수 정관사) |
 | [[loin]] | [🔊 lwɛ̃](Media/loin-8cf20e.m4a) | 멀리 (plus loin 더 나아가) |
 | [[longtemps]] | [🔊 lɔ̃tɑ̃](Media/longtemps-2bf350.m4a) | 오래, 오랫동안 |
@@ -93,6 +95,7 @@ aliases: [작은 단어]
 | [[quoi]] | [🔊 kwa](Media/quoi-6f6b9c.m4a) | 무엇 |
 | [[rien]] | [🔊 ʁjɛ̃](Media/rien-8dda99.m4a) | 아무것도 (없다) |
 | [[sans]] | [🔊 sɑ̃](Media/sans-0ddd63.m4a) | ~없이 |
+| [[séparément]] | [🔊 sepaʁemɑ̃](Media/separement-2565ec.m4a) | 따로따로, 하나씩 |
 | [[seul\|seul(e)]] | [🔊 sœl](Media/seul-f51446.m4a) | 유일한, 혼자의 (seul un divorce 이혼만이) |
 | [[seulement]] | [🔊 sœlmɑ̃](Media/seulement-946f82.m4a) | ~만, 오직 |
 | [[si]] | [🔊 si](Media/si-ac5585.m4a) | 만약 ~면 |

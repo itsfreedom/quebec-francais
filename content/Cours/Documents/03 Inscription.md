@@ -1,7 +1,7 @@
 ---
 title: "Inscription"
 type: explication
-source: "FIA330-1 Inscription (이사벨 선생님 학습지)"
+source: "FIA330-1 Inscription (선생님 학습지)"
 themes: ["04 Identité", "13 Quel", "10 Nombres", "01 Alphabet"]
 tags: [francisation, cours, explication]
 ---

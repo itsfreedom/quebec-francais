@@ -5,6 +5,7 @@ title: "O"
 - [[3 Vocabulaire/3 Mots/O/obligatoire|obligatoire]]
 - [[3 Vocabulaire/3 Mots/O/observation|observation]]
 - [[3 Vocabulaire/3 Mots/O/observer|observer]]
+- [[3 Vocabulaire/3 Mots/O/obtenir|obtenir]]
 - [[3 Vocabulaire/3 Mots/O/octobre|octobre]]
 - [[3 Vocabulaire/3 Mots/O/OK|OK]]
 - [[3 Vocabulaire/3 Mots/O/on|on]]

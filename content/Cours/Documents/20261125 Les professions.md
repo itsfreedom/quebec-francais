@@ -1,7 +1,7 @@
 ---
 title: "Les professions"
 type: explication
-source: "Les professions (이링 선생님 프린트) · Les fées du FLE, Les métiers (1)"
+source: "Les professions (선생님 프린트) · Les fées du FLE, Les métiers (1)"
 themes: ["07 Professions"]
 tags: [francisation, cours, explication]
 ---

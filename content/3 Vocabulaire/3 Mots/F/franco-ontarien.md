@@ -23,7 +23,9 @@ forms:
     meaning: "여성형"
     ipa: "fʁɑ̃ko ɔ̃taʁjɛn"
     pron_native: ""
-examples: []
+examples:
+  - text: "Elle est franco-ontarienne."
+    meaning: "그녀는 온타리오의 프랑스어권 사람이에요."
 theme: "Nationalités et langues"
 origin: "base"
 tags: [francisation, word]
@@ -43,6 +45,9 @@ aliases: []
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | franco-ontarienne | [🔊 fʁɑ̃ko ɔ̃taʁjɛn](Media/franco-ontarienne-44166e.m4a) | 여성형 |
+
+## 예문
+- **Elle est franco-ontarienne.** — 그녀는 온타리오의 프랑스어권 사람이에요.
 
 ---
 📂 주제: [[10 Nationalités et langues|Nationalités et langues]] · 🔤 [[3 Vocabulaire/3 Mots/index#F|사전 F]]

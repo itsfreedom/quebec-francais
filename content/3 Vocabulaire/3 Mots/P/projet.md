@@ -19,7 +19,9 @@ meaning_en: "project, plan"
 cognate: "project"
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "J'ai un projet pour l'été."
+    meaning: "여름 계획이 있어요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -34,6 +36,9 @@ un projet [🔊 œ̃ pʁɔʒɛ](Media/un-projet-14b93f.m4a) · les projets [🔊
 2. 계획
 
 **English** · project, plan · ≈ *project* (비슷한 영어 단어)
+
+## 예문
+- **J'ai un projet pour l'été.** — 여름 계획이 있어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

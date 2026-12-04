@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "conjoint de fait / conjointe de fait"
-    meaning: "사실혼 배우자 (결혼식 없이 함께 사는 사람)"
+  - text: "Mon conjoint de fait s'appelle Marc."
+    meaning: "내 사실혼 배우자 이름은 마르크예요."
 theme: "État civil et famille"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ un conjoint [🔊 œ̃ kɔ̃ʒwɛ̃](Media/un-conjoint-bb7722.m4a) · les conjoi
 **English** · spouse, partner
 
 ## 예문
-- **conjoint de fait / conjointe de fait** — 사실혼 배우자 (결혼식 없이 함께 사는 사람)
+- **Mon conjoint de fait s'appelle Marc.** — 내 사실혼 배우자 이름은 마르크예요.
 
 ---
 📂 주제: [[08 État civil et famille|État civil et famille]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

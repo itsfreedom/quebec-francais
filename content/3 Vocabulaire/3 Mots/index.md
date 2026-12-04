@@ -30,6 +30,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[aide|l'aide]] — 도움
 - [[aider]] — 돕다
 - [[aigu]] — (악센트) 테귀 é
+- [[ailleurs]] — 다른 곳에서
 - [[aimer]] — 좋아하다, 사랑하다
 - [[air|l'air]] — 공기, 하늘
 - [[algérien]] — 알제리 사람
@@ -61,6 +62,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[aquarelle|l'aquarelle]] — 수채화
 - [[arabe|l'arabe]] — 아랍어
 - [[argentin]] — 아르헨티나 사람
+- [[arobas|l'arobas]] — 골뱅이 기호 @
 - [[arrêter]] — 그만두다, 멈추다
 - [[arrivée|une arrivée]] — 도착
 - [[arriver]] — 도착하다, 오다
@@ -204,6 +206,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[comme]] — ~처럼, ~듯이
 - [[commencer]] — 시작하다
 - [[comment]] — 어떻게
+- [[commercial]] — 상업의 (a commercial: @)
 - [[communautaire]] — 지역 사회의 (centre communautaire 주민 센터)
 - [[communiquer]] — 소통하다
 - [[comparer]] — 비교하다
@@ -245,6 +248,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[créateur|le créateur]] — 창작자, 디자이너
 - [[cubain]] — 쿠바 사람
 - [[cuisinier|le cuisinier]] — 요리사
+- [[culture|la culture]] — 문화
 - [[cursive|la cursive]] — 필기체, 흘림체
 
 ## D
@@ -450,6 +454,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[haïtien]] — 아이티 사람
 - [[hâte|la hâte]] — 서두름 · avoir hâte de: ~가 몹시 기다려지다
 - [[haut]] — 높은 (à voix haute 큰 소리로)
+- [[hein]] — 응? 뭐? (편한 말)
 - [[heure|l'heure]] — 시간, ~시
 - [[heureux]] — 행복한
 - [[hier]] — 어제
@@ -474,6 +479,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[image|une image]] — 그림, 사진
 - [[immeuble|l'immeuble]] — 건물
 - [[impératif|un impératif]] — 명령형
+- [[impoli]] — 무례한, 예의 없는
 - [[important]] — 중요한
 - [[importer]] — 중요하다 (peu importe ~ 상관없이)
 - [[inclusivement]] — (끝 날짜까지) 포함해서
@@ -529,6 +535,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[le]] — 그 (남성 정관사)
 - [[légalement]] — 법적으로
 - [[lent]] — 느린
+- [[lentement]] — 천천히
 - [[les]] — 그 (복수 정관사)
 - [[lettre|la lettre]] — 글자, 편지
 - [[leur]] — 그들의
@@ -585,6 +592,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[mécanicien|le mécanicien]] — 정비사
 - [[médecin|le médecin]] — 의사
 - [[même]] — 같은, ~ 자신 (Très bien, vous-même ? 잘 지내요, 당신은요?)
+- [[mémo|un mémo]] — 메모, 정리 상자
 - [[mémoire|la mémoire]] — 기억 (aide-mémoire 정리표)
 - [[mémoriser]] — 외우다
 - [[ménage|le ménage]] — 집안 청소 (faire le ménage: 청소하다)
@@ -649,6 +657,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[obligatoire]] — 꼭 해야 하는, 의무인
 - [[observation|une observation]] — 관찰
 - [[observer]] — 관찰하다, 잘 보다
+- [[obtenir]] — 얻다, 받다
 - [[octobre]] — 10월
 - [[OK]] — 좋아요, 알았어요
 - [[on]] — 우리는 (말할 때), 사람들은
@@ -875,6 +884,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[semi-consonne|une semi-consonne]] — 반자음 (반모음)
 - [[sensation|une sensation]] — 느낌, 감각
 - [[séparé]] — 별거 중인
+- [[séparément]] — 따로따로, 하나씩
 - [[sept]] — 7
 - [[septembre]] — 9월
 - [[Serbie|la Serbie]] — 세르비아

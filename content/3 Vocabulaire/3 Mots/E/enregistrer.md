@@ -23,7 +23,9 @@ forms:
     meaning: "녹음하세요"
     ipa: "ɑ̃ʁəʒistʁe"
     pron_native: "엉흐지스트헤"
-examples: []
+examples:
+  - text: "Enregistrez votre voix."
+    meaning: "목소리를 녹음하세요."
 theme: "Consignes"
 origin: "class"
 tags: [francisation, word]
@@ -44,6 +46,9 @@ aliases: []
 | 형태 | 발음 | 뜻 |
 |---|---|---|
 | enregistrez | [🔊 ɑ̃ʁəʒistʁe](Media/enregistrez-cc4312.m4a) | 녹음하세요 |
+
+## 예문
+- **Enregistrez votre voix.** — 목소리를 녹음하세요.
 
 ## 발음 · 쓰임
 명령형 → [[04 Impératif|Impératif]]

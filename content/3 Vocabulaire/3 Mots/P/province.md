@@ -20,8 +20,8 @@ cognate: "province"
 faux_ami: ""
 forms: []
 examples:
-  - text: "Québec (Qc), Ontario (Ont.)"
-    meaning: "주 이름 줄임말"
+  - text: "J'habite dans la province de Québec."
+    meaning: "나는 퀘벡주에 살아요."
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -37,7 +37,7 @@ une province [🔊 yn pʁɔvɛ̃s](Media/une-province-8c89d7.m4a) · les provinc
 **English** · province · ≈ *province* (비슷한 영어 단어)
 
 ## 예문
-- **Québec (Qc), Ontario (Ont.)** — 주 이름 줄임말
+- **J'habite dans la province de Québec.** — 나는 퀘벡주에 살아요.
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

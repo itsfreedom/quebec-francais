@@ -20,8 +20,8 @@ cognate: ""
 faux_ami: ""
 forms: []
 examples:
-  - text: "les renseignements personnels"
-    meaning: "개인 정보"
+  - text: "Écrivez vos renseignements personnels."
+    meaning: "개인 정보를 쓰세요."
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -38,7 +38,7 @@ un renseignement [🔊 œ̃ ʁɑ̃sɛɲmɑ̃](Media/un-renseignement-d3d80e.m4a)
 **English** · information
 
 ## 예문
-- **les renseignements personnels** — 개인 정보
+- **Écrivez vos renseignements personnels.** — 개인 정보를 쓰세요.
 
 ## 발음 · 쓰임
 gn = [ɲ] ([[01 Consonnes|Consonnes]])

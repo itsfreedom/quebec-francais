@@ -19,7 +19,9 @@ meaning_en: "height, size"
 cognate: ""
 faux_ami: ""
 forms: []
-examples: []
+examples:
+  - text: "Quelle est votre taille ?"
+    meaning: "키가 어떻게 되세요?"
 theme: "Corps"
 origin: "base"
 tags: [francisation, word]
@@ -33,6 +35,9 @@ une taille [🔊 yn taj](Media/une-taille-39a61f.m4a) · les tailles [🔊 le ta
 1. 키, 크기
 
 **English** · height, size
+
+## 예문
+- **Quelle est votre taille ?** — 키가 어떻게 되세요?
 
 ---
 📂 주제: [[15 Corps|Corps]] · 🔤 [[3 Vocabulaire/3 Mots/index#T|사전 T]]
