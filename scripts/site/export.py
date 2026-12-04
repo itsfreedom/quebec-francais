@@ -35,7 +35,7 @@ def fix_common(t):
     t=re.sub(r'(\[\[\d{8}_[^\]|]+)_글자(\.pdf)',r'\1\2',t)   # 글자로 다시 만든 PDF도 원래 이름으로 (아래 run())
     return site_audio(t)
 DLG={'01 Se présenter':'03 Se présenter','02 Au secrétariat':'04 Identité','03 Au centre sportif':'04 Identité','00 Dialogues':''}   # Cours 순서가 바뀌면 같이 (theme.py ORDER)
-EXPL=sorted(f[:-3] for f in os.listdir(f'{V}/5 Cours/설명') if f.endswith('.md'))   # 사이트에 올리는 설명 노트 (볼트 5 Cours/설명) — 전부 (2026-12-04 사용자: 올린 걸 보고 고칠게요)
+EXPLP={os.path.basename(f)[:-3]:f for f in glob.glob(f'{V}/5 Cours/설명/**/*.md',recursive=True)}; EXPL=sorted(EXPLP)   # 설명/<선생님>/ 폴더 (2026-12-04)   # 사이트에 올리는 설명 노트 (볼트 5 Cours/설명) — 전부 (2026-12-04 사용자: 올린 걸 보고 고칠게요)
 TEACHER=re.compile(r'(\d{8})_(?:Isabelle|YiLing)_')   # 수업 자료 파일 이름의 선생님 이름
 def run():
     shutil.rmtree(Q,ignore_errors=True); os.makedirs(Q)
@@ -72,7 +72,7 @@ def run():
     # 설명 노트 (볼트 5 Cours/설명, 손으로 쓴 노트) → 사이트 Cours/Documents/ (Documents 표 다음, 2026-12-03): 검토를 마친 것만 EXPL 목록으로 올려요
     expl=[]
     for name in EXPL:
-        p=f'{V}/5 Cours/설명/{name}.md'; t=open(p).read()
+        p=EXPLP[name]; t=open(p).read()
         for a_,b_ in NAME: t=t.replace(a_,b_)
         t=re.sub(r'(?m)^.*\[\[[^\]]*_정답[^\]]*\]\].*\n?','',t)
         for pdf in re.findall(r'\[\[([^\]|]+\.(?:pdf|pptx))',t):   # 수업 자료: 주제 페이지와 같은 Cours/자료/ (글자 PDF가 있으면 그것)
