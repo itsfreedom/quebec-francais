@@ -71,6 +71,27 @@ tags: [francisation, cours, explication]
 | 16 | [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [livreur](<3 Vocabulaire/3 Mots/L/livreur.md#snd-un-livreur-7ea673> "배달원") | [une](<3 Vocabulaire/3 Mots/U/un.md#snd-une-92df19> "un · 1, 한, 하나 (부정관사)") ___ [🔊](Media/un-livreur-7ea673.m4a) |
 | 17 | [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [réalisateur](<3 Vocabulaire/3 Mots/R/réalisateur.md#snd-un-realisateur-fe78e1> "(영화) 감독") | [une](<3 Vocabulaire/3 Mots/U/un.md#snd-une-92df19> "un · 1, 한, 하나 (부정관사)") ___ [🔊](Media/un-realisateur-fe78e1.m4a) |
 
+> [!answer]- 정답
+> 1. steward / [hôte](<3 Vocabulaire/3 Mots/H/hôte.md#snd-l-hote-67f984> "(손님을 맞는) 주인, 호스트")
+> 2. [hôtesse](<3 Vocabulaire/3 Mots/H/hôte.md#snd-hotesse-c37a08> "(손님을 맞는) 주인, 호스트")
+> 3. immobilier
+> 4. agente immobilière
+> 5. caissière
+> 6. ouvrier
+> 7. chercheur
+> 8. pompière
+> 9. [factrice](<3 Vocabulaire/3 Mots/F/facteur.md#snd-factrice-9782ee> "우편집배원")
+> 10. vétérinaire
+> 11. développeur
+> 12. vendeuse
+> 13. chirurgienne
+> 14. comptable
+> 15. [ingénieur](<3 Vocabulaire/3 Mots/I/ingénieur.md#snd-l-ingenieur-2370d6> "엔지니어") / [ingénieure](<3 Vocabulaire/3 Mots/I/ingénieur.md#snd-ingenieure-a5764c> "엔지니어") / [ingénieur](<3 Vocabulaire/3 Mots/I/ingénieur.md#snd-l-ingenieur-2370d6> "엔지니어")(e)
+> 16. [avocat](<3 Vocabulaire/3 Mots/A/avocat.md#snd-l-avocat-121bfe> "변호사")
+> 17. [infirmier](<3 Vocabulaire/3 Mots/I/infirmier.md#snd-l-infirmier-bcaeee> "간호사")
+> 18. livreuse
+> 19. réalisatrice
+
 > [!abstract]- 번역
 > 그림을 보고 남성형 · 여성형 직업 이름을 채우세요. (빈칸은 직접 채워요. 그림은 수업 자료 PDF에 있어요)
 

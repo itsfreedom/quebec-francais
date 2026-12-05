@@ -30,6 +30,11 @@ tags: [francisation, cours, explication]
 
 [Écrivez](<3 Vocabulaire/3 Mots/E/écrire.md#snd-ecrivez-2a1e9b> "écrire · 쓰다") [les](<3 Vocabulaire/3 Mots/L/les.md#snd-les-3f816a> "그 (복수 정관사)") [mots](<3 Vocabulaire/3 Mots/M/mot.md#snd-mots-70d28e> "un mot · 단어, 낱말") [sur](<3 Vocabulaire/3 Mots/S/sur.md#snd-sur-a587b1> "~위에, ~에 대해") [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [thème](<3 Vocabulaire/3 Mots/T/thème.md#snd-theme-585dce> "주제") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [l'](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (모음 앞 정관사 le · la)")[identité](<3 Vocabulaire/3 Mots/I/identité.md#snd-identite-b9c998> "신원, 정체") [dans](<3 Vocabulaire/3 Mots/D/dans.md#snd-dans-ef8691> "~안에, ~에") [les](<3 Vocabulaire/3 Mots/L/les.md#snd-les-3f816a> "그 (복수 정관사)") [bulles](<3 Vocabulaire/3 Mots/B/bulle.md#snd-bulles-40bb8b> "une bulle · 말풍선, 거품") : [mon](<3 Vocabulaire/3 Mots/M/mon.md#snd-mon-197639> "나의 (남성 명사 앞)") [identité](<3 Vocabulaire/3 Mots/I/identité.md#snd-identite-b9c998> "신원, 정체"). [🔊](Media/ecrivez-les-mots-sur-le-theme-de-l-ident-088511.m4a)
 
+✏️ ________
+
+> [!answer]- 예시 답
+> - [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") · [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [prénom](<3 Vocabulaire/3 Mots/P/prénom.md#snd-prenom-d82d2b> "이름 (성을 뺀 이름)") · [l'](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (모음 앞 정관사 le · la)")[âge](<3 Vocabulaire/3 Mots/A/âge.md#snd-age-bfb7c7> "나이") · [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") [nationalité](<3 Vocabulaire/3 Mots/N/nationalité.md#snd-nationalite-17e35e> "국적") · [l'](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (모음 앞 정관사 le · la)")[adresse](<3 Vocabulaire/3 Mots/A/adresse.md#snd-adresse-4bef6b> "주소") · [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") [langue](<3 Vocabulaire/3 Mots/L/langue.md#snd-langue-092d72> "언어") · [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") [date](<3 Vocabulaire/3 Mots/D/date.md#snd-date-5fc732> "날짜") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [naissance](<3 Vocabulaire/3 Mots/N/naissance.md#snd-naissance-d932cb> "출생, 탄생")
+
 **[Capsule](<3 Vocabulaire/3 Mots/C/capsule.md#snd-capsule-271637> "짧은 영상, 짧은 설명 (capsule vidéo)") [grammaticale](<3 Vocabulaire/3 Mots/G/grammatical.md#snd-grammatical-7579cb> "문법의") : [les](<3 Vocabulaire/3 Mots/L/les.md#snd-les-3f816a> "그 (복수 정관사)") [verbes](<3 Vocabulaire/3 Mots/V/verbe.md#snd-un-verbe-42f642> "un verbe · 동사") [avoir](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avoir-f6d928> "가지다, 있다") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [être](<3 Vocabulaire/3 Mots/E/être.md#snd-etre-1e529d> "~이다, 있다")** [🔊](Media/capsule-grammaticale-les-verbes-avoir-et-f5d0c8.m4a)
 
 | Être | Avoir |
@@ -50,16 +55,38 @@ tags: [francisation, cours, explication]
 
 **[Mots](<3 Vocabulaire/3 Mots/M/mot.md#snd-mots-70d28e> "un mot · 단어, 낱말")** : [canadienne](<3 Vocabulaire/3 Mots/C/canadien.md#snd-canadienne-60d8c8> "캐나다 사람, 캐나다의") · Pascale · 45 [ans](<3 Vocabulaire/3 Mots/A/an.md#snd-ans-1298cb> "un an · 해, 살 (나이)") · 22 [rue](<3 Vocabulaire/3 Mots/R/rue.md#snd-rue-a7dc58> "길, 거리") Ste-Catherine · 27 [novembre](<3 Vocabulaire/3 Mots/N/novembre.md#snd-novembre-732cad> "11월") 1974 · Morin · H2T 2V4 · [Montréal](<3 Vocabulaire/3 Mots/M/Montréal.md#snd-montreal-e1dfd1> "몬트리올 (도시)") [🔊](Media/canadienne-pascale-45-ans-22-rue-sainte--8e270b.m4a)
 
-| Fiche |
-| --- |
-| [Nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") [🔊](Media/nom-aee37c.m4a) |
-| [Prénom](<3 Vocabulaire/3 Mots/P/prénom.md#snd-prenom-d82d2b> "이름 (성을 뺀 이름)") [🔊](Media/prenom-d82d2b.m4a) |
-| [Nationalité](<3 Vocabulaire/3 Mots/N/nationalité.md#snd-nationalite-17e35e> "국적") [🔊](Media/nationalite-17e35e.m4a) |
-| [Adresse](<3 Vocabulaire/3 Mots/A/adresse.md#snd-adresse-4bef6b> "주소") [🔊](Media/adresse-4bef6b.m4a) |
-| [Code postal](<3 Vocabulaire/3 Mots/C/code postal.md#snd-un-code-postal-cc1d22> "우편번호") [🔊](Media/un-code-postal-cc1d22.m4a) |
-| [Âge](<3 Vocabulaire/3 Mots/A/âge.md#snd-age-bfb7c7> "나이") [🔊](Media/age-bfb7c7.m4a) |
-| [Date](<3 Vocabulaire/3 Mots/D/date.md#snd-date-5fc732> "날짜") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [naissance](<3 Vocabulaire/3 Mots/N/naissance.md#snd-naissance-d932cb> "출생, 탄생") [🔊](Media/date-de-naissance-603a1a.m4a) |
-| [Ville](<3 Vocabulaire/3 Mots/V/ville.md#snd-ville-2e8bb9> "도시") [🔊](Media/ville-2e8bb9.m4a) |
+| Fiche | Pascale | Moi |
+| --- |---|---|
+| [Nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") [🔊](Media/nom-aee37c.m4a) | ___ | ________ |
+| [Prénom](<3 Vocabulaire/3 Mots/P/prénom.md#snd-prenom-d82d2b> "이름 (성을 뺀 이름)") [🔊](Media/prenom-d82d2b.m4a) | ___ | ________ |
+| [Nationalité](<3 Vocabulaire/3 Mots/N/nationalité.md#snd-nationalite-17e35e> "국적") [🔊](Media/nationalite-17e35e.m4a) | ___ | ________ |
+| [Adresse](<3 Vocabulaire/3 Mots/A/adresse.md#snd-adresse-4bef6b> "주소") [🔊](Media/adresse-4bef6b.m4a) | ___ | ________ |
+| [Code postal](<3 Vocabulaire/3 Mots/C/code postal.md#snd-un-code-postal-cc1d22> "우편번호") [🔊](Media/un-code-postal-cc1d22.m4a) | ___ | ________ |
+| [Âge](<3 Vocabulaire/3 Mots/A/âge.md#snd-age-bfb7c7> "나이") [🔊](Media/age-bfb7c7.m4a) | ___ | ________ |
+| [Date](<3 Vocabulaire/3 Mots/D/date.md#snd-date-5fc732> "날짜") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [naissance](<3 Vocabulaire/3 Mots/N/naissance.md#snd-naissance-d932cb> "출생, 탄생") [🔊](Media/date-de-naissance-603a1a.m4a) | ___ | ________ |
+| [Ville](<3 Vocabulaire/3 Mots/V/ville.md#snd-ville-2e8bb9> "도시") [🔊](Media/ville-2e8bb9.m4a) | ___ | ________ |
+
+> [!answer]- 정답 (Pascale)
+> 1. Morin
+> 2. Pascale
+> 3. [canadienne](<3 Vocabulaire/3 Mots/C/canadien.md#snd-canadienne-60d8c8> "캐나다 사람, 캐나다의")
+> 4. 22 [rue](<3 Vocabulaire/3 Mots/R/rue.md#snd-rue-a7dc58> "길, 거리") Ste-Catherine / 22 [rue](<3 Vocabulaire/3 Mots/R/rue.md#snd-rue-a7dc58> "길, 거리") Sainte-Catherine
+> 5. H2T 2V4
+> 6. 45 [ans](<3 Vocabulaire/3 Mots/A/an.md#snd-ans-1298cb> "un an · 해, 살 (나이)")
+> 7. 27 [novembre](<3 Vocabulaire/3 Mots/N/novembre.md#snd-novembre-732cad> "11월") 1974 / [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") 27 [novembre](<3 Vocabulaire/3 Mots/N/novembre.md#snd-novembre-732cad> "11월") 1974 / 1974-11-27
+> 8. [Montréal](<3 Vocabulaire/3 Mots/M/Montréal.md#snd-montreal-e1dfd1> "몬트리올 (도시)")
+
+> [!answer]- 예시 답 (Moi)
+> |  | Moi |
+> |---|---|
+> | [Nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") | Martin |
+> | [Prénom](<3 Vocabulaire/3 Mots/P/prénom.md#snd-prenom-d82d2b> "이름 (성을 뺀 이름)") | Paul |
+> | [Nationalité](<3 Vocabulaire/3 Mots/N/nationalité.md#snd-nationalite-17e35e> "국적") | [canadien](<3 Vocabulaire/3 Mots/C/canadien.md#snd-canadien-0e2c27> "캐나다 사람, 캐나다의") |
+> | [Adresse](<3 Vocabulaire/3 Mots/A/adresse.md#snd-adresse-4bef6b> "주소") | 100, [rue](<3 Vocabulaire/3 Mots/R/rue.md#snd-rue-a7dc58> "길, 거리") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") [Paix](<3 Vocabulaire/3 Mots/P/paix.md#snd-une-paix-346edf> "평화") |
+> | [Code postal](<3 Vocabulaire/3 Mots/C/code postal.md#snd-un-code-postal-cc1d22> "우편번호") | H2X 1Y4 |
+> | [Âge](<3 Vocabulaire/3 Mots/A/âge.md#snd-age-bfb7c7> "나이") | 40 [ans](<3 Vocabulaire/3 Mots/A/an.md#snd-ans-1298cb> "un an · 해, 살 (나이)") |
+> | [Date](<3 Vocabulaire/3 Mots/D/date.md#snd-date-5fc732> "날짜") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [naissance](<3 Vocabulaire/3 Mots/N/naissance.md#snd-naissance-d932cb> "출생, 탄생") | 12 [mars](<3 Vocabulaire/3 Mots/M/mars.md#snd-mars-68834f> "3월") 1985 |
+> | [Ville](<3 Vocabulaire/3 Mots/V/ville.md#snd-ville-2e8bb9> "도시") | [Montréal](<3 Vocabulaire/3 Mots/M/Montréal.md#snd-montreal-e1dfd1> "몬트리올 (도시)") |
 
 [Complétez](<3 Vocabulaire/3 Mots/C/compléter.md#snd-completez-338dae> "compléter · 채우다, 완성하다") [votre](<3 Vocabulaire/3 Mots/V/votre.md#snd-votre-8982fd> "당신의") [fiche](<3 Vocabulaire/3 Mots/F/fiche.md#snd-fiche-37178f> "카드, 서식") [d'](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "de · ~에서 (출신), ~의")[identité](<3 Vocabulaire/3 Mots/I/identité.md#snd-identite-b9c998> "신원, 정체") [personnelle](<3 Vocabulaire/3 Mots/P/personnel.md#snd-personnelle-2dddff> "개인의") : [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름"), [prénom](<3 Vocabulaire/3 Mots/P/prénom.md#snd-prenom-d82d2b> "이름 (성을 뺀 이름)"), [date](<3 Vocabulaire/3 Mots/D/date.md#snd-date-5fc732> "날짜") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [naissance](<3 Vocabulaire/3 Mots/N/naissance.md#snd-naissance-d932cb> "출생, 탄생"), [nationalité](<3 Vocabulaire/3 Mots/N/nationalité.md#snd-nationalite-17e35e> "국적"), [adresse](<3 Vocabulaire/3 Mots/A/adresse.md#snd-adresse-4bef6b> "주소"), [code postal](<3 Vocabulaire/3 Mots/C/code postal.md#snd-un-code-postal-cc1d22> "우편번호"), [ville](<3 Vocabulaire/3 Mots/V/ville.md#snd-ville-2e8bb9> "도시"), [pays](<3 Vocabulaire/3 Mots/P/pays.md#snd-pays-97a6d7> "나라"), [langue](<3 Vocabulaire/3 Mots/L/langue.md#snd-langue-092d72> "언어"). [🔊](Media/completez-votre-fiche-d-identite-personn-6d802e.m4a)
 
@@ -78,6 +105,28 @@ tags: [francisation, cours, explication]
 | 3. ___ [Libanais](<3 Vocabulaire/3 Mots/L/libanais.md#snd-libanais-d5c054> "레바논 사람"). | 3. ___ [professeur](<3 Vocabulaire/3 Mots/P/professeur.md#snd-professeur-a1c3fb> "선생님, 교수"). | 3. ___ [soif](<3 Vocabulaire/3 Mots/S/soif.md#snd-soif-7d4fc7> "목마름"). | 3. ___ [ingénieur](<3 Vocabulaire/3 Mots/I/ingénieur.md#snd-l-ingenieur-2370d6> "엔지니어"). |
 | 4. ___ [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [crayon](<3 Vocabulaire/3 Mots/C/crayon.md#snd-un-crayon-2b77b7> "연필"). | 4. ___ [faim](<3 Vocabulaire/3 Mots/F/faim.md#snd-faim-23b2dd> "배고픔"). | 4. ___ [une](<3 Vocabulaire/3 Mots/U/un.md#snd-une-92df19> "un · 1, 한, 하나 (부정관사)") [belle](<3 Vocabulaire/3 Mots/B/beau.md#snd-belle-3feb2d> "아름다운, 멋진") [maison](<3 Vocabulaire/3 Mots/M/maison.md#snd-maison-1f2e01> "집"). | 4. ___ [quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [âge](<3 Vocabulaire/3 Mots/A/âge.md#snd-age-bfb7c7> "나이") ? |
 | 5. ___ [peur](<3 Vocabulaire/3 Mots/P/peur.md#snd-la-peur-2ea03d> "두려움"). | 5. ___ [deux](<3 Vocabulaire/3 Mots/D/deux.md#snd-deux-f83815> "2") [filles](<3 Vocabulaire/3 Mots/F/fille.md#snd-filles-d3b71f> "une fille · 딸, 소녀"). | 5. ___ [froid](<3 Vocabulaire/3 Mots/F/froid.md#snd-le-froid-d9bdf9> "추위"). | 5. ___ [une](<3 Vocabulaire/3 Mots/U/un.md#snd-une-92df19> "un · 1, 한, 하나 (부정관사)") [auto](<3 Vocabulaire/3 Mots/A/auto.md#snd-l-auto-e473b1> "자동차"). |
+
+> [!answer]- 정답
+> 1. [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") / [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다")
+> 2. [Il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") [a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다") / [a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다")
+> 3. [Tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") [es](<3 Vocabulaire/3 Mots/E/être.md#snd-es-12470f> "être · ~이다, 있다") / [es](<3 Vocabulaire/3 Mots/E/être.md#snd-es-12470f> "être · ~이다, 있다")
+> 4. [Vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") [avez](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avez-b9f28d> "avoir · 가지다, 있다") / [avez](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avez-b9f28d> "avoir · 가지다, 있다")
+> 5. [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") / [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다")
+> 6. [Il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") [a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다") / [a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다")
+> 7. [Tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") [as](<3 Vocabulaire/3 Mots/A/avoir.md#snd-as-f970e2> "avoir · 가지다, 있다") / [as](<3 Vocabulaire/3 Mots/A/avoir.md#snd-as-f970e2> "avoir · 가지다, 있다")
+> 8. [Vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") [avez](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avez-b9f28d> "avoir · 가지다, 있다") / [avez](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avez-b9f28d> "avoir · 가지다, 있다")
+> 9. [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") / [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다")
+> 10. [Il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") / [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다")
+> 11. [Tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") [as](<3 Vocabulaire/3 Mots/A/avoir.md#snd-as-f970e2> "avoir · 가지다, 있다") / [as](<3 Vocabulaire/3 Mots/A/avoir.md#snd-as-f970e2> "avoir · 가지다, 있다")
+> 12. [Vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") [êtes](<3 Vocabulaire/3 Mots/E/être.md#snd-etes-89ffef> "être · ~이다, 있다") / [êtes](<3 Vocabulaire/3 Mots/E/être.md#snd-etes-89ffef> "être · ~이다, 있다")
+> 13. [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") / [ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다")
+> 14. [Il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") [a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다") / [a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다")
+> 15. [Tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") [as](<3 Vocabulaire/3 Mots/A/avoir.md#snd-as-f970e2> "avoir · 가지다, 있다") / [as](<3 Vocabulaire/3 Mots/A/avoir.md#snd-as-f970e2> "avoir · 가지다, 있다")
+> 16. [Vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") [avez](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avez-b9f28d> "avoir · 가지다, 있다") / [avez](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avez-b9f28d> "avoir · 가지다, 있다")
+> 17. [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") / [ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다")
+> 18. [Il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") [a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다") / [a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다")
+> 19. [Tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") [as](<3 Vocabulaire/3 Mots/A/avoir.md#snd-as-f970e2> "avoir · 가지다, 있다") / [as](<3 Vocabulaire/3 Mots/A/avoir.md#snd-as-f970e2> "avoir · 가지다, 있다")
+> 20. [Vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") [avez](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avez-b9f28d> "avoir · 가지다, 있다") / [avez](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avez-b9f28d> "avoir · 가지다, 있다")
 
 > [!abstract]- 번역
 > 알맞은 동사(현재형)를 고르세요: [être](<3 Vocabulaire/3 Mots/E/être.md#snd-etre-1e529d> "~이다, 있다") 또는 [avoir](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avoir-f6d928> "가지다, 있다")? (빈칸은 직접 채워요)
@@ -104,7 +153,10 @@ tags: [francisation, cours, explication]
 | 1000 | [mille](<3 Vocabulaire/3 Mots/M/mille.md#snd-mille-cd827c> "1000") [🔊](Media/mille-cd827c.m4a) | 2000 | [deux](<3 Vocabulaire/3 Mots/D/deux.md#snd-deux-f83815> "2")-[mille](<3 Vocabulaire/3 Mots/M/mille.md#snd-mille-cd827c> "1000") [🔊](Media/deux-mille-ee56c3.m4a) | 3000 | [trois](<3 Vocabulaire/3 Mots/T/trois.md#snd-trois-df8091> "3")-[mille](<3 Vocabulaire/3 Mots/M/mille.md#snd-mille-cd827c> "1000") [🔊](Media/trois-mille-3a67c1.m4a) |
 | 10 000 | [dix](<3 Vocabulaire/3 Mots/D/dix.md#snd-dix-569c81> "10")-[mille](<3 Vocabulaire/3 Mots/M/mille.md#snd-mille-cd827c> "1000") [🔊](Media/dix-mille-b38770.m4a) | 100 000 | [cent](<3 Vocabulaire/3 Mots/C/cent.md#snd-cent-2d95b1> "100")-[mille](<3 Vocabulaire/3 Mots/M/mille.md#snd-mille-cd827c> "1000") [🔊](Media/cent-mille-770300.m4a) | 100 000 000 | [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [million](<3 Vocabulaire/3 Mots/M/million.md#snd-million-bafd00> "1 000 000") [🔊](Media/un-million-878f4a.m4a) |
 
-[Quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [votre](<3 Vocabulaire/3 Mots/V/votre.md#snd-votre-8982fd> "당신의") [âge](<3 Vocabulaire/3 Mots/A/âge.md#snd-age-bfb7c7> "나이") ? [🔊](Media/quel-est-votre-age-2f74b5.m4a)
+[Quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [votre](<3 Vocabulaire/3 Mots/V/votre.md#snd-votre-8982fd> "당신의") [âge](<3 Vocabulaire/3 Mots/A/âge.md#snd-age-bfb7c7> "나이") ? [🔊](Media/quel-est-votre-age-2f74b5.m4a) ________
+
+> [!answer]- 예시 답
+> - [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") 40 [ans](<3 Vocabulaire/3 Mots/A/an.md#snd-ans-1298cb> "un an · 해, 살 (나이)").
 
 > [!abstract]- 번역
 > 숫자를 듣고 큰 소리로 따라 하세요. · 나이가 몇이에요?
@@ -133,21 +185,33 @@ tags: [francisation, cours, explication]
 
 **[Mots](<3 Vocabulaire/3 Mots/M/mot.md#snd-mots-70d28e> "un mot · 단어, 낱말")** : [citoyenneté](<3 Vocabulaire/3 Mots/C/citoyenneté.md#snd-citoyennete-f9d39b> "시민권") · [numéro](<3 Vocabulaire/3 Mots/N/numéro.md#snd-numero-391d87> "번호") · [sont](<3 Vocabulaire/3 Mots/E/être.md#snd-sont-2a9d03> "être · ~이다, 있다") · [avez](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avez-b9f28d> "avoir · 가지다, 있다") · [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") · [adresse](<3 Vocabulaire/3 Mots/A/adresse.md#snd-adresse-4bef6b> "주소") · [arabe](<3 Vocabulaire/3 Mots/A/arabe.md#snd-arabe-f33569> "아랍어") · [ingénieure](<3 Vocabulaire/3 Mots/I/ingénieur.md#snd-ingenieure-a5764c> "엔지니어") · [a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다") · [français](<3 Vocabulaire/3 Mots/F/français.md#snd-francais-616e89> "프랑스어, 프랑스의") [🔊](Media/citoyennete-numero-sont-avez-suis-adress-2626a0.m4a)
 
-1. [Il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") ___. [🔊](Media/1-il-est-8cbb43.m4a)
-2. [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") ___ [canadienne](<3 Vocabulaire/3 Mots/C/canadien.md#snd-canadienne-60d8c8> "캐나다 사람, 캐나다의"). [🔊](Media/2-j-ai-la-canadienne-8df2a5.m4a)
-3. [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [parle](<3 Vocabulaire/3 Mots/P/parler.md#snd-parle-dd0c3a> "parler · 말하다") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [peu](<3 Vocabulaire/3 Mots/P/peu.md#snd-peu-a9539d> "조금, 별로") ___. [🔊](Media/3-je-parle-un-peu-0c55b5.m4a)
-4. [Trois](<3 Vocabulaire/3 Mots/T/trois.md#snd-trois-df8091> "3") [étudiantes](<3 Vocabulaire/3 Mots/E/étudiant.md#snd-l-etudiant-c2d9e8> "un(e) étudiant(e) · 학생 (대학생)") ___ [célibataires](<3 Vocabulaire/3 Mots/C/célibataire.md#snd-celibataire-f1bc64> "célibataire · 미혼의, 싱글"). [🔊](Media/4-trois-etudiantes-celibataires-43b08b.m4a)
-5. [Ma](<3 Vocabulaire/3 Mots/M/mon.md#snd-ma-b74df3> "나의 (남성 명사 앞)") [femme](<3 Vocabulaire/3 Mots/F/femme.md#snd-femme-9c2918> "여자, 아내") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") ___. [🔊](Media/5-ma-femme-est-a0d5cd.m4a)
-6. [Mon](<3 Vocabulaire/3 Mots/M/mon.md#snd-mon-197639> "나의 (남성 명사 앞)") ___ [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [téléphone](<3 Vocabulaire/3 Mots/T/téléphone.md#snd-telephone-210a95> "전화") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") (514) 687-4682. [🔊](Media/6-mon-de-telephone-est-le-514-687-4682-33bc67.m4a)
-7. [Vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") ___ [des](<3 Vocabulaire/3 Mots/D/de.md#snd-des-0ecee7> "de · ~에서 (출신), ~의") [enfants](<3 Vocabulaire/3 Mots/E/enfant.md#snd-enfants-e28501> "un/une enfant · 아이, 자녀") ? [🔊](Media/7-vous-des-enfants-217386.m4a)
-8. [Quelle](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quelle-0cd04b> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [votre](<3 Vocabulaire/3 Mots/V/votre.md#snd-votre-8982fd> "당신의") ___ ? [🔊](Media/8-quelle-est-votre-3cfd23.m4a)
-9. [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") ___ [professeure](<3 Vocabulaire/3 Mots/P/professeur.md#snd-professeure-6c1c1e> "선생님, 교수"). [🔊](Media/9-je-professeure-c94b29.m4a)
-10. [On](<3 Vocabulaire/3 Mots/O/on.md#snd-on-ed2b5c> "우리는 (말할 때), 사람들은") ___ [deux](<3 Vocabulaire/3 Mots/D/deux.md#snd-deux-f83815> "2") [filles](<3 Vocabulaire/3 Mots/F/fille.md#snd-filles-d3b71f> "une fille · 딸, 소녀"). [🔊](Media/10-on-deux-filles-441054.m4a)
+1. [Il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") \_\_\_. [🔊](Media/1-il-est-8cbb43.m4a)
+2. [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") \_\_\_ [canadienne](<3 Vocabulaire/3 Mots/C/canadien.md#snd-canadienne-60d8c8> "캐나다 사람, 캐나다의"). [🔊](Media/2-j-ai-la-canadienne-8df2a5.m4a)
+3. [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [parle](<3 Vocabulaire/3 Mots/P/parler.md#snd-parle-dd0c3a> "parler · 말하다") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [peu](<3 Vocabulaire/3 Mots/P/peu.md#snd-peu-a9539d> "조금, 별로") \_\_\_. [🔊](Media/3-je-parle-un-peu-0c55b5.m4a)
+4. [Trois](<3 Vocabulaire/3 Mots/T/trois.md#snd-trois-df8091> "3") [étudiantes](<3 Vocabulaire/3 Mots/E/étudiant.md#snd-l-etudiant-c2d9e8> "un(e) étudiant(e) · 학생 (대학생)") \_\_\_ [célibataires](<3 Vocabulaire/3 Mots/C/célibataire.md#snd-celibataire-f1bc64> "célibataire · 미혼의, 싱글"). [🔊](Media/4-trois-etudiantes-celibataires-43b08b.m4a)
+5. [Ma](<3 Vocabulaire/3 Mots/M/mon.md#snd-ma-b74df3> "나의 (남성 명사 앞)") [femme](<3 Vocabulaire/3 Mots/F/femme.md#snd-femme-9c2918> "여자, 아내") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") \_\_\_. [🔊](Media/5-ma-femme-est-a0d5cd.m4a)
+6. [Mon](<3 Vocabulaire/3 Mots/M/mon.md#snd-mon-197639> "나의 (남성 명사 앞)") \_\_\_ [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [téléphone](<3 Vocabulaire/3 Mots/T/téléphone.md#snd-telephone-210a95> "전화") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") (514) 687-4682. [🔊](Media/6-mon-de-telephone-est-le-514-687-4682-33bc67.m4a)
+7. [Vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") \_\_\_ [des](<3 Vocabulaire/3 Mots/D/de.md#snd-des-0ecee7> "de · ~에서 (출신), ~의") [enfants](<3 Vocabulaire/3 Mots/E/enfant.md#snd-enfants-e28501> "un/une enfant · 아이, 자녀") ? [🔊](Media/7-vous-des-enfants-217386.m4a)
+8. [Quelle](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quelle-0cd04b> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [votre](<3 Vocabulaire/3 Mots/V/votre.md#snd-votre-8982fd> "당신의") \_\_\_ ? [🔊](Media/8-quelle-est-votre-3cfd23.m4a)
+9. [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") \_\_\_ [professeure](<3 Vocabulaire/3 Mots/P/professeur.md#snd-professeure-6c1c1e> "선생님, 교수"). [🔊](Media/9-je-professeure-c94b29.m4a)
+10. [On](<3 Vocabulaire/3 Mots/O/on.md#snd-on-ed2b5c> "우리는 (말할 때), 사람들은") \_\_\_ [deux](<3 Vocabulaire/3 Mots/D/deux.md#snd-deux-f83815> "2") [filles](<3 Vocabulaire/3 Mots/F/fille.md#snd-filles-d3b71f> "une fille · 딸, 소녀"). [🔊](Media/10-on-deux-filles-441054.m4a)
+
+> [!answer]- 정답
+> 1. [français](<3 Vocabulaire/3 Mots/F/français.md#snd-francais-616e89> "프랑스어, 프랑스의") / [arabe](<3 Vocabulaire/3 Mots/A/arabe.md#snd-arabe-f33569> "아랍어")
+> 2. [citoyenneté](<3 Vocabulaire/3 Mots/C/citoyenneté.md#snd-citoyennete-f9d39b> "시민권")
+> 3. [arabe](<3 Vocabulaire/3 Mots/A/arabe.md#snd-arabe-f33569> "아랍어") / [français](<3 Vocabulaire/3 Mots/F/français.md#snd-francais-616e89> "프랑스어, 프랑스의")
+> 4. [sont](<3 Vocabulaire/3 Mots/E/être.md#snd-sont-2a9d03> "être · ~이다, 있다")
+> 5. [ingénieure](<3 Vocabulaire/3 Mots/I/ingénieur.md#snd-ingenieure-a5764c> "엔지니어")
+> 6. [numéro](<3 Vocabulaire/3 Mots/N/numéro.md#snd-numero-391d87> "번호")
+> 7. [avez](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avez-b9f28d> "avoir · 가지다, 있다")
+> 8. [adresse](<3 Vocabulaire/3 Mots/A/adresse.md#snd-adresse-4bef6b> "주소")
+> 9. [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다")
+> 10. [a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다")
 
 > [!abstract]- 번역
 > 주어진 단어로 문장을 완성하세요. (빈칸은 직접 채워요)
-> 1. 그는 ___예요. 2. 나는 캐나다 ___이 있어요. 3. 나는 ___를 조금 해요. 4. 여학생 세 명은 미혼___. 5. 내 아내는 ___예요.
-> 6. 내 전화 ___는 (514) 687-4682예요. 7. 자녀가 ___? 8. ___가 뭐예요? 9. 나는 선생님___. 10. 우리는 딸이 둘 ___.
+> 1. 그는 \_\_\_예요. 2. 나는 캐나다 \_\_\_이 있어요. 3. 나는 \_\_\_를 조금 해요. 4. 여학생 세 명은 미혼\_\_\_. 5. 내 아내는 \_\_\_예요.
+> 6. 내 전화 \_\_\_는 (514) 687-4682예요. 7. 자녀가 \_\_\_? 8. \_\_\_가 뭐예요? 9. 나는 선생님\_\_\_. 10. 우리는 딸이 둘 \_\_\_.
 
 ## Le dialogue formel et informel
 
