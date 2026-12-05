@@ -202,11 +202,3 @@ tags: [francisation, cours]
 > | 단어 | 뜻 |
 > | --- | --- |
 > | [[cocher]] [🔊](Media/cocher-e97181.m4a) | 체크 표시하다 (✓) |
-
-## 문법
-
-> [!info]- 국적 형용사
-> ![[01 Nationalités]]
-
-> [!info]- 나라와 전치사
-> ![[01 Pays et prépositions]]

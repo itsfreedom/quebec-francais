@@ -19,6 +19,7 @@ aliases: [수업 용어]
 | [[apprenant\|un(e) apprenant(e)]] [🔊](Media/un-apprenant-d40069.m4a) | 배우는 사람, 학습자 |
 | [[aquarelle\|l'aquarelle]] (f.) [🔊](Media/l-aquarelle-96f3bc.m4a) | 수채화 |
 | [[article\|un article]] [🔊](Media/un-article-3f52f4.m4a) | 관사, 기사 · *article* |
+| [[attachée]] [🔊](Media/attachee-88bddf.m4a) | 필기체 (글자를 이어 쓴) |
 | [[audio]] [🔊](Media/audio-a5ca0b.m4a) | 소리의, 오디오 · *audio* |
 | [[bac\|un bac]] [🔊](Media/un-bac-f7672f.m4a) | 🍁 학사 과정 (대학) |
 | [[base\|une base]] [🔊](Media/une-base-5fdd23.m4a) | 기초, 바탕 · *base* |
@@ -37,7 +38,6 @@ aliases: [수업 용어]
 | [[correspondance\|une correspondance]] [🔊](Media/une-correspondance-0610f7.m4a) | 대응, 연결 (교재 쪽 안내) · *correspondence* |
 | [[cours\|un cours]] [🔊](Media/un-cours-031b13.m4a) | 수업, 강의 |
 | [[culture\|une culture]] [🔊](Media/une-culture-8ae427.m4a) | 문화 |
-| [[cursive\|une cursive]] [🔊](Media/une-cursive-49abef.m4a) | 필기체, 흘림체 · *cursive* |
 | [[débutant\|un(e) débutant(e)]] [🔊](Media/un-debutant-1f44d3.m4a) | 초보자 |
 | [[défi\|un défi]] [🔊](Media/un-defi-9f9819.m4a) | 도전 |
 | [[description\|une description]] [🔊](Media/une-description-0dd056.m4a) | 묘사, 설명 · *description* |

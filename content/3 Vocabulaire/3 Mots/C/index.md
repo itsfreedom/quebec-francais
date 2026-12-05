@@ -113,7 +113,6 @@ title: "C"
 - [[3 Vocabulaire/3 Mots/C/cubain|cubain]]
 - [[3 Vocabulaire/3 Mots/C/cuisinier|cuisinier]]
 - [[3 Vocabulaire/3 Mots/C/culture|culture]]
-- [[3 Vocabulaire/3 Mots/C/cursive|cursive]]
 - [[3 Vocabulaire/3 Mots/C/cédille|cédille]]
 - [[3 Vocabulaire/3 Mots/C/célibataire|célibataire]]
 - [[3 Vocabulaire/3 Mots/C/célébrant|célébrant]]

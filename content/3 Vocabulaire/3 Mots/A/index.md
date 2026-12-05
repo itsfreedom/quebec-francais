@@ -62,6 +62,7 @@ title: "A"
 - [[3 Vocabulaire/3 Mots/A/artiste|artiste]]
 - [[3 Vocabulaire/3 Mots/A/ascenseur|ascenseur]]
 - [[3 Vocabulaire/3 Mots/A/associer|associer]]
+- [[3 Vocabulaire/3 Mots/A/attachée|attachée]]
 - [[3 Vocabulaire/3 Mots/A/attendre|attendre]]
 - [[3 Vocabulaire/3 Mots/A/attention|attention]]
 - [[3 Vocabulaire/3 Mots/A/au moins|au moins]]

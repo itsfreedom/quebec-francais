@@ -9,13 +9,13 @@ tags: [francisation, cours, explication]
 
 ## 핵심 정리
 
-- 26글자 = 자음 20개 + 모음 6개 ([a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다"), e, i, o, u, [y](<3 Vocabulaire/3 Mots/Y/y.md#snd-y-415290> "거기에, 그것에 (Allons-y ! 가자!)")) · 모양은 세 가지: **[majuscule](<3 Vocabulaire/3 Mots/M/majuscule.md#snd-une-majuscule-d805e9> "대문자")** ([A](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다")) · **[minuscule](<3 Vocabulaire/3 Mots/M/minuscule.md#snd-une-minuscule-783ab5> "소문자")** ([a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다")) · **[cursive](<3 Vocabulaire/3 Mots/C/cursive.md#snd-une-cursive-49abef> "필기체, 흘림체")** (*[a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다")*)
+- 26글자 = 자음 20개 + 모음 6개 ([a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다"), e, i, o, u, [y](<3 Vocabulaire/3 Mots/Y/y.md#snd-y-415290> "거기에, 그것에 (Allons-y ! 가자!)")) · 모양은 세 가지: **[majuscule](<3 Vocabulaire/3 Mots/M/majuscule.md#snd-une-majuscule-d805e9> "대문자")** ([A](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다")) · **[minuscule](<3 Vocabulaire/3 Mots/M/minuscule.md#snd-une-minuscule-783ab5> "소문자")** ([a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다")) · **[attachée](<3 Vocabulaire/3 Mots/A/attachée.md#snd-attachee-88bddf> "필기체 (글자를 이어 쓴)")** (*[a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다")*)
 - 글자 이름 안에 모음 소리가 하나씩 들어 있어요. 예: **K** [🔊](Media/k-a5f3c6.m4a)
 
 ## Les lettres de l'alphabet (p. 8)
 [a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다")
 
-| Majuscule | Minuscule | Cursive | Majuscule | Minuscule | Cursive |
+| Majuscule | Minuscule | Attachée | Majuscule | Minuscule | Attachée |
 | --- | --- | --- | --- | --- | --- |
 | **A** | a | *a* [🔊](Media/a-7fc562.m4a) | **N** | n | *n* [🔊](Media/n-8d9c30.m4a) |
 | **B** | b | *b* [🔊](Media/b-9d5ed6.m4a) | **O** | o | *o* [🔊](Media/o-f18621.m4a) |
@@ -33,6 +33,11 @@ tags: [francisation, cours, explication]
 
 > [!abstract]- 번역
 > 알파벳 글자: 대문자 · 소문자 · 필기체
+
+## Les accents · 악센트
+
+![[02 Accents]]
+
 %%%%
 ## Classez les consonnes selon leur prononciation (p. 9)
 
@@ -65,7 +70,7 @@ tags: [francisation, cours, explication]
 > | [[lettre\|une lettre]] [🔊](Media/une-lettre-708d48.m4a) | 글자, 편지 · *letter* |
 > | [[majuscule\|une majuscule]] [🔊](Media/une-majuscule-d805e9.m4a) | 대문자 |
 > | [[minuscule\|une minuscule]] [🔊](Media/une-minuscule-783ab5.m4a) | 소문자 |
-> | [[cursive\|une cursive]] [🔊](Media/une-cursive-49abef.m4a) | 필기체, 흘림체 · *cursive* |
+> | [[attachée]] [🔊](Media/attachee-88bddf.m4a) | 필기체 (글자를 이어 쓴) |
 > | [[consonne\|une consonne]] [🔊](Media/une-consonne-74f671.m4a) | 자음 · *consonant* |
 > | [[voyelle\|une voyelle]] [🔊](Media/une-voyelle-02bdef.m4a) | 모음 · *vowel* |
 > | [[prononciation\|la prononciation]] [🔊](Media/la-prononciation-86e549.m4a) | 발음 · *pronunciation* |
@@ -81,6 +86,3 @@ tags: [francisation, cours, explication]
 
 > [!tip] É · È 줄
 > 글자 위의 표시([accent](<3 Vocabulaire/3 Mots/A/accent.md#snd-accent-727b79> "(글자 위) 악센트 표시 (é è ê), 말투, 억양 (accent québécois)"))가 소리를 바꿔요: É [e] · È [ɛ]
-
-> [!info]- 악센트 ([Accents](<3 Vocabulaire/3 Mots/A/accent.md#snd-un-accent-cfc0da> "un accent · (글자 위) 악센트 표시 (é è ê), 말투, 억양 (accent québécois)"))
-> ![[02 Accents]]

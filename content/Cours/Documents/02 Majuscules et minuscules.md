@@ -17,7 +17,7 @@ tags: [francisation, cours, explication]
 
 [Associez](<3 Vocabulaire/3 Mots/A/associer.md#snd-associez-a0615c> "associer · 연결하다, 짝짓다") [à](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [l'](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (모음 앞 정관사 le · la)")[aide](<3 Vocabulaire/3 Mots/A/aide.md#snd-aide-87a4f8> "도움") [d'](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "de · ~에서 (출신), ~의")[une](<3 Vocabulaire/3 Mots/U/un.md#snd-une-92df19> "un · 1, 한, 하나 (부정관사)") [flèche](<3 Vocabulaire/3 Mots/F/flèche.md#snd-fleche-baaf2c> "화살표") [les](<3 Vocabulaire/3 Mots/L/les.md#snd-les-3f816a> "그 (복수 정관사)") [mots](<3 Vocabulaire/3 Mots/M/mot.md#snd-mots-70d28e> "un mot · 단어, 낱말") [identiques](<3 Vocabulaire/3 Mots/I/identique.md#snd-identiques-428102> "identique · 똑같은"). [🔊](Media/associez-a-l-aide-d-une-fleche-les-mots--c5bab7.m4a)
 
-| Majuscules | Minuscules | Cursive |
+| Majuscules | Minuscules | Attachée |
 | --- | --- | --- |
 | [MERCREDI](<3 Vocabulaire/3 Mots/M/mercredi.md#snd-mercredi-91ceae> "수요일") [🔊](Media/mercredi-91ceae.m4a) | [jeudi](<3 Vocabulaire/3 Mots/J/jeudi.md#snd-jeudi-fe3cfe> "목요일") [🔊](Media/jeudi-fe3cfe.m4a) | *[dimanche](<3 Vocabulaire/3 Mots/D/dimanche.md#snd-dimanche-47b958> "일요일")* |
 | [VENDREDI](<3 Vocabulaire/3 Mots/V/vendredi.md#snd-vendredi-c74495> "금요일") [🔊](Media/vendredi-c74495.m4a) | [vendredi](<3 Vocabulaire/3 Mots/V/vendredi.md#snd-vendredi-c74495> "금요일") [🔊](Media/vendredi-c74495.m4a) | *[lundi](<3 Vocabulaire/3 Mots/L/lundi.md#snd-lundi-84191b> "월요일")* |
@@ -32,7 +32,7 @@ tags: [francisation, cours, explication]
 
 ### Les mois (p. 11)
 
-| Majuscules | Minuscules | Cursive |
+| Majuscules | Minuscules | Attachée |
 | --- | --- | --- |
 | [JUILLET](<3 Vocabulaire/3 Mots/J/juillet.md#snd-juillet-40df84> "7월") [🔊](Media/juillet-40df84.m4a) | [août](<3 Vocabulaire/3 Mots/A/août.md#snd-aout-3daa4c> "8월") [🔊](Media/aout-3daa4c.m4a) | *[janvier](<3 Vocabulaire/3 Mots/J/janvier.md#snd-janvier-76951e> "1월")* |
 | [JUIN](<3 Vocabulaire/3 Mots/J/juin.md#snd-juin-2bc13d> "6월") [🔊](Media/juin-2bc13d.m4a) | [mars](<3 Vocabulaire/3 Mots/M/mars.md#snd-mars-68834f> "3월") [🔊](Media/mars-68834f.m4a) | *[juillet](<3 Vocabulaire/3 Mots/J/juillet.md#snd-juillet-40df84> "7월")* |
@@ -50,7 +50,7 @@ tags: [francisation, cours, explication]
 
 [Reliez](<3 Vocabulaire/3 Mots/R/relier.md#snd-reliez-017ab5> "relier · 잇다, 연결하다") [les](<3 Vocabulaire/3 Mots/L/les.md#snd-les-3f816a> "그 (복수 정관사)") [mots](<3 Vocabulaire/3 Mots/M/mot.md#snd-mots-70d28e> "un mot · 단어, 낱말") [identiques](<3 Vocabulaire/3 Mots/I/identique.md#snd-identiques-428102> "identique · 똑같은") [par](<3 Vocabulaire/3 Mots/P/par.md#snd-par-d01826> "~마다, ~으로") [une](<3 Vocabulaire/3 Mots/U/un.md#snd-une-92df19> "un · 1, 한, 하나 (부정관사)") [flèche](<3 Vocabulaire/3 Mots/F/flèche.md#snd-fleche-baaf2c> "화살표"). [🔊](Media/reliez-les-mots-identiques-par-une-flech-dc6168.m4a)
 
-| Majuscules | Minuscules | Cursive |
+| Majuscules | Minuscules | Attachée |
 | --- | --- | --- |
 | [NOM](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") [🔊](Media/nom-aee37c.m4a) | [rue](<3 Vocabulaire/3 Mots/R/rue.md#snd-rue-a7dc58> "길, 거리") [🔊](Media/rue-a7dc58.m4a) | *[sexe](<3 Vocabulaire/3 Mots/S/sexe.md#snd-le-sexe-cf145e> "성별")* |
 | [SEXE](<3 Vocabulaire/3 Mots/S/sexe.md#snd-le-sexe-cf145e> "성별") [🔊](Media/le-sexe-cf145e.m4a) | [adresse](<3 Vocabulaire/3 Mots/A/adresse.md#snd-adresse-4bef6b> "주소") [🔊](Media/adresse-4bef6b.m4a) | *[nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름")* |
@@ -70,7 +70,7 @@ tags: [francisation, cours, explication]
 > | --- | --- |
 > | [[majuscule\|une majuscule]] [🔊](Media/une-majuscule-d805e9.m4a) | 대문자 |
 > | [[minuscule\|une minuscule]] [🔊](Media/une-minuscule-783ab5.m4a) | 소문자 |
-> | [[cursive\|une cursive]] [🔊](Media/une-cursive-49abef.m4a) | 필기체, 흘림체 · *cursive* |
+> | [[attachée]] [🔊](Media/attachee-88bddf.m4a) | 필기체 (글자를 이어 쓴) |
 
 > [!example]- 지시문
 > | 단어 | 뜻 |

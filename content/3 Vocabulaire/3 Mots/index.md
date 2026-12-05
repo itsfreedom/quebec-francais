@@ -71,6 +71,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[artiste|l'artiste]] — 예술가
 - [[ascenseur|l'ascenseur]] — 엘리베이터
 - [[associer]] — 연결하다, 짝짓다
+- [[attachée]] — 필기체 (글자를 이어 쓴)
 - [[attendre]] — 기다리다
 - [[attention|l'attention]] — 주의 (Attention ! 조심!)
 - [[au moins]] — 적어도, 최소한
@@ -249,7 +250,6 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[cubain]] — 쿠바 사람
 - [[cuisinier|le cuisinier]] — 요리사
 - [[culture|la culture]] — 문화
-- [[cursive|la cursive]] — 필기체, 흘림체
 
 ## D
 - [[dactylo|le/la dactylo]] — 타자수 (옛 직업)
