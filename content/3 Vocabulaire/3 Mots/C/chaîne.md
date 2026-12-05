@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["chaine", "la chaîne"]
 ---
-une chaîne [🔊 yn ʃɛn](Media/une-chaine-b48a42.m4a) · les chaînes [🔊 le ʃɛn](Media/les-chaines-48c7e9.m4a)
+une chaîne [🔊](Media/une-chaine-b48a42.m4a) · les chaînes [🔊](Media/les-chaines-48c7e9.m4a)
 
 **la chaîne** · *명사 · 여성*
 

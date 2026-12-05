@@ -31,7 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'informaticien"]
 ---
-l'informaticien [🔊 lɛ̃fɔʁmatisjɛ̃](Media/l-informaticien-b13c64.m4a) · un informaticien [🔊 œ̃n‿ɛ̃fɔʁmatisjɛ̃](Media/un-informaticien-d980da.m4a) · les informaticiens [🔊 lez‿ɛ̃fɔʁmatisjɛ̃](Media/les-informaticiens-5f7538.m4a)
+l'informaticien [🔊](Media/l-informaticien-b13c64.m4a) · un informaticien [🔊](Media/un-informaticien-d980da.m4a) · les informaticiens [🔊](Media/les-informaticiens-5f7538.m4a)
 
 **l'informaticien** · *명사 · 남성* · 여성형 **informaticienne**
 
@@ -42,15 +42,15 @@ l'informaticien [🔊 lɛ̃fɔʁmatisjɛ̃](Media/l-informaticien-b13c64.m4a) ·
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| informaticienne | [🔊 ɛ̃fɔʁmatisjɛn](Media/informaticienne-679d6b.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| informaticienne [🔊](Media/informaticienne-679d6b.m4a) | 여성형 |
 
 ## 예문
 - **Il est informaticien.** — 그는 IT 전문가예요.
 
 ## 발음 · 쓰임
-남성 → 여성: -ien [jɛ̃] → **-ienne** [jɛn]
+남성 → 여성: -ien → **-ienne**
 
 ---
 📂 주제: [[19 Professions|Professions]] · 🔤 [[3 Vocabulaire/3 Mots/index#I|사전 I]]

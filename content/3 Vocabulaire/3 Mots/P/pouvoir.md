@@ -39,9 +39,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 puvwaʁ](Media/pouvoir-a7675d.m4a)
-
-**pouvoir** · *동사*
+**pouvoir** [🔊](Media/pouvoir-a7675d.m4a) · *동사*
 
 ## 뜻
 1. ~할 수 있다
@@ -50,10 +48,10 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| je peux | [🔊 ʒə pø](Media/je-peux-755f76.m4a) | 나는 할 수 있다 |
-| pouvez-vous ? | [🔊 puve vu](Media/pouvez-vous-f918cc.m4a) | 해 주실 수 있어요? |
+| 형태 | 뜻 |
+| --- | --- |
+| je peux [🔊](Media/je-peux-755f76.m4a) | 나는 할 수 있다 |
+| pouvez-vous ? [🔊](Media/pouvez-vous-f918cc.m4a) | 해 주실 수 있어요? |
 
 ## 예문
 - **Je peux compter en français.** — 나는 프랑스어로 숫자를 셀 수 있어요.

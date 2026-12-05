@@ -39,9 +39,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 diʁ](Media/dire-2fca68.m4a)
-
-**dire** · *동사*
+**dire** [🔊](Media/dire-2fca68.m4a) · *동사*
 
 ## 뜻
 1. 말하다
@@ -50,10 +48,10 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| on dit | [🔊 ɔ̃ di](Media/on-dit-eea9e1.m4a) | (사람들이) ~라고 말한다 |
-| dites | [🔊 dit](Media/dites-1158a2.m4a) | 말하세요 |
+| 형태 | 뜻 |
+| --- | --- |
+| on dit [🔊](Media/on-dit-eea9e1.m4a) | (사람들이) ~라고 말한다 |
+| dites [🔊](Media/dites-1158a2.m4a) | 말하세요 |
 
 ## 예문
 - **Comment on dit « bonjour » en coréen ?** — "bonjour"를 한국어로 어떻게 말해요?

@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la chaussure"]
 ---
-une chaussure [🔊 yn ʃosyʁ](Media/une-chaussure-2ad688.m4a) · les chaussures [🔊 le ʃosyʁ](Media/les-chaussures-80436b.m4a)
+une chaussure [🔊](Media/une-chaussure-2ad688.m4a) · les chaussures [🔊](Media/les-chaussures-80436b.m4a)
 
 **la chaussure** · *명사 · 여성*
 

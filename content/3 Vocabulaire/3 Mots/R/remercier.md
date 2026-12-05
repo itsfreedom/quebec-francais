@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʁəmɛʁsje](Media/remercier-379a18.m4a)
-
-**remercier** · *동사*
+**remercier** [🔊](Media/remercier-379a18.m4a) · *동사*
 
 ## 뜻
 1. 감사하다

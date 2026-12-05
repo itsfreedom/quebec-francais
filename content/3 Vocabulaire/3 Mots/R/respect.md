@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["le respect"]
 ---
-[🔊 lə ʁɛspɛ](Media/le-respect-b81f64.m4a)
-
-**le respect** · *명사 · 남성*
+**le respect** [🔊](Media/le-respect-b81f64.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 존중, 예의

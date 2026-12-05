@@ -31,7 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["mecanicien", "le mécanicien"]
 ---
-un mécanicien [🔊 œ̃ mekanisjɛ̃](Media/un-mecanicien-de7a43.m4a) · les mécaniciens [🔊 le mekanisjɛ̃](Media/les-mecaniciens-b2a0e3.m4a)
+un mécanicien [🔊](Media/un-mecanicien-de7a43.m4a) · les mécaniciens [🔊](Media/les-mecaniciens-b2a0e3.m4a)
 
 **le mécanicien** · *명사 · 남성* · 여성형 **mécanicienne**
 
@@ -42,15 +42,15 @@ un mécanicien [🔊 œ̃ mekanisjɛ̃](Media/un-mecanicien-de7a43.m4a) · les m
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| mécanicienne | [🔊 mekanisjɛn](Media/mecanicienne-536b38.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| mécanicienne [🔊](Media/mecanicienne-536b38.m4a) | 여성형 |
 
 ## 예문
 - **Il est mécanicien.** — 그는 정비사예요.
 
 ## 발음 · 쓰임
-남성 → 여성: -ien [jɛ̃] → **-ienne** [jɛn]
+남성 → 여성: -ien → **-ienne**
 
 ---
 📂 주제: [[19 Professions|Professions]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]

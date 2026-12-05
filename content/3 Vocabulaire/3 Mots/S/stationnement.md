@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["un stationnement"]
 ---
-un stationnement [🔊 œ̃ stasjɔnmɑ̃](Media/un-stationnement-886458.m4a) · les stationnements [🔊 le stasjɔnmɑ̃](Media/les-stationnements-e647a3.m4a)
+un stationnement [🔊](Media/un-stationnement-886458.m4a) · les stationnements [🔊](Media/les-stationnements-e647a3.m4a)
 
 **un stationnement** · *명사 · 남성*
 

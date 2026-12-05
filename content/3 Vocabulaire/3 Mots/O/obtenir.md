@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɔptəniʁ](Media/obtenir-9d2aad.m4a)
-
-**obtenir** · *동사*
+**obtenir** [🔊](Media/obtenir-9d2aad.m4a) · *동사*
 
 ## 뜻
 1. 얻다, 받다

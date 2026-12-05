@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la chatte"]
 ---
-une chatte [🔊 yn ʃat](Media/une-chatte-b8f12f.m4a) · les chattes [🔊 le ʃat](Media/les-chattes-2f2c96.m4a)
+une chatte [🔊](Media/une-chatte-b8f12f.m4a) · les chattes [🔊](Media/les-chattes-2f2c96.m4a)
 
 **la chatte** · *명사 · 여성*
 

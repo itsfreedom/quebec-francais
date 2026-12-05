@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 dəvwaʁ](Media/devoir-4d4bcb.m4a)
-
-**devoir** · *동사*
+**devoir** [🔊](Media/devoir-4d4bcb.m4a) · *동사*
 
 ## 뜻
 1. ~해야 한다
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| vous devez | [🔊 vu dəve](Media/vous-devez-1ebc48.m4a) | 당신은 ~해야 한다 |
+| 형태 | 뜻 |
+| --- | --- |
+| vous devez [🔊](Media/vous-devez-1ebc48.m4a) | 당신은 ~해야 한다 |
 
 ## 예문
 - **Vous devez remplir le formulaire.** — 신청서를 채워야 해요.

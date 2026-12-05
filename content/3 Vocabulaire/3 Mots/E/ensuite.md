@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɑ̃sɥit](Media/ensuite-8ebcf3.m4a)
-
-**ensuite** · *부사*
+**ensuite** [🔊](Media/ensuite-8ebcf3.m4a) · *부사*
 
 ## 뜻
 1. 그다음에

@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 otʁəmɑ̃](Media/autrement-4541b3.m4a)
-
-**autrement** · *부사*
+**autrement** [🔊](Media/autrement-4541b3.m4a) · *부사*
 
 ## 뜻
 1. 다르게 (autrement dit 다시 말해)

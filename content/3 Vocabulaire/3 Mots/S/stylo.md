@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["un stylo"]
 ---
-un stylo [🔊 œ̃ stilo](Media/un-stylo-74a669.m4a) · les stylos [🔊 le stilo](Media/les-stylos-9c673f.m4a)
+un stylo [🔊](Media/un-stylo-74a669.m4a) · les stylos [🔊](Media/les-stylos-9c673f.m4a)
 
 **un stylo** · *명사 · 남성*
 

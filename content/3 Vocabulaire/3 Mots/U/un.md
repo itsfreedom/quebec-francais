@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 œ̃](Media/un-067427.m4a)
-
-**un** · *숫자*
+**un** [🔊](Media/un-067427.m4a) · *숫자*
 
 ## 뜻
 1. 1

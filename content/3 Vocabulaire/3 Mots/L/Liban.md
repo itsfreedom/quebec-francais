@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["liban", "le Liban"]
 ---
-[🔊 lə libɑ̃](Media/le-liban-3a0a82.m4a)
-
-**le Liban** · *명사 · 남성*
+**le Liban** [🔊](Media/le-liban-3a0a82.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 레바논

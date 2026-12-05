@@ -31,9 +31,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 sə](Media/ce-9b5394.m4a)
-
-**ce** · *대명사*
+**ce** [🔊](Media/ce-9b5394.m4a) · *대명사*
 
 ## 뜻
 1. 이것, 그것
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| c'est | [🔊 sɛ](Media/c-est-019a81.m4a) | 이것은 ~이다 |
+| 형태 | 뜻 |
+| --- | --- |
+| c'est [🔊](Media/c-est-019a81.m4a) | 이것은 ~이다 |
 
 ## 예문
 - **C'est mon livre.** — 이건 내 책이에요.

@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 twa](Media/toi-501446.m4a)
-
-**toi** · *대명사*
+**toi** [🔊](Media/toi-501446.m4a) · *대명사*
 
 ## 뜻
 1. 너 (강조)

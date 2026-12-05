@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["entree", "une entrée"]
 ---
-une entrée [🔊 ynɑ̃tʁe](Media/une-entree-2cb5bf.m4a) · les entrées [🔊 lez‿ɑ̃tʁe](Media/les-entrees-458b70.m4a)
+une entrée [🔊](Media/une-entree-2cb5bf.m4a) · les entrées [🔊](Media/les-entrees-458b70.m4a)
 
 **une entrée** · *명사 · 여성*
 

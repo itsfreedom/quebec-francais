@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["indicatif-regional", "l'indicatif régional"]
 ---
-l'indicatif régional [🔊 lɛ̃dikatif ʁeʒjɔnal](Media/l-indicatif-regional-d3b319.m4a) · un indicatif régional [🔊 œ̃n‿ɛ̃dikatif ʁeʒjɔnal](Media/un-indicatif-regional-af7790.m4a)
+l'indicatif régional [🔊](Media/l-indicatif-regional-d3b319.m4a) · un indicatif régional [🔊](Media/un-indicatif-regional-af7790.m4a)
 
 **l'indicatif régional** · *명사 · 남성*
 

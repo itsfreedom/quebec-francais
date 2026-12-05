@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le bureau"]
 ---
-un bureau [🔊 œ̃ byʁo](Media/un-bureau-8520ea.m4a) · les bureaux [🔊 le byʁo](Media/les-bureaux-26f39a.m4a)
+un bureau [🔊](Media/un-bureau-8520ea.m4a) · les bureaux [🔊](Media/les-bureaux-26f39a.m4a)
 
 **le bureau** · *명사 · 남성*
 

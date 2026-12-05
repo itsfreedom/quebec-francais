@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["cheri"]
 ---
-[🔊 ʃeʁi](Media/cheri-2886ef.m4a)
-
-**chéri** · *형용사 · 남성* · 여성형 **chérie**
+**chéri** [🔊](Media/cheri-2886ef.m4a) · *형용사 · 남성* · 여성형 **chérie**
 
 ## 뜻
 1. 사랑하는 (Chérie ! 자기야!)

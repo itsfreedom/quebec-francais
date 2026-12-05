@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'arabe"]
 ---
-[🔊 laʁab](Media/l-arabe-2d4c68.m4a)
-
-**l'arabe** · *명사 · 남성*
+**l'arabe** [🔊](Media/l-arabe-2d4c68.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 아랍어

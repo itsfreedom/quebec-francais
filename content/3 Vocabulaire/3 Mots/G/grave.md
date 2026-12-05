@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɡʁav](Media/grave-386a02.m4a)
-
-**grave** · *형용사*
+**grave** [🔊](Media/grave-386a02.m4a) · *형용사*
 
 ## 뜻
 1. (악센트) 그라브 è

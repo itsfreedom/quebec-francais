@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["cinquantieme"]
 ---
-[🔊 sɛ̃kɑ̃tjɛm](Media/cinquantieme-81dba1.m4a)
-
-**cinquantième** · *형용사 · 남녀 공통*
+**cinquantième** [🔊](Media/cinquantieme-81dba1.m4a) · *형용사 · 남녀 공통*
 
 ## 뜻
 1. 쉰 번째의

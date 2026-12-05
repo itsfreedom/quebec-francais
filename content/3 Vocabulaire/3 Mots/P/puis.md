@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 pɥi](Media/puis-691937.m4a)
-
-**puis** · *부사*
+**puis** [🔊](Media/puis-691937.m4a) · *부사*
 
 ## 뜻
 1. 그 다음에

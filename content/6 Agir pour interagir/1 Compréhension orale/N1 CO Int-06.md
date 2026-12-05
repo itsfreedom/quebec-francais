@@ -37,20 +37,20 @@ tags: [agir]
 **📚 단어 (4)**
 
 > [!example]- 인사 (2)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[merci]] | [🔊 mɛʁsi](Media/merci-8e105c.m4a) | 고마워요 |
-> | [[madame]] | [🔊 madam](Media/madame-43ee1d.m4a) | ~씨, 부인 (여성 존칭) · *madam* |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[merci]] [🔊](Media/merci-8e105c.m4a) | 고마워요 |
+> | [[madame]] [🔊](Media/madame-43ee1d.m4a) | ~씨, 부인 (여성 존칭) · *madam* |
 
 > [!example]- 명사 (1)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[plaisir\|le plaisir]] | [🔊 lə plɛziʁ](Media/le-plaisir-a31afe.m4a) | 기쁨 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[plaisir\|le plaisir]] [🔊](Media/le-plaisir-a31afe.m4a) | 기쁨 |
 
 > [!example]- 동사 (1)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[faire]] | [🔊 fɛʁ](Media/faire-85be86.m4a) | 하다, 만들다 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[faire]] [🔊](Media/faire-85be86.m4a) | 하다, 만들다 |
 
 ## 복습
 1. 헤어질 때 인사를 3개 써 보세요.

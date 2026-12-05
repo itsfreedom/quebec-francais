@@ -33,9 +33,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʁəlje](Media/relier-e557a0.m4a)
-
-**relier** · *동사*
+**relier** [🔊](Media/relier-e557a0.m4a) · *동사*
 
 ## 뜻
 1. 잇다
@@ -45,9 +43,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| reliez | [🔊 ʁəlje](Media/reliez-017ab5.m4a) | 이으세요 (명령) |
+| 형태 | 뜻 |
+| --- | --- |
+| reliez [🔊](Media/reliez-017ab5.m4a) | 이으세요 (명령) |
 
 ## 예문
 - **Reliez les mots aux images.** — 단어와 그림을 이으세요.

@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kɑ̃](Media/quand-ece202.m4a)
-
-**quand** · *부사*
+**quand** [🔊](Media/quand-ece202.m4a) · *부사*
 
 ## 뜻
 1. 언제

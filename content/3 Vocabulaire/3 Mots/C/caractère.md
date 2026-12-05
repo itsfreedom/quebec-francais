@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["caractere", "un caractère"]
 ---
-un caractère [🔊 œ̃ kaʁaktɛʁ](Media/un-caractere-8ee9ed.m4a) · les caractères [🔊 le kaʁaktɛʁ](Media/les-caracteres-915cb9.m4a)
+un caractère [🔊](Media/un-caractere-8ee9ed.m4a) · les caractères [🔊](Media/les-caracteres-915cb9.m4a)
 
 **un caractère** · *명사 · 남성*
 

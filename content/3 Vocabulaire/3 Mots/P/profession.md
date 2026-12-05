@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la profession"]
 ---
-une profession [🔊 yn pʁɔfɛsjɔ̃](Media/une-profession-606863.m4a) · les professions [🔊 le pʁɔfɛsjɔ̃](Media/les-professions-ca6781.m4a)
+une profession [🔊](Media/une-profession-606863.m4a) · les professions [🔊](Media/les-professions-ca6781.m4a)
 
 **la profession** · *명사 · 여성*
 

@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["veterinaire", "le/la vétérinaire"]
 ---
-un vétérinaire [🔊 œ̃ veteʁinɛʁ](Media/un-veterinaire-3f40f5.m4a) · une vétérinaire [🔊 yn veteʁinɛʁ](Media/une-veterinaire-31862c.m4a) · les vétérinaires [🔊 le veteʁinɛʁ](Media/les-veterinaires-a02a2a.m4a)
+un vétérinaire [🔊](Media/un-veterinaire-3f40f5.m4a) · une vétérinaire [🔊](Media/une-veterinaire-31862c.m4a) · les vétérinaires [🔊](Media/les-veterinaires-a02a2a.m4a)
 
 **le/la vétérinaire** · *명사 · 남녀 공통*
 

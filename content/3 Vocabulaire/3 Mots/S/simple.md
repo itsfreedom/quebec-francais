@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 sɛ̃pl](Media/simple-8dbdda.m4a)
-
-**simple** · *형용사 · 남녀 공통*
+**simple** [🔊](Media/simple-8dbdda.m4a) · *형용사 · 남녀 공통*
 
 ## 뜻
 1. 간단한, 쉬운

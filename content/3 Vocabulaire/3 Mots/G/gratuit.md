@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɡʁatɥi](Media/gratuit-59a8c7.m4a)
-
-**gratuit** · *형용사 · 남성* · 여성형 **gratuite**
+**gratuit** [🔊](Media/gratuit-59a8c7.m4a) · *형용사 · 남성* · 여성형 **gratuite**
 
 ## 뜻
 1. 무료의

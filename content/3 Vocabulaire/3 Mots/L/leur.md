@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 lœʁ](Media/leur-5b3ed4.m4a)
-
-**leur** · *한정사*
+**leur** [🔊](Media/leur-5b3ed4.m4a) · *한정사*
 
 ## 뜻
 1. 그들의

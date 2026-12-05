@@ -11,8 +11,6 @@ tags: [francisation, cours]
 - 이름은 철자로 말해요 (épeler): K-I-M.
 - 서류에서는 존댓말 vous.
 
-📎 **수업 자료**: [[20261119_FIA330-1_Inscription_cahier.pdf|📄 FIA330-1_Inscription_cahier.pdf]] · [[20261120_FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf|📄 FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf]] · [[20261118_digne_dattention_1_p8-12.pdf|📄 digne_dattention_1_p8-12.pdf]] · [[20261203_Questions.pdf|📄 Questions.pdf]] · [[20261204_Infos-personnelles.pdf|📄 Infos-personnelles.pdf]]
-
 ## 연습
 
 ### 📝 Questions d'identité · 신상 질문 (프린트)
@@ -99,12 +97,12 @@ LANGUE · NOM · SEXE · ÂGE · PAYS
 
 `Maroc` · `Fille` · `7 ans` · `Hiba Mizaoui` · `Arabe et français`
 
-| Nom | |
-|---|---|
-| Sexe | |
-| Âge | |
-| Pays d'origine | |
-| Langue(s) | |
+| Nom |
+| --- |
+| Sexe |
+| Âge |
+| Pays d'origine |
+| Langue(s) |
 
 > [!note] NOM
 > **[Dans](<3 Vocabulaire/3 Mots/D/dans.md#snd-dans-ef8691> "~안에, ~에") [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") [question](<3 Vocabulaire/3 Mots/Q/question.md#snd-question-5494af> "질문") « [Quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [votre](<3 Vocabulaire/3 Mots/V/votre.md#snd-votre-8982fd> "당신의") [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") ? », [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [mot](<3 Vocabulaire/3 Mots/M/mot.md#snd-mot-de8145> "단어, 낱말") « [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") » [désigne](<3 Vocabulaire/3 Mots/D/désigner.md#snd-designe-c6d29f> "désigner · 가리키다, 뜻하다") [généralement](<3 Vocabulaire/3 Mots/G/généralement.md#snd-generalement-d67aed> "보통, 일반적으로") [votre](<3 Vocabulaire/3 Mots/V/votre.md#snd-votre-8982fd> "당신의") [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") [complet](<3 Vocabulaire/3 Mots/C/complet.md#snd-complet-20796c> "완전한, 전부의"), [par](<3 Vocabulaire/3 Mots/P/par.md#snd-par-d01826> "~마다, ~으로") [exemple](<3 Vocabulaire/3 Mots/E/exemple.md#snd-exemple-771f59> "예, 보기") Hiba Mizaoui.** [🔊](Media/dans-la-question-quel-est-votre-nom-le-m-26646c.m4a)
@@ -297,12 +295,12 @@ LANGUE · NOM · SEXE · ÂGE · PAYS
 > [!abstract]- 번역
 > 이제 당신의 신상 카드를 채우세요.
 
-| Nom | |
-|---|---|
-| Âge | |
-| Pays d'origine | |
-| Adresse | |
-| Numéro de téléphone | |
+| Nom |
+| --- |
+| Âge |
+| Pays d'origine |
+| Adresse |
+| Numéro de téléphone |
 
 **10-**
 > **[Écoutez](<3 Vocabulaire/3 Mots/E/écouter.md#snd-ecoutez-1ae2e7> "écouter · 듣다") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [répétez](<3 Vocabulaire/3 Mots/R/répéter.md#snd-repetez-ccf1a9> "répéter · 따라 하다, 반복하다") [les](<3 Vocabulaire/3 Mots/L/les.md#snd-les-3f816a> "그 (복수 정관사)") [chiffres](<3 Vocabulaire/3 Mots/C/chiffre.md#snd-chiffres-bf2d4c> "un chiffre · 숫자 (0~9 한 자리)") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") 0 [à](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") 9.** [🔊](Media/ecoutez-et-repetez-les-chiffres-de-0-a-9-74fcdc.m4a)
@@ -313,8 +311,8 @@ LANGUE · NOM · SEXE · ÂGE · PAYS
 
 | | | | | |
 |---|---|---|---|---|
-| 0 zéro [🔊 zeʁo](Media/zero-9b9a02.m4a) | 1 un [🔊 œ̃](Media/un-067427.m4a) | 2 deux [🔊 dø](Media/deux-f83815.m4a) | 3 trois [🔊 tʁwa](Media/trois-df8091.m4a) | 4 quatre [🔊 katʁ](Media/quatre-2c862e.m4a) |
-| 5 cinq [🔊 sɛ̃k](Media/cinq-bfe30f.m4a) | 6 six [🔊 sis](Media/six-f52b5e.m4a) | 7 sept [🔊 sɛt](Media/sept-abd0df.m4a) | 8 huit [🔊 ɥit](Media/huit-0a753c.m4a) | 9 neuf [🔊 nœf](Media/neuf-dc0b8b.m4a) |
+| 0 zéro [🔊](Media/zero-9b9a02.m4a) | 1 un [🔊](Media/un-067427.m4a) | 2 deux [🔊](Media/deux-f83815.m4a) | 3 trois [🔊](Media/trois-df8091.m4a) | 4 quatre [🔊](Media/quatre-2c862e.m4a) |
+| 5 cinq [🔊](Media/cinq-bfe30f.m4a) | 6 six [🔊](Media/six-f52b5e.m4a) | 7 sept [🔊](Media/sept-abd0df.m4a) | 8 huit [🔊](Media/huit-0a753c.m4a) | 9 neuf [🔊](Media/neuf-dc0b8b.m4a) |
 
 > **[Quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [votre](<3 Vocabulaire/3 Mots/V/votre.md#snd-votre-8982fd> "당신의") [numéro](<3 Vocabulaire/3 Mots/N/numéro.md#snd-numero-391d87> "번호") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [téléphone](<3 Vocabulaire/3 Mots/T/téléphone.md#snd-telephone-210a95> "전화") ?** [🔊](Media/quel-est-votre-numero-de-telephone-0c4a4c.m4a)
 
@@ -332,14 +330,14 @@ LANGUE · NOM · SEXE · ÂGE · PAYS
 
 > **[Quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [âge](<3 Vocabulaire/3 Mots/A/âge.md#snd-age-bfb7c7> "나이") [avez-vous](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avez-vous-062075> "avoir · 가지다, 있다") ?** [🔊](Media/quel-age-avez-vous-0b5cb9.m4a)
 > **[Pour](<3 Vocabulaire/3 Mots/P/pour.md#snd-pour-37670f> "~을 위해, ~동안, ~로") [exprimer](<3 Vocabulaire/3 Mots/E/exprimer.md#snd-exprimer-3cc794> "나타내다, 표현하다") [l'](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (모음 앞 정관사 le · la)")[âge](<3 Vocabulaire/3 Mots/A/âge.md#snd-age-bfb7c7> "나이"), [on](<3 Vocabulaire/3 Mots/O/on.md#snd-on-ed2b5c> "우리는 (말할 때), 사람들은") [dit](<3 Vocabulaire/3 Mots/D/dire.md#snd-dit-1ea8cf> "dire · 말하다") « [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") X [ans](<3 Vocabulaire/3 Mots/A/an.md#snd-ans-1298cb> "un an · 해, 살 (나이)") ».** [🔊](Media/pour-exprimer-l-age-on-dit-j-ai-x-ans-0f4ccc.m4a)
-> **« Ans » signifie « années ». AN [ɑ̃] est une voyelle nasale.** [🔊](Media/ans-signifie-annees-an-est-une-voyelle-n-0351ba.m4a)
+> **« Ans » signifie « années ». AN est une voyelle nasale.** [🔊](Media/ans-signifie-annees-an-est-une-voyelle-n-0351ba.m4a)
 
 > [!abstract]- 번역
 > **Quel âge avez-vous ?** → 나이가 어떻게 되세요?
 > **Pour exprimer l'âge, on dit « J'ai X ans ».** → 나이를 말할 때는 “J'ai X ans”라고 해요.
-> **« Ans » signifie « années ». AN [ɑ̃] est une voyelle nasale.** → ans는 '해(年)'라는 뜻이에요. AN [ɑ̃]은 비모음이에요.
+> **« Ans » signifie « années ». AN est une voyelle nasale.** → ans는 '해(年)'라는 뜻이에요. AN [ɑ̃]은 비모음이에요.
 
-🎬 [AN [ɑ̃] 발음 연습 영상](https://www.youtube.com/watch?v=NL8beOXfV9I)
+🎬 [AN 발음 연습 영상](https://www.youtube.com/watch?v=NL8beOXfV9I)
 
 **12-**
 > **[Écoutez](<3 Vocabulaire/3 Mots/E/écouter.md#snd-ecoutez-1ae2e7> "écouter · 듣다") [cet](<3 Vocabulaire/3 Mots/C/ce.md#snd-ce-9b5394> "ce · 이것, 그것") [enregistrement](<3 Vocabulaire/3 Mots/E/enregistrement.md#snd-enregistrement-24bfe6> "녹음") [audio](<3 Vocabulaire/3 Mots/A/audio.md#snd-audio-a5ca0b> "소리의, 오디오") [puis](<3 Vocabulaire/3 Mots/P/puis.md#snd-puis-691937> "그 다음에") [répondez](<3 Vocabulaire/3 Mots/R/répondre.md#snd-repondez-f08112> "répondre · 대답하다") [aux](<3 Vocabulaire/3 Mots/A/à.md#snd-aux-53e573> "à · ~에, ~에서, ~로") [questions](<3 Vocabulaire/3 Mots/Q/question.md#snd-questions-478669> "une question · 질문").** [🔊](Media/ecoutez-cet-enregistrement-audio-puis-re-672acf.m4a)
@@ -410,18 +408,18 @@ LANGUE · NOM · SEXE · ÂGE · PAYS
 
 > Canadienne – Montréal – Pascale – 45 ans – Ste-Catherine – Morin – H2T 2V4 – 22 rue Ste-Catherine
 
-| | |
-|---|---|
-| NOM | |
-| PRÉNOM | |
-| NATIONALITÉ | |
-| ADRESSE | |
-| CODE POSTAL | |
-| ÂGE | |
-| DATE DE NAISSANCE | |
-| VILLE | |
+|  |
+| --- |
+| NOM |
+| PRÉNOM |
+| NATIONALITÉ |
+| ADRESSE |
+| CODE POSTAL |
+| ÂGE |
+| DATE DE NAISSANCE |
+| VILLE |
 
-> [!note] Ste-Catherine = **Sainte-Catherine** [sɛ̃t katʁin]. Ste = Sainte(여성 성인), St = Saint(남성 성인)의 줄임말이에요.
+> [!note] Ste-Catherine = **Sainte-Catherine**. Ste = Sainte(여성 성인), St = Saint(남성 성인)의 줄임말이에요.
 
 #### Formulaire · 서식
 > **[Complétez](<3 Vocabulaire/3 Mots/C/compléter.md#snd-completez-338dae> "compléter · 채우다, 완성하다") [votre](<3 Vocabulaire/3 Mots/V/votre.md#snd-votre-8982fd> "당신의") [fiche](<3 Vocabulaire/3 Mots/F/fiche.md#snd-fiche-37178f> "카드, 서식") [d'](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "de · ~에서 (출신), ~의")[identité](<3 Vocabulaire/3 Mots/I/identité.md#snd-identite-b9c998> "신원, 정체") [personnelle](<3 Vocabulaire/3 Mots/P/personnel.md#snd-personnelle-2dddff> "개인의").** [🔊](Media/completez-votre-fiche-d-identite-personn-e33cf8.m4a)
@@ -429,17 +427,17 @@ LANGUE · NOM · SEXE · ÂGE · PAYS
 > [!abstract]- 번역
 > 나의 신상 카드를 채우세요.
 
-| | |
-|---|---|
-| NOM | |
-| PRÉNOM | |
-| DATE DE NAISSANCE | |
-| NATIONALITÉ | |
-| ADRESSE | |
-| CODE POSTAL | |
-| VILLE | |
-| PAYS | |
-| LANGUE | |
+|  |
+| --- |
+| NOM |
+| PRÉNOM |
+| DATE DE NAISSANCE |
+| NATIONALITÉ |
+| ADRESSE |
+| CODE POSTAL |
+| VILLE |
+| PAYS |
+| LANGUE |
 
 ### Le dialogue formel et informel · 존댓말 · 반말 대화
 
@@ -458,20 +456,20 @@ LANGUE · NOM · SEXE · ÂGE · PAYS
 
 ### 1. Nom · 이름
 
-| 질문 | 발음 | 뜻 |
-|---|---|---|
-| [Quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [ton](<3 Vocabulaire/3 Mots/T/ton.md#snd-ton-511942> "너의") [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") ? [🔊](Media/quel-est-ton-nom-3f3e99.m4a) | [kɛl ɛ tɔ̃ nɔ̃] | 이름이 뭐야? |
-| [Quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [votre](<3 Vocabulaire/3 Mots/V/votre.md#snd-votre-8982fd> "당신의") [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") ? [🔊](Media/quel-est-votre-nom-f6fa8f.m4a) | [kɛl ɛ vɔtʁ nɔ̃] | 이름이 어떻게 되세요? |
-| [C'](<3 Vocabulaire/3 Mots/C/ce.md#snd-ce-9b5394> "ce · 이것, 그것")[est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [quoi](<3 Vocabulaire/3 Mots/Q/quoi.md#snd-quoi-6f6b9c> "무엇") [ton](<3 Vocabulaire/3 Mots/T/ton.md#snd-ton-511942> "너의") [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") ? [🔊](Media/c-est-quoi-ton-nom-7c6801.m4a) | [sɛ kwa tɔ̃ nɔ̃] | 이름이 뭐야? (구어) |
-| [C'](<3 Vocabulaire/3 Mots/C/ce.md#snd-ce-9b5394> "ce · 이것, 그것")[est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [quoi](<3 Vocabulaire/3 Mots/Q/quoi.md#snd-quoi-6f6b9c> "무엇") [votre](<3 Vocabulaire/3 Mots/V/votre.md#snd-votre-8982fd> "당신의") [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") ? [🔊](Media/c-est-quoi-votre-nom-751111.m4a) | [sɛ kwa vɔtʁ nɔ̃] | 이름이 뭐예요? (구어) |
+| 질문 | 뜻 |
+| --- | --- |
+| [Quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [ton](<3 Vocabulaire/3 Mots/T/ton.md#snd-ton-511942> "너의") [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") ? [🔊](Media/quel-est-ton-nom-3f3e99.m4a) | 이름이 뭐야? |
+| [Quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [votre](<3 Vocabulaire/3 Mots/V/votre.md#snd-votre-8982fd> "당신의") [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") ? [🔊](Media/quel-est-votre-nom-f6fa8f.m4a) | 이름이 어떻게 되세요? |
+| [C'](<3 Vocabulaire/3 Mots/C/ce.md#snd-ce-9b5394> "ce · 이것, 그것")[est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [quoi](<3 Vocabulaire/3 Mots/Q/quoi.md#snd-quoi-6f6b9c> "무엇") [ton](<3 Vocabulaire/3 Mots/T/ton.md#snd-ton-511942> "너의") [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") ? [🔊](Media/c-est-quoi-ton-nom-7c6801.m4a) | 이름이 뭐야? (구어) |
+| [C'](<3 Vocabulaire/3 Mots/C/ce.md#snd-ce-9b5394> "ce · 이것, 그것")[est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [quoi](<3 Vocabulaire/3 Mots/Q/quoi.md#snd-quoi-6f6b9c> "무엇") [votre](<3 Vocabulaire/3 Mots/V/votre.md#snd-votre-8982fd> "당신의") [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") ? [🔊](Media/c-est-quoi-votre-nom-751111.m4a) | 이름이 뭐예요? (구어) |
 
-| 대답 | 발음 | 뜻 |
-|---|---|---|
-| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [m'appelle](<3 Vocabulaire/3 Mots/S/s'appeler.md#snd-m-appelle-cd571d> "s'appeler · 이름이 ~이다") … [🔊](Media/je-m-appelle-38ab6c.m4a) | [ʒə mapɛl] | 내 이름은 …예요 |
-| [Mon](<3 Vocabulaire/3 Mots/M/mon.md#snd-mon-197639> "나의 (남성 명사 앞)") [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") … [🔊](Media/mon-nom-est-972bd5.m4a) | [mɔ̃ nɔ̃ ɛ] | 내 이름은 …예요 |
-| [Mon](<3 Vocabulaire/3 Mots/M/mon.md#snd-mon-197639> "나의 (남성 명사 앞)") [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [famille](<3 Vocabulaire/3 Mots/F/famille.md#snd-famille-ed81c0> "가족") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") … [🔊](Media/mon-nom-de-famille-est-5a6dc2.m4a) | [mɔ̃ nɔ̃ də famij ɛ] | 내 성은 …예요 |
-| [Mon](<3 Vocabulaire/3 Mots/M/mon.md#snd-mon-197639> "나의 (남성 명사 앞)") [prénom](<3 Vocabulaire/3 Mots/P/prénom.md#snd-prenom-d82d2b> "이름 (성을 뺀 이름)") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") … [🔊](Media/mon-prenom-est-de4a53.m4a) | [mɔ̃ pʁenɔ̃ ɛ] | 내 이름(성 빼고)은 …예요 |
-| [Enchanté](<3 Vocabulaire/3 Mots/E/enchanté.md#snd-enchante-fd4027> "만나서 반가워요"). [🔊](Media/enchante-0dc0d2.m4a) | [ɑ̃ʃɑ̃te] | 만나서 반가워요 |
+| 대답 | 뜻 |
+| --- | --- |
+| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [m'appelle](<3 Vocabulaire/3 Mots/S/s'appeler.md#snd-m-appelle-cd571d> "s'appeler · 이름이 ~이다") … [🔊](Media/je-m-appelle-38ab6c.m4a) | 내 이름은 …예요 |
+| [Mon](<3 Vocabulaire/3 Mots/M/mon.md#snd-mon-197639> "나의 (남성 명사 앞)") [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") … [🔊](Media/mon-nom-est-972bd5.m4a) | 내 이름은 …예요 |
+| [Mon](<3 Vocabulaire/3 Mots/M/mon.md#snd-mon-197639> "나의 (남성 명사 앞)") [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [famille](<3 Vocabulaire/3 Mots/F/famille.md#snd-famille-ed81c0> "가족") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") … [🔊](Media/mon-nom-de-famille-est-5a6dc2.m4a) | 내 성은 …예요 |
+| [Mon](<3 Vocabulaire/3 Mots/M/mon.md#snd-mon-197639> "나의 (남성 명사 앞)") [prénom](<3 Vocabulaire/3 Mots/P/prénom.md#snd-prenom-d82d2b> "이름 (성을 뺀 이름)") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") … [🔊](Media/mon-prenom-est-de4a53.m4a) | 내 이름(성 빼고)은 …예요 |
+| [Enchanté](<3 Vocabulaire/3 Mots/E/enchanté.md#snd-enchante-fd4027> "만나서 반가워요"). [🔊](Media/enchante-0dc0d2.m4a) | 만나서 반가워요 |
 
 ### Le formulaire d'inscription · 등록 신청서
 
@@ -499,16 +497,16 @@ LANGUE · NOM · SEXE · ÂGE · PAYS
 > **En équipe de deux, pratiquez le dialogue.** → 두 명씩 짝지어 대화를 연습하세요.
 > **Pour aller plus loin, demandez à votre partenaire :** → 더 나아가, 짝에게 물어보세요:
 
-| 질문 (vous) | 발음 | 물어볼 것 |
-|---|---|---|
-| [Quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [votre](<3 Vocabulaire/3 Mots/V/votre.md#snd-votre-8982fd> "당신의") [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") ? [🔊](Media/quel-est-votre-nom-f6fa8f.m4a) | [kɛl ɛ vɔtʁ nɔ̃] | son nom (이름) |
-| [Quelle](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quelle-0cd04b> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [votre](<3 Vocabulaire/3 Mots/V/votre.md#snd-votre-8982fd> "당신의") [adresse](<3 Vocabulaire/3 Mots/A/adresse.md#snd-adresse-4bef6b> "주소") ? [🔊](Media/quelle-est-votre-adresse-8b7de9.m4a) | [kɛl ɛ vɔtʁ adʁɛs] | son adresse (주소) |
-| [Quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [votre](<3 Vocabulaire/3 Mots/V/votre.md#snd-votre-8982fd> "당신의") [numéro](<3 Vocabulaire/3 Mots/N/numéro.md#snd-numero-391d87> "번호") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [téléphone](<3 Vocabulaire/3 Mots/T/téléphone.md#snd-telephone-210a95> "전화") ? [🔊](Media/quel-est-votre-numero-de-telephone-0c4a4c.m4a) | [kɛl ɛ vɔtʁ nymeʁo də telefɔn] | son numéro de téléphone (전화번호) |
-| [Quelle](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quelle-0cd04b> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [votre](<3 Vocabulaire/3 Mots/V/votre.md#snd-votre-8982fd> "당신의") [date](<3 Vocabulaire/3 Mots/D/date.md#snd-date-5fc732> "날짜") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [naissance](<3 Vocabulaire/3 Mots/N/naissance.md#snd-naissance-d932cb> "출생, 탄생") ? [🔊](Media/quelle-est-votre-date-de-naissance-9c4d4a.m4a) | [kɛl ɛ vɔtʁ dat də nɛsɑ̃s] | sa date de naissance (생년월일) |
-| [Quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [votre](<3 Vocabulaire/3 Mots/V/votre.md#snd-votre-8982fd> "당신의") [courriel](<3 Vocabulaire/3 Mots/C/courriel.md#snd-courriel-7c91b5> "이메일") ? [🔊](Media/quel-est-votre-courriel-4f5ffd.m4a) | [kɛl ɛ vɔtʁ kuʁjɛl] | son courriel (이메일) |
+| 질문 (vous) | 물어볼 것 |
+| --- | --- |
+| [Quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [votre](<3 Vocabulaire/3 Mots/V/votre.md#snd-votre-8982fd> "당신의") [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") ? [🔊](Media/quel-est-votre-nom-f6fa8f.m4a) | son nom (이름) |
+| [Quelle](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quelle-0cd04b> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [votre](<3 Vocabulaire/3 Mots/V/votre.md#snd-votre-8982fd> "당신의") [adresse](<3 Vocabulaire/3 Mots/A/adresse.md#snd-adresse-4bef6b> "주소") ? [🔊](Media/quelle-est-votre-adresse-8b7de9.m4a) | son adresse (주소) |
+| [Quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [votre](<3 Vocabulaire/3 Mots/V/votre.md#snd-votre-8982fd> "당신의") [numéro](<3 Vocabulaire/3 Mots/N/numéro.md#snd-numero-391d87> "번호") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [téléphone](<3 Vocabulaire/3 Mots/T/téléphone.md#snd-telephone-210a95> "전화") ? [🔊](Media/quel-est-votre-numero-de-telephone-0c4a4c.m4a) | son numéro de téléphone (전화번호) |
+| [Quelle](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quelle-0cd04b> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [votre](<3 Vocabulaire/3 Mots/V/votre.md#snd-votre-8982fd> "당신의") [date](<3 Vocabulaire/3 Mots/D/date.md#snd-date-5fc732> "날짜") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [naissance](<3 Vocabulaire/3 Mots/N/naissance.md#snd-naissance-d932cb> "출생, 탄생") ? [🔊](Media/quelle-est-votre-date-de-naissance-9c4d4a.m4a) | sa date de naissance (생년월일) |
+| [Quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [votre](<3 Vocabulaire/3 Mots/V/votre.md#snd-votre-8982fd> "당신의") [courriel](<3 Vocabulaire/3 Mots/C/courriel.md#snd-courriel-7c91b5> "이메일") ? [🔊](Media/quel-est-votre-courriel-4f5ffd.m4a) | son courriel (이메일) |
 
 > [!tip] son / sa = 그 사람의 (son + 남성 명사, sa + 여성 명사. 모음 앞 여성 명사는 son: son adresse) → [[02 Adjectifs possessifs|Adjectifs possessifs]]
-> 이메일 주소의 **@** = arobas [aʁɔba], **.** = point [pwɛ̃]
+> 이메일 주소의 **@** = arobas, **.** = point
 
 #### Fiche d'inscription · 신청서 쓰기
 > **[Remplissez](<3 Vocabulaire/3 Mots/R/remplir.md#snd-remplissez-ee908d> "remplir · 채우다, 작성하다") [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [formulaire](<3 Vocabulaire/3 Mots/F/formulaire.md#snd-formulaire-909ade> "서식, 신청서") [avec](<3 Vocabulaire/3 Mots/A/avec.md#snd-avec-ba36fe> "~와 함께") [les](<3 Vocabulaire/3 Mots/L/les.md#snd-les-3f816a> "그 (복수 정관사)") [informations](<3 Vocabulaire/3 Mots/I/information.md#snd-informations-16f0ad> "une information · 정보") ci-[dessous](<3 Vocabulaire/3 Mots/D/dessous.md#snd-dessous-bf79e5> "아래에 (ci-dessous 아래의)").** [🔊](Media/remplissez-le-formulaire-avec-les-inform-3b0460.m4a)
@@ -659,126 +657,126 @@ LANGUE · NOM · SEXE · ÂGE · PAYS
 ## 단어 (90)
 
 > [!example]- 인사 (6)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[oui]] | [🔊 wi](Media/oui-b2a5ab.m4a) | 네 |
-> | [[s'il vous plaît]] | [🔊 sil vu plɛ](Media/s-il-vous-plait-d3aa36.m4a) | 부탁합니다, ~해 주세요 |
-> | [[monsieur]] | [🔊 məsjø](Media/monsieur-d8187c.m4a) | ~씨, 선생님 (남성 존칭) |
-> | [[madame]] | [🔊 madam](Media/madame-43ee1d.m4a) | ~씨, 부인 (여성 존칭) · *madam* |
-> | [[mademoiselle]] | [🔊 madmwazɛl](Media/mademoiselle-b7d84e.m4a) | 아가씨 (젊은 여성 존칭) |
-> | [[bien sûr]] | [🔊 bjɛ̃ syʁ](Media/bien-sur-5793f5.m4a) | 물론이죠 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[oui]] [🔊](Media/oui-b2a5ab.m4a) | 네 |
+> | [[s'il vous plaît]] [🔊](Media/s-il-vous-plait-d3aa36.m4a) | 부탁합니다, ~해 주세요 |
+> | [[monsieur]] [🔊](Media/monsieur-d8187c.m4a) | ~씨, 선생님 (남성 존칭) |
+> | [[madame]] [🔊](Media/madame-43ee1d.m4a) | ~씨, 부인 (여성 존칭) · *madam* |
+> | [[mademoiselle]] [🔊](Media/mademoiselle-b7d84e.m4a) | 아가씨 (젊은 여성 존칭) |
+> | [[bien sûr]] [🔊](Media/bien-sur-5793f5.m4a) | 물론이죠 |
 
 > [!example]- 숫자 (3)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[chiffre\|un chiffre]] | [🔊 œ̃ ʃifʁ](Media/un-chiffre-982cbb.m4a) | 숫자 (0~9 한 자리) |
-> | [[zéro]] | [🔊 zeʁo](Media/zero-9b9a02.m4a) | 0 · *zero* |
-> | [[nombre\|un nombre]] | [🔊 œ̃ nɔ̃bʁ](Media/un-nombre-cb0865.m4a) | 수 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[chiffre\|un chiffre]] [🔊](Media/un-chiffre-982cbb.m4a) | 숫자 (0~9 한 자리) |
+> | [[zéro]] [🔊](Media/zero-9b9a02.m4a) | 0 · *zero* |
+> | [[nombre\|un nombre]] [🔊](Media/un-nombre-cb0865.m4a) | 수 |
 
 > [!example]- 나라 · 언어 (7)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[Chili\|le Chili]] | [🔊 lə ʃili](Media/le-chili-2e73e8.m4a) | 칠레 · *Chile* |
-> | [[espagnol\|l'espagnol]] (m.) | [🔊 lɛspaɲɔl](Media/l-espagnol-5a3fcd.m4a) | 스페인어 |
-> | [[pays\|un pays]] | [🔊 œ̃ pei](Media/un-pays-0a3c21.m4a) | 나라 |
-> | [[Maroc\|le Maroc]] | [🔊 lə maʁɔk](Media/le-maroc-7f9802.m4a) | 모로코 |
-> | [[arabe\|l'arabe]] (m.) | [🔊 laʁab](Media/l-arabe-2d4c68.m4a) | 아랍어 · *Arabic* |
-> | [[Inde\|l'Inde]] (f.) | [🔊 lɛ̃d](Media/l-inde-5bbe79.m4a) | 인도 |
-> | [[canadien\|canadien(ne)]] | [🔊 kanadjɛ̃](Media/canadien-0e2c27.m4a) | 캐나다 사람, 캐나다의 · *Canadian* |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[Chili\|le Chili]] [🔊](Media/le-chili-2e73e8.m4a) | 칠레 · *Chile* |
+> | [[espagnol\|l'espagnol]] (m.) [🔊](Media/l-espagnol-5a3fcd.m4a) | 스페인어 |
+> | [[pays\|un pays]] [🔊](Media/un-pays-0a3c21.m4a) | 나라 |
+> | [[Maroc\|le Maroc]] [🔊](Media/le-maroc-7f9802.m4a) | 모로코 |
+> | [[arabe\|l'arabe]] (m.) [🔊](Media/l-arabe-2d4c68.m4a) | 아랍어 · *Arabic* |
+> | [[Inde\|l'Inde]] (f.) [🔊](Media/l-inde-5bbe79.m4a) | 인도 |
+> | [[canadien\|canadien(ne)]] [🔊](Media/canadien-0e2c27.m4a) | 캐나다 사람, 캐나다의 · *Canadian* |
 
 > [!example]- 직업 (1)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[secrétaire\|un/une secrétaire]] | [🔊 œ̃ səkʁetɛʁ](Media/un-secretaire-973b77.m4a) | 비서, 사무 직원 · *secretary* |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[secrétaire\|un/une secrétaire]] [🔊](Media/un-secretaire-973b77.m4a) | 비서, 사무 직원 · *secretary* |
 
 > [!example]- 명사 (43)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[langue\|une langue]] | [🔊 yn lɑ̃ɡ](Media/une-langue-882f02.m4a) | 언어 · *language* |
-> | [[question\|une question]] | [🔊 yn kɛstjɔ̃](Media/une-question-672704.m4a) | 질문 · *question* |
-> | [[famille\|une famille]] | [🔊 yn famij](Media/une-famille-3fadf8.m4a) | 가족 · *family* |
-> | [[fiche\|une fiche]] | [🔊 yn fiʃ](Media/une-fiche-307514.m4a) | 카드, 서식 |
-> | [[identité\|l'identité]] (f.) | [🔊 lidɑ̃tite](Media/l-identite-aa43f7.m4a) | 신원, 정체 · *identity* |
-> | [[âge\|l'âge]] (m.) | [🔊 lɑʒ](Media/l-age-88a520.m4a) | 나이 · *age* |
-> | [[an\|un an]] | [🔊 œ̃n‿ɑ̃](Media/un-an-4e5605.m4a) | 해, 살 (나이) |
-> | [[origine\|l'origine]] (f.) | [🔊 lɔʁiʒin](Media/l-origine-39dc38.m4a) | 출신 · *origin* |
-> | [[nom\|un nom]] | [🔊 œ̃ nɔ̃](Media/un-nom-3fe218.m4a) | 이름 |
-> | [[sexe\|le sexe]] | [🔊 lə sɛks](Media/le-sexe-cf145e.m4a) | 성별 · *sex* |
-> | [[fille\|une fille]] | [🔊 yn fij](Media/une-fille-c7829a.m4a) | 딸, 소녀 |
-> | [[prénom\|un prénom]] | [🔊 œ̃ pʁenɔ̃](Media/un-prenom-a205eb.m4a) | 이름 (성을 뺀 이름) |
-> | [[réponse\|une réponse]] | [🔊 yn ʁepɔ̃s](Media/une-reponse-d891ae.m4a) | 대답 |
-> | [[sport\|le sport]] | [🔊 lə spɔʁ](Media/le-sport-c199f5.m4a) | 운동, 스포츠 · *sport* |
-> | [[numéro\|un numéro]] | [🔊 œ̃ nymeʁo](Media/un-numero-51f314.m4a) | 번호 |
-> | [[téléphone\|un téléphone]] | [🔊 œ̃ telefɔn](Media/un-telephone-bdd741.m4a) | 전화 · *telephone* |
-> | [[adresse\|une adresse]] | [🔊 ynadʁɛs](Media/une-adresse-9f738b.m4a) | 주소 · *address* |
-> | [[rue\|une rue]] | [🔊 yn ʁy](Media/une-rue-ae1aaa.m4a) | 길, 거리 |
-> | [[école\|une école]] | [🔊 ynekɔl](Media/une-ecole-761192.m4a) | 학교 · *school* |
-> | [[inscription\|une inscription]] | [🔊 ynɛ̃skʁipsjɔ̃](Media/une-inscription-47da0d.m4a) | 등록 · *inscription* |
-> | [[signature\|une signature]] | [🔊 yn siɲatyʁ](Media/une-signature-10e468.m4a) | 서명 · *signature* |
-> | [[ville\|une ville]] | [🔊 yn vil](Media/une-ville-5b2815.m4a) | 도시 |
-> | [[mot\|un mot]] | [🔊 œ̃ mo](Media/un-mot-2a774c.m4a) | 단어, 낱말 |
-> | [[nationalité\|une nationalité]] | [🔊 yn nasjɔnalite](Media/une-nationalite-6da5ef.m4a) | 국적 · *nationality* |
-> | [[code postal\|un code postal]] | [🔊 œ̃ kɔd pɔstal](Media/un-code-postal-cc1d22.m4a) | 우편번호 |
-> | [[date\|une date]] | [🔊 yn dat](Media/une-date-ff5be7.m4a) | 날짜 · *date* |
-> | [[naissance\|la naissance]] | [🔊 la nɛsɑ̃s](Media/la-naissance-8493f9.m4a) | 출생, 탄생 |
-> | [[dialogue\|un dialogue]] | [🔊 œ̃ djalɔɡ](Media/un-dialogue-e8ebdb.m4a) | 대화, 대화문 · *dialogue* |
-> | [[équipe\|une équipe]] | [🔊 ynekip](Media/une-equipe-8d6334.m4a) | 팀, 조 |
-> | [[partenaire\|un/une partenaire]] | [🔊 œ̃ paʁtənɛʁ](Media/un-partenaire-f4c7ab.m4a) | 짝, 파트너 |
-> | [[courriel\|un courriel]] | [🔊 œ̃ kuʁjɛl](Media/un-courriel-72d3b9.m4a) | 이메일 |
-> | [[appartement\|un appartement]] | [🔊 œ̃n‿apaʁtəmɑ̃](Media/un-appartement-464654.m4a) | 아파트 (한 세대), 집 호수 · *apartment* |
-> | [[domicile\|le domicile]] | [🔊 lə dɔmisil](Media/le-domicile-6fe644.m4a) | 집, 주거지 |
-> | [[cellulaire\|un cellulaire]] | [🔊 œ̃ selylɛʁ](Media/un-cellulaire-cbbe76.m4a) | 휴대전화 |
-> | [[avenue\|une avenue]] | [🔊 ynavny](Media/une-avenue-6dc1b6.m4a) | 대로, ~가(街) · *avenue* |
-> | [[boulevard\|un boulevard]] | [🔊 œ̃ bulvaʁ](Media/un-boulevard-ab4bb8.m4a) | 큰길, 대로 (줄임 boul.) · *boulevard* |
-> | [[dame\|une dame]] | [🔊 yn dam](Media/une-dame-807bfc.m4a) | 부인, 여성 (공손한 말) |
-> | [[abonnement\|un abonnement]] | [🔊 œ̃n‿abɔnmɑ̃](Media/un-abonnement-64f5f5.m4a) | 정기 회원권, 구독 |
-> | [[formulaire\|un formulaire]] | [🔊 œ̃ fɔʁmylɛʁ](Media/un-formulaire-21b53a.m4a) | 서식, 신청서 |
-> | [[plaisir\|le plaisir]] | [🔊 lə plɛziʁ](Media/le-plaisir-a31afe.m4a) | 기쁨 |
-> | [[gym\|le gym]] | [🔊 lə dʒim](Media/le-gym-c3b734.m4a) | 헬스장 · *gym* |
-> | [[dollar\|un dollar]] | [🔊 œ̃ dɔlaʁ](Media/un-dollar-aa01a2.m4a) | 달러 · *dollar* |
-> | [[mois\|un mois]] | [🔊 œ̃ mwa](Media/un-mois-8376b3.m4a) | 달, 월 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[langue\|une langue]] [🔊](Media/une-langue-882f02.m4a) | 언어 · *language* |
+> | [[question\|une question]] [🔊](Media/une-question-672704.m4a) | 질문 · *question* |
+> | [[famille\|une famille]] [🔊](Media/une-famille-3fadf8.m4a) | 가족 · *family* |
+> | [[fiche\|une fiche]] [🔊](Media/une-fiche-307514.m4a) | 카드, 서식 |
+> | [[identité\|l'identité]] (f.) [🔊](Media/l-identite-aa43f7.m4a) | 신원, 정체 · *identity* |
+> | [[âge\|l'âge]] (m.) [🔊](Media/l-age-88a520.m4a) | 나이 · *age* |
+> | [[an\|un an]] [🔊](Media/un-an-4e5605.m4a) | 해, 살 (나이) |
+> | [[origine\|l'origine]] (f.) [🔊](Media/l-origine-39dc38.m4a) | 출신 · *origin* |
+> | [[nom\|un nom]] [🔊](Media/un-nom-3fe218.m4a) | 이름 |
+> | [[sexe\|le sexe]] [🔊](Media/le-sexe-cf145e.m4a) | 성별 · *sex* |
+> | [[fille\|une fille]] [🔊](Media/une-fille-c7829a.m4a) | 딸, 소녀 |
+> | [[prénom\|un prénom]] [🔊](Media/un-prenom-a205eb.m4a) | 이름 (성을 뺀 이름) |
+> | [[réponse\|une réponse]] [🔊](Media/une-reponse-d891ae.m4a) | 대답 |
+> | [[sport\|le sport]] [🔊](Media/le-sport-c199f5.m4a) | 운동, 스포츠 · *sport* |
+> | [[numéro\|un numéro]] [🔊](Media/un-numero-51f314.m4a) | 번호 |
+> | [[téléphone\|un téléphone]] [🔊](Media/un-telephone-bdd741.m4a) | 전화 · *telephone* |
+> | [[adresse\|une adresse]] [🔊](Media/une-adresse-9f738b.m4a) | 주소 · *address* |
+> | [[rue\|une rue]] [🔊](Media/une-rue-ae1aaa.m4a) | 길, 거리 |
+> | [[école\|une école]] [🔊](Media/une-ecole-761192.m4a) | 학교 · *school* |
+> | [[inscription\|une inscription]] [🔊](Media/une-inscription-47da0d.m4a) | 등록 · *inscription* |
+> | [[signature\|une signature]] [🔊](Media/une-signature-10e468.m4a) | 서명 · *signature* |
+> | [[ville\|une ville]] [🔊](Media/une-ville-5b2815.m4a) | 도시 |
+> | [[mot\|un mot]] [🔊](Media/un-mot-2a774c.m4a) | 단어, 낱말 |
+> | [[nationalité\|une nationalité]] [🔊](Media/une-nationalite-6da5ef.m4a) | 국적 · *nationality* |
+> | [[code postal\|un code postal]] [🔊](Media/un-code-postal-cc1d22.m4a) | 우편번호 |
+> | [[date\|une date]] [🔊](Media/une-date-ff5be7.m4a) | 날짜 · *date* |
+> | [[naissance\|la naissance]] [🔊](Media/la-naissance-8493f9.m4a) | 출생, 탄생 |
+> | [[dialogue\|un dialogue]] [🔊](Media/un-dialogue-e8ebdb.m4a) | 대화, 대화문 · *dialogue* |
+> | [[équipe\|une équipe]] [🔊](Media/une-equipe-8d6334.m4a) | 팀, 조 |
+> | [[partenaire\|un/une partenaire]] [🔊](Media/un-partenaire-f4c7ab.m4a) | 짝, 파트너 |
+> | [[courriel\|un courriel]] [🔊](Media/un-courriel-72d3b9.m4a) | 이메일 |
+> | [[appartement\|un appartement]] [🔊](Media/un-appartement-464654.m4a) | 아파트 (한 세대), 집 호수 · *apartment* |
+> | [[domicile\|le domicile]] [🔊](Media/le-domicile-6fe644.m4a) | 집, 주거지 |
+> | [[cellulaire\|un cellulaire]] [🔊](Media/un-cellulaire-cbbe76.m4a) | 휴대전화 |
+> | [[avenue\|une avenue]] [🔊](Media/une-avenue-6dc1b6.m4a) | 대로, ~가(街) · *avenue* |
+> | [[boulevard\|un boulevard]] [🔊](Media/un-boulevard-ab4bb8.m4a) | 큰길, 대로 (줄임 boul.) · *boulevard* |
+> | [[dame\|une dame]] [🔊](Media/une-dame-807bfc.m4a) | 부인, 여성 (공손한 말) |
+> | [[abonnement\|un abonnement]] [🔊](Media/un-abonnement-64f5f5.m4a) | 정기 회원권, 구독 |
+> | [[formulaire\|un formulaire]] [🔊](Media/un-formulaire-21b53a.m4a) | 서식, 신청서 |
+> | [[plaisir\|le plaisir]] [🔊](Media/le-plaisir-a31afe.m4a) | 기쁨 |
+> | [[gym\|le gym]] [🔊](Media/le-gym-c3b734.m4a) | 헬스장 · *gym* |
+> | [[dollar\|un dollar]] [🔊](Media/un-dollar-aa01a2.m4a) | 달러 · *dollar* |
+> | [[mois\|un mois]] [🔊](Media/un-mois-8376b3.m4a) | 달, 월 |
 
 > [!example]- 동사 (19)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[s'inscrire]] | [🔊 sɛ̃skʁiʁ](Media/s-inscrire-2acd87.m4a) | 등록하다 |
-> | [[répondre]] | [🔊 ʁepɔ̃dʁ](Media/repondre-e3a81f.m4a) | 대답하다 · *respond* |
-> | [[écouter]] | [🔊 ekute](Media/ecouter-170290.m4a) | 듣다 |
-> | [[observer]] | [🔊 ɔpsɛʁve](Media/observer-dfda0d.m4a) | 관찰하다, 잘 보다 · *observe* |
-> | [[remplir]] | [🔊 ʁɑ̃pliʁ](Media/remplir-8235c8.m4a) | 채우다, 작성하다 |
-> | [[placer]] | [🔊 plase](Media/placer-379b73.m4a) | 놓다, 배치하다 · *place* |
-> | [[aimer]] | [🔊 eme](Media/aimer-712fb4.m4a) | 좋아하다, 사랑하다 |
-> | [[avoir]] | [🔊 avwaʁ](Media/avoir-f6d928.m4a) | 가지다, 있다 |
-> | [[parler]] | [🔊 paʁle](Media/parler-4cecc2.m4a) | 말하다 |
-> | [[surligner]] | [🔊 syʁliɲe](Media/surligner-926a31.m4a) | 형광펜으로 칠하다 |
-> | [[répéter]] | [🔊 ʁepete](Media/repeter-2544d0.m4a) | 따라 하다, 반복하다 · *repeat* |
-> | [[épeler]] | [🔊 eple](Media/epeler-3c02b8.m4a) | 철자를 말하다 |
-> | [[relier]] | [🔊 ʁəlje](Media/relier-e557a0.m4a) | 잇다, 연결하다 |
-> | [[regarder]] | [🔊 ʁəɡaʁde](Media/regarder-d9ea0d.m4a) | 보다 |
-> | [[compléter]] | [🔊 kɔ̃plete](Media/completer-211691.m4a) | 채우다, 완성하다 · *complete* |
-> | [[visionner]] | [🔊 vizjɔne](Media/visionner-d24736.m4a) | (영상을) 보다 |
-> | [[pratiquer]] | [🔊 pʁatike](Media/pratiquer-dece4b.m4a) | 연습하다 · *practise* |
-> | [[comprendre]] | [🔊 kɔ̃pʁɑ̃dʁ](Media/comprendre-8f8f74.m4a) | 이해하다 · *comprehend* |
-> | [[s'abonner]] | [🔊 sabɔne](Media/s-abonner-72e617.m4a) | 회원 가입하다, 구독하다 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[s'inscrire]] [🔊](Media/s-inscrire-2acd87.m4a) | 등록하다 |
+> | [[répondre]] [🔊](Media/repondre-e3a81f.m4a) | 대답하다 · *respond* |
+> | [[écouter]] [🔊](Media/ecouter-170290.m4a) | 듣다 |
+> | [[observer]] [🔊](Media/observer-dfda0d.m4a) | 관찰하다, 잘 보다 · *observe* |
+> | [[remplir]] [🔊](Media/remplir-8235c8.m4a) | 채우다, 작성하다 |
+> | [[placer]] [🔊](Media/placer-379b73.m4a) | 놓다, 배치하다 · *place* |
+> | [[aimer]] [🔊](Media/aimer-712fb4.m4a) | 좋아하다, 사랑하다 |
+> | [[avoir]] [🔊](Media/avoir-f6d928.m4a) | 가지다, 있다 |
+> | [[parler]] [🔊](Media/parler-4cecc2.m4a) | 말하다 |
+> | [[surligner]] [🔊](Media/surligner-926a31.m4a) | 형광펜으로 칠하다 |
+> | [[répéter]] [🔊](Media/repeter-2544d0.m4a) | 따라 하다, 반복하다 · *repeat* |
+> | [[épeler]] [🔊](Media/epeler-3c02b8.m4a) | 철자를 말하다 |
+> | [[relier]] [🔊](Media/relier-e557a0.m4a) | 잇다, 연결하다 |
+> | [[regarder]] [🔊](Media/regarder-d9ea0d.m4a) | 보다 |
+> | [[compléter]] [🔊](Media/completer-211691.m4a) | 채우다, 완성하다 · *complete* |
+> | [[visionner]] [🔊](Media/visionner-d24736.m4a) | (영상을) 보다 |
+> | [[pratiquer]] [🔊](Media/pratiquer-dece4b.m4a) | 연습하다 · *practise* |
+> | [[comprendre]] [🔊](Media/comprendre-8f8f74.m4a) | 이해하다 · *comprehend* |
+> | [[s'abonner]] [🔊](Media/s-abonner-72e617.m4a) | 회원 가입하다, 구독하다 |
 
 > [!example]- 형용사 (7)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[français\|français(e)]] | [🔊 fʁɑ̃sɛ](Media/francais-616e89.m4a) | 프랑스어, 프랑스의 |
-> | [[formel\|formel(le)]] | [🔊 fɔʁmɛl](Media/formel-c2cfe0.m4a) | 격식 있는 (존댓말) · *formal* |
-> | [[informel\|informel(le)]] | [🔊 ɛ̃fɔʁmɛl](Media/informel-f116ba.m4a) | 편한 (반말) · *informal* |
-> | [[actuel\|actuel(le)]] | [🔊 aktɥɛl](Media/actuel-d04fe4.m4a) | 현재의 |
-> | [[annuel\|annuel(le)]] | [🔊 anɥɛl](Media/annuel-0f9e41.m4a) | 매년의, 연간 · *annual* |
-> | [[mensuel\|mensuel(le)]] | [🔊 mɑ̃sɥɛl](Media/mensuel-7e7565.m4a) | 매달의, 월간 |
-> | [[gratuit\|gratuit(e)]] | [🔊 ɡʁatɥi](Media/gratuit-59a8c7.m4a) | 무료의 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[français\|français(e)]] [🔊](Media/francais-616e89.m4a) | 프랑스어, 프랑스의 |
+> | [[formel\|formel(le)]] [🔊](Media/formel-c2cfe0.m4a) | 격식 있는 (존댓말) · *formal* |
+> | [[informel\|informel(le)]] [🔊](Media/informel-f116ba.m4a) | 편한 (반말) · *informal* |
+> | [[actuel\|actuel(le)]] [🔊](Media/actuel-d04fe4.m4a) | 현재의 |
+> | [[annuel\|annuel(le)]] [🔊](Media/annuel-0f9e41.m4a) | 매년의, 연간 · *annual* |
+> | [[mensuel\|mensuel(le)]] [🔊](Media/mensuel-7e7565.m4a) | 매달의, 월간 |
+> | [[gratuit\|gratuit(e)]] [🔊](Media/gratuit-59a8c7.m4a) | 무료의 |
 
 > [!example]- 그 밖 (부사 · 대명사 · 전치사 …) (4)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[quel\|quel(le)]] | [🔊 kɛl](Media/quel-4e1555.m4a) | 어느, 무슨 |
-> | [[combien]] | [🔊 kɔ̃bjɛ̃](Media/combien-71d769.m4a) | 얼마, 몇 |
-> | [[par]] | [🔊 paʁ](Media/par-d01826.m4a) | ~마다, ~으로 |
-> | [[exactement]] | [🔊 ɛɡzaktəmɑ̃](Media/exactement-38e584.m4a) | 정확히, 맞아요 · *exactly* |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[quel\|quel(le)]] [🔊](Media/quel-4e1555.m4a) | 어느, 무슨 |
+> | [[combien]] [🔊](Media/combien-71d769.m4a) | 얼마, 몇 |
+> | [[par]] [🔊](Media/par-d01826.m4a) | ~마다, ~으로 |
+> | [[exactement]] [🔊](Media/exactement-38e584.m4a) | 정확히, 맞아요 · *exactly* |
 
 ## 문법
 

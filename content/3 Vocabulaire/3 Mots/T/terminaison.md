@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la terminaison"]
 ---
-une terminaison [🔊 yn tɛʁminɛzɔ̃](Media/une-terminaison-983764.m4a) · les terminaisons [🔊 le tɛʁminɛzɔ̃](Media/les-terminaisons-c4cb84.m4a)
+une terminaison [🔊](Media/une-terminaison-983764.m4a) · les terminaisons [🔊](Media/les-terminaisons-c4cb84.m4a)
 
 **la terminaison** · *명사 · 여성*
 

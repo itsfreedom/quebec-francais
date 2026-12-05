@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la localisation"]
 ---
-une localisation [🔊 yn lɔkalizasjɔ̃](Media/une-localisation-b616cb.m4a) · les localisations [🔊 le lɔkalizasjɔ̃](Media/les-localisations-263332.m4a)
+une localisation [🔊](Media/une-localisation-b616cb.m4a) · les localisations [🔊](Media/les-localisations-263332.m4a)
 
 **la localisation** · *명사 · 여성*
 

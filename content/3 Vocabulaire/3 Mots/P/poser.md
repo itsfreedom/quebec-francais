@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 poze](Media/poser-f7370f.m4a)
-
-**poser** · *동사*
+**poser** [🔊](Media/poser-f7370f.m4a) · *동사*
 
 ## 뜻
 1. (질문을) 하다, 놓다

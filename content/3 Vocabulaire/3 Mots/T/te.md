@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 tə](Media/te-569ef7.m4a)
-
-**te** · *대명사*
+**te** [🔊](Media/te-569ef7.m4a) · *대명사*
 
 ## 뜻
 1. 너를, 너에게 (모음 앞 t')

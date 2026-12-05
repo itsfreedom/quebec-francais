@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["pres"]
 ---
-[🔊 pʁɛ](Media/pres-1e318a.m4a)
-
-**près** · *부사*
+**près** [🔊](Media/pres-1e318a.m4a) · *부사*
 
 ## 뜻
 1. 가까이 (près de: ~ 근처에)

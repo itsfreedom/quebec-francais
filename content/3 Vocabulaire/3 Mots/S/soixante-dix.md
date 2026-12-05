@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 swasɑ̃t dis](Media/soixante-dix-bd3259.m4a)
-
-**soixante-dix** · *숫자*
+**soixante-dix** [🔊](Media/soixante-dix-bd3259.m4a) · *숫자*
 
 ## 뜻
 1. 70

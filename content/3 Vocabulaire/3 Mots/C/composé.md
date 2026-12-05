@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["compose"]
 ---
-[🔊 kɔ̃poze](Media/compose-30bd33.m4a)
-
-**composé** · *형용사 · 남성* · 여성형 **composée**
+**composé** [🔊](Media/compose-30bd33.m4a) · *형용사 · 남성* · 여성형 **composée**
 
 ## 뜻
 1. 복합의, 합쳐진 (passé composé 복합 과거)

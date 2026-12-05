@@ -43,9 +43,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 eme](Media/aimer-712fb4.m4a)
-
-**aimer** · *동사*
+**aimer** [🔊](Media/aimer-712fb4.m4a) · *동사*
 
 ## 뜻
 1. 좋아하다
@@ -55,11 +53,11 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| j'aime | [🔊 ʒɛm](Media/j-aime-fc2b74.m4a) | 나는 좋아한다 |
-| tu aimes | [🔊 ty ɛm](Media/tu-aimes-6978f4.m4a) | 너는 좋아한다 |
-| j'aimerais | [🔊 ʒɛmʁɛ](Media/j-aimerais-b44860.m4a) | 나는 ~하고 싶어요 (공손) |
+| 형태 | 뜻 |
+| --- | --- |
+| j'aime [🔊](Media/j-aime-fc2b74.m4a) | 나는 좋아한다 |
+| tu aimes [🔊](Media/tu-aimes-6978f4.m4a) | 너는 좋아한다 |
+| j'aimerais [🔊](Media/j-aimerais-b44860.m4a) | 나는 ~하고 싶어요 (공손) |
 
 ## 예문
 - **J'aime le karaté.** — 나는 가라데를 좋아해요.

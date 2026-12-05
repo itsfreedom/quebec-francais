@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 nɔʁmal](Media/normal-fea087.m4a)
-
-**normal** · *형용사 · 남성* · 여성형 **normale**
+**normal** [🔊](Media/normal-fea087.m4a) · *형용사 · 남성* · 여성형 **normale**
 
 ## 뜻
 1. 보통의, 당연한

@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["un agent"]
 ---
-un agent [🔊 œ̃n‿aʒɑ̃](Media/un-agent-e4a650.m4a) · les agents [🔊 lez‿aʒɑ̃](Media/les-agents-5aec6c.m4a)
+un agent [🔊](Media/un-agent-e4a650.m4a) · les agents [🔊](Media/les-agents-5aec6c.m4a)
 
 **un agent** · *명사 · 남성* · 여성형 **agente**
 

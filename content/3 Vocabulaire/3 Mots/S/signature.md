@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la signature"]
 ---
-une signature [🔊 yn siɲatyʁ](Media/une-signature-10e468.m4a) · les signatures [🔊 le siɲatyʁ](Media/les-signatures-feef12.m4a)
+une signature [🔊](Media/une-signature-10e468.m4a) · les signatures [🔊](Media/les-signatures-feef12.m4a)
 
 **la signature** · *명사 · 여성*
 
@@ -40,7 +40,7 @@ une signature [🔊 yn siɲatyʁ](Media/une-signature-10e468.m4a) · les signatu
 - **Mettez votre signature ici.** — 여기에 서명하세요.
 
 ## 발음 · 쓰임
-gn = [ɲ] ([[01 Consonnes|Consonnes]])
+gn ([[01 Consonnes|Consonnes]])
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

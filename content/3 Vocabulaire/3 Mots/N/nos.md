@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 no](Media/nos-757aa4.m4a)
-
-**nos** · *한정사*
+**nos** [🔊](Media/nos-757aa4.m4a) · *한정사*
 
 ## 뜻
 1. 우리의 (복수 명사 앞)

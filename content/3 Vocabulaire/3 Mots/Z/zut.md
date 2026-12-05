@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 zyt](Media/zut-a8cd54.m4a)
-
-**zut** · *감탄사*
+**zut** [🔊](Media/zut-a8cd54.m4a) · *감탄사*
 
 ## 뜻
 1. 이런!

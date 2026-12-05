@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la peur"]
 ---
-[🔊 la pœʁ](Media/la-peur-2ea03d.m4a)
-
-**la peur** · *명사 · 여성*
+**la peur** [🔊](Media/la-peur-2ea03d.m4a) · *명사 · 여성*
 
 ## 뜻
 1. 두려움

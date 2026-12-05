@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le professeur"]
 ---
-un professeur [🔊 œ̃ pʁɔfesœʁ](Media/un-professeur-87a7e0.m4a) · les professeurs [🔊 le pʁɔfesœʁ](Media/les-professeurs-21489b.m4a)
+un professeur [🔊](Media/un-professeur-87a7e0.m4a) · les professeurs [🔊](Media/les-professeurs-21489b.m4a)
 
 **le professeur** · *명사 · 남성* · 여성형 **professeure**
 

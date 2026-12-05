@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 sɑ̃](Media/sans-0ddd63.m4a)
-
-**sans** · *전치사*
+**sans** [🔊](Media/sans-0ddd63.m4a) · *전치사*
 
 ## 뜻
 1. ~없이

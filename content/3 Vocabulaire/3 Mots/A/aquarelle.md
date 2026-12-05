@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'aquarelle"]
 ---
-[🔊 lakwaʁɛl](Media/l-aquarelle-96f3bc.m4a)
-
-**l'aquarelle** · *명사 · 여성*
+**l'aquarelle** [🔊](Media/l-aquarelle-96f3bc.m4a) · *명사 · 여성*
 
 ## 뜻
 1. 수채화

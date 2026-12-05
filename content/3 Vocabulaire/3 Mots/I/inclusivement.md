@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɛ̃klyzivmɑ̃](Media/inclusivement-b6f61a.m4a)
-
-**inclusivement** · *부사*
+**inclusivement** [🔊](Media/inclusivement-b6f61a.m4a) · *부사*
 
 ## 뜻
 1. (끝 날짜까지) 포함해서

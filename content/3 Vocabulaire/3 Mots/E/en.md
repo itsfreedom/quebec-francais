@@ -29,9 +29,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɑ̃](Media/en-9cfefe.m4a)
-
-**en** · *전치사*
+**en** [🔊](Media/en-9cfefe.m4a) · *전치사*
 
 ## 뜻
 1. ~에(서)

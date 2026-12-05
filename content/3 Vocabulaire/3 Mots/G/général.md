@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["general"]
 ---
-[🔊 ʒeneʁal](Media/general-415264.m4a)
-
-**général** · *형용사 · 남성* · 여성형 **générale**
+**général** [🔊](Media/general-415264.m4a) · *형용사 · 남성* · 여성형 **générale**
 
 ## 뜻
 1. 일반적인 (en général 보통)

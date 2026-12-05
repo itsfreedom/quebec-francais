@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["deja"]
 ---
-[🔊 deʒa](Media/deja-eb49cf.m4a)
-
-**déjà** · *부사*
+**déjà** [🔊](Media/deja-eb49cf.m4a) · *부사*
 
 ## 뜻
 1. 이미, 벌써 (… déjà? 뭐였더라?)

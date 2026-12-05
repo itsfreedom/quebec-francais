@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kybɛ̃](Media/cubain-3f7b0b.m4a)
-
-**cubain** · *형용사 · 남성* · 여성형 **cubaine**
+**cubain** [🔊](Media/cubain-3f7b0b.m4a) · *형용사 · 남성* · 여성형 **cubaine**
 
 ## 뜻
 1. 쿠바 사람
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| cubaine | [🔊 kybɛn](Media/cubaine-186abe.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| cubaine [🔊](Media/cubaine-186abe.m4a) | 여성형 |
 
 ## 예문
 - **Il est cubain.** — 그는 쿠바 사람이에요.

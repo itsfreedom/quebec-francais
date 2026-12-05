@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["experience", "une expérience"]
 ---
-une expérience [🔊 ynɛkspeʁjɑ̃s](Media/une-experience-e78a00.m4a) · les expériences [🔊 lez‿ɛkspeʁjɑ̃s](Media/les-experiences-aa2cfe.m4a)
+une expérience [🔊](Media/une-experience-e78a00.m4a) · les expériences [🔊](Media/les-experiences-aa2cfe.m4a)
 
 **une expérience** · *명사 · 여성*
 

@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["generalement"]
 ---
-[🔊 ʒeneʁalmɑ̃](Media/generalement-d67aed.m4a)
-
-**généralement** · *부사*
+**généralement** [🔊](Media/generalement-d67aed.m4a) · *부사*
 
 ## 뜻
 1. 보통, 일반적으로

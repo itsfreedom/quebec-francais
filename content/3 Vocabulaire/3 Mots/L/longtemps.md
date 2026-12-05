@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 lɔ̃tɑ̃](Media/longtemps-2bf350.m4a)
-
-**longtemps** · *부사*
+**longtemps** [🔊](Media/longtemps-2bf350.m4a) · *부사*
 
 ## 뜻
 1. 오래, 오랫동안

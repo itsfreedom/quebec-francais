@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["celebrant", "un célébrant"]
 ---
-un célébrant [🔊 œ̃ selebʁɑ̃](Media/un-celebrant-95e64f.m4a) · les célébrants [🔊 le selebʁɑ̃](Media/les-celebrants-4d84ec.m4a)
+un célébrant [🔊](Media/un-celebrant-95e64f.m4a) · les célébrants [🔊](Media/les-celebrants-4d84ec.m4a)
 
 **un célébrant** · *명사 · 남성* · 여성형 **célébrante**
 

@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la gauche"]
 ---
-une gauche [🔊 yn ɡoʃ](Media/une-gauche-619486.m4a) · les gauches [🔊 le ɡoʃ](Media/les-gauches-0e9517.m4a)
+une gauche [🔊](Media/une-gauche-619486.m4a) · les gauches [🔊](Media/les-gauches-0e9517.m4a)
 
 **la gauche** · *명사 · 여성*
 

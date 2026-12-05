@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le milieu"]
 ---
-un milieu [🔊 œ̃ miljø](Media/un-milieu-9514f4.m4a) · les milieux [🔊 le miljø](Media/les-milieux-a14337.m4a)
+un milieu [🔊](Media/un-milieu-9514f4.m4a) · les milieux [🔊](Media/les-milieux-a14337.m4a)
 
 **le milieu** · *명사 · 남성*
 

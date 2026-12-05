@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 siɲifje](Media/signifier-dabe6a.m4a)
-
-**signifier** · *동사*
+**signifier** [🔊](Media/signifier-dabe6a.m4a) · *동사*
 
 ## 뜻
 1. 뜻하다

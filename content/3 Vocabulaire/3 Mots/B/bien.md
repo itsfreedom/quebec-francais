@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 bjɛ̃](Media/bien-67d6c2.m4a)
-
-**bien** · *부사*
+**bien** [🔊](Media/bien-67d6c2.m4a) · *부사*
 
 ## 뜻
 1. 잘
@@ -44,7 +42,7 @@ aliases: []
 - **Très bien, merci !** — 아주 좋아요, 고마워요!
 
 ## 발음 · 쓰임
-i = [j] ([[04 Semi-consonnes|반자음]]), -ien = [ɛ̃] ([[02 Voyelles nasales|Voyelles nasales]])
+i ([[04 Semi-consonnes|반자음]]), -ien ([[02 Voyelles nasales|Voyelles nasales]])
 
 ---
 📂 주제: [[01 Salutations|Salutations]] · 🔤 [[3 Vocabulaire/3 Mots/index#B|사전 B]]

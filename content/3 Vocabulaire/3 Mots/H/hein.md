@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɛ̃](Media/hein-817bc3.m4a)
-
-**hein** · *감탄사*
+**hein** [🔊](Media/hein-817bc3.m4a) · *감탄사*
 
 ## 뜻
 1. 응? 뭐? (편한 말)

@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["ete-saison", "l'été"]
 ---
-l'été [🔊 lete](Media/l-ete-4d30ac.m4a) · un été [🔊 œ̃n‿ete](Media/un-ete-4ed1d9.m4a) · les étés [🔊 lez‿ete](Media/les-etes-9a4f17.m4a)
+l'été [🔊](Media/l-ete-4d30ac.m4a) · un été [🔊](Media/un-ete-4ed1d9.m4a) · les étés [🔊](Media/les-etes-9a4f17.m4a)
 
 **l'été** · *명사 · 남성*
 

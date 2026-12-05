@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 sɛt](Media/sept-abd0df.m4a)
-
-**sept** · *숫자*
+**sept** [🔊](Media/sept-abd0df.m4a) · *숫자*
 
 ## 뜻
 1. 7

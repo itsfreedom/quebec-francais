@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 vʁɛmɑ̃](Media/vraiment-131d91.m4a)
-
-**vraiment** · *부사*
+**vraiment** [🔊](Media/vraiment-131d91.m4a) · *부사*
 
 ## 뜻
 1. 정말

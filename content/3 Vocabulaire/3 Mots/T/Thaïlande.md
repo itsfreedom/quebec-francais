@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["thailande", "la Thaïlande"]
 ---
-[🔊 la tajlɑ̃d](Media/la-thailande-a87897.m4a)
-
-**la Thaïlande** · *명사 · 여성*
+**la Thaïlande** [🔊](Media/la-thailande-a87897.m4a) · *명사 · 여성*
 
 ## 뜻
 1. 태국

@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la pause"]
 ---
-une pause [🔊 yn poz](Media/une-pause-82cb23.m4a) · les pauses [🔊 le poz](Media/les-pauses-69239e.m4a)
+une pause [🔊](Media/une-pause-82cb23.m4a) · les pauses [🔊](Media/les-pauses-69239e.m4a)
 
 **la pause** · *명사 · 여성*
 

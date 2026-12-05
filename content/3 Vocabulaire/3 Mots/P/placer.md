@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 plase](Media/placer-379b73.m4a)
-
-**placer** · *동사*
+**placer** [🔊](Media/placer-379b73.m4a) · *동사*
 
 ## 뜻
 1. 놓다
@@ -43,9 +41,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| placez | [🔊 plase](Media/placez-a27cfd.m4a) | 놓으세요 |
+| 형태 | 뜻 |
+| --- | --- |
+| placez [🔊](Media/placez-a27cfd.m4a) | 놓으세요 |
 
 ## 예문
 - **Placez les mots dans le tableau.** — 단어를 표에 놓으세요.

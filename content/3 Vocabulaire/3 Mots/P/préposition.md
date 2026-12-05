@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["preposition", "une préposition"]
 ---
-une préposition [🔊 yn pʁepozisjɔ̃](Media/une-preposition-97f51e.m4a) · les prépositions [🔊 le pʁepozisjɔ̃](Media/les-prepositions-f2556f.m4a)
+une préposition [🔊](Media/une-preposition-97f51e.m4a) · les prépositions [🔊](Media/les-prepositions-f2556f.m4a)
 
 **une préposition** · *명사 · 여성*
 

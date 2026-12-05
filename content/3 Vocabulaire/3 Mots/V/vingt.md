@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 vɛ̃](Media/vingt-254fe2.m4a)
-
-**vingt** · *숫자*
+**vingt** [🔊](Media/vingt-254fe2.m4a) · *숫자*
 
 ## 뜻
 1. 20

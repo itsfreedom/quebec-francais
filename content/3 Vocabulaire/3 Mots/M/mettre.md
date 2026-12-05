@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 mɛtʁ](Media/mettre-570b70.m4a)
-
-**mettre** · *동사*
+**mettre** [🔊](Media/mettre-570b70.m4a) · *동사*
 
 ## 뜻
 1. 놓다, 두다

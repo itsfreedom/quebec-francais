@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 pʁɔɡʁesivmɑ̃](Media/progressivement-eddc7a.m4a)
-
-**progressivement** · *부사*
+**progressivement** [🔊](Media/progressivement-eddc7a.m4a) · *부사*
 
 ## 뜻
 1. 조금씩, 점점

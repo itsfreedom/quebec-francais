@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["le mandarin"]
 ---
-[🔊 lə mɑ̃daʁɛ̃](Media/le-mandarin-06053e.m4a)
-
-**le mandarin** · *명사 · 남성*
+**le mandarin** [🔊](Media/le-mandarin-06053e.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 중국어 (표준어)

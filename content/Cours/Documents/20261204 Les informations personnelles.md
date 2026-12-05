@@ -14,8 +14,6 @@ tags: [francisation, cours, explication]
 - @ 는 **[arobas](<3 Vocabulaire/3 Mots/A/arobas.md#snd-l-arobas-db2add> "골뱅이 기호 @")** 또는 **[a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다") [commercial](<3 Vocabulaire/3 Mots/C/commercial.md#snd-commercial-df2375> "상업의 (a commercial: @)")** 이라고 읽어요. [🔊](Media/arobas-a-commercial-4a16ba.m4a)
 - 못 알아들었을 때: **[Pouvez-vous](<3 Vocabulaire/3 Mots/P/pouvoir.md#snd-pouvez-vous-a41e16> "pouvoir · ~할 수 있다") [répéter](<3 Vocabulaire/3 Mots/R/répéter.md#snd-repeter-2544d0> "따라 하다, 반복하다"), [s'il vous plaît](<3 Vocabulaire/3 Mots/S/s'il vous plaît.md#snd-s-il-vous-plait-d3aa36> "부탁합니다, ~해 주세요") ?** [🔊](Media/pouvez-vous-repeter-s-il-vous-plait-08e232.m4a)
 
-📎 **수업 자료**: [[20261204_Infos-personnelles.pdf|📄 Les informations personnelles]] · 테마: [[Cours/Thèmes/04 Identité|04 · Identité]]
-
 ## 6. Reliez.
 
 | Questions | Réponses |
@@ -121,33 +119,33 @@ tags: [francisation, cours, explication]
 ## 단어
 
 > [!example]- 개인 정보
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[prénom\|un prénom]] | [🔊 œ̃ pʁenɔ̃](Media/un-prenom-a205eb.m4a) | 이름 (성을 뺀 이름) |
-> | [[famille\|une famille]] | [🔊 yn famij](Media/une-famille-3fadf8.m4a) | 가족 |
-> | [[adresse\|une adresse]] | [🔊 ladʁɛs](Media/l-adresse-85a4ec.m4a) | 주소 |
-> | [[courriel\|un courriel]] | [🔊 œ̃ kuʁjɛl](Media/un-courriel-72d3b9.m4a) | 이메일 |
-> | [[code postal\|un code postal]] | [🔊 œ̃ kɔd pɔstal](Media/un-code-postal-cc1d22.m4a) | 우편번호 |
-> | [[numéro\|un numéro]] | [🔊 œ̃ nymeʁo](Media/un-numero-51f314.m4a) | 번호 |
-> | [[téléphone\|un téléphone]] | [🔊 œ̃ telefɔn](Media/un-telephone-bdd741.m4a) | 전화 |
-> | [[état civil\|l'état civil (m.)]] | [🔊 leta sivil](Media/l-etat-civil-a2c0f9.m4a) | 혼인 상태 (결혼 여부) |
-> | [[naissance\|la naissance]] | [🔊 la nɛsɑ̃s](Media/la-naissance-8493f9.m4a) | 출생, 탄생 |
-> | [[nationalité\|une nationalité]] | [🔊 yn nasjɔnalite](Media/une-nationalite-6da5ef.m4a) | 국적 |
-> | [[âge\|l'âge (m.)]] | [🔊 lɑʒ](Media/l-age-88a520.m4a) | 나이 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[prénom\|un prénom]] [🔊](Media/un-prenom-a205eb.m4a) | 이름 (성을 뺀 이름) |
+> | [[famille\|une famille]] [🔊](Media/une-famille-3fadf8.m4a) | 가족 |
+> | [[adresse\|une adresse]] [🔊](Media/l-adresse-85a4ec.m4a) | 주소 |
+> | [[courriel\|un courriel]] [🔊](Media/un-courriel-72d3b9.m4a) | 이메일 |
+> | [[code postal\|un code postal]] [🔊](Media/un-code-postal-cc1d22.m4a) | 우편번호 |
+> | [[numéro\|un numéro]] [🔊](Media/un-numero-51f314.m4a) | 번호 |
+> | [[téléphone\|un téléphone]] [🔊](Media/un-telephone-bdd741.m4a) | 전화 |
+> | [[état civil\|l'état civil (m.)]] [🔊](Media/l-etat-civil-a2c0f9.m4a) | 혼인 상태 (결혼 여부) |
+> | [[naissance\|la naissance]] [🔊](Media/la-naissance-8493f9.m4a) | 출생, 탄생 |
+> | [[nationalité\|une nationalité]] [🔊](Media/une-nationalite-6da5ef.m4a) | 국적 |
+> | [[âge\|l'âge (m.)]] [🔊](Media/l-age-88a520.m4a) | 나이 |
 
 > [!example]- 새 단어
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[culture\|une culture]] | [🔊 yn kyltyʁ](Media/une-culture-8ae427.m4a) | 문화 |
-> | [[arobas\|un arobas]] | [🔊 laʁɔbas](Media/l-arobas-db2add.m4a) | 골뱅이 기호 @ |
-> | [[mémo\|un mémo]] | [🔊 œ̃ memo](Media/un-memo-8c1bdb.m4a) | 메모, 정리 상자 |
-> | [[obtenir]] | [🔊 ɔptəniʁ](Media/obtenir-9d2aad.m4a) | 얻다, 받다 |
-> | [[impoli\|impoli(e)]] | [🔊 ɛ̃pɔli](Media/impoli-63a22a.m4a) | 무례한, 예의 없는 |
-> | [[commercial\|commercial(e)]] | [🔊 kɔmɛʁsjal](Media/commercial-df2375.m4a) | 상업의 ([a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다") [commercial](<3 Vocabulaire/3 Mots/C/commercial.md#snd-commercial-df2375> "상업의 (a commercial: @)"): @) |
-> | [[séparément]] | [🔊 sepaʁemɑ̃](Media/separement-2565ec.m4a) | 따로따로, 하나씩 |
-> | [[lentement]] | [🔊 lɑ̃tmɑ̃](Media/lentement-f7816d.m4a) | 천천히 |
-> | [[ailleurs]] | [🔊 ajœʁ](Media/ailleurs-4ef38f.m4a) | 다른 곳에서 |
-> | [[hein]] | [🔊 ɛ̃](Media/hein-817bc3.m4a) | 응? 뭐? (편한 말) |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[culture\|une culture]] [🔊](Media/une-culture-8ae427.m4a) | 문화 |
+> | [[arobas\|un arobas]] [🔊](Media/l-arobas-db2add.m4a) | 골뱅이 기호 @ |
+> | [[mémo\|un mémo]] [🔊](Media/un-memo-8c1bdb.m4a) | 메모, 정리 상자 |
+> | [[obtenir]] [🔊](Media/obtenir-9d2aad.m4a) | 얻다, 받다 |
+> | [[impoli\|impoli(e)]] [🔊](Media/impoli-63a22a.m4a) | 무례한, 예의 없는 |
+> | [[commercial\|commercial(e)]] [🔊](Media/commercial-df2375.m4a) | 상업의 ([a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다") [commercial](<3 Vocabulaire/3 Mots/C/commercial.md#snd-commercial-df2375> "상업의 (a commercial: @)"): @) |
+> | [[séparément]] [🔊](Media/separement-2565ec.m4a) | 따로따로, 하나씩 |
+> | [[lentement]] [🔊](Media/lentement-f7816d.m4a) | 천천히 |
+> | [[ailleurs]] [🔊](Media/ailleurs-4ef38f.m4a) | 다른 곳에서 |
+> | [[hein]] [🔊](Media/hein-817bc3.m4a) | 응? 뭐? (편한 말) |
 
 ## 문법
 

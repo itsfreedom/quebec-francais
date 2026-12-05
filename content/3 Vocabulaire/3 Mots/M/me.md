@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 mə](Media/me-ab86a1.m4a)
-
-**me** · *대명사*
+**me** [🔊](Media/me-ab86a1.m4a) · *대명사*
 
 ## 뜻
 1. 나를, 나에게 (모음 앞 m')

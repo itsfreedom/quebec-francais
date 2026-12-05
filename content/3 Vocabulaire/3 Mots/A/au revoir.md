@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["au-revoir"]
 ---
-[🔊 o ʁəvwaʁ](Media/au-revoir-9f1c99.m4a)
-
-**au revoir** · *감탄사*
+**au revoir** [🔊](Media/au-revoir-9f1c99.m4a) · *감탄사*
 
 ## 뜻
 1. 안녕히 가세요, 안녕히 계세요

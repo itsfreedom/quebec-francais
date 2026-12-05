@@ -27,8 +27,8 @@ aliases: [Adjectifs possessifs, Les possessifs, 소유형용사, mon ma mes]
 
 > [!warning] 모음이나 h로 시작하는 여성 명사 → **[[mon]] · [[ton]] · [[son]]**
 > [[un|une]] [[ami|amie]] → ~~[[mon|ma]] [[ami|amie]]~~ → **[[mon]] [[ami|amie]]** · [[un|une]] [[horloge]] → ~~[[mon|ma]] [[horloge]]~~ → **[[mon]] [[horloge]]**
-> 소리를 이어서 읽어요: [[mon]]‿[[ami|amie]] [mɔ̃nami]
+> 소리를 이어서 읽어요: [[mon]]‿[[ami|amie]]
 
-> [!tip] 소리: [[mes]] · [[tes]] · [[ses]] [e], [[nos]] · [[vos]] [o], [[leur]] · [[leurs]] [lœʁ] (s는 모음 앞에서만 [z]: [[mes]]‿[[ami|amis]])
+> [!tip] 소리: [[mes]] · [[tes]] · [[ses]], [[nos]] · [[vos]], [[leur]] · [[leurs]] (s는 모음 앞에서만: [[mes]]‿[[ami|amis]])
 
 관련: [[01 Genre des noms|Genre des noms]] · [[01 Pronoms sujets|Pronoms sujets]] · [[03 Quel et quelle|Quel et quelle]]

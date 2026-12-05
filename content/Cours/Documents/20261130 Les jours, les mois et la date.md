@@ -13,41 +13,39 @@ tags: [francisation, cours, explication]
 - 1일만 **[le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [premier](<3 Vocabulaire/3 Mots/P/premier.md#snd-premier-7168f8> "첫 번째의")** [🔊](Media/le-premier-b45d9e.m4a), 나머지는 [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [deux](<3 Vocabulaire/3 Mots/D/deux.md#snd-deux-f83815> "2"), [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [trois](<3 Vocabulaire/3 Mots/T/trois.md#snd-trois-df8091> "3")… [🔊](Media/le-deux-le-trois-57f492.m4a)
 - 요일 · 달은 소문자 · **[le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [lundi](<3 Vocabulaire/3 Mots/L/lundi.md#snd-lundi-84191b> "월요일")** = 매주 월요일, **[lundi](<3 Vocabulaire/3 Mots/L/lundi.md#snd-lundi-84191b> "월요일")** = 이번 월요일
 
-📎 **수업 자료**: [[20261130_Jours-mois-date.pdf|📄 Jours, mois, date]] · 테마: [[Cours/Thèmes/09 Jours et mois|09 · Jours et mois]] · [[Cours/Thèmes/10 Nombres|10 · Nombres]]
-
 ## 1. Les jours de la semaine
 
 [En](<3 Vocabulaire/3 Mots/E/en.md#snd-en-9cfefe> "~에(서), ~로 (언어 · 달)") [bleu](<3 Vocabulaire/3 Mots/B/bleu.md#snd-bleu-12bbd9> "파란") : [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") [semaine](<3 Vocabulaire/3 Mots/S/semaine.md#snd-semaine-cce1e6> "주, 일주일") · [en](<3 Vocabulaire/3 Mots/E/en.md#snd-en-9cfefe> "~에(서), ~로 (언어 · 달)") [rouge](<3 Vocabulaire/3 Mots/R/rouge.md#snd-rouge-c6ea9a> "빨간") : [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") [fin de semaine](<3 Vocabulaire/3 Mots/F/fin de semaine.md#snd-une-fin-de-semaine-1e3c9e> "주말 (퀘벡 말)") [🔊](Media/en-bleu-la-semaine-en-rouge-la-fin-de-se-980aaf.m4a)
 
-| Jour | Phonétique | 🔊 |
-|---|---|---|
-| [lundi](<3 Vocabulaire/3 Mots/L/lundi.md#snd-lundi-84191b> "월요일") | [lœ̃di] | [🔊](Media/lundi-84191b.m4a) |
-| [mardi](<3 Vocabulaire/3 Mots/M/mardi.md#snd-mardi-a06ab0> "화요일") | [maʁdi] | [🔊](Media/mardi-a06ab0.m4a) |
-| [mercredi](<3 Vocabulaire/3 Mots/M/mercredi.md#snd-mercredi-91ceae> "수요일") | [mɛʁkʁədi] | [🔊](Media/mercredi-91ceae.m4a) |
-| [jeudi](<3 Vocabulaire/3 Mots/J/jeudi.md#snd-jeudi-fe3cfe> "목요일") | [ʒødi] | [🔊](Media/jeudi-fe3cfe.m4a) |
-| [vendredi](<3 Vocabulaire/3 Mots/V/vendredi.md#snd-vendredi-c74495> "금요일") | [vɑ̃dʁədi] | [🔊](Media/vendredi-c74495.m4a) |
-| [samedi](<3 Vocabulaire/3 Mots/S/samedi.md#snd-samedi-1813d2> "토요일") | [samdi] | [🔊](Media/samedi-1813d2.m4a) |
-| [dimanche](<3 Vocabulaire/3 Mots/D/dimanche.md#snd-dimanche-47b958> "일요일") | [dimɑ̃ʃ] | [🔊](Media/dimanche-47b958.m4a) |
+| Jour |
+| --- |
+| [lundi](<3 Vocabulaire/3 Mots/L/lundi.md#snd-lundi-84191b> "월요일") [🔊](Media/lundi-84191b.m4a) |
+| [mardi](<3 Vocabulaire/3 Mots/M/mardi.md#snd-mardi-a06ab0> "화요일") [🔊](Media/mardi-a06ab0.m4a) |
+| [mercredi](<3 Vocabulaire/3 Mots/M/mercredi.md#snd-mercredi-91ceae> "수요일") [🔊](Media/mercredi-91ceae.m4a) |
+| [jeudi](<3 Vocabulaire/3 Mots/J/jeudi.md#snd-jeudi-fe3cfe> "목요일") [🔊](Media/jeudi-fe3cfe.m4a) |
+| [vendredi](<3 Vocabulaire/3 Mots/V/vendredi.md#snd-vendredi-c74495> "금요일") [🔊](Media/vendredi-c74495.m4a) |
+| [samedi](<3 Vocabulaire/3 Mots/S/samedi.md#snd-samedi-1813d2> "토요일") [🔊](Media/samedi-1813d2.m4a) |
+| [dimanche](<3 Vocabulaire/3 Mots/D/dimanche.md#snd-dimanche-47b958> "일요일") [🔊](Media/dimanche-47b958.m4a) |
 
 > [!abstract]- 번역
 > 요일: 파란색 = 주중 · 빨간색 = 주말 ([samedi](<3 Vocabulaire/3 Mots/S/samedi.md#snd-samedi-1813d2> "토요일"), [dimanche](<3 Vocabulaire/3 Mots/D/dimanche.md#snd-dimanche-47b958> "일요일"))
 
 ## 2. Les mois de l'année
 
-| Saison | Mois | Phonétique | 🔊 |
-|---|---|---|---|
-| [l'](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (모음 앞 정관사 le · la)")[hiver](<3 Vocabulaire/3 Mots/H/hiver.md#snd-l-hiver-41129d> "겨울") | [janvier](<3 Vocabulaire/3 Mots/J/janvier.md#snd-janvier-76951e> "1월") | [ʒɑ̃vje] | [🔊](Media/l-hiver-janvier-c61f42.m4a) |
-|  | [février](<3 Vocabulaire/3 Mots/F/février.md#snd-fevrier-c83e04> "2월") | [fevʁije] | [🔊](Media/fevrier-c83e04.m4a) |
-|  | [mars](<3 Vocabulaire/3 Mots/M/mars.md#snd-mars-68834f> "3월") | [maʁs] | [🔊](Media/mars-68834f.m4a) |
-| [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [printemps](<3 Vocabulaire/3 Mots/P/printemps.md#snd-un-printemps-5854ab> "봄") | [avril](<3 Vocabulaire/3 Mots/A/avril.md#snd-avril-c7e55c> "4월") | [avʁil] | [🔊](Media/le-printemps-avril-349138.m4a) |
-|  | [mai](<3 Vocabulaire/3 Mots/M/mai.md#snd-mai-2b2858> "5월") | [mɛ] | [🔊](Media/mai-2b2858.m4a) |
-|  | [juin](<3 Vocabulaire/3 Mots/J/juin.md#snd-juin-2bc13d> "6월") | [ʒɥɛ̃] | [🔊](Media/juin-2bc13d.m4a) |
-| [l'](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (모음 앞 정관사 le · la)")[été](<3 Vocabulaire/3 Mots/E/été.md#snd-ete-deaf6a> "여름") | [juillet](<3 Vocabulaire/3 Mots/J/juillet.md#snd-juillet-40df84> "7월") | [ʒɥijɛ] | [🔊](Media/l-ete-juillet-730924.m4a) |
-|  | [août](<3 Vocabulaire/3 Mots/A/août.md#snd-aout-3daa4c> "8월") | [ut] | [🔊](Media/aout-3daa4c.m4a) |
-|  | [septembre](<3 Vocabulaire/3 Mots/S/septembre.md#snd-septembre-b18a3a> "9월") | [sɛptɑ̃bʁ] | [🔊](Media/septembre-b18a3a.m4a) |
-| [l'](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (모음 앞 정관사 le · la)")[automne](<3 Vocabulaire/3 Mots/A/automne.md#snd-l-automne-ac8aad> "가을") | [octobre](<3 Vocabulaire/3 Mots/O/octobre.md#snd-octobre-e13b12> "10월") | [ɔktɔbʁ] | [🔊](Media/l-automne-octobre-7c25b3.m4a) |
-|  | [novembre](<3 Vocabulaire/3 Mots/N/novembre.md#snd-novembre-732cad> "11월") | [nɔvɑ̃bʁ] | [🔊](Media/novembre-732cad.m4a) |
-|  | [décembre](<3 Vocabulaire/3 Mots/D/décembre.md#snd-decembre-6a671d> "12월") | [desɑ̃bʁ] | [🔊](Media/decembre-6a671d.m4a) |
+| Saison | Mois |
+| --- | --- |
+| [l'](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (모음 앞 정관사 le · la)")[hiver](<3 Vocabulaire/3 Mots/H/hiver.md#snd-l-hiver-41129d> "겨울") | [janvier](<3 Vocabulaire/3 Mots/J/janvier.md#snd-janvier-76951e> "1월") [🔊](Media/janvier-76951e.m4a) |
+|  | [février](<3 Vocabulaire/3 Mots/F/février.md#snd-fevrier-c83e04> "2월") [🔊](Media/fevrier-c83e04.m4a) |
+|  | [mars](<3 Vocabulaire/3 Mots/M/mars.md#snd-mars-68834f> "3월") [🔊](Media/mars-68834f.m4a) |
+| [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [printemps](<3 Vocabulaire/3 Mots/P/printemps.md#snd-un-printemps-5854ab> "봄") | [avril](<3 Vocabulaire/3 Mots/A/avril.md#snd-avril-c7e55c> "4월") [🔊](Media/avril-c7e55c.m4a) |
+|  | [mai](<3 Vocabulaire/3 Mots/M/mai.md#snd-mai-2b2858> "5월") [🔊](Media/mai-2b2858.m4a) |
+|  | [juin](<3 Vocabulaire/3 Mots/J/juin.md#snd-juin-2bc13d> "6월") [🔊](Media/juin-2bc13d.m4a) |
+| [l'](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (모음 앞 정관사 le · la)")[été](<3 Vocabulaire/3 Mots/E/été.md#snd-ete-deaf6a> "여름") | [juillet](<3 Vocabulaire/3 Mots/J/juillet.md#snd-juillet-40df84> "7월") [🔊](Media/juillet-40df84.m4a) |
+|  | [août](<3 Vocabulaire/3 Mots/A/août.md#snd-aout-3daa4c> "8월") [🔊](Media/aout-3daa4c.m4a) |
+|  | [septembre](<3 Vocabulaire/3 Mots/S/septembre.md#snd-septembre-b18a3a> "9월") [🔊](Media/septembre-b18a3a.m4a) |
+| [l'](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (모음 앞 정관사 le · la)")[automne](<3 Vocabulaire/3 Mots/A/automne.md#snd-l-automne-ac8aad> "가을") | [octobre](<3 Vocabulaire/3 Mots/O/octobre.md#snd-octobre-e13b12> "10월") [🔊](Media/octobre-e13b12.m4a) |
+|  | [novembre](<3 Vocabulaire/3 Mots/N/novembre.md#snd-novembre-732cad> "11월") [🔊](Media/novembre-732cad.m4a) |
+|  | [décembre](<3 Vocabulaire/3 Mots/D/décembre.md#snd-decembre-6a671d> "12월") [🔊](Media/decembre-6a671d.m4a) |
 
 > [!abstract]- 번역
 > 달 이름과 계절: 겨울 · 봄 · 여름 · 가을
@@ -62,11 +60,11 @@ tags: [francisation, cours, explication]
 
 [Aujourd'hui](<3 Vocabulaire/3 Mots/A/aujourd'hui.md#snd-aujourd-hui-874ced> "오늘"), [c'](<3 Vocabulaire/3 Mots/C/ce.md#snd-ce-9b5394> "ce · 이것, 그것")[est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [vendredi](<3 Vocabulaire/3 Mots/V/vendredi.md#snd-vendredi-c74495> "금요일") [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20")-[sept](<3 Vocabulaire/3 Mots/S/sept.md#snd-sept-abd0df> "7") [novembre](<3 Vocabulaire/3 Mots/N/novembre.md#snd-novembre-732cad> "11월") [deux](<3 Vocabulaire/3 Mots/D/deux.md#snd-deux-f83815> "2") [mille](<3 Vocabulaire/3 Mots/M/mille.md#snd-mille-cd827c> "1000") [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20")-[six](<3 Vocabulaire/3 Mots/S/six.md#snd-six-f52b5e> "6"). [🔊](Media/aujourd-hui-c-est-le-vendredi-vingt-sept-e8bc50.m4a)
 
-| Question | Réponse | 🔊 |
-|---|---|---|
-| [Quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [jour](<3 Vocabulaire/3 Mots/J/jour.md#snd-jour-7751a4> "날, 일") [sommes](<3 Vocabulaire/3 Mots/E/être.md#snd-sommes-ff5480> "être · ~이다, 있다")-[nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") ? | [Nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") [sommes](<3 Vocabulaire/3 Mots/E/être.md#snd-sommes-ff5480> "être · ~이다, 있다") [vendredi](<3 Vocabulaire/3 Mots/V/vendredi.md#snd-vendredi-c74495> "금요일"). | [🔊](Media/quel-jour-sommes-nous-nous-sommes-vendre-ebc507.m4a) |
-| [Quelle](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quelle-0cd04b> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") [date](<3 Vocabulaire/3 Mots/D/date.md#snd-date-5fc732> "날짜") [aujourd'hui](<3 Vocabulaire/3 Mots/A/aujourd'hui.md#snd-aujourd-hui-874ced> "오늘") ? | [C'](<3 Vocabulaire/3 Mots/C/ce.md#snd-ce-9b5394> "ce · 이것, 그것")[est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") 27 [novembre](<3 Vocabulaire/3 Mots/N/novembre.md#snd-novembre-732cad> "11월"). | [🔊](Media/quelle-est-la-date-aujourd-hui-c-est-le--114fb9.m4a) |
-| [C'](<3 Vocabulaire/3 Mots/C/ce.md#snd-ce-9b5394> "ce · 이것, 그것")[est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [quand](<3 Vocabulaire/3 Mots/Q/quand.md#snd-quand-ece202> "언제"), [ton](<3 Vocabulaire/3 Mots/T/ton.md#snd-ton-511942> "너의") [anniversaire](<3 Vocabulaire/3 Mots/A/anniversaire.md#snd-l-anniversaire-44b4ce> "생일") ? | [C'](<3 Vocabulaire/3 Mots/C/ce.md#snd-ce-9b5394> "ce · 이것, 그것")[est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") 3 [mars](<3 Vocabulaire/3 Mots/M/mars.md#snd-mars-68834f> "3월"). | [🔊](Media/c-est-quand-ton-anniversaire-c-est-le-tr-4d57a4.m4a) |
+| Question | Réponse |
+| --- | --- |
+| [Quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [jour](<3 Vocabulaire/3 Mots/J/jour.md#snd-jour-7751a4> "날, 일") [sommes](<3 Vocabulaire/3 Mots/E/être.md#snd-sommes-ff5480> "être · ~이다, 있다")-[nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") ? | [Nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") [sommes](<3 Vocabulaire/3 Mots/E/être.md#snd-sommes-ff5480> "être · ~이다, 있다") [vendredi](<3 Vocabulaire/3 Mots/V/vendredi.md#snd-vendredi-c74495> "금요일"). [🔊](Media/quel-jour-sommes-nous-nous-sommes-vendre-ebc507.m4a) |
+| [Quelle](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quelle-0cd04b> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") [date](<3 Vocabulaire/3 Mots/D/date.md#snd-date-5fc732> "날짜") [aujourd'hui](<3 Vocabulaire/3 Mots/A/aujourd'hui.md#snd-aujourd-hui-874ced> "오늘") ? | [C'](<3 Vocabulaire/3 Mots/C/ce.md#snd-ce-9b5394> "ce · 이것, 그것")[est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") 27 [novembre](<3 Vocabulaire/3 Mots/N/novembre.md#snd-novembre-732cad> "11월"). [🔊](Media/quelle-est-la-date-aujourd-hui-c-est-le--114fb9.m4a) |
+| [C'](<3 Vocabulaire/3 Mots/C/ce.md#snd-ce-9b5394> "ce · 이것, 그것")[est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [quand](<3 Vocabulaire/3 Mots/Q/quand.md#snd-quand-ece202> "언제"), [ton](<3 Vocabulaire/3 Mots/T/ton.md#snd-ton-511942> "너의") [anniversaire](<3 Vocabulaire/3 Mots/A/anniversaire.md#snd-l-anniversaire-44b4ce> "생일") ? | [C'](<3 Vocabulaire/3 Mots/C/ce.md#snd-ce-9b5394> "ce · 이것, 그것")[est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") 3 [mars](<3 Vocabulaire/3 Mots/M/mars.md#snd-mars-68834f> "3월"). [🔊](Media/c-est-quand-ton-anniversaire-c-est-le-tr-4d57a4.m4a) |
 
 > [!abstract]- 번역
 > 날짜 말하기 순서: 요일 → 날 → 달 → 해 (관사 [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") + 요일 + 날짜 + 달 + 해)
@@ -86,16 +84,16 @@ tags: [francisation, cours, explication]
 
 [Le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") 1er = « [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [premier](<3 Vocabulaire/3 Mots/P/premier.md#snd-premier-7168f8> "첫 번째의") » [🔊](Media/le-premier-b45d9e.m4a) · [ensuite](<3 Vocabulaire/3 Mots/E/ensuite.md#snd-ensuite-8ebcf3> "그다음에") : [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [deux](<3 Vocabulaire/3 Mots/D/deux.md#snd-deux-f83815> "2"), [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [trois](<3 Vocabulaire/3 Mots/T/trois.md#snd-trois-df8091> "3")… [🔊](Media/le-premier-ensuite-le-deux-le-trois-857399.m4a)
 
-| | | 🔊 | | | 🔊 | | | 🔊 | | | 🔊 |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1er | [premier](<3 Vocabulaire/3 Mots/P/premier.md#snd-premier-7168f8> "첫 번째의") | [🔊](Media/le-premier-b45d9e.m4a) | 2 | [deux](<3 Vocabulaire/3 Mots/D/deux.md#snd-deux-f83815> "2") | [🔊](Media/le-deux-8a2a12.m4a) | 3 | [trois](<3 Vocabulaire/3 Mots/T/trois.md#snd-trois-df8091> "3") | [🔊](Media/le-trois-c67302.m4a) | 4 | [quatre](<3 Vocabulaire/3 Mots/Q/quatre.md#snd-quatre-2c862e> "4") | [🔊](Media/le-quatre-36eadb.m4a) |
-| 5 | [cinq](<3 Vocabulaire/3 Mots/C/cinq.md#snd-cinq-bfe30f> "5") | [🔊](Media/le-cinq-b61354.m4a) | 6 | [six](<3 Vocabulaire/3 Mots/S/six.md#snd-six-f52b5e> "6") | [🔊](Media/le-six-c6e982.m4a) | 7 | [sept](<3 Vocabulaire/3 Mots/S/sept.md#snd-sept-abd0df> "7") | [🔊](Media/le-sept-b5335b.m4a) | 8 | [huit](<3 Vocabulaire/3 Mots/H/huit.md#snd-huit-0a753c> "8") | [🔊](Media/le-huit-c0dd21.m4a) |
-| 9 | [neuf](<3 Vocabulaire/3 Mots/N/neuf.md#snd-neuf-dc0b8b> "9") | [🔊](Media/le-neuf-31059b.m4a) | 10 | [dix](<3 Vocabulaire/3 Mots/D/dix.md#snd-dix-569c81> "10") | [🔊](Media/le-dix-9bea48.m4a) | 11 | [onze](<3 Vocabulaire/3 Mots/O/onze.md#snd-onze-0a077f> "11") | [🔊](Media/le-onze-a55185.m4a) | 12 | [douze](<3 Vocabulaire/3 Mots/D/douze.md#snd-douze-e3ca7f> "12") | [🔊](Media/le-douze-25cd92.m4a) |
-| 13 | [treize](<3 Vocabulaire/3 Mots/T/treize.md#snd-treize-c26f75> "13") | [🔊](Media/le-treize-8b7572.m4a) | 14 | [quatorze](<3 Vocabulaire/3 Mots/Q/quatorze.md#snd-quatorze-6cf540> "14") | [🔊](Media/le-quatorze-f7f0bb.m4a) | 15 | [quinze](<3 Vocabulaire/3 Mots/Q/quinze.md#snd-quinze-c56148> "15") | [🔊](Media/le-quinze-293ded.m4a) | 16 | [seize](<3 Vocabulaire/3 Mots/S/seize.md#snd-seize-859446> "16") | [🔊](Media/le-seize-bfa1de.m4a) |
-| 17 | [dix](<3 Vocabulaire/3 Mots/D/dix.md#snd-dix-569c81> "10")-[sept](<3 Vocabulaire/3 Mots/S/sept.md#snd-sept-abd0df> "7") | [🔊](Media/le-dix-sept-ceee5c.m4a) | 18 | [dix](<3 Vocabulaire/3 Mots/D/dix.md#snd-dix-569c81> "10")-[huit](<3 Vocabulaire/3 Mots/H/huit.md#snd-huit-0a753c> "8") | [🔊](Media/le-dix-huit-5fccf7.m4a) | 19 | [dix](<3 Vocabulaire/3 Mots/D/dix.md#snd-dix-569c81> "10")-[neuf](<3 Vocabulaire/3 Mots/N/neuf.md#snd-neuf-dc0b8b> "9") | [🔊](Media/le-dix-neuf-e12c6a.m4a) | 20 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20") | [🔊](Media/le-vingt-6f03ee.m4a) |
-| 21 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") | [🔊](Media/le-vingt-et-un-90181b.m4a) | 22 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20")-[deux](<3 Vocabulaire/3 Mots/D/deux.md#snd-deux-f83815> "2") | [🔊](Media/le-vingt-deux-0c0111.m4a) | 23 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20")-[trois](<3 Vocabulaire/3 Mots/T/trois.md#snd-trois-df8091> "3") | [🔊](Media/le-vingt-trois-7d6b6e.m4a) | 24 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20")-[quatre](<3 Vocabulaire/3 Mots/Q/quatre.md#snd-quatre-2c862e> "4") | [🔊](Media/le-vingt-quatre-bddd31.m4a) |
-| 25 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20")-[cinq](<3 Vocabulaire/3 Mots/C/cinq.md#snd-cinq-bfe30f> "5") | [🔊](Media/le-vingt-cinq-df8224.m4a) | 26 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20")-[six](<3 Vocabulaire/3 Mots/S/six.md#snd-six-f52b5e> "6") | [🔊](Media/le-vingt-six-b5f503.m4a) | 27 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20")-[sept](<3 Vocabulaire/3 Mots/S/sept.md#snd-sept-abd0df> "7") | [🔊](Media/le-vingt-sept-f6796d.m4a) | 28 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20")-[huit](<3 Vocabulaire/3 Mots/H/huit.md#snd-huit-0a753c> "8") | [🔊](Media/le-vingt-huit-c5a936.m4a) |
-| 29 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20")-[neuf](<3 Vocabulaire/3 Mots/N/neuf.md#snd-neuf-dc0b8b> "9") | [🔊](Media/le-vingt-neuf-231165.m4a) | 30 | [trente](<3 Vocabulaire/3 Mots/T/trente.md#snd-trente-9b61ba> "30") | [🔊](Media/le-trente-3d92fd.m4a) | 31 | [trente](<3 Vocabulaire/3 Mots/T/trente.md#snd-trente-9b61ba> "30") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") | [🔊](Media/le-trente-et-un-a77466.m4a) |  |  |  |
+|  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1er | [premier](<3 Vocabulaire/3 Mots/P/premier.md#snd-premier-7168f8> "첫 번째의") [🔊](Media/premier-7168f8.m4a) | 2 | [deux](<3 Vocabulaire/3 Mots/D/deux.md#snd-deux-f83815> "2") [🔊](Media/deux-f83815.m4a) | 3 | [trois](<3 Vocabulaire/3 Mots/T/trois.md#snd-trois-df8091> "3") [🔊](Media/trois-df8091.m4a) | 4 | [quatre](<3 Vocabulaire/3 Mots/Q/quatre.md#snd-quatre-2c862e> "4") [🔊](Media/quatre-2c862e.m4a) |
+| 5 | [cinq](<3 Vocabulaire/3 Mots/C/cinq.md#snd-cinq-bfe30f> "5") [🔊](Media/cinq-bfe30f.m4a) | 6 | [six](<3 Vocabulaire/3 Mots/S/six.md#snd-six-f52b5e> "6") [🔊](Media/six-f52b5e.m4a) | 7 | [sept](<3 Vocabulaire/3 Mots/S/sept.md#snd-sept-abd0df> "7") [🔊](Media/sept-abd0df.m4a) | 8 | [huit](<3 Vocabulaire/3 Mots/H/huit.md#snd-huit-0a753c> "8") [🔊](Media/huit-0a753c.m4a) |
+| 9 | [neuf](<3 Vocabulaire/3 Mots/N/neuf.md#snd-neuf-dc0b8b> "9") [🔊](Media/neuf-dc0b8b.m4a) | 10 | [dix](<3 Vocabulaire/3 Mots/D/dix.md#snd-dix-569c81> "10") [🔊](Media/dix-569c81.m4a) | 11 | [onze](<3 Vocabulaire/3 Mots/O/onze.md#snd-onze-0a077f> "11") [🔊](Media/onze-0a077f.m4a) | 12 | [douze](<3 Vocabulaire/3 Mots/D/douze.md#snd-douze-e3ca7f> "12") [🔊](Media/douze-e3ca7f.m4a) |
+| 13 | [treize](<3 Vocabulaire/3 Mots/T/treize.md#snd-treize-c26f75> "13") [🔊](Media/treize-c26f75.m4a) | 14 | [quatorze](<3 Vocabulaire/3 Mots/Q/quatorze.md#snd-quatorze-6cf540> "14") [🔊](Media/quatorze-6cf540.m4a) | 15 | [quinze](<3 Vocabulaire/3 Mots/Q/quinze.md#snd-quinze-c56148> "15") [🔊](Media/quinze-c56148.m4a) | 16 | [seize](<3 Vocabulaire/3 Mots/S/seize.md#snd-seize-859446> "16") [🔊](Media/seize-859446.m4a) |
+| 17 | [dix](<3 Vocabulaire/3 Mots/D/dix.md#snd-dix-569c81> "10")-[sept](<3 Vocabulaire/3 Mots/S/sept.md#snd-sept-abd0df> "7") [🔊](Media/le-dix-sept-ceee5c.m4a) | 18 | [dix](<3 Vocabulaire/3 Mots/D/dix.md#snd-dix-569c81> "10")-[huit](<3 Vocabulaire/3 Mots/H/huit.md#snd-huit-0a753c> "8") [🔊](Media/le-dix-huit-5fccf7.m4a) | 19 | [dix](<3 Vocabulaire/3 Mots/D/dix.md#snd-dix-569c81> "10")-[neuf](<3 Vocabulaire/3 Mots/N/neuf.md#snd-neuf-dc0b8b> "9") [🔊](Media/le-dix-neuf-e12c6a.m4a) | 20 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20") [🔊](Media/vingt-254fe2.m4a) |
+| 21 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [🔊](Media/le-vingt-et-un-90181b.m4a) | 22 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20")-[deux](<3 Vocabulaire/3 Mots/D/deux.md#snd-deux-f83815> "2") [🔊](Media/le-vingt-deux-0c0111.m4a) | 23 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20")-[trois](<3 Vocabulaire/3 Mots/T/trois.md#snd-trois-df8091> "3") [🔊](Media/le-vingt-trois-7d6b6e.m4a) | 24 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20")-[quatre](<3 Vocabulaire/3 Mots/Q/quatre.md#snd-quatre-2c862e> "4") [🔊](Media/le-vingt-quatre-bddd31.m4a) |
+| 25 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20")-[cinq](<3 Vocabulaire/3 Mots/C/cinq.md#snd-cinq-bfe30f> "5") [🔊](Media/le-vingt-cinq-df8224.m4a) | 26 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20")-[six](<3 Vocabulaire/3 Mots/S/six.md#snd-six-f52b5e> "6") [🔊](Media/le-vingt-six-b5f503.m4a) | 27 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20")-[sept](<3 Vocabulaire/3 Mots/S/sept.md#snd-sept-abd0df> "7") [🔊](Media/le-vingt-sept-f6796d.m4a) | 28 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20")-[huit](<3 Vocabulaire/3 Mots/H/huit.md#snd-huit-0a753c> "8") [🔊](Media/le-vingt-huit-c5a936.m4a) |
+| 29 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20")-[neuf](<3 Vocabulaire/3 Mots/N/neuf.md#snd-neuf-dc0b8b> "9") [🔊](Media/le-vingt-neuf-231165.m4a) | 30 | [trente](<3 Vocabulaire/3 Mots/T/trente.md#snd-trente-9b61ba> "30") [🔊](Media/trente-9b61ba.m4a) | 31 | [trente](<3 Vocabulaire/3 Mots/T/trente.md#snd-trente-9b61ba> "30") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [🔊](Media/le-trente-et-un-a77466.m4a) |  |  |
 
 > [!abstract]- 번역
 > 날짜에 쓰는 수 1~31: 1일은 "[le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [premier](<3 Vocabulaire/3 Mots/P/premier.md#snd-premier-7168f8> "첫 번째의")"(첫째), 그다음은 [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [deux](<3 Vocabulaire/3 Mots/D/deux.md#snd-deux-f83815> "2"), [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [trois](<3 Vocabulaire/3 Mots/T/trois.md#snd-trois-df8091> "3") …
@@ -104,13 +102,13 @@ tags: [francisation, cours, explication]
 
 [Exemple](<3 Vocabulaire/3 Mots/E/exemple.md#snd-exemple-771f59> "예, 보기") : [nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") [sommes](<3 Vocabulaire/3 Mots/E/être.md#snd-sommes-ff5480> "être · ~이다, 있다") [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [vendredi](<3 Vocabulaire/3 Mots/V/vendredi.md#snd-vendredi-c74495> "금요일") 27 [novembre](<3 Vocabulaire/3 Mots/N/novembre.md#snd-novembre-732cad> "11월"). [🔊](Media/exemple-nous-sommes-le-vendredi-vingt-se-81b409.m4a)
 
-|  |  | 🔊 |
-|---|---|---|
-| [avant-hier](<3 Vocabulaire/3 Mots/A/avant-hier.md#snd-avant-hier-b20963> "그저께") | [mercredi](<3 Vocabulaire/3 Mots/M/mercredi.md#snd-mercredi-91ceae> "수요일") 25 | [🔊](Media/avant-hier-mercredi-91a75e.m4a) |
-| [hier](<3 Vocabulaire/3 Mots/H/hier.md#snd-hier-240723> "어제") | [jeudi](<3 Vocabulaire/3 Mots/J/jeudi.md#snd-jeudi-fe3cfe> "목요일") 26 | [🔊](Media/hier-jeudi-6cf0e7.m4a) |
-| [aujourd'hui](<3 Vocabulaire/3 Mots/A/aujourd'hui.md#snd-aujourd-hui-874ced> "오늘") | [vendredi](<3 Vocabulaire/3 Mots/V/vendredi.md#snd-vendredi-c74495> "금요일") 27 | [🔊](Media/aujourd-hui-vendredi-a199bb.m4a) |
-| [demain](<3 Vocabulaire/3 Mots/D/demain.md#snd-demain-2fdb30> "내일") | [samedi](<3 Vocabulaire/3 Mots/S/samedi.md#snd-samedi-1813d2> "토요일") 28 | [🔊](Media/demain-samedi-aec557.m4a) |
-| [après-demain](<3 Vocabulaire/3 Mots/A/après-demain.md#snd-apres-demain-d12610> "모레") | [dimanche](<3 Vocabulaire/3 Mots/D/dimanche.md#snd-dimanche-47b958> "일요일") 29 | [🔊](Media/apres-demain-dimanche-c2155f.m4a) |
+|  |  |
+| --- | --- |
+| [avant-hier](<3 Vocabulaire/3 Mots/A/avant-hier.md#snd-avant-hier-b20963> "그저께") [🔊](Media/avant-hier-b20963.m4a) | [mercredi](<3 Vocabulaire/3 Mots/M/mercredi.md#snd-mercredi-91ceae> "수요일") 25 |
+| [hier](<3 Vocabulaire/3 Mots/H/hier.md#snd-hier-240723> "어제") [🔊](Media/hier-240723.m4a) | [jeudi](<3 Vocabulaire/3 Mots/J/jeudi.md#snd-jeudi-fe3cfe> "목요일") 26 |
+| [aujourd'hui](<3 Vocabulaire/3 Mots/A/aujourd'hui.md#snd-aujourd-hui-874ced> "오늘") [🔊](Media/aujourd-hui-874ced.m4a) | [vendredi](<3 Vocabulaire/3 Mots/V/vendredi.md#snd-vendredi-c74495> "금요일") 27 |
+| [demain](<3 Vocabulaire/3 Mots/D/demain.md#snd-demain-2fdb30> "내일") [🔊](Media/demain-2fdb30.m4a) | [samedi](<3 Vocabulaire/3 Mots/S/samedi.md#snd-samedi-1813d2> "토요일") 28 |
+| [après-demain](<3 Vocabulaire/3 Mots/A/après-demain.md#snd-apres-demain-d12610> "모레") [🔊](Media/apres-demain-d12610.m4a) | [dimanche](<3 Vocabulaire/3 Mots/D/dimanche.md#snd-dimanche-47b958> "일요일") 29 |
 
 > [!abstract]- 번역
 > 예: 오늘이 11월 27일 금요일이면 → 그저께 25일 수요일 · 어제 26일 목요일 · 오늘 27일 금요일 · 내일 28일 토요일 · 모레 29일 일요일
@@ -118,61 +116,61 @@ tags: [francisation, cours, explication]
 ## 단어
 
 > [!example]- 요일
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[lundi\|le lundi]] | [🔊 lə lœ̃di](Media/le-lundi-7499e0.m4a) | 월요일 |
-> | [[mardi\|le mardi]] | [🔊 lə maʁdi](Media/le-mardi-71608d.m4a) | 화요일 |
-> | [[mercredi\|le mercredi]] | [🔊 lə mɛʁkʁədi](Media/le-mercredi-22b9ba.m4a) | 수요일 |
-> | [[jeudi\|le jeudi]] | [🔊 lə ʒødi](Media/le-jeudi-602d7a.m4a) | 목요일 |
-> | [[vendredi\|le vendredi]] | [🔊 lə vɑ̃dʁədi](Media/le-vendredi-a8ed86.m4a) | 금요일 |
-> | [[samedi\|le samedi]] | [🔊 lə samdi](Media/le-samedi-d88e59.m4a) | 토요일 |
-> | [[dimanche\|le dimanche]] | [🔊 lə dimɑ̃ʃ](Media/le-dimanche-699482.m4a) | 일요일 |
-> | [[semaine\|une semaine]] | [🔊 yn səmɛn](Media/une-semaine-c5f117.m4a) | 주, 일주일 |
-> | [[fin de semaine\|une fin de semaine]] | [🔊 yn fɛ̃ d(ə) səmɛn](Media/une-fin-de-semaine-1e3c9e.m4a) | 주말 (퀘벡 말) |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[lundi\|le lundi]] [🔊](Media/le-lundi-7499e0.m4a) | 월요일 |
+> | [[mardi\|le mardi]] [🔊](Media/le-mardi-71608d.m4a) | 화요일 |
+> | [[mercredi\|le mercredi]] [🔊](Media/le-mercredi-22b9ba.m4a) | 수요일 |
+> | [[jeudi\|le jeudi]] [🔊](Media/le-jeudi-602d7a.m4a) | 목요일 |
+> | [[vendredi\|le vendredi]] [🔊](Media/le-vendredi-a8ed86.m4a) | 금요일 |
+> | [[samedi\|le samedi]] [🔊](Media/le-samedi-d88e59.m4a) | 토요일 |
+> | [[dimanche\|le dimanche]] [🔊](Media/le-dimanche-699482.m4a) | 일요일 |
+> | [[semaine\|une semaine]] [🔊](Media/une-semaine-c5f117.m4a) | 주, 일주일 |
+> | [[fin de semaine\|une fin de semaine]] [🔊](Media/une-fin-de-semaine-1e3c9e.m4a) | 주말 (퀘벡 말) |
 
 > [!example]- 달 · 계절
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[janvier]] | [🔊 ʒɑ̃vje](Media/janvier-76951e.m4a) | 1월 · *January* |
-> | [[février]] | [🔊 fevʁije](Media/fevrier-c83e04.m4a) | 2월 · *February* |
-> | [[mars]] | [🔊 maʁs](Media/mars-68834f.m4a) | 3월 · *March* |
-> | [[avril]] | [🔊 avʁil](Media/avril-c7e55c.m4a) | 4월 · *April* |
-> | [[mai]] | [🔊 mɛ](Media/mai-2b2858.m4a) | 5월 · *May* |
-> | [[juin]] | [🔊 ʒɥɛ̃](Media/juin-2bc13d.m4a) | 6월 · *June* |
-> | [[juillet]] | [🔊 ʒɥijɛ](Media/juillet-40df84.m4a) | 7월 · *July* |
-> | [[août]] | [🔊 u](Media/aout-3daa4c.m4a) | 8월 · *August* |
-> | [[septembre]] | [🔊 sɛptɑ̃bʁ](Media/septembre-b18a3a.m4a) | 9월 · *September* |
-> | [[octobre]] | [🔊 ɔktɔbʁ](Media/octobre-e13b12.m4a) | 10월 · *October* |
-> | [[novembre]] | [🔊 nɔvɑ̃bʁ](Media/novembre-732cad.m4a) | 11월 · *November* |
-> | [[décembre]] | [🔊 desɑ̃bʁ](Media/decembre-6a671d.m4a) | 12월 · *December* |
-> | [[hiver\|un hiver]] | [🔊 œ̃n‿ivɛʁ](Media/un-hiver-835bac.m4a) | 겨울 |
-> | [[printemps\|un printemps]] | [🔊 œ̃ pʁɛ̃tɑ̃](Media/un-printemps-5854ab.m4a) | 봄 |
-> | [[été\|un été]] | [🔊 œ̃n‿ete](Media/un-ete-4ed1d9.m4a) | 여름 |
-> | [[automne\|un automne]] | [🔊 œ̃n‿otɔn](Media/un-automne-dfca4d.m4a) | 가을 · *autumn* |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[janvier]] [🔊](Media/janvier-76951e.m4a) | 1월 · *January* |
+> | [[février]] [🔊](Media/fevrier-c83e04.m4a) | 2월 · *February* |
+> | [[mars]] [🔊](Media/mars-68834f.m4a) | 3월 · *March* |
+> | [[avril]] [🔊](Media/avril-c7e55c.m4a) | 4월 · *April* |
+> | [[mai]] [🔊](Media/mai-2b2858.m4a) | 5월 · *May* |
+> | [[juin]] [🔊](Media/juin-2bc13d.m4a) | 6월 · *June* |
+> | [[juillet]] [🔊](Media/juillet-40df84.m4a) | 7월 · *July* |
+> | [[août]] [🔊](Media/aout-3daa4c.m4a) | 8월 · *August* |
+> | [[septembre]] [🔊](Media/septembre-b18a3a.m4a) | 9월 · *September* |
+> | [[octobre]] [🔊](Media/octobre-e13b12.m4a) | 10월 · *October* |
+> | [[novembre]] [🔊](Media/novembre-732cad.m4a) | 11월 · *November* |
+> | [[décembre]] [🔊](Media/decembre-6a671d.m4a) | 12월 · *December* |
+> | [[hiver\|un hiver]] [🔊](Media/un-hiver-835bac.m4a) | 겨울 |
+> | [[printemps\|un printemps]] [🔊](Media/un-printemps-5854ab.m4a) | 봄 |
+> | [[été\|un été]] [🔊](Media/un-ete-4ed1d9.m4a) | 여름 |
+> | [[automne\|un automne]] [🔊](Media/un-automne-dfca4d.m4a) | 가을 · *autumn* |
 
 > [!example]- 날짜
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[date\|une date]] | [🔊 yn dat](Media/une-date-ff5be7.m4a) | 날짜 · *date* |
-> | [[jour\|un jour]] | [🔊 œ̃ ʒuʁ](Media/un-jour-e950cd.m4a) | 날, 일 |
-> | [[mois\|un mois]] | [🔊 œ̃ mwa](Media/un-mois-8376b3.m4a) | 달, 월 |
-> | [[année\|une année]] | [🔊 ynane](Media/une-annee-71d4e9.m4a) | 해, 년 |
-> | [[numéro\|un numéro]] | [🔊 œ̃ nymeʁo](Media/un-numero-51f314.m4a) | 번호 |
-> | [[premier\|premier / première]] | [🔊 pʁəmje](Media/premier-7168f8.m4a) | 첫 번째의 |
-> | [[anniversaire\|un anniversaire]] | [🔊 œ̃n‿anivɛʁsɛʁ](Media/un-anniversaire-c4f428.m4a) | 생일 |
-> | [[ordre\|un ordre]] | [🔊 œ̃n‿ɔʁdʁ](Media/un-ordre-37305d.m4a) | 순서 · *order* |
-> | [[article\|un article]] | [🔊 œ̃n‿aʁtikl](Media/un-article-3f52f4.m4a) | 관사, 기사 · *article* |
-> | [[chaque]] | [🔊 ʃak](Media/chaque-1ca4d2.m4a) | 각각의, ~마다 |
-> | [[ensuite]] | [🔊 ɑ̃sɥit](Media/ensuite-8ebcf3.m4a) | 그다음에 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[date\|une date]] [🔊](Media/une-date-ff5be7.m4a) | 날짜 · *date* |
+> | [[jour\|un jour]] [🔊](Media/un-jour-e950cd.m4a) | 날, 일 |
+> | [[mois\|un mois]] [🔊](Media/un-mois-8376b3.m4a) | 달, 월 |
+> | [[année\|une année]] [🔊](Media/une-annee-71d4e9.m4a) | 해, 년 |
+> | [[numéro\|un numéro]] [🔊](Media/un-numero-51f314.m4a) | 번호 |
+> | [[premier\|premier / première]] [🔊](Media/premier-7168f8.m4a) | 첫 번째의 |
+> | [[anniversaire\|un anniversaire]] [🔊](Media/un-anniversaire-c4f428.m4a) | 생일 |
+> | [[ordre\|un ordre]] [🔊](Media/un-ordre-37305d.m4a) | 순서 · *order* |
+> | [[article\|un article]] [🔊](Media/un-article-3f52f4.m4a) | 관사, 기사 · *article* |
+> | [[chaque]] [🔊](Media/chaque-1ca4d2.m4a) | 각각의, ~마다 |
+> | [[ensuite]] [🔊](Media/ensuite-8ebcf3.m4a) | 그다음에 |
 
 > [!example]- 어제 · 오늘 · 내일
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[avant-hier]] | [🔊 avɑ̃tjɛʁ](Media/avant-hier-b20963.m4a) | 그저께 |
-> | [[hier]] | [🔊 jɛʁ](Media/hier-240723.m4a) | 어제 |
-> | [[aujourd'hui]] | [🔊 oʒuʁdɥi](Media/aujourd-hui-874ced.m4a) | 오늘 |
-> | [[demain]] | [🔊 dəmɛ̃](Media/demain-2fdb30.m4a) | 내일 |
-> | [[après-demain]] | [🔊 apʁɛdəmɛ̃](Media/apres-demain-d12610.m4a) | 모레 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[avant-hier]] [🔊](Media/avant-hier-b20963.m4a) | 그저께 |
+> | [[hier]] [🔊](Media/hier-240723.m4a) | 어제 |
+> | [[aujourd'hui]] [🔊](Media/aujourd-hui-874ced.m4a) | 오늘 |
+> | [[demain]] [🔊](Media/demain-2fdb30.m4a) | 내일 |
+> | [[après-demain]] [🔊](Media/apres-demain-d12610.m4a) | 모레 |
 
 ## 문법
 

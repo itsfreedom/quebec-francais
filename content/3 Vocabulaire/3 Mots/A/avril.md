@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 avʁil](Media/avril-c7e55c.m4a)
-
-**avril** · *명사 · 남성*
+**avril** [🔊](Media/avril-c7e55c.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 4월

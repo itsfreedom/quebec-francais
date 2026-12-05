@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 mɔ̃te](Media/monter-e51860.m4a)
-
-**monter** · *동사*
+**monter** [🔊](Media/monter-e51860.m4a) · *동사*
 
 ## 뜻
 1. 올라가다

@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʁuʒ](Media/rouge-c6ea9a.m4a)
-
-**rouge** · *형용사 · 남녀 공통*
+**rouge** [🔊](Media/rouge-c6ea9a.m4a) · *형용사 · 남녀 공통*
 
 ## 뜻
 1. 빨간

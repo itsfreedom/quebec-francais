@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["l'attention"]
 ---
-l'attention [🔊 latɑ̃sjɔ̃](Media/l-attention-461a08.m4a) · une attention [🔊 ynatɑ̃sjɔ̃](Media/une-attention-c12bbb.m4a) · les attentions [🔊 lez‿atɑ̃sjɔ̃](Media/les-attentions-d0562f.m4a)
+l'attention [🔊](Media/l-attention-461a08.m4a) · une attention [🔊](Media/une-attention-c12bbb.m4a) · les attentions [🔊](Media/les-attentions-d0562f.m4a)
 
 **l'attention** · *명사 · 여성*
 

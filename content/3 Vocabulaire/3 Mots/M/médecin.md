@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["medecin", "le médecin"]
 ---
-un médecin [🔊 œ̃ mɛdsɛ̃](Media/un-medecin-15034d.m4a) · les médecins [🔊 le mɛdsɛ̃](Media/les-medecins-e571d7.m4a)
+un médecin [🔊](Media/un-medecin-15034d.m4a) · les médecins [🔊](Media/les-medecins-e571d7.m4a)
 
 **le médecin** · *명사 · 남성*
 
@@ -43,7 +43,7 @@ un médecin [🔊 œ̃ mɛdsɛ̃](Media/un-medecin-15034d.m4a) · les médecins 
 - **Je vais chez le médecin.** — 병원에 가요.
 
 ## 발음 · 쓰임
-가운데 e를 거의 읽지 않아요: [mɛdsɛ̃]. 🍁 퀘벡에서는 여자 의사를 une médecin이라고도 해요
+가운데 e를 거의 읽지 않아요. 🍁 퀘벡에서는 여자 의사를 une médecin이라고도 해요
 
 ---
 📂 주제: [[19 Professions|Professions]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]

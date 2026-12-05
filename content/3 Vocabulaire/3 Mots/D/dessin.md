@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["un dessin"]
 ---
-un dessin [🔊 œ̃ desɛ̃](Media/un-dessin-85adaa.m4a) · les dessins [🔊 le desɛ̃](Media/les-dessins-fc8b2b.m4a)
+un dessin [🔊](Media/un-dessin-85adaa.m4a) · les dessins [🔊](Media/les-dessins-fc8b2b.m4a)
 
 **un dessin** · *명사 · 남성*
 

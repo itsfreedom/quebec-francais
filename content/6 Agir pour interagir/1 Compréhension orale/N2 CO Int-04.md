@@ -64,52 +64,52 @@ tags: [agir]
 **📚 단어 (28)**
 
 > [!example]- 인사 (4)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[monsieur]] | [🔊 məsjø](Media/monsieur-d8187c.m4a) | ~씨, 선생님 (남성 존칭) |
-> | [[au revoir]] | [🔊 o ʁəvwaʁ](Media/au-revoir-9f1c99.m4a) | 안녕히 가세요, 안녕히 계세요 |
-> | [[journée\|une journée]] | [🔊 yn ʒuʁne](Media/une-journee-430ef4.m4a) | 하루, 낮 |
-> | [[merci]] | [🔊 mɛʁsi](Media/merci-8e105c.m4a) | 고마워요 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[monsieur]] [🔊](Media/monsieur-d8187c.m4a) | ~씨, 선생님 (남성 존칭) |
+> | [[au revoir]] [🔊](Media/au-revoir-9f1c99.m4a) | 안녕히 가세요, 안녕히 계세요 |
+> | [[journée\|une journée]] [🔊](Media/une-journee-430ef4.m4a) | 하루, 낮 |
+> | [[merci]] [🔊](Media/merci-8e105c.m4a) | 고마워요 |
 
 > [!example]- 명사 (7)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[bureau de poste\|un bureau de poste]] | [🔊 œ̃ byʁo d(ə) pɔst](Media/un-bureau-de-poste-e7d450.m4a) | 우체국 |
-> | [[côté\|un côté]] | [🔊 œ̃ kote](Media/un-cote-989ab7.m4a) | 옆, 쪽 (à côté de: ~ 옆에) |
-> | [[rue\|une rue]] | [🔊 yn ʁy](Media/une-rue-ae1aaa.m4a) | 길, 거리 |
-> | [[droite\|la droite]] | [🔊 la dʁwat](Media/la-droite-c58ac3.m4a) | 오른쪽 (à droite: 오른쪽에) |
-> | [[coin\|un coin]] | [🔊 œ̃ kwɛ̃](Media/un-coin-541fe4.m4a) | 모퉁이, 구석 (le coin de rue: 길모퉁이) |
-> | [[pharmacie\|une pharmacie]] | [🔊 yn faʁmasi](Media/une-pharmacie-5fddf1.m4a) | 약국 · *pharmacy* |
-> | [[fond\|le fond]] | [🔊 lə fɔ̃](Media/le-fond-f1d527.m4a) | 바닥, 깊은 곳 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[bureau de poste\|un bureau de poste]] [🔊](Media/un-bureau-de-poste-e7d450.m4a) | 우체국 |
+> | [[côté\|un côté]] [🔊](Media/un-cote-989ab7.m4a) | 옆, 쪽 (à côté de: ~ 옆에) |
+> | [[rue\|une rue]] [🔊](Media/une-rue-ae1aaa.m4a) | 길, 거리 |
+> | [[droite\|la droite]] [🔊](Media/la-droite-c58ac3.m4a) | 오른쪽 (à droite: 오른쪽에) |
+> | [[coin\|un coin]] [🔊](Media/un-coin-541fe4.m4a) | 모퉁이, 구석 (le coin de rue: 길모퉁이) |
+> | [[pharmacie\|une pharmacie]] [🔊](Media/une-pharmacie-5fddf1.m4a) | 약국 · *pharmacy* |
+> | [[fond\|le fond]] [🔊](Media/le-fond-f1d527.m4a) | 바닥, 깊은 곳 |
 
 > [!example]- 동사 (8)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[excuser]] | [🔊 ɛkskyze](Media/excuser-123c89.m4a) | 용서하다 (Excusez-moi: 실례합니다) · *excuse* |
-> | [[chercher]] | [🔊 ʃɛʁʃe](Media/chercher-afbe97.m4a) | 찾다 |
-> | [[continuer]] | [🔊 kɔ̃tinɥe](Media/continuer-43e72b.m4a) | 계속하다, 계속 가다 · *continue* |
-> | [[rentrer]] | [🔊 ʁɑ̃tʁe](Media/rentrer-07e33d.m4a) | (안으로) 들어가다, 돌아가다 |
-> | [[aller]] | [🔊 ale](Media/aller-299d26.m4a) | 가다 |
-> | [[comprendre]] | [🔊 kɔ̃pʁɑ̃dʁ](Media/comprendre-8f8f74.m4a) | 이해하다 · *comprehend* |
-> | [[tourner]] | [🔊 tuʁne](Media/tourner-19754e.m4a) | 돌다, (방향을) 꺾다 · *turn* |
-> | [[remercier]] | [🔊 ʁəmɛʁsje](Media/remercier-379a18.m4a) | 감사하다 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[excuser]] [🔊](Media/excuser-123c89.m4a) | 용서하다 (Excusez-moi: 실례합니다) · *excuse* |
+> | [[chercher]] [🔊](Media/chercher-afbe97.m4a) | 찾다 |
+> | [[continuer]] [🔊](Media/continuer-43e72b.m4a) | 계속하다, 계속 가다 · *continue* |
+> | [[rentrer]] [🔊](Media/rentrer-07e33d.m4a) | (안으로) 들어가다, 돌아가다 |
+> | [[aller]] [🔊](Media/aller-299d26.m4a) | 가다 |
+> | [[comprendre]] [🔊](Media/comprendre-8f8f74.m4a) | 이해하다 · *comprehend* |
+> | [[tourner]] [🔊](Media/tourner-19754e.m4a) | 돌다, (방향을) 꺾다 · *turn* |
+> | [[remercier]] [🔊](Media/remercier-379a18.m4a) | 감사하다 |
 
 > [!example]- 형용사 (2)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[prochain\|prochain(e)]] | [🔊 pʁɔʃɛ̃](Media/prochain-10a3c4.m4a) | 다음의 |
-> | [[bon\|bon(ne)]] | [🔊 bɔ̃](Media/bon-c7f86e.m4a) | 좋은, 맛있는 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[prochain\|prochain(e)]] [🔊](Media/prochain-10a3c4.m4a) | 다음의 |
+> | [[bon\|bon(ne)]] [🔊](Media/bon-c7f86e.m4a) | 좋은, 맛있는 |
 
 > [!example]- 그 밖 (부사 · 대명사 · 전치사 …) (7)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[juste]] | [🔊 ʒyst](Media/juste-709dab.m4a) | 그냥, 딱, 바로 · *just* |
-> | [[tout droit]] | [🔊 tu dʁwa](Media/tout-droit-d86e96.m4a) | 곧장, 똑바로 |
-> | [[jusqu'à]] | [🔊 ʒyska](Media/jusqu-a-b32ac6.m4a) | ~까지 |
-> | [[là]] | [🔊 la](Media/la-7c9ac3.m4a) | 거기, 저기 |
-> | [[ensuite]] | [🔊 ɑ̃sɥit](Media/ensuite-8ebcf3.m4a) | 그다음에 |
-> | [[beaucoup]] | [🔊 boku](Media/beaucoup-e3aa4b.m4a) | 많이 |
-> | [[rien]] | [🔊 ʁjɛ̃](Media/rien-8dda99.m4a) | 아무것도 (없다) |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[juste]] [🔊](Media/juste-709dab.m4a) | 그냥, 딱, 바로 · *just* |
+> | [[tout droit]] [🔊](Media/tout-droit-d86e96.m4a) | 곧장, 똑바로 |
+> | [[jusqu'à]] [🔊](Media/jusqu-a-b32ac6.m4a) | ~까지 |
+> | [[là]] [🔊](Media/la-7c9ac3.m4a) | 거기, 저기 |
+> | [[ensuite]] [🔊](Media/ensuite-8ebcf3.m4a) | 그다음에 |
+> | [[beaucoup]] [🔊](Media/beaucoup-e3aa4b.m4a) | 많이 |
+> | [[rien]] [🔊](Media/rien-8dda99.m4a) | 아무것도 (없다) |
 
 ## 복습
 1. 정중하게 "약국이 어디인지 알려 주시겠어요?"를 프랑스어로?

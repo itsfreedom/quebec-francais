@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le dimanche"]
 ---
-[🔊 lə dimɑ̃ʃ](Media/le-dimanche-699482.m4a)
-
-**le dimanche** · *명사 · 남성*
+**le dimanche** [🔊](Media/le-dimanche-699482.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 일요일
@@ -40,7 +38,7 @@ aliases: ["le dimanche"]
 - **Le dimanche, je me repose.** — 일요일에는 쉬어요.
 
 ## 발음 · 쓰임
-an = [ɑ̃] ([[02 Voyelles nasales|Voyelles nasales]]), ch = [ʃ]
+an ([[02 Voyelles nasales|Voyelles nasales]]), ch
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

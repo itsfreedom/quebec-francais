@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["une sensation"]
 ---
-une sensation [🔊 yn sɑ̃sasjɔ̃](Media/une-sensation-c1ca0b.m4a) · les sensations [🔊 le sɑ̃sasjɔ̃](Media/les-sensations-3b2480.m4a)
+une sensation [🔊](Media/une-sensation-c1ca0b.m4a) · les sensations [🔊](Media/les-sensations-3b2480.m4a)
 
 **une sensation** · *명사 · 여성*
 

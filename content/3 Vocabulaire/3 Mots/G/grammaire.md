@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la grammaire"]
 ---
-une grammaire [🔊 yn ɡʁamɛʁ](Media/une-grammaire-39e6ec.m4a) · les grammaires [🔊 le ɡʁamɛʁ](Media/les-grammaires-65907c.m4a)
+une grammaire [🔊](Media/une-grammaire-39e6ec.m4a) · les grammaires [🔊](Media/les-grammaires-65907c.m4a)
 
 **la grammaire** · *명사 · 여성*
 

@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 sɛʁviʁ](Media/servir-629fe6.m4a)
-
-**servir** · *동사*
+**servir** [🔊](Media/servir-629fe6.m4a) · *동사*
 
 ## 뜻
 1. 쓰이다, 도움이 되다 (servir à ~하는 데 쓰이다)

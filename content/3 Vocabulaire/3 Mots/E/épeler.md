@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["epeler"]
 ---
-[🔊 eple](Media/epeler-3c02b8.m4a)
-
-**épeler** · *동사*
+**épeler** [🔊](Media/epeler-3c02b8.m4a) · *동사*
 
 ## 뜻
 1. 철자를 말하다
@@ -42,9 +40,9 @@ aliases: ["epeler"]
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| épeler votre prénom | [🔊 eple vɔtʁ pʁenɔ̃](Media/epeler-votre-prenom-318be5.m4a) | 이름 철자 말하기 |
+| 형태 | 뜻 |
+| --- | --- |
+| épeler votre prénom [🔊](Media/epeler-votre-prenom-318be5.m4a) | 이름 철자 말하기 |
 
 ## 예문
 - **Pouvez-vous épeler votre prénom ?** — 이름 철자를 말해 주시겠어요?

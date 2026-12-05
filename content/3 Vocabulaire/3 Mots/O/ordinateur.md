@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'ordinateur"]
 ---
-l'ordinateur [🔊 lɔʁdinatœʁ](Media/l-ordinateur-c12ec3.m4a) · un ordinateur [🔊 œ̃n‿ɔʁdinatœʁ](Media/un-ordinateur-b97fb4.m4a) · les ordinateurs [🔊 lez‿ɔʁdinatœʁ](Media/les-ordinateurs-b230ab.m4a)
+l'ordinateur [🔊](Media/l-ordinateur-c12ec3.m4a) · un ordinateur [🔊](Media/un-ordinateur-b97fb4.m4a) · les ordinateurs [🔊](Media/les-ordinateurs-b230ab.m4a)
 
 **l'ordinateur** · *명사 · 남성*
 

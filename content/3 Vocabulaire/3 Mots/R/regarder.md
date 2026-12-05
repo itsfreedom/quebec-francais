@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʁəɡaʁde](Media/regarder-d9ea0d.m4a)
-
-**regarder** · *동사*
+**regarder** [🔊](Media/regarder-d9ea0d.m4a) · *동사*
 
 ## 뜻
 1. 보다
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| regardez | [🔊 ʁəɡaʁde](Media/regardez-79ad3a.m4a) | 보세요 |
+| 형태 | 뜻 |
+| --- | --- |
+| regardez [🔊](Media/regardez-79ad3a.m4a) | 보세요 |
 
 ## 예문
 - **Regardez l'image.** — 그림을 보세요.

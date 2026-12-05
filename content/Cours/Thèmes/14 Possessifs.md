@@ -10,8 +10,6 @@ mon · ma · mes … (나의 · 너의 · 그의)
 - 가진 것(뒤 명사)의 성 · 수에 맞춰요.
 - 모음 앞 여성 명사는 mon: mon amie.
 
-📎 **수업 자료**: [[20261126_Pronom-interrogatif.pdf|📄 Pronom-interrogatif.pdf]]
-
 ## 연습
 
 ### 👨‍👩‍👧 Les possessifs · 나의 · 너의 · 그의 …
@@ -44,30 +42,30 @@ mon · ma · mes … (나의 · 너의 · 그의)
 ## 단어 (18)
 
 > [!example]- 명사 (6)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[père\|un père]] | [🔊 œ̃ pɛʁ](Media/un-pere-4f37cc.m4a) | 아버지 |
-> | [[mère\|une mère]] | [🔊 yn mɛʁ](Media/une-mere-cb74c0.m4a) | 어머니 |
-> | [[horloge\|une horloge]] | [🔊 ynɔʁlɔʒ](Media/une-horloge-a1125a.m4a) | (벽)시계 |
-> | [[exception\|une exception]] | [🔊 ynɛksɛpsjɔ̃](Media/une-exception-8e3c3c.m4a) | 예외 · *exception* |
-> | [[parent\|un parent]] | [🔊 œ̃ paʁɑ̃](Media/un-parent-bbeafc.m4a) | 부모 (한 사람) · *parent* |
-> | [[ami\|un(e) ami(e)]] | [🔊 œ̃n‿ami](Media/un-ami-ee3842.m4a) | 친구 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[père\|un père]] [🔊](Media/un-pere-4f37cc.m4a) | 아버지 |
+> | [[mère\|une mère]] [🔊](Media/une-mere-cb74c0.m4a) | 어머니 |
+> | [[horloge\|une horloge]] [🔊](Media/une-horloge-a1125a.m4a) | (벽)시계 |
+> | [[exception\|une exception]] [🔊](Media/une-exception-8e3c3c.m4a) | 예외 · *exception* |
+> | [[parent\|un parent]] [🔊](Media/un-parent-bbeafc.m4a) | 부모 (한 사람) · *parent* |
+> | [[ami\|un(e) ami(e)]] [🔊](Media/un-ami-ee3842.m4a) | 친구 |
 
 > [!example]- 그 밖 (부사 · 대명사 · 전치사 …) (12)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[mes]] | [🔊 me](Media/mes-d2db8a.m4a) | 나의 (복수 명사 앞) |
-> | [[tes]] | [🔊 te](Media/tes-28b662.m4a) | 너의 (복수 명사 앞) |
-> | [[son\|son / sa]] | [🔊 sɔ̃](Media/son-498d3c.m4a) | 그의, 그녀의 (남성 명사 앞) |
-> | [[ses]] | [🔊 se](Media/ses-f2b32b.m4a) | 그의, 그녀의 (복수 명사 앞) |
-> | [[notre]] | [🔊 nɔtʁ](Media/notre-75c5ab.m4a) | 우리의 |
-> | [[nos]] | [🔊 no](Media/nos-757aa4.m4a) | 우리의 (복수 명사 앞) |
-> | [[leurs]] | [🔊 lœʁ](Media/leurs-388fcf.m4a) | 그들의 (복수 명사 앞) |
-> | [[mon\|mon / ma]] | [🔊 mɔ̃](Media/mon-197639.m4a) | 나의 (남성 명사 앞) |
-> | [[ton\|ton / ta]] | [🔊 tɔ̃](Media/ton-511942.m4a) | 너의 |
-> | [[votre]] | [🔊 vɔtʁ](Media/votre-8982fd.m4a) | 당신의 |
-> | [[vos]] | [🔊 vo](Media/vos-aa3807.m4a) | 당신의, 너희의 (복수 명사 앞) |
-> | [[leur]] | [🔊 lœʁ](Media/leur-5b3ed4.m4a) | 그들의 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[mes]] [🔊](Media/mes-d2db8a.m4a) | 나의 (복수 명사 앞) |
+> | [[tes]] [🔊](Media/tes-28b662.m4a) | 너의 (복수 명사 앞) |
+> | [[son\|son / sa]] [🔊](Media/son-498d3c.m4a) | 그의, 그녀의 (남성 명사 앞) |
+> | [[ses]] [🔊](Media/ses-f2b32b.m4a) | 그의, 그녀의 (복수 명사 앞) |
+> | [[notre]] [🔊](Media/notre-75c5ab.m4a) | 우리의 |
+> | [[nos]] [🔊](Media/nos-757aa4.m4a) | 우리의 (복수 명사 앞) |
+> | [[leurs]] [🔊](Media/leurs-388fcf.m4a) | 그들의 (복수 명사 앞) |
+> | [[mon\|mon / ma]] [🔊](Media/mon-197639.m4a) | 나의 (남성 명사 앞) |
+> | [[ton\|ton / ta]] [🔊](Media/ton-511942.m4a) | 너의 |
+> | [[votre]] [🔊](Media/votre-8982fd.m4a) | 당신의 |
+> | [[vos]] [🔊](Media/vos-aa3807.m4a) | 당신의, 너희의 (복수 명사 앞) |
+> | [[leur]] [🔊](Media/leur-5b3ed4.m4a) | 그들의 |
 
 ## 문법
 

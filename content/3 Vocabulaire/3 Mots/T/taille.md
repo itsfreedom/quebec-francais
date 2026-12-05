@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la taille"]
 ---
-une taille [🔊 yn taj](Media/une-taille-39a61f.m4a) · les tailles [🔊 le taj](Media/les-tailles-0c31b7.m4a)
+une taille [🔊](Media/une-taille-39a61f.m4a) · les tailles [🔊](Media/les-tailles-0c31b7.m4a)
 
 **la taille** · *명사 · 여성*
 

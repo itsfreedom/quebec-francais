@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 maljɛ̃](Media/malien-08c366.m4a)
-
-**malien** · *형용사 · 남성* · 여성형 **malienne**
+**malien** [🔊](Media/malien-08c366.m4a) · *형용사 · 남성* · 여성형 **malienne**
 
 ## 뜻
 1. 말리 사람
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| malienne | [🔊 maljɛn](Media/malienne-541904.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| malienne [🔊](Media/malienne-541904.m4a) | 여성형 |
 
 ## 예문
 - **Elle est malienne.** — 그녀는 말리 사람이에요.

@@ -35,9 +35,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kɔ̃pʁɑ̃dʁ](Media/comprendre-8f8f74.m4a)
-
-**comprendre** · *동사*
+**comprendre** [🔊](Media/comprendre-8f8f74.m4a) · *동사*
 
 ## 뜻
 1. 이해하다
@@ -46,9 +44,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| je ne comprends pas | [🔊 ʒə nə kɔ̃pʁɑ̃ pa](Media/je-ne-comprends-pas-966cc1.m4a) | 이해가 안 돼요 |
+| 형태 | 뜻 |
+| --- | --- |
+| je ne comprends pas [🔊](Media/je-ne-comprends-pas-966cc1.m4a) | 이해가 안 돼요 |
 
 ## 예문
 - **Je ne comprends pas.** — 이해가 안 돼요.

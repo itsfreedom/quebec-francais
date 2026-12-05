@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɑ̃tʁ](Media/entre-d38e89.m4a)
-
-**entre** · *전치사*
+**entre** [🔊](Media/entre-d38e89.m4a) · *전치사*
 
 ## 뜻
 1. ~ 사이에

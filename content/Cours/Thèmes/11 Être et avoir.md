@@ -23,8 +23,6 @@ tags: [francisation, cours]
 >
 > **avoir 표현**: avoir faim (배고프다) · avoir soif (목마르다) · avoir peur (무섭다) · avoir chaud (덥다) · avoir froid (춥다) · avoir sommeil (졸리다) · avoir … ans (… 살이다) · avoir raison (옳다) · avoir tort (틀리다) · avoir de la chance (운이 좋다)
 
-📎 **수업 자료**: [[20261120_FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf|📄 FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf]]
-
 ## 연습
 
 ### 📝 Exemples · 예문 (프린트)
@@ -77,12 +75,12 @@ tags: [francisation, cours]
 
 | être (~이다) | avoir (가지다) |
 |---|---|
-| je suis [🔊 ʒə sɥi](Media/je-suis-950155.m4a) | j'ai [🔊 ʒe](Media/j-ai-552d0b.m4a) |
-| tu es [🔊 ty ɛ](Media/tu-es-e64875.m4a) | tu as [🔊 ty a](Media/tu-as-1e54f1.m4a) |
-| il est [🔊 il ɛ](Media/il-est-429bdb.m4a) | il a [🔊 il a](Media/il-a-3bc667.m4a) |
-| nous sommes [🔊 nu sɔm](Media/nous-sommes-3e4959.m4a) | nous avons [🔊 nuzavɔ̃](Media/nous-avons-097f11.m4a) |
-| vous êtes [🔊 vuzɛt](Media/vous-etes-0d9bf3.m4a) | vous avez [🔊 vuzave](Media/vous-avez-2d7f88.m4a) |
-| ils sont [🔊 il sɔ̃](Media/ils-sont-8e22cb.m4a) | ils ont [🔊 ilzɔ̃](Media/ils-ont-e0f766.m4a) |
+| je suis [🔊](Media/je-suis-950155.m4a) | j'ai [🔊](Media/j-ai-552d0b.m4a) |
+| tu es [🔊](Media/tu-es-e64875.m4a) | tu as [🔊](Media/tu-as-1e54f1.m4a) |
+| il est [🔊](Media/il-est-429bdb.m4a) | il a [🔊](Media/il-a-3bc667.m4a) |
+| nous sommes [🔊](Media/nous-sommes-3e4959.m4a) | nous avons [🔊](Media/nous-avons-097f11.m4a) |
+| vous êtes [🔊](Media/vous-etes-0d9bf3.m4a) | vous avez [🔊](Media/vous-avez-2d7f88.m4a) |
+| ils sont [🔊](Media/ils-sont-8e22cb.m4a) | ils ont [🔊](Media/ils-ont-e0f766.m4a) |
 
 elle · on은 il과 같은 모양, elles는 ils와 같은 모양이에요.
 
@@ -162,51 +160,51 @@ elle · on은 il과 같은 모양, elles는 ils와 같은 모양이에요.
 ## 단어 (27)
 
 > [!example]- 나라 · 언어 (4)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[québécois\|québécois(e)]] | [🔊 kebekwa](Media/quebecois-262dba.m4a) | 퀘벡 사람, 퀘벡의 · *Quebecer* |
-> | [[libanais\|libanais(e)]] | [🔊 libanɛ](Media/libanais-d5c054.m4a) | 레바논 사람 |
-> | [[chinois\|chinois(e)]] | [🔊 ʃinwa](Media/chinois-237864.m4a) | 중국 사람, 중국어 |
-> | [[arabe\|l'arabe]] (m.) | [🔊 laʁab](Media/l-arabe-2d4c68.m4a) | 아랍어 · *Arabic* |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[québécois\|québécois(e)]] [🔊](Media/quebecois-262dba.m4a) | 퀘벡 사람, 퀘벡의 · *Quebecer* |
+> | [[libanais\|libanais(e)]] [🔊](Media/libanais-d5c054.m4a) | 레바논 사람 |
+> | [[chinois\|chinois(e)]] [🔊](Media/chinois-237864.m4a) | 중국 사람, 중국어 |
+> | [[arabe\|l'arabe]] (m.) [🔊](Media/l-arabe-2d4c68.m4a) | 아랍어 · *Arabic* |
 
 > [!example]- 직업 (2)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[ingénieur\|un(e) ingénieur(e)]] | [🔊 œ̃n‿ɛ̃ʒenjœʁ](Media/un-ingenieur-52b320.m4a) | 엔지니어 · *engineer* |
-> | [[professeur\|un(e) professeur(e)]] | [🔊 œ̃ pʁɔfesœʁ](Media/un-professeur-87a7e0.m4a) | 선생님, 교수 · *professor* |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[ingénieur\|un(e) ingénieur(e)]] [🔊](Media/un-ingenieur-52b320.m4a) | 엔지니어 · *engineer* |
+> | [[professeur\|un(e) professeur(e)]] [🔊](Media/un-professeur-87a7e0.m4a) | 선생님, 교수 · *professor* |
 
 > [!example]- 명사 (17)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[étudiant\|un(e) étudiant(e)]] | [🔊 œ̃n‿etydjɑ̃](Media/un-etudiant-7f9c81.m4a) | 학생 (대학생) · *student* |
-> | [[crayon\|un crayon]] | [🔊 œ̃ kʁɛjɔ̃](Media/un-crayon-2b77b7.m4a) | 연필 |
-> | [[peur\|la peur]] | [🔊 la pœʁ](Media/la-peur-2ea03d.m4a) | 두려움 |
-> | [[faim\|la faim]] | [🔊 la fɛ̃](Media/la-faim-78b9a5.m4a) | 배고픔 |
-> | [[dollar\|un dollar]] | [🔊 œ̃ dɔlaʁ](Media/un-dollar-aa01a2.m4a) | 달러 · *dollar* |
-> | [[soif\|la soif]] | [🔊 la swaf](Media/la-soif-379d1d.m4a) | 목마름 |
-> | [[maison\|une maison]] | [🔊 yn mɛzɔ̃](Media/une-maison-770823.m4a) | 집 |
-> | [[froid\|le froid]] | [🔊 lə fʁwa](Media/le-froid-d9bdf9.m4a) | 추위 |
-> | [[ordinateur\|un ordinateur]] | [🔊 œ̃n‿ɔʁdinatœʁ](Media/un-ordinateur-b97fb4.m4a) | 컴퓨터 |
-> | [[heure\|une heure]] | [🔊 ynœʁ](Media/une-heure-865805.m4a) | 시간, ~시 |
-> | [[auto\|une auto]] | [🔊 ynoto](Media/une-auto-4e897b.m4a) | 자동차 |
-> | [[question\|une question]] | [🔊 yn kɛstjɔ̃](Media/une-question-672704.m4a) | 질문 · *question* |
-> | [[fille\|une fille]] | [🔊 yn fij](Media/une-fille-c7829a.m4a) | 딸, 소녀 |
-> | [[citoyenneté\|la citoyenneté]] | [🔊 la sitwajɛnte](Media/la-citoyennete-103ecd.m4a) | 시민권 · *citizen* |
-> | [[femme\|une femme]] | [🔊 yn fam](Media/une-femme-be4ffc.m4a) | 여자, 아내 |
-> | [[numéro\|un numéro]] | [🔊 œ̃ nymeʁo](Media/un-numero-51f314.m4a) | 번호 |
-> | [[enfant\|un/une enfant]] | [🔊 œ̃n‿ɑ̃fɑ̃](Media/un-enfant-11181b.m4a) | 아이, 자녀 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[étudiant\|un(e) étudiant(e)]] [🔊](Media/un-etudiant-7f9c81.m4a) | 학생 (대학생) · *student* |
+> | [[crayon\|un crayon]] [🔊](Media/un-crayon-2b77b7.m4a) | 연필 |
+> | [[peur\|la peur]] [🔊](Media/la-peur-2ea03d.m4a) | 두려움 |
+> | [[faim\|la faim]] [🔊](Media/la-faim-78b9a5.m4a) | 배고픔 |
+> | [[dollar\|un dollar]] [🔊](Media/un-dollar-aa01a2.m4a) | 달러 · *dollar* |
+> | [[soif\|la soif]] [🔊](Media/la-soif-379d1d.m4a) | 목마름 |
+> | [[maison\|une maison]] [🔊](Media/une-maison-770823.m4a) | 집 |
+> | [[froid\|le froid]] [🔊](Media/le-froid-d9bdf9.m4a) | 추위 |
+> | [[ordinateur\|un ordinateur]] [🔊](Media/un-ordinateur-b97fb4.m4a) | 컴퓨터 |
+> | [[heure\|une heure]] [🔊](Media/une-heure-865805.m4a) | 시간, ~시 |
+> | [[auto\|une auto]] [🔊](Media/une-auto-4e897b.m4a) | 자동차 |
+> | [[question\|une question]] [🔊](Media/une-question-672704.m4a) | 질문 · *question* |
+> | [[fille\|une fille]] [🔊](Media/une-fille-c7829a.m4a) | 딸, 소녀 |
+> | [[citoyenneté\|la citoyenneté]] [🔊](Media/la-citoyennete-103ecd.m4a) | 시민권 · *citizen* |
+> | [[femme\|une femme]] [🔊](Media/une-femme-be4ffc.m4a) | 여자, 아내 |
+> | [[numéro\|un numéro]] [🔊](Media/un-numero-51f314.m4a) | 번호 |
+> | [[enfant\|un/une enfant]] [🔊](Media/un-enfant-11181b.m4a) | 아이, 자녀 |
 
 > [!example]- 동사 (1)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[choisir]] | [🔊 ʃwaziʁ](Media/choisir-1ed980.m4a) | 고르다 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[choisir]] [🔊](Media/choisir-1ed980.m4a) | 고르다 |
 
 > [!example]- 형용사 (3)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[beau\|beau / belle]] | [🔊 bo](Media/beau-08880d.m4a) | 아름다운, 멋진 |
-> | [[célibataire]] | [🔊 selibatɛʁ](Media/celibataire-f1bc64.m4a) | 미혼의, 싱글 |
-> | [[français\|français(e)]] | [🔊 fʁɑ̃sɛ](Media/francais-616e89.m4a) | 프랑스어, 프랑스의 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[beau\|beau / belle]] [🔊](Media/beau-08880d.m4a) | 아름다운, 멋진 |
+> | [[célibataire]] [🔊](Media/celibataire-f1bc64.m4a) | 미혼의, 싱글 |
+> | [[français\|français(e)]] [🔊](Media/francais-616e89.m4a) | 프랑스어, 프랑스의 |
 
 ## 문법
 

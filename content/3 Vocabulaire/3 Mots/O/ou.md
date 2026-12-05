@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 u](Media/ou-583eb7.m4a)
-
-**ou** · *접속사*
+**ou** [🔊](Media/ou-583eb7.m4a) · *접속사*
 
 ## 뜻
 1. 또는

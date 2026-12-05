@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["ou-where"]
 ---
-[🔊 u](Media/ou-5ac527.m4a)
-
-**où** · *부사*
+**où** [🔊](Media/ou-5ac527.m4a) · *부사*
 
 ## 뜻
 1. 어디

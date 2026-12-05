@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["specialiste", "le/la spécialiste"]
 ---
-un spécialiste [🔊 œ̃ spesjalist](Media/un-specialiste-9a99e8.m4a) · une spécialiste [🔊 yn spesjalist](Media/une-specialiste-97be84.m4a) · les spécialistes [🔊 le spesjalist](Media/les-specialistes-105e66.m4a)
+un spécialiste [🔊](Media/un-specialiste-9a99e8.m4a) · une spécialiste [🔊](Media/une-specialiste-97be84.m4a) · les spécialistes [🔊](Media/les-specialistes-105e66.m4a)
 
 **le/la spécialiste** · *명사 · 남녀 공통*
 

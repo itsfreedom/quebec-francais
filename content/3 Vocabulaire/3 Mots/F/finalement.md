@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 finalmɑ̃](Media/finalement-c61bad.m4a)
-
-**finalement** · *부사*
+**finalement** [🔊](Media/finalement-c61bad.m4a) · *부사*
 
 ## 뜻
 1. 마침내, 결국

@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la culture"]
 ---
-une culture [🔊 yn kyltyʁ](Media/une-culture-8ae427.m4a) · les cultures [🔊 le kyltyʁ](Media/les-cultures-6cc9fd.m4a)
+une culture [🔊](Media/une-culture-8ae427.m4a) · les cultures [🔊](Media/les-cultures-6cc9fd.m4a)
 
 **la culture** · *명사 · 여성*
 

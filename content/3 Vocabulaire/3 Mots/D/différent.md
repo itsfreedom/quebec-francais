@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["different"]
 ---
-[🔊 difeʁɑ̃](Media/different-f0a063.m4a)
-
-**différent** · *형용사 · 남성* · 여성형 **différente**
+**différent** [🔊](Media/different-f0a063.m4a) · *형용사 · 남성* · 여성형 **différente**
 
 ## 뜻
 1. 다른

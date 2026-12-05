@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kenjɑ̃](Media/kenyan-9a0431.m4a)
-
-**kenyan** · *형용사 · 남성* · 여성형 **kenyane**
+**kenyan** [🔊](Media/kenyan-9a0431.m4a) · *형용사 · 남성* · 여성형 **kenyane**
 
 ## 뜻
 1. 케냐 사람
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| kenyane | [🔊 kenjan](Media/kenyane-3c3efa.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| kenyane [🔊](Media/kenyane-3c3efa.m4a) | 여성형 |
 
 ## 예문
 - **Elle est kenyane.** — 그녀는 케냐 사람이에요.

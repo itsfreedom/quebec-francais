@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le changement"]
 ---
-un changement [🔊 œ̃ ʃɑ̃ʒmɑ̃](Media/un-changement-14782e.m4a) · les changements [🔊 le ʃɑ̃ʒmɑ̃](Media/les-changements-7f948f.m4a)
+un changement [🔊](Media/un-changement-14782e.m4a) · les changements [🔊](Media/les-changements-7f948f.m4a)
 
 **le changement** · *명사 · 남성*
 

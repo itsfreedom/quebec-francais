@@ -13,8 +13,6 @@ tags: [francisation, cours, explication]
 - 의문사를 찾으면 질문이에요: **[qui](<3 Vocabulaire/3 Mots/Q/qui.md#snd-qui-9d2442> "누구, ~하는 (사람)") · [quoi](<3 Vocabulaire/3 Mots/Q/quoi.md#snd-quoi-6f6b9c> "무엇") · [quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") · [comment](<3 Vocabulaire/3 Mots/C/comment.md#snd-comment-06d4cd> "어떻게") · [combien](<3 Vocabulaire/3 Mots/C/combien.md#snd-combien-71d769> "얼마, 몇") · [où](<3 Vocabulaire/3 Mots/O/où.md#snd-ou-5ac527> "어디") · [quand](<3 Vocabulaire/3 Mots/Q/quand.md#snd-quand-ece202> "언제") · [pourquoi](<3 Vocabulaire/3 Mots/P/pourquoi.md#snd-pourquoi-09f5f3> "왜") · [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다")-[ce](<3 Vocabulaire/3 Mots/C/ce.md#snd-ce-9b5394> "이것, 그것") [que](<3 Vocabulaire/3 Mots/Q/que.md#snd-que-8cfbcf> "~라는 것, 무엇")** [🔊](Media/qui-quoi-quel-comment-combien-ou-quand-p-427743.m4a)
 - 끝 자음, 특히 t · s는 보통 소리가 안 나요: **[Il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") [faut](<3 Vocabulaire/3 Mots/F/falloir.md#snd-falloir-9fdd50> "falloir · ~해야 한다 (il faut)") [écrire](<3 Vocabulaire/3 Mots/E/écrire.md#snd-ecrire-91ceb2> "쓰다") [des](<3 Vocabulaire/3 Mots/D/de.md#snd-des-0ecee7> "de · ~에서 (출신), ~의") [enfants](<3 Vocabulaire/3 Mots/E/enfant.md#snd-enfants-e28501> "un/une enfant · 아이, 자녀").** [🔊](Media/il-faut-ecrire-des-enfants-5aeb3b.m4a)
 
-📎 **수업 자료**: [[20261203_Questions.pdf|📄 Les questions]] · 테마: [[Cours/Thèmes/13 Quel|13 · Quel]] · [[Cours/Thèmes/04 Identité|04 · Identité]]
-
 ## 12. Les questions
 
 [Écoutez](<3 Vocabulaire/3 Mots/E/écouter.md#snd-ecoutez-1ae2e7> "écouter · 듣다") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [cochez](<3 Vocabulaire/3 Mots/C/cocher.md#snd-cochez-652b77> "cocher · 체크 표시하다 (✓)") [les](<3 Vocabulaire/3 Mots/L/les.md#snd-les-3f816a> "그 (복수 정관사)") [phrases](<3 Vocabulaire/3 Mots/P/phrase.md#snd-phrases-5a1969> "une phrase · 문장") [qui](<3 Vocabulaire/3 Mots/Q/qui.md#snd-qui-9d2442> "누구, ~하는 (사람)") [sont](<3 Vocabulaire/3 Mots/E/être.md#snd-sont-2a9d03> "être · ~이다, 있다") [des](<3 Vocabulaire/3 Mots/D/de.md#snd-des-0ecee7> "de · ~에서 (출신), ~의") [questions](<3 Vocabulaire/3 Mots/Q/question.md#snd-questions-478669> "une question · 질문"). [🔊](Media/ecoutez-et-cochez-les-phrases-qui-sont-d-39d0c1.m4a)
@@ -57,7 +55,7 @@ j. [Qui](<3 Vocabulaire/3 Mots/Q/qui.md#snd-qui-9d2442> "누구, ~하는 (사람
 
 ## 14. Les consonnes muettes
 
-[ə] [Écoutez](<3 Vocabulaire/3 Mots/E/écouter.md#snd-ecoutez-1ae2e7> "écouter · 듣다") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [cochez](<3 Vocabulaire/3 Mots/C/cocher.md#snd-cochez-652b77> "cocher · 체크 표시하다 (✓)") [si](<3 Vocabulaire/3 Mots/S/si.md#snd-si-ac5585> "만약 ~면"), [oui](<3 Vocabulaire/3 Mots/O/oui.md#snd-oui-b2a5ab> "네") [ou](<3 Vocabulaire/3 Mots/O/ou.md#snd-ou-583eb7> "또는, 아니면") [non](<3 Vocabulaire/3 Mots/N/non.md#snd-non-14b8f0> "아니요"), [les](<3 Vocabulaire/3 Mots/L/les.md#snd-les-3f816a> "그 (복수 정관사)") [consonnes](<3 Vocabulaire/3 Mots/C/consonne.md#snd-consonnes-2b9061> "une consonne · 자음") [soulignées](<3 Vocabulaire/3 Mots/S/souligner.md#snd-souligner-0fb377> "souligner · 밑줄 긋다") [sont](<3 Vocabulaire/3 Mots/E/être.md#snd-sont-2a9d03> "être · ~이다, 있다") [prononcées](<3 Vocabulaire/3 Mots/P/prononcer.md#snd-prononcer-2734cd> "prononcer · 발음하다"). [🔊](Media/ecoutez-et-cochez-si-oui-ou-non-les-cons-2147a9.m4a)
+ [Écoutez](<3 Vocabulaire/3 Mots/E/écouter.md#snd-ecoutez-1ae2e7> "écouter · 듣다") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [cochez](<3 Vocabulaire/3 Mots/C/cocher.md#snd-cochez-652b77> "cocher · 체크 표시하다 (✓)") [si](<3 Vocabulaire/3 Mots/S/si.md#snd-si-ac5585> "만약 ~면"), [oui](<3 Vocabulaire/3 Mots/O/oui.md#snd-oui-b2a5ab> "네") [ou](<3 Vocabulaire/3 Mots/O/ou.md#snd-ou-583eb7> "또는, 아니면") [non](<3 Vocabulaire/3 Mots/N/non.md#snd-non-14b8f0> "아니요"), [les](<3 Vocabulaire/3 Mots/L/les.md#snd-les-3f816a> "그 (복수 정관사)") [consonnes](<3 Vocabulaire/3 Mots/C/consonne.md#snd-consonnes-2b9061> "une consonne · 자음") [soulignées](<3 Vocabulaire/3 Mots/S/souligner.md#snd-souligner-0fb377> "souligner · 밑줄 긋다") [sont](<3 Vocabulaire/3 Mots/E/être.md#snd-sont-2a9d03> "être · ~이다, 있다") [prononcées](<3 Vocabulaire/3 Mots/P/prononcer.md#snd-prononcer-2734cd> "prononcer · 발음하다"). [🔊](Media/ecoutez-et-cochez-si-oui-ou-non-les-cons-2147a9.m4a)
 
 a. [Exactemen**t**](<3 Vocabulaire/3 Mots/E/exactement.md#snd-exactement-38e584> "정확히, 맞아요") ! [🔊](Media/a-exactement-0b38c7.m4a)
 b. [Avez-vou**s**](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avez-vous-062075> "avoir · 가지다, 있다") [une](<3 Vocabulaire/3 Mots/U/un.md#snd-une-92df19> "un · 1, 한, 하나 (부정관사)") [adresse](<3 Vocabulaire/3 Mots/A/adresse.md#snd-adresse-4bef6b> "주소") [courriel](<3 Vocabulaire/3 Mots/C/courriel.md#snd-courriel-7c91b5> "이메일") ? [🔊](Media/b-avez-vous-une-adresse-courriel-c18207.m4a)
@@ -83,7 +81,7 @@ i. [Et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [quelle**s**](
 
 > [!tip] [Ouvrez](<3 Vocabulaire/3 Mots/O/ouvrir.md#snd-ouvrir-970254> "ouvrir · 열다") [l'](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (모음 앞 정관사 le · la)")[oreille](<3 Vocabulaire/3 Mots/O/oreille.md#snd-une-oreille-2ad353> "귀") !
 > [Certains](<3 Vocabulaire/3 Mots/C/certain.md#snd-certain-efe6b2> "certain(e) · 어떤 (certains 몇몇), 확실한") [mots](<3 Vocabulaire/3 Mots/M/mot.md#snd-mots-70d28e> "un mot · 단어, 낱말") [se](<3 Vocabulaire/3 Mots/S/se.md#snd-se-efad7a> "자기를, 자기에게 (모음 앞 s')") [terminent](<3 Vocabulaire/3 Mots/S/se terminer.md#snd-se-terminer-3d3bb6> "se terminer · 끝나다") [par](<3 Vocabulaire/3 Mots/P/par.md#snd-par-d01826> "~마다, ~으로") [une](<3 Vocabulaire/3 Mots/U/un.md#snd-une-92df19> "un · 1, 한, 하나 (부정관사)") [consonne](<3 Vocabulaire/3 Mots/C/consonne.md#snd-une-consonne-74f671> "자음") [muette](<3 Vocabulaire/3 Mots/M/muet.md#snd-muet-4fa612> "소리 나지 않는, 말이 없는") : [on](<3 Vocabulaire/3 Mots/O/on.md#snd-on-ed2b5c> "우리는 (말할 때), 사람들은") [ne](<3 Vocabulaire/3 Mots/N/ne.md#snd-ne-d4f917> "(ne … pas) ~아니다") [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") [prononce](<3 Vocabulaire/3 Mots/P/prononcer.md#snd-prononcer-2734cd> "prononcer · 발음하다") [pas](<3 Vocabulaire/3 Mots/P/pas.md#snd-pas-cd0acf> "~아니다 (부정)"). [Souvent](<3 Vocabulaire/3 Mots/S/souvent.md#snd-souvent-b468a3> "자주, 보통"), [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") t [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") s [sont](<3 Vocabulaire/3 Mots/E/être.md#snd-sont-2a9d03> "être · ~이다, 있다") [muets](<3 Vocabulaire/3 Mots/M/muet.md#snd-muet-4fa612> "muet(te) · 소리 나지 않는, 말이 없는") [en](<3 Vocabulaire/3 Mots/E/en.md#snd-en-9cfefe> "~에(서), ~로 (언어 · 달)") [fin](<3 Vocabulaire/3 Mots/F/fin.md#snd-fin-d79695> "끝") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [mot](<3 Vocabulaire/3 Mots/M/mot.md#snd-mot-de8145> "단어, 낱말"). [🔊](Media/certains-mots-se-terminent-par-une-conso-a1ed9d.m4a)
-> *[Exemple](<3 Vocabulaire/3 Mots/E/exemple.md#snd-exemple-771f59> "예, 보기") :* « [Il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") [faut](<3 Vocabulaire/3 Mots/F/falloir.md#snd-falloir-9fdd50> "falloir · ~해야 한다 (il faut)") [écrire](<3 Vocabulaire/3 Mots/E/écrire.md#snd-ecrire-91ceb2> "쓰다") [des](<3 Vocabulaire/3 Mots/D/de.md#snd-des-0ecee7> "de · ~에서 (출신), ~의") [enfants](<3 Vocabulaire/3 Mots/E/enfant.md#snd-enfants-e28501> "un/une enfant · 아이, 자녀"). » [🔊](Media/il-faut-ecrire-des-enfants-5aeb3b.m4a) [faut](<3 Vocabulaire/3 Mots/F/falloir.md#snd-falloir-9fdd50> "falloir · ~해야 한다 (il faut)") [fo] · [enfants](<3 Vocabulaire/3 Mots/E/enfant.md#snd-enfants-e28501> "un/une enfant · 아이, 자녀") [ɑ̃fɑ̃]
+> *[Exemple](<3 Vocabulaire/3 Mots/E/exemple.md#snd-exemple-771f59> "예, 보기") :* « [Il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") [faut](<3 Vocabulaire/3 Mots/F/falloir.md#snd-falloir-9fdd50> "falloir · ~해야 한다 (il faut)") [écrire](<3 Vocabulaire/3 Mots/E/écrire.md#snd-ecrire-91ceb2> "쓰다") [des](<3 Vocabulaire/3 Mots/D/de.md#snd-des-0ecee7> "de · ~에서 (출신), ~의") [enfants](<3 Vocabulaire/3 Mots/E/enfant.md#snd-enfants-e28501> "un/une enfant · 아이, 자녀"). » [🔊](Media/il-faut-ecrire-des-enfants-5aeb3b.m4a) [faut](<3 Vocabulaire/3 Mots/F/falloir.md#snd-falloir-9fdd50> "falloir · ~해야 한다 (il faut)") · [enfants](<3 Vocabulaire/3 Mots/E/enfant.md#snd-enfants-e28501> "un/une enfant · 아이, 자녀")
 
 > [!abstract]- 번역
 > 14. 듣고, 밑줄 친(굵은 글씨) 자음이 소리 나는지 예 · 아니요에 표시하세요.
@@ -100,43 +98,43 @@ i. [Et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [quelle**s**](
 ## 단어
 
 > [!example]- 질문하는 말
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[qui]] | [🔊 ki](Media/qui-9d2442.m4a) | 누구, ~하는 (사람) |
-> | [[quoi]] | [🔊 kwa](Media/quoi-6f6b9c.m4a) | 무엇 |
-> | [[quel\|quel(le)]] | [🔊 kɛl](Media/quel-4e1555.m4a) | 어느, 무슨 |
-> | [[comment]] | [🔊 kɔmɑ̃](Media/comment-06d4cd.m4a) | 어떻게 |
-> | [[combien]] | [🔊 kɔ̃bjɛ̃](Media/combien-71d769.m4a) | 얼마, 몇 |
-> | [[où]] | [🔊 u](Media/ou-5ac527.m4a) | 어디 |
-> | [[quand]] | [🔊 kɑ̃](Media/quand-ece202.m4a) | 언제 |
-> | [[pourquoi]] | [🔊 puʁkwa](Media/pourquoi-09f5f3.m4a) | 왜 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[qui]] [🔊](Media/qui-9d2442.m4a) | 누구, ~하는 (사람) |
+> | [[quoi]] [🔊](Media/quoi-6f6b9c.m4a) | 무엇 |
+> | [[quel\|quel(le)]] [🔊](Media/quel-4e1555.m4a) | 어느, 무슨 |
+> | [[comment]] [🔊](Media/comment-06d4cd.m4a) | 어떻게 |
+> | [[combien]] [🔊](Media/combien-71d769.m4a) | 얼마, 몇 |
+> | [[où]] [🔊](Media/ou-5ac527.m4a) | 어디 |
+> | [[quand]] [🔊](Media/quand-ece202.m4a) | 언제 |
+> | [[pourquoi]] [🔊](Media/pourquoi-09f5f3.m4a) | 왜 |
 
 > [!example]- 명사
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[bébé\|un bébé]] | [🔊 œ̃ bebe](Media/un-bebe-51847e.m4a) | 아기 |
-> | [[oreille\|une oreille]] | [🔊 ynɔʁɛj](Media/une-oreille-2ad353.m4a) | 귀 |
-> | [[carte\|une carte]] | [🔊 yn kaʁt](Media/une-carte-17d0ea.m4a) | 카드, 지도 |
-> | [[chanson\|une chanson]] | [🔊 yn ʃɑ̃sɔ̃](Media/une-chanson-e1a095.m4a) | 노래 |
-> | [[aquarelle\|l'aquarelle]] (f.) | [🔊 lakwaʁɛl](Media/l-aquarelle-96f3bc.m4a) | 수채화 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[bébé\|un bébé]] [🔊](Media/un-bebe-51847e.m4a) | 아기 |
+> | [[oreille\|une oreille]] [🔊](Media/une-oreille-2ad353.m4a) | 귀 |
+> | [[carte\|une carte]] [🔊](Media/une-carte-17d0ea.m4a) | 카드, 지도 |
+> | [[chanson\|une chanson]] [🔊](Media/une-chanson-e1a095.m4a) | 노래 |
+> | [[aquarelle\|l'aquarelle]] (f.) [🔊](Media/l-aquarelle-96f3bc.m4a) | 수채화 |
 
 > [!example]- 동사
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[ouvrir]] | [🔊 uvʁiʁ](Media/ouvrir-970254.m4a) | 열다 |
-> | [[encercler]] | [🔊 ɑ̃sɛʁkle](Media/encercler-3e47ae.m4a) | 동그라미 치다 |
-> | [[repérer]] | [🔊 ʁəpeʁe](Media/reperer-f8b2f6.m4a) | 찾아내다, 알아보다 |
-> | [[souligner]] | [🔊 suliɲe](Media/souligner-0fb377.m4a) | 밑줄 긋다 |
-> | [[reconnaître]] | [🔊 ʁəkɔnɛtʁ](Media/reconnaitre-87fc75.m4a) | 알아보다, 알아듣다 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[ouvrir]] [🔊](Media/ouvrir-970254.m4a) | 열다 |
+> | [[encercler]] [🔊](Media/encercler-3e47ae.m4a) | 동그라미 치다 |
+> | [[repérer]] [🔊](Media/reperer-f8b2f6.m4a) | 찾아내다, 알아보다 |
+> | [[souligner]] [🔊](Media/souligner-0fb377.m4a) | 밑줄 긋다 |
+> | [[reconnaître]] [🔊](Media/reconnaitre-87fc75.m4a) | 알아보다, 알아듣다 |
 
 > [!example]- 형용사 · 부사 · 감탄사
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[parfait\|parfait(e)]] | [🔊 paʁfɛ](Media/parfait-d35568.m4a) | 완벽한 |
-> | [[muet\|muet(te)]] | [🔊 mɥɛ](Media/muet-4fa612.m4a) | 소리 나지 않는, 말이 없는 · *mute* |
-> | [[absolument]] | [🔊 apsɔlymɑ̃](Media/absolument-e1d87f.m4a) | 물론이죠, 완전히 · *absolutely* |
-> | [[premièrement]] | [🔊 pʁəmjɛʁmɑ̃](Media/premierement-76f6f1.m4a) | 먼저, 첫째로 |
-> | [[OK]] | [🔊 oke](Media/ok-e0aa02.m4a) | 좋아요, 알았어요 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[parfait\|parfait(e)]] [🔊](Media/parfait-d35568.m4a) | 완벽한 |
+> | [[muet\|muet(te)]] [🔊](Media/muet-4fa612.m4a) | 소리 나지 않는, 말이 없는 · *mute* |
+> | [[absolument]] [🔊](Media/absolument-e1d87f.m4a) | 물론이죠, 완전히 · *absolutely* |
+> | [[premièrement]] [🔊](Media/premierement-76f6f1.m4a) | 먼저, 첫째로 |
+> | [[OK]] [🔊](Media/ok-e0aa02.m4a) | 좋아요, 알았어요 |
 
 ## 문법
 

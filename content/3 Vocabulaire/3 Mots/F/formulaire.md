@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le formulaire"]
 ---
-un formulaire [🔊 œ̃ fɔʁmylɛʁ](Media/un-formulaire-21b53a.m4a) · les formulaires [🔊 le fɔʁmylɛʁ](Media/les-formulaires-76b339.m4a)
+un formulaire [🔊](Media/un-formulaire-21b53a.m4a) · les formulaires [🔊](Media/les-formulaires-76b339.m4a)
 
 **le formulaire** · *명사 · 남성*
 

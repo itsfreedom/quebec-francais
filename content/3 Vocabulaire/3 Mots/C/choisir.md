@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʃwaziʁ](Media/choisir-1ed980.m4a)
-
-**choisir** · *동사*
+**choisir** [🔊](Media/choisir-1ed980.m4a) · *동사*
 
 ## 뜻
 1. 고르다
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| choisissez | [🔊 ʃwazise](Media/choisissez-ee66de.m4a) | 고르세요 |
+| 형태 | 뜻 |
+| --- | --- |
+| choisissez [🔊](Media/choisissez-ee66de.m4a) | 고르세요 |
 
 ## 예문
 - **Choisissez la bonne réponse.** — 맞는 답을 고르세요.

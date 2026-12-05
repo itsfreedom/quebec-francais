@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 salɥe](Media/saluer-da91e7.m4a)
-
-**saluer** · *동사*
+**saluer** [🔊](Media/saluer-da91e7.m4a) · *동사*
 
 ## 뜻
 1. 인사하다

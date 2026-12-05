@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["un besoin"]
 ---
-un besoin [🔊 œ̃ bəzwɛ̃](Media/un-besoin-8f0b84.m4a) · les besoins [🔊 le bəzwɛ̃](Media/les-besoins-3d5c10.m4a)
+un besoin [🔊](Media/un-besoin-8f0b84.m4a) · les besoins [🔊](Media/les-besoins-3d5c10.m4a)
 
 **un besoin** · *명사 · 남성*
 

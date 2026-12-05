@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'immeuble"]
 ---
-l'immeuble [🔊 limœbl](Media/l-immeuble-b957b3.m4a) · un immeuble [🔊 œ̃n‿imœbl](Media/un-immeuble-5d3d02.m4a) · les immeubles [🔊 lez‿imœbl](Media/les-immeubles-1418ee.m4a)
+l'immeuble [🔊](Media/l-immeuble-b957b3.m4a) · un immeuble [🔊](Media/un-immeuble-5d3d02.m4a) · les immeubles [🔊](Media/les-immeubles-1418ee.m4a)
 
 **l'immeuble** · *명사 · 남성*
 

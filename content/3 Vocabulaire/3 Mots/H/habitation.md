@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'habitation"]
 ---
-l'habitation [🔊 labitasjɔ̃](Media/l-habitation-7e3dba.m4a) · une habitation [🔊 ynabitasjɔ̃](Media/une-habitation-5194e9.m4a) · les habitations [🔊 lez‿abitasjɔ̃](Media/les-habitations-79068b.m4a)
+l'habitation [🔊](Media/l-habitation-7e3dba.m4a) · une habitation [🔊](Media/une-habitation-5194e9.m4a) · les habitations [🔊](Media/les-habitations-79068b.m4a)
 
 **l'habitation** · *명사 · 여성*
 

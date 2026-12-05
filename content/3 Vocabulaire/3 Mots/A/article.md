@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["un article"]
 ---
-un article [🔊 œ̃n‿aʁtikl](Media/un-article-3f52f4.m4a) · les articles [🔊 lez‿aʁtikl](Media/les-articles-1df823.m4a)
+un article [🔊](Media/un-article-3f52f4.m4a) · les articles [🔊](Media/les-articles-1df823.m4a)
 
 **un article** · *명사 · 남성*
 

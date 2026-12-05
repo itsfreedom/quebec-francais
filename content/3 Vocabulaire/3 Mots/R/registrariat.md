@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["le registrariat"]
 ---
-un registrariat [🔊 œ̃ ʁeʒistʁaʁja](Media/un-registrariat-22b5fa.m4a) · les registrariats [🔊 le ʁeʒistʁaʁja](Media/les-registrariats-90b986.m4a)
+un registrariat [🔊](Media/un-registrariat-22b5fa.m4a) · les registrariats [🔊](Media/les-registrariats-90b986.m4a)
 
 **le registrariat** · *명사 · 남성*
 

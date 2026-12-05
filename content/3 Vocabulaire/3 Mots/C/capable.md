@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kapabl](Media/capable-bb3e0d.m4a)
-
-**capable** · *형용사 · 남녀 공통*
+**capable** [🔊](Media/capable-bb3e0d.m4a) · *형용사 · 남녀 공통*
 
 ## 뜻
 1. ~할 수 있는

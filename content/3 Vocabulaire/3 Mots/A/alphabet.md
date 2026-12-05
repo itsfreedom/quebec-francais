@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["un alphabet"]
 ---
-un alphabet [🔊 œ̃n‿alfabɛ](Media/un-alphabet-5e6483.m4a) · les alphabets [🔊 lez‿alfabɛ](Media/les-alphabets-a715d4.m4a)
+un alphabet [🔊](Media/un-alphabet-5e6483.m4a) · les alphabets [🔊](Media/les-alphabets-a715d4.m4a)
 
 **un alphabet** · *명사 · 남성*
 

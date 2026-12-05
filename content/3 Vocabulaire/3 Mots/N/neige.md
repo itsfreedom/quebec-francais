@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la neige"]
 ---
-[🔊 la nɛʒ](Media/la-neige-3cbdc6.m4a)
-
-**la neige** · *명사 · 여성*
+**la neige** [🔊](Media/la-neige-3cbdc6.m4a) · *명사 · 여성*
 
 ## 뜻
 1. 눈 (날씨)
@@ -40,7 +38,7 @@ aliases: ["la neige"]
 - **Il neige.** — 눈이 와요.
 
 ## 발음 · 쓰임
-ei = [ɛ] ([[03 Voyelles composées|Voyelles composées]])
+ei ([[03 Voyelles composées|Voyelles composées]])
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#N|사전 N]]

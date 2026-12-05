@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kwa](Media/quoi-6f6b9c.m4a)
-
-**quoi** · *대명사*
+**quoi** [🔊](Media/quoi-6f6b9c.m4a) · *대명사*
 
 ## 뜻
 1. 무엇

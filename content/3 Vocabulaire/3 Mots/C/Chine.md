@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["chine", "la Chine"]
 ---
-[🔊 la ʃin](Media/la-chine-4b5875.m4a)
-
-**la Chine** · *명사 · 여성*
+**la Chine** [🔊](Media/la-chine-4b5875.m4a) · *명사 · 여성*
 
 ## 뜻
 1. 중국

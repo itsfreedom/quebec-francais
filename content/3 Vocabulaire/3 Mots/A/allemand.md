@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 almɑ̃](Media/allemand-e9c689.m4a)
-
-**allemand** · *형용사 · 남성* · 여성형 **allemande**
+**allemand** [🔊](Media/allemand-e9c689.m4a) · *형용사 · 남성* · 여성형 **allemande**
 
 ## 뜻
 1. 독일 사람
@@ -43,9 +41,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| allemande | [🔊 almɑ̃d](Media/allemande-d29b2f.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| allemande [🔊](Media/allemande-d29b2f.m4a) | 여성형 |
 
 ## 예문
 - **Elle est allemande.** — 그녀는 독일 사람이에요.

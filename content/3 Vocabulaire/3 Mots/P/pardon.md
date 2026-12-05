@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 paʁdɔ̃](Media/pardon-7717fd.m4a)
-
-**pardon** · *감탄사*
+**pardon** [🔊](Media/pardon-7717fd.m4a) · *감탄사*
 
 ## 뜻
 1. 죄송해요, 뭐라고요?

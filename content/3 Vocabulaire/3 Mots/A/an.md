@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'an"]
 ---
-l'an [🔊 lɑ̃](Media/l-an-215650.m4a) · un an [🔊 œ̃n‿ɑ̃](Media/un-an-4e5605.m4a) · les ans [🔊 lez‿ɑ̃](Media/les-ans-95ff7c.m4a)
+l'an [🔊](Media/l-an-215650.m4a) · un an [🔊](Media/un-an-4e5605.m4a) · les ans [🔊](Media/les-ans-95ff7c.m4a)
 
 **l'an** · *명사 · 남성*
 
@@ -44,7 +44,7 @@ l'an [🔊 lɑ̃](Media/l-an-215650.m4a) · un an [🔊 œ̃n‿ɑ̃](Media/un-a
 - **Mon fils a deux ans.** — 내 아들은 두 살이에요.
 
 ## 발음 · 쓰임
-an = [ɑ̃] ([[02 Voyelles nasales|Voyelles nasales]]). ans는 année(해)와 같은 뜻
+an ([[02 Voyelles nasales|Voyelles nasales]]). ans는 année(해)와 같은 뜻
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]

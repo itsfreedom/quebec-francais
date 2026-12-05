@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["code-postal", "le code postal"]
 ---
-[🔊 œ̃ kɔd pɔstal](Media/un-code-postal-cc1d22.m4a)
-
-**le code postal** · *명사 · 남성*
+**le code postal** [🔊](Media/un-code-postal-cc1d22.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 우편번호

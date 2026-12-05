@@ -13,8 +13,6 @@ tags: [francisation, cours, explication]
 - 존댓말 **[Quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [votre](<3 Vocabulaire/3 Mots/V/votre.md#snd-votre-8982fd> "당신의") [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") ?** [🔊](Media/quel-est-votre-nom-f6fa8f.m4a) · 반말 **[C'](<3 Vocabulaire/3 Mots/C/ce.md#snd-ce-9b5394> "ce · 이것, 그것")[est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [quoi](<3 Vocabulaire/3 Mots/Q/quoi.md#snd-quoi-6f6b9c> "무엇") [ton](<3 Vocabulaire/3 Mots/T/ton.md#snd-ton-511942> "너의") [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") ?** [🔊](Media/c-est-quoi-ton-nom-7c6801.m4a)
 - 서류 줄임말: **app.** [🔊](Media/app-3e7e2b.m4a) = [appartement](<3 Vocabulaire/3 Mots/A/appartement.md#snd-appartement-8eb1b8> "아파트 (한 세대), 집 호수") · **boul.** [🔊](Media/boul-d40300.m4a) = [boulevard](<3 Vocabulaire/3 Mots/B/boulevard.md#snd-boulevard-0c34e2> "큰길, 대로 (줄임 boul.)") · **tél.** [🔊](Media/tel-5a8131.m4a) = [téléphone](<3 Vocabulaire/3 Mots/T/téléphone.md#snd-telephone-210a95> "전화")
 
-📎 **수업 자료**: [[20261120_FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf|📄 Inscription, éducation]] · 테마: [[Cours/Thèmes/04 Identité|04 · Identité]] · [[Cours/Thèmes/11 Être et avoir|11 · Être et avoir]] · [[Cours/Thèmes/10 Nombres|10 · Nombres]] · [[Cours/Thèmes/09 Jours et mois|09 · Jours et mois]] · [[Cours/Thèmes/08 État civil|08 · État civil]] · [[Cours/Thèmes/05 Nationalité|05 · Nationalité]] · [[Cours/Thèmes/06 Langues|06 · Langues]]
-
 > [!warning] 바꾼 곳
 > 학습지 속 이메일 주소는 만든 주소(pcaron@[exemple](<3 Vocabulaire/3 Mots/E/exemple.md#snd-exemple-771f59> "예, 보기").com)로 바꿨어요.
 
@@ -34,14 +32,14 @@ tags: [francisation, cours, explication]
 
 **[Capsule](<3 Vocabulaire/3 Mots/C/capsule.md#snd-capsule-271637> "짧은 영상, 짧은 설명 (capsule vidéo)") [grammaticale](<3 Vocabulaire/3 Mots/G/grammatical.md#snd-grammatical-7579cb> "문법의") : [les](<3 Vocabulaire/3 Mots/L/les.md#snd-les-3f816a> "그 (복수 정관사)") [verbes](<3 Vocabulaire/3 Mots/V/verbe.md#snd-un-verbe-42f642> "un verbe · 동사") [avoir](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avoir-f6d928> "가지다, 있다") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [être](<3 Vocabulaire/3 Mots/E/être.md#snd-etre-1e529d> "~이다, 있다")** [🔊](Media/capsule-grammaticale-les-verbes-avoir-et-f5d0c8.m4a)
 
-| Être | 🔊 | Avoir | 🔊 |
-|---|---|---|---|
-| [je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") | [🔊](Media/je-suis-950155.m4a) | [j'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") | [🔊](Media/j-ai-552d0b.m4a) |
-| [tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") [es](<3 Vocabulaire/3 Mots/E/être.md#snd-es-12470f> "être · ~이다, 있다") | [🔊](Media/tu-es-e64875.m4a) | [tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") [as](<3 Vocabulaire/3 Mots/A/avoir.md#snd-as-f970e2> "avoir · 가지다, 있다") | [🔊](Media/tu-as-1e54f1.m4a) |
-| [il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") / [elle](<3 Vocabulaire/3 Mots/E/elle.md#snd-elle-1aec34> "그녀는") / [on](<3 Vocabulaire/3 Mots/O/on.md#snd-on-ed2b5c> "우리는 (말할 때), 사람들은") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") | [🔊](Media/il-est-429bdb.m4a) | [il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") / [elle](<3 Vocabulaire/3 Mots/E/elle.md#snd-elle-1aec34> "그녀는") / [on](<3 Vocabulaire/3 Mots/O/on.md#snd-on-ed2b5c> "우리는 (말할 때), 사람들은") [a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다") | [🔊](Media/il-a-3bc667.m4a) |
-| [nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") [sommes](<3 Vocabulaire/3 Mots/E/être.md#snd-sommes-ff5480> "être · ~이다, 있다") | [🔊](Media/nous-sommes-3e4959.m4a) | [nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") [avons](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avons-e5aac0> "avoir · 가지다, 있다") | [🔊](Media/nous-avons-097f11.m4a) |
-| [vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") [êtes](<3 Vocabulaire/3 Mots/E/être.md#snd-etes-89ffef> "être · ~이다, 있다") | [🔊](Media/vous-etes-0d9bf3.m4a) | [vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") [avez](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avez-b9f28d> "avoir · 가지다, 있다") | [🔊](Media/vous-avez-2d7f88.m4a) |
-| [ils](<3 Vocabulaire/3 Mots/I/ils.md#snd-ils-f86d49> "그들은") / [elles](<3 Vocabulaire/3 Mots/E/elles.md#snd-elles-610795> "그녀들은, 그것들은 (여성 복수)") [sont](<3 Vocabulaire/3 Mots/E/être.md#snd-sont-2a9d03> "être · ~이다, 있다") | [🔊](Media/ils-sont-8e22cb.m4a) | [ils](<3 Vocabulaire/3 Mots/I/ils.md#snd-ils-f86d49> "그들은") / [elles](<3 Vocabulaire/3 Mots/E/elles.md#snd-elles-610795> "그녀들은, 그것들은 (여성 복수)") ont | [🔊](Media/ils-ont-e0f766.m4a) |
+| Être | Avoir |
+| --- | --- |
+| [je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [🔊](Media/je-suis-950155.m4a) | [j'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [🔊](Media/j-ai-552d0b.m4a) |
+| [tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") [es](<3 Vocabulaire/3 Mots/E/être.md#snd-es-12470f> "être · ~이다, 있다") [🔊](Media/tu-es-e64875.m4a) | [tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") [as](<3 Vocabulaire/3 Mots/A/avoir.md#snd-as-f970e2> "avoir · 가지다, 있다") [🔊](Media/tu-as-1e54f1.m4a) |
+| [il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") / [elle](<3 Vocabulaire/3 Mots/E/elle.md#snd-elle-1aec34> "그녀는") / [on](<3 Vocabulaire/3 Mots/O/on.md#snd-on-ed2b5c> "우리는 (말할 때), 사람들은") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [🔊](Media/il-est-429bdb.m4a) | [il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") / [elle](<3 Vocabulaire/3 Mots/E/elle.md#snd-elle-1aec34> "그녀는") / [on](<3 Vocabulaire/3 Mots/O/on.md#snd-on-ed2b5c> "우리는 (말할 때), 사람들은") [a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다") [🔊](Media/il-a-3bc667.m4a) |
+| [nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") [sommes](<3 Vocabulaire/3 Mots/E/être.md#snd-sommes-ff5480> "être · ~이다, 있다") [🔊](Media/nous-sommes-3e4959.m4a) | [nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") [avons](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avons-e5aac0> "avoir · 가지다, 있다") [🔊](Media/nous-avons-097f11.m4a) |
+| [vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") [êtes](<3 Vocabulaire/3 Mots/E/être.md#snd-etes-89ffef> "être · ~이다, 있다") [🔊](Media/vous-etes-0d9bf3.m4a) | [vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") [avez](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avez-b9f28d> "avoir · 가지다, 있다") [🔊](Media/vous-avez-2d7f88.m4a) |
+| [ils](<3 Vocabulaire/3 Mots/I/ils.md#snd-ils-f86d49> "그들은") / [elles](<3 Vocabulaire/3 Mots/E/elles.md#snd-elles-610795> "그녀들은, 그것들은 (여성 복수)") [sont](<3 Vocabulaire/3 Mots/E/être.md#snd-sont-2a9d03> "être · ~이다, 있다") [🔊](Media/ils-sont-8e22cb.m4a) | [ils](<3 Vocabulaire/3 Mots/I/ils.md#snd-ils-f86d49> "그들은") / [elles](<3 Vocabulaire/3 Mots/E/elles.md#snd-elles-610795> "그녀들은, 그것들은 (여성 복수)") ont [🔊](Media/ils-ont-e0f766.m4a) |
 
 > [!abstract]- 번역
 > 준비: 말풍선에 '신상(정체)' 주제 단어를 쓰세요. · 문법 캡슐: [être](<3 Vocabulaire/3 Mots/E/être.md#snd-etre-1e529d> "~이다, 있다")와 [avoir](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avoir-f6d928> "가지다, 있다") 동사
@@ -52,16 +50,16 @@ tags: [francisation, cours, explication]
 
 **[Mots](<3 Vocabulaire/3 Mots/M/mot.md#snd-mots-70d28e> "un mot · 단어, 낱말")** : [canadienne](<3 Vocabulaire/3 Mots/C/canadien.md#snd-canadienne-60d8c8> "캐나다 사람, 캐나다의") · Pascale · 45 [ans](<3 Vocabulaire/3 Mots/A/an.md#snd-ans-1298cb> "un an · 해, 살 (나이)") · 22 [rue](<3 Vocabulaire/3 Mots/R/rue.md#snd-rue-a7dc58> "길, 거리") Ste-Catherine · 27 [novembre](<3 Vocabulaire/3 Mots/N/novembre.md#snd-novembre-732cad> "11월") 1974 · Morin · H2T 2V4 · [Montréal](<3 Vocabulaire/3 Mots/M/Montréal.md#snd-montreal-e1dfd1> "몬트리올 (도시)") [🔊](Media/canadienne-pascale-45-ans-22-rue-sainte--8e270b.m4a)
 
-| Fiche |  | 🔊 |
-|---|---|---|
-| [Nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") |  | [🔊](Media/nom-3c59d8.m4a) |
-| [Prénom](<3 Vocabulaire/3 Mots/P/prénom.md#snd-prenom-d82d2b> "이름 (성을 뺀 이름)") |  | [🔊](Media/prenom-8057b6.m4a) |
-| [Nationalité](<3 Vocabulaire/3 Mots/N/nationalité.md#snd-nationalite-17e35e> "국적") |  | [🔊](Media/nationalite-72414a.m4a) |
-| [Adresse](<3 Vocabulaire/3 Mots/A/adresse.md#snd-adresse-4bef6b> "주소") |  | [🔊](Media/adresse-cc9ae3.m4a) |
-| [Code postal](<3 Vocabulaire/3 Mots/C/code postal.md#snd-un-code-postal-cc1d22> "우편번호") |  | [🔊](Media/code-postal-f70ca9.m4a) |
-| [Âge](<3 Vocabulaire/3 Mots/A/âge.md#snd-age-bfb7c7> "나이") |  | [🔊](Media/age-0187c2.m4a) |
-| [Date](<3 Vocabulaire/3 Mots/D/date.md#snd-date-5fc732> "날짜") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [naissance](<3 Vocabulaire/3 Mots/N/naissance.md#snd-naissance-d932cb> "출생, 탄생") |  | [🔊](Media/date-de-naissance-603a1a.m4a) |
-| [Ville](<3 Vocabulaire/3 Mots/V/ville.md#snd-ville-2e8bb9> "도시") |  | [🔊](Media/ville-725e68.m4a) |
+| Fiche |
+| --- |
+| [Nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") [🔊](Media/nom-aee37c.m4a) |
+| [Prénom](<3 Vocabulaire/3 Mots/P/prénom.md#snd-prenom-d82d2b> "이름 (성을 뺀 이름)") [🔊](Media/prenom-d82d2b.m4a) |
+| [Nationalité](<3 Vocabulaire/3 Mots/N/nationalité.md#snd-nationalite-17e35e> "국적") [🔊](Media/nationalite-17e35e.m4a) |
+| [Adresse](<3 Vocabulaire/3 Mots/A/adresse.md#snd-adresse-4bef6b> "주소") [🔊](Media/adresse-4bef6b.m4a) |
+| [Code postal](<3 Vocabulaire/3 Mots/C/code postal.md#snd-un-code-postal-cc1d22> "우편번호") [🔊](Media/un-code-postal-cc1d22.m4a) |
+| [Âge](<3 Vocabulaire/3 Mots/A/âge.md#snd-age-bfb7c7> "나이") [🔊](Media/age-bfb7c7.m4a) |
+| [Date](<3 Vocabulaire/3 Mots/D/date.md#snd-date-5fc732> "날짜") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [naissance](<3 Vocabulaire/3 Mots/N/naissance.md#snd-naissance-d932cb> "출생, 탄생") [🔊](Media/date-de-naissance-603a1a.m4a) |
+| [Ville](<3 Vocabulaire/3 Mots/V/ville.md#snd-ville-2e8bb9> "도시") [🔊](Media/ville-2e8bb9.m4a) |
 
 [Complétez](<3 Vocabulaire/3 Mots/C/compléter.md#snd-completez-338dae> "compléter · 채우다, 완성하다") [votre](<3 Vocabulaire/3 Mots/V/votre.md#snd-votre-8982fd> "당신의") [fiche](<3 Vocabulaire/3 Mots/F/fiche.md#snd-fiche-37178f> "카드, 서식") [d'](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "de · ~에서 (출신), ~의")[identité](<3 Vocabulaire/3 Mots/I/identité.md#snd-identite-b9c998> "신원, 정체") [personnelle](<3 Vocabulaire/3 Mots/P/personnel.md#snd-personnelle-2dddff> "개인의") : [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름"), [prénom](<3 Vocabulaire/3 Mots/P/prénom.md#snd-prenom-d82d2b> "이름 (성을 뺀 이름)"), [date](<3 Vocabulaire/3 Mots/D/date.md#snd-date-5fc732> "날짜") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [naissance](<3 Vocabulaire/3 Mots/N/naissance.md#snd-naissance-d932cb> "출생, 탄생"), [nationalité](<3 Vocabulaire/3 Mots/N/nationalité.md#snd-nationalite-17e35e> "국적"), [adresse](<3 Vocabulaire/3 Mots/A/adresse.md#snd-adresse-4bef6b> "주소"), [code postal](<3 Vocabulaire/3 Mots/C/code postal.md#snd-un-code-postal-cc1d22> "우편번호"), [ville](<3 Vocabulaire/3 Mots/V/ville.md#snd-ville-2e8bb9> "도시"), [pays](<3 Vocabulaire/3 Mots/P/pays.md#snd-pays-97a6d7> "나라"), [langue](<3 Vocabulaire/3 Mots/L/langue.md#snd-langue-092d72> "언어"). [🔊](Media/completez-votre-fiche-d-identite-personn-6d802e.m4a)
 
@@ -88,23 +86,23 @@ tags: [francisation, cours, explication]
 
 [Écoutez](<3 Vocabulaire/3 Mots/E/écouter.md#snd-ecoutez-1ae2e7> "écouter · 듣다") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [répétez](<3 Vocabulaire/3 Mots/R/répéter.md#snd-repetez-ccf1a9> "répéter · 따라 하다, 반복하다") [les](<3 Vocabulaire/3 Mots/L/les.md#snd-les-3f816a> "그 (복수 정관사)") [nombres](<3 Vocabulaire/3 Mots/N/nombre.md#snd-nombres-b5d904> "un nombre · 수") [à](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [voix](<3 Vocabulaire/3 Mots/V/voix.md#snd-voix-7068f3> "목소리") [haute](<3 Vocabulaire/3 Mots/H/haut.md#snd-haute-8d3db1> "높은 (à voix haute 큰 소리로)"). [🔊](Media/ecoutez-et-repetez-les-nombres-a-voix-ha-2fe1ef.m4a)
 
-| | | 🔊 | | | 🔊 | | | 🔊 |
-|---|---|---|---|---|---|---|---|---|
-| 1 | [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") | [🔊](Media/un-067427.m4a) | 2 | [deux](<3 Vocabulaire/3 Mots/D/deux.md#snd-deux-f83815> "2") | [🔊](Media/deux-f83815.m4a) | 3 | [trois](<3 Vocabulaire/3 Mots/T/trois.md#snd-trois-df8091> "3") | [🔊](Media/trois-df8091.m4a) |
-| 4 | [quatre](<3 Vocabulaire/3 Mots/Q/quatre.md#snd-quatre-2c862e> "4") | [🔊](Media/quatre-2c862e.m4a) | 5 | [cinq](<3 Vocabulaire/3 Mots/C/cinq.md#snd-cinq-bfe30f> "5") | [🔊](Media/cinq-bfe30f.m4a) | 6 | [six](<3 Vocabulaire/3 Mots/S/six.md#snd-six-f52b5e> "6") | [🔊](Media/six-f52b5e.m4a) |
-| 7 | [sept](<3 Vocabulaire/3 Mots/S/sept.md#snd-sept-abd0df> "7") | [🔊](Media/sept-abd0df.m4a) | 8 | [huit](<3 Vocabulaire/3 Mots/H/huit.md#snd-huit-0a753c> "8") | [🔊](Media/huit-0a753c.m4a) | 9 | [neuf](<3 Vocabulaire/3 Mots/N/neuf.md#snd-neuf-dc0b8b> "9") | [🔊](Media/neuf-dc0b8b.m4a) |
-| 10 | [dix](<3 Vocabulaire/3 Mots/D/dix.md#snd-dix-569c81> "10") | [🔊](Media/dix-569c81.m4a) | 11 | [onze](<3 Vocabulaire/3 Mots/O/onze.md#snd-onze-0a077f> "11") | [🔊](Media/onze-0a077f.m4a) | 12 | [douze](<3 Vocabulaire/3 Mots/D/douze.md#snd-douze-e3ca7f> "12") | [🔊](Media/douze-e3ca7f.m4a) |
-| 13 | [treize](<3 Vocabulaire/3 Mots/T/treize.md#snd-treize-c26f75> "13") | [🔊](Media/treize-c26f75.m4a) | 14 | [quatorze](<3 Vocabulaire/3 Mots/Q/quatorze.md#snd-quatorze-6cf540> "14") | [🔊](Media/quatorze-6cf540.m4a) | 15 | [quinze](<3 Vocabulaire/3 Mots/Q/quinze.md#snd-quinze-c56148> "15") | [🔊](Media/quinze-c56148.m4a) |
-| 16 | [seize](<3 Vocabulaire/3 Mots/S/seize.md#snd-seize-859446> "16") | [🔊](Media/seize-859446.m4a) | 17 | [dix](<3 Vocabulaire/3 Mots/D/dix.md#snd-dix-569c81> "10")-[sept](<3 Vocabulaire/3 Mots/S/sept.md#snd-sept-abd0df> "7") | [🔊](Media/dix-sept-9d6688.m4a) | 18 | [dix](<3 Vocabulaire/3 Mots/D/dix.md#snd-dix-569c81> "10")-[huit](<3 Vocabulaire/3 Mots/H/huit.md#snd-huit-0a753c> "8") | [🔊](Media/dix-huit-863d3e.m4a) |
-| 19 | [dix](<3 Vocabulaire/3 Mots/D/dix.md#snd-dix-569c81> "10")-[neuf](<3 Vocabulaire/3 Mots/N/neuf.md#snd-neuf-dc0b8b> "9") | [🔊](Media/dix-neuf-b1c1ab.m4a) | 20 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20") | [🔊](Media/vingt-254fe2.m4a) | 21 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") | [🔊](Media/vingt-et-un-2ea1a4.m4a) |
-| 22 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20")-[deux](<3 Vocabulaire/3 Mots/D/deux.md#snd-deux-f83815> "2") | [🔊](Media/vingt-deux-835db3.m4a) | 23 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20")-[trois](<3 Vocabulaire/3 Mots/T/trois.md#snd-trois-df8091> "3") | [🔊](Media/vingt-trois-59c261.m4a) | 24 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20")-[quatre](<3 Vocabulaire/3 Mots/Q/quatre.md#snd-quatre-2c862e> "4") | [🔊](Media/vingt-quatre-d535ad.m4a) |
-| 25 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20")-[cinq](<3 Vocabulaire/3 Mots/C/cinq.md#snd-cinq-bfe30f> "5") | [🔊](Media/vingt-cinq-7f90cb.m4a) | 26 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20")-[six](<3 Vocabulaire/3 Mots/S/six.md#snd-six-f52b5e> "6") | [🔊](Media/vingt-six-a65db4.m4a) | 27 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20")-[sept](<3 Vocabulaire/3 Mots/S/sept.md#snd-sept-abd0df> "7") | [🔊](Media/vingt-sept-813206.m4a) |
-| 28 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20")-[huit](<3 Vocabulaire/3 Mots/H/huit.md#snd-huit-0a753c> "8") | [🔊](Media/vingt-huit-dd716d.m4a) | 29 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20")-[neuf](<3 Vocabulaire/3 Mots/N/neuf.md#snd-neuf-dc0b8b> "9") | [🔊](Media/vingt-neuf-cd8ecf.m4a) | 30 | [trente](<3 Vocabulaire/3 Mots/T/trente.md#snd-trente-9b61ba> "30") | [🔊](Media/trente-9b61ba.m4a) |
-| 40 | [quarante](<3 Vocabulaire/3 Mots/Q/quarante.md#snd-quarante-3b3131> "40") | [🔊](Media/quarante-3b3131.m4a) | 50 | [cinquante](<3 Vocabulaire/3 Mots/C/cinquante.md#snd-cinquante-f58059> "50") | [🔊](Media/cinquante-f58059.m4a) | 60 | [soixante](<3 Vocabulaire/3 Mots/S/soixante.md#snd-soixante-101866> "60") | [🔊](Media/soixante-101866.m4a) |
-| 70 | [soixante-dix](<3 Vocabulaire/3 Mots/S/soixante-dix.md#snd-soixante-dix-bd3259> "70") | [🔊](Media/soixante-dix-bd3259.m4a) | 80 | [quatre-vingts](<3 Vocabulaire/3 Mots/Q/quatre-vingts.md#snd-quatre-vingts-3f2199> "80") | [🔊](Media/quatre-vingts-3f2199.m4a) | 90 | [quatre-vingt-dix](<3 Vocabulaire/3 Mots/Q/quatre-vingt-dix.md#snd-quatre-vingt-dix-4e532d> "90") | [🔊](Media/quatre-vingt-dix-4e532d.m4a) |
-| 100 | [cent](<3 Vocabulaire/3 Mots/C/cent.md#snd-cent-2d95b1> "100") | [🔊](Media/cent-2d95b1.m4a) | 200 | [deux](<3 Vocabulaire/3 Mots/D/deux.md#snd-deux-f83815> "2")-[cents](<3 Vocabulaire/3 Mots/C/cent.md#snd-cent-2d95b1> "cent · 100") | [🔊](Media/deux-cents-d4d1c8.m4a) | 300 | [trois](<3 Vocabulaire/3 Mots/T/trois.md#snd-trois-df8091> "3")-[cents](<3 Vocabulaire/3 Mots/C/cent.md#snd-cent-2d95b1> "cent · 100") | [🔊](Media/trois-cents-778b8c.m4a) |
-| 1000 | [mille](<3 Vocabulaire/3 Mots/M/mille.md#snd-mille-cd827c> "1000") | [🔊](Media/mille-cd827c.m4a) | 2000 | [deux](<3 Vocabulaire/3 Mots/D/deux.md#snd-deux-f83815> "2")-[mille](<3 Vocabulaire/3 Mots/M/mille.md#snd-mille-cd827c> "1000") | [🔊](Media/deux-mille-ee56c3.m4a) | 3000 | [trois](<3 Vocabulaire/3 Mots/T/trois.md#snd-trois-df8091> "3")-[mille](<3 Vocabulaire/3 Mots/M/mille.md#snd-mille-cd827c> "1000") | [🔊](Media/trois-mille-3a67c1.m4a) |
-| 10 000 | [dix](<3 Vocabulaire/3 Mots/D/dix.md#snd-dix-569c81> "10")-[mille](<3 Vocabulaire/3 Mots/M/mille.md#snd-mille-cd827c> "1000") | [🔊](Media/dix-mille-b38770.m4a) | 100 000 | [cent](<3 Vocabulaire/3 Mots/C/cent.md#snd-cent-2d95b1> "100")-[mille](<3 Vocabulaire/3 Mots/M/mille.md#snd-mille-cd827c> "1000") | [🔊](Media/cent-mille-770300.m4a) | 100 000 000 | [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [million](<3 Vocabulaire/3 Mots/M/million.md#snd-million-bafd00> "1 000 000") | [🔊](Media/un-million-878f4a.m4a) |
+|  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| 1 | [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [🔊](Media/un-067427.m4a) | 2 | [deux](<3 Vocabulaire/3 Mots/D/deux.md#snd-deux-f83815> "2") [🔊](Media/deux-f83815.m4a) | 3 | [trois](<3 Vocabulaire/3 Mots/T/trois.md#snd-trois-df8091> "3") [🔊](Media/trois-df8091.m4a) |
+| 4 | [quatre](<3 Vocabulaire/3 Mots/Q/quatre.md#snd-quatre-2c862e> "4") [🔊](Media/quatre-2c862e.m4a) | 5 | [cinq](<3 Vocabulaire/3 Mots/C/cinq.md#snd-cinq-bfe30f> "5") [🔊](Media/cinq-bfe30f.m4a) | 6 | [six](<3 Vocabulaire/3 Mots/S/six.md#snd-six-f52b5e> "6") [🔊](Media/six-f52b5e.m4a) |
+| 7 | [sept](<3 Vocabulaire/3 Mots/S/sept.md#snd-sept-abd0df> "7") [🔊](Media/sept-abd0df.m4a) | 8 | [huit](<3 Vocabulaire/3 Mots/H/huit.md#snd-huit-0a753c> "8") [🔊](Media/huit-0a753c.m4a) | 9 | [neuf](<3 Vocabulaire/3 Mots/N/neuf.md#snd-neuf-dc0b8b> "9") [🔊](Media/neuf-dc0b8b.m4a) |
+| 10 | [dix](<3 Vocabulaire/3 Mots/D/dix.md#snd-dix-569c81> "10") [🔊](Media/dix-569c81.m4a) | 11 | [onze](<3 Vocabulaire/3 Mots/O/onze.md#snd-onze-0a077f> "11") [🔊](Media/onze-0a077f.m4a) | 12 | [douze](<3 Vocabulaire/3 Mots/D/douze.md#snd-douze-e3ca7f> "12") [🔊](Media/douze-e3ca7f.m4a) |
+| 13 | [treize](<3 Vocabulaire/3 Mots/T/treize.md#snd-treize-c26f75> "13") [🔊](Media/treize-c26f75.m4a) | 14 | [quatorze](<3 Vocabulaire/3 Mots/Q/quatorze.md#snd-quatorze-6cf540> "14") [🔊](Media/quatorze-6cf540.m4a) | 15 | [quinze](<3 Vocabulaire/3 Mots/Q/quinze.md#snd-quinze-c56148> "15") [🔊](Media/quinze-c56148.m4a) |
+| 16 | [seize](<3 Vocabulaire/3 Mots/S/seize.md#snd-seize-859446> "16") [🔊](Media/seize-859446.m4a) | 17 | [dix](<3 Vocabulaire/3 Mots/D/dix.md#snd-dix-569c81> "10")-[sept](<3 Vocabulaire/3 Mots/S/sept.md#snd-sept-abd0df> "7") [🔊](Media/dix-sept-9d6688.m4a) | 18 | [dix](<3 Vocabulaire/3 Mots/D/dix.md#snd-dix-569c81> "10")-[huit](<3 Vocabulaire/3 Mots/H/huit.md#snd-huit-0a753c> "8") [🔊](Media/dix-huit-863d3e.m4a) |
+| 19 | [dix](<3 Vocabulaire/3 Mots/D/dix.md#snd-dix-569c81> "10")-[neuf](<3 Vocabulaire/3 Mots/N/neuf.md#snd-neuf-dc0b8b> "9") [🔊](Media/dix-neuf-b1c1ab.m4a) | 20 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20") [🔊](Media/vingt-254fe2.m4a) | 21 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [🔊](Media/vingt-et-un-2ea1a4.m4a) |
+| 22 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20")-[deux](<3 Vocabulaire/3 Mots/D/deux.md#snd-deux-f83815> "2") [🔊](Media/vingt-deux-835db3.m4a) | 23 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20")-[trois](<3 Vocabulaire/3 Mots/T/trois.md#snd-trois-df8091> "3") [🔊](Media/vingt-trois-59c261.m4a) | 24 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20")-[quatre](<3 Vocabulaire/3 Mots/Q/quatre.md#snd-quatre-2c862e> "4") [🔊](Media/vingt-quatre-d535ad.m4a) |
+| 25 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20")-[cinq](<3 Vocabulaire/3 Mots/C/cinq.md#snd-cinq-bfe30f> "5") [🔊](Media/vingt-cinq-7f90cb.m4a) | 26 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20")-[six](<3 Vocabulaire/3 Mots/S/six.md#snd-six-f52b5e> "6") [🔊](Media/vingt-six-a65db4.m4a) | 27 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20")-[sept](<3 Vocabulaire/3 Mots/S/sept.md#snd-sept-abd0df> "7") [🔊](Media/vingt-sept-813206.m4a) |
+| 28 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20")-[huit](<3 Vocabulaire/3 Mots/H/huit.md#snd-huit-0a753c> "8") [🔊](Media/vingt-huit-dd716d.m4a) | 29 | [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20")-[neuf](<3 Vocabulaire/3 Mots/N/neuf.md#snd-neuf-dc0b8b> "9") [🔊](Media/vingt-neuf-cd8ecf.m4a) | 30 | [trente](<3 Vocabulaire/3 Mots/T/trente.md#snd-trente-9b61ba> "30") [🔊](Media/trente-9b61ba.m4a) |
+| 40 | [quarante](<3 Vocabulaire/3 Mots/Q/quarante.md#snd-quarante-3b3131> "40") [🔊](Media/quarante-3b3131.m4a) | 50 | [cinquante](<3 Vocabulaire/3 Mots/C/cinquante.md#snd-cinquante-f58059> "50") [🔊](Media/cinquante-f58059.m4a) | 60 | [soixante](<3 Vocabulaire/3 Mots/S/soixante.md#snd-soixante-101866> "60") [🔊](Media/soixante-101866.m4a) |
+| 70 | [soixante-dix](<3 Vocabulaire/3 Mots/S/soixante-dix.md#snd-soixante-dix-bd3259> "70") [🔊](Media/soixante-dix-bd3259.m4a) | 80 | [quatre-vingts](<3 Vocabulaire/3 Mots/Q/quatre-vingts.md#snd-quatre-vingts-3f2199> "80") [🔊](Media/quatre-vingts-3f2199.m4a) | 90 | [quatre-vingt-dix](<3 Vocabulaire/3 Mots/Q/quatre-vingt-dix.md#snd-quatre-vingt-dix-4e532d> "90") [🔊](Media/quatre-vingt-dix-4e532d.m4a) |
+| 100 | [cent](<3 Vocabulaire/3 Mots/C/cent.md#snd-cent-2d95b1> "100") [🔊](Media/cent-2d95b1.m4a) | 200 | [deux](<3 Vocabulaire/3 Mots/D/deux.md#snd-deux-f83815> "2")-[cents](<3 Vocabulaire/3 Mots/C/cent.md#snd-cent-2d95b1> "cent · 100") [🔊](Media/deux-cents-d4d1c8.m4a) | 300 | [trois](<3 Vocabulaire/3 Mots/T/trois.md#snd-trois-df8091> "3")-[cents](<3 Vocabulaire/3 Mots/C/cent.md#snd-cent-2d95b1> "cent · 100") [🔊](Media/trois-cents-778b8c.m4a) |
+| 1000 | [mille](<3 Vocabulaire/3 Mots/M/mille.md#snd-mille-cd827c> "1000") [🔊](Media/mille-cd827c.m4a) | 2000 | [deux](<3 Vocabulaire/3 Mots/D/deux.md#snd-deux-f83815> "2")-[mille](<3 Vocabulaire/3 Mots/M/mille.md#snd-mille-cd827c> "1000") [🔊](Media/deux-mille-ee56c3.m4a) | 3000 | [trois](<3 Vocabulaire/3 Mots/T/trois.md#snd-trois-df8091> "3")-[mille](<3 Vocabulaire/3 Mots/M/mille.md#snd-mille-cd827c> "1000") [🔊](Media/trois-mille-3a67c1.m4a) |
+| 10 000 | [dix](<3 Vocabulaire/3 Mots/D/dix.md#snd-dix-569c81> "10")-[mille](<3 Vocabulaire/3 Mots/M/mille.md#snd-mille-cd827c> "1000") [🔊](Media/dix-mille-b38770.m4a) | 100 000 | [cent](<3 Vocabulaire/3 Mots/C/cent.md#snd-cent-2d95b1> "100")-[mille](<3 Vocabulaire/3 Mots/M/mille.md#snd-mille-cd827c> "1000") [🔊](Media/cent-mille-770300.m4a) | 100 000 000 | [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [million](<3 Vocabulaire/3 Mots/M/million.md#snd-million-bafd00> "1 000 000") [🔊](Media/un-million-878f4a.m4a) |
 
 [Quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [votre](<3 Vocabulaire/3 Mots/V/votre.md#snd-votre-8982fd> "당신의") [âge](<3 Vocabulaire/3 Mots/A/âge.md#snd-age-bfb7c7> "나이") ? [🔊](Media/quel-est-votre-age-2f74b5.m4a)
 
@@ -177,17 +175,17 @@ tags: [francisation, cours, explication]
 
 [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다")…  [🔊](Media/je-suis-d3bedf.m4a)
 
-| Masculin | Féminin | 🔊 |
-|---|---|---|
-| [syrien](<3 Vocabulaire/3 Mots/S/syrien.md#snd-syrien-32212f> "시리아 사람") | [syrienne](<3 Vocabulaire/3 Mots/S/syrien.md#snd-syrienne-13ee41> "시리아 사람") | [🔊](Media/syrien-syrienne-35deee.m4a) |
-| [iranien](<3 Vocabulaire/3 Mots/I/iranien.md#snd-iranien-add134> "이란 사람") | [iranienne](<3 Vocabulaire/3 Mots/I/iranien.md#snd-iranienne-9001fe> "이란 사람") | [🔊](Media/iranien-iranienne-7f30d4.m4a) |
-| [indien](<3 Vocabulaire/3 Mots/I/indien.md#snd-indien-3d39fd> "인도 사람") | [indienne](<3 Vocabulaire/3 Mots/I/indien.md#snd-indienne-53f627> "인도 사람") | [🔊](Media/indien-indienne-8408f4.m4a) |
-| [philippin](<3 Vocabulaire/3 Mots/P/philippin.md#snd-philippin-5839bf> "필리핀 사람") | [philippine](<3 Vocabulaire/3 Mots/P/philippin.md#snd-philippine-9ab9d8> "필리핀 사람") | [🔊](Media/philippin-philippine-dc6c7a.m4a) |
-| [chinois](<3 Vocabulaire/3 Mots/C/chinois.md#snd-chinois-237864> "중국 사람, 중국어") | [chinoise](<3 Vocabulaire/3 Mots/C/chinois.md#snd-chinoise-a81bd6> "중국 사람, 중국어") | [🔊](Media/chinois-chinoise-6fd001.m4a) |
-| [vietnamien](<3 Vocabulaire/3 Mots/V/vietnamien.md#snd-vietnamien-866466> "베트남 사람, 베트남어") | [vietnamienne](<3 Vocabulaire/3 Mots/V/vietnamien.md#snd-vietnamienne-f6292d> "베트남 사람, 베트남어") | [🔊](Media/vietnamien-vietnamienne-21637b.m4a) |
-| [pakistanais](<3 Vocabulaire/3 Mots/P/pakistanais.md#snd-pakistanais-4f8130> "파키스탄 사람") | [pakistanaise](<3 Vocabulaire/3 Mots/P/pakistanais.md#snd-pakistanaise-ff7a11> "파키스탄 사람") | [🔊](Media/pakistanais-pakistanaise-066b00.m4a) |
-| [colombien](<3 Vocabulaire/3 Mots/C/colombien.md#snd-colombien-bdf5b3> "콜롬비아 사람") | [colombienne](<3 Vocabulaire/3 Mots/C/colombien.md#snd-colombienne-48c299> "콜롬비아 사람") | [🔊](Media/colombien-colombienne-43949d.m4a) |
-| [américain](<3 Vocabulaire/3 Mots/A/américain.md#snd-americain-7540fa> "미국 사람") | [américaine](<3 Vocabulaire/3 Mots/A/américain.md#snd-americaine-c107cb> "미국 사람") | [🔊](Media/americain-americaine-0a8f09.m4a) |
+| Masculin | Féminin |
+| --- | --- |
+| [syrien](<3 Vocabulaire/3 Mots/S/syrien.md#snd-syrien-32212f> "시리아 사람") [🔊](Media/syrien-32212f.m4a) | [syrienne](<3 Vocabulaire/3 Mots/S/syrien.md#snd-syrienne-13ee41> "시리아 사람") [🔊](Media/syrienne-13ee41.m4a) |
+| [iranien](<3 Vocabulaire/3 Mots/I/iranien.md#snd-iranien-add134> "이란 사람") [🔊](Media/iranien-add134.m4a) | [iranienne](<3 Vocabulaire/3 Mots/I/iranien.md#snd-iranienne-9001fe> "이란 사람") [🔊](Media/iranienne-9001fe.m4a) |
+| [indien](<3 Vocabulaire/3 Mots/I/indien.md#snd-indien-3d39fd> "인도 사람") [🔊](Media/indien-3d39fd.m4a) | [indienne](<3 Vocabulaire/3 Mots/I/indien.md#snd-indienne-53f627> "인도 사람") [🔊](Media/indienne-53f627.m4a) |
+| [philippin](<3 Vocabulaire/3 Mots/P/philippin.md#snd-philippin-5839bf> "필리핀 사람") [🔊](Media/philippin-5839bf.m4a) | [philippine](<3 Vocabulaire/3 Mots/P/philippin.md#snd-philippine-9ab9d8> "필리핀 사람") [🔊](Media/philippine-9ab9d8.m4a) |
+| [chinois](<3 Vocabulaire/3 Mots/C/chinois.md#snd-chinois-237864> "중국 사람, 중국어") [🔊](Media/chinois-237864.m4a) | [chinoise](<3 Vocabulaire/3 Mots/C/chinois.md#snd-chinoise-a81bd6> "중국 사람, 중국어") [🔊](Media/chinoise-a81bd6.m4a) |
+| [vietnamien](<3 Vocabulaire/3 Mots/V/vietnamien.md#snd-vietnamien-866466> "베트남 사람, 베트남어") [🔊](Media/vietnamien-866466.m4a) | [vietnamienne](<3 Vocabulaire/3 Mots/V/vietnamien.md#snd-vietnamienne-f6292d> "베트남 사람, 베트남어") [🔊](Media/vietnamienne-f6292d.m4a) |
+| [pakistanais](<3 Vocabulaire/3 Mots/P/pakistanais.md#snd-pakistanais-4f8130> "파키스탄 사람") [🔊](Media/pakistanais-4f8130.m4a) | [pakistanaise](<3 Vocabulaire/3 Mots/P/pakistanais.md#snd-pakistanaise-ff7a11> "파키스탄 사람") [🔊](Media/pakistanaise-ff7a11.m4a) |
+| [colombien](<3 Vocabulaire/3 Mots/C/colombien.md#snd-colombien-bdf5b3> "콜롬비아 사람") [🔊](Media/colombien-bdf5b3.m4a) | [colombienne](<3 Vocabulaire/3 Mots/C/colombien.md#snd-colombienne-48c299> "콜롬비아 사람") [🔊](Media/colombienne-48c299.m4a) |
+| [américain](<3 Vocabulaire/3 Mots/A/américain.md#snd-americain-7540fa> "미국 사람") [🔊](Media/americain-7540fa.m4a) | [américaine](<3 Vocabulaire/3 Mots/A/américain.md#snd-americaine-c107cb> "미국 사람") [🔊](Media/americaine-c107cb.m4a) |
 
 ### 3. Pays d'origine
 
@@ -212,14 +210,14 @@ tags: [francisation, cours, explication]
 
 [Oui](<3 Vocabulaire/3 Mots/O/oui.md#snd-oui-b2a5ab> "네") / [Non](<3 Vocabulaire/3 Mots/N/non.md#snd-non-14b8f0> "아니요"). [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다")… [🔊](Media/oui-non-je-suis-e1658a.m4a)
 
-| Masculin | Féminin | 🔊 |
-|---|---|---|
-| [célibataire](<3 Vocabulaire/3 Mots/C/célibataire.md#snd-celibataire-f1bc64> "미혼의, 싱글") | [célibataire](<3 Vocabulaire/3 Mots/C/célibataire.md#snd-celibataire-f1bc64> "미혼의, 싱글") | [🔊](Media/celibataire-f1bc64.m4a) |
-| [marié](<3 Vocabulaire/3 Mots/M/marié.md#snd-marie-e49c65> "결혼한 (기혼)") | [mariée](<3 Vocabulaire/3 Mots/M/marié.md#snd-mariee-7040e0> "결혼한 (기혼)") | [🔊](Media/marie-mariee-188cb9.m4a) |
-| [divorcé](<3 Vocabulaire/3 Mots/D/divorcé.md#snd-divorce-4332d5> "이혼한") | [divorcée](<3 Vocabulaire/3 Mots/D/divorcé.md#snd-divorcee-472fbf> "이혼한") | [🔊](Media/divorce-divorcee-587718.m4a) |
-| [séparé](<3 Vocabulaire/3 Mots/S/séparé.md#snd-separe-faa761> "별거 중인") | [séparée](<3 Vocabulaire/3 Mots/S/séparé.md#snd-separee-f01861> "별거 중인") | [🔊](Media/separe-separee-23cf17.m4a) |
-| [veuf](<3 Vocabulaire/3 Mots/V/veuf.md#snd-veuf-f90b2f> "배우자를 잃은 (사별한)") | [veuve](<3 Vocabulaire/3 Mots/V/veuf.md#snd-veuve-b57fec> "배우자를 잃은 (사별한)") | [🔊](Media/veuf-veuve-9b8946.m4a) |
-| [en](<3 Vocabulaire/3 Mots/E/en.md#snd-en-9cfefe> "~에(서), ~로 (언어 · 달)") [couple](<3 Vocabulaire/3 Mots/C/couple.md#snd-couple-741f44> "커플, 부부") | [en](<3 Vocabulaire/3 Mots/E/en.md#snd-en-9cfefe> "~에(서), ~로 (언어 · 달)") [couple](<3 Vocabulaire/3 Mots/C/couple.md#snd-couple-741f44> "커플, 부부") | [🔊](Media/en-couple-b47a6b.m4a) |
+| Masculin | Féminin |
+| --- | --- |
+| [célibataire](<3 Vocabulaire/3 Mots/C/célibataire.md#snd-celibataire-f1bc64> "미혼의, 싱글") [🔊](Media/celibataire-f1bc64.m4a) | [célibataire](<3 Vocabulaire/3 Mots/C/célibataire.md#snd-celibataire-f1bc64> "미혼의, 싱글") [🔊](Media/celibataire-f1bc64.m4a) |
+| [marié](<3 Vocabulaire/3 Mots/M/marié.md#snd-marie-e49c65> "결혼한 (기혼)") [🔊](Media/marie-e49c65.m4a) | [mariée](<3 Vocabulaire/3 Mots/M/marié.md#snd-mariee-7040e0> "결혼한 (기혼)") [🔊](Media/mariee-7040e0.m4a) |
+| [divorcé](<3 Vocabulaire/3 Mots/D/divorcé.md#snd-divorce-4332d5> "이혼한") [🔊](Media/divorce-4332d5.m4a) | [divorcée](<3 Vocabulaire/3 Mots/D/divorcé.md#snd-divorcee-472fbf> "이혼한") [🔊](Media/divorcee-472fbf.m4a) |
+| [séparé](<3 Vocabulaire/3 Mots/S/séparé.md#snd-separe-faa761> "별거 중인") [🔊](Media/separe-faa761.m4a) | [séparée](<3 Vocabulaire/3 Mots/S/séparé.md#snd-separee-f01861> "별거 중인") [🔊](Media/separee-f01861.m4a) |
+| [veuf](<3 Vocabulaire/3 Mots/V/veuf.md#snd-veuf-f90b2f> "배우자를 잃은 (사별한)") [🔊](Media/veuf-f90b2f.m4a) | [veuve](<3 Vocabulaire/3 Mots/V/veuf.md#snd-veuve-b57fec> "배우자를 잃은 (사별한)") [🔊](Media/veuve-b57fec.m4a) |
+| [en](<3 Vocabulaire/3 Mots/E/en.md#snd-en-9cfefe> "~에(서), ~로 (언어 · 달)") [couple](<3 Vocabulaire/3 Mots/C/couple.md#snd-couple-741f44> "커플, 부부") | [en](<3 Vocabulaire/3 Mots/E/en.md#snd-en-9cfefe> "~에(서), ~로 (언어 · 달)") [couple](<3 Vocabulaire/3 Mots/C/couple.md#snd-couple-741f44> "커플, 부부") [🔊](Media/en-couple-b47a6b.m4a) |
 
 [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [chum](<3 Vocabulaire/3 Mots/C/chum.md#snd-chum-287add> "남자친구 (퀘벡), 친구") / [une](<3 Vocabulaire/3 Mots/U/un.md#snd-une-92df19> "un · 1, 한, 하나 (부정관사)") [blonde](<3 Vocabulaire/3 Mots/B/blonde.md#snd-blonde-030fdd> "여자친구 (퀘벡)"). [🔊](Media/j-ai-un-chum-j-ai-une-blonde-017a00.m4a)
 
@@ -273,17 +271,17 @@ tags: [francisation, cours, explication]
 
 **[Fiche](<3 Vocabulaire/3 Mots/F/fiche.md#snd-fiche-37178f> "카드, 서식") [d'](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "de · ~에서 (출신), ~의")[inscription](<3 Vocabulaire/3 Mots/I/inscription.md#snd-inscription-548356> "등록") : [centre](<3 Vocabulaire/3 Mots/C/centre.md#snd-centre-d64a4d> "센터, 중심") [sportif](<3 Vocabulaire/3 Mots/S/sportif.md#snd-sportif-0381e3> "운동의, 운동을 좋아하는") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") Laval** [🔊](Media/fiche-d-inscription-centre-sportif-de-la-3727c8.m4a)
 
-| Fiche |  | 🔊 |
-|---|---|---|
-| [Nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [famille](<3 Vocabulaire/3 Mots/F/famille.md#snd-famille-ed81c0> "가족") |  | [🔊](Media/nom-de-famille-4e5839.m4a) |
-| [Prénom](<3 Vocabulaire/3 Mots/P/prénom.md#snd-prenom-d82d2b> "이름 (성을 뺀 이름)") |  | [🔊](Media/prenom-8057b6.m4a) |
-| [Adresse](<3 Vocabulaire/3 Mots/A/adresse.md#snd-adresse-4bef6b> "주소") [actuelle](<3 Vocabulaire/3 Mots/A/actuel.md#snd-actuel-d04fe4> "현재의") : [numéro](<3 Vocabulaire/3 Mots/N/numéro.md#snd-numero-391d87> "번호"), [rue](<3 Vocabulaire/3 Mots/R/rue.md#snd-rue-a7dc58> "길, 거리"), [appartement](<3 Vocabulaire/3 Mots/A/appartement.md#snd-appartement-8eb1b8> "아파트 (한 세대), 집 호수"), [ville](<3 Vocabulaire/3 Mots/V/ville.md#snd-ville-2e8bb9> "도시"), [code postal](<3 Vocabulaire/3 Mots/C/code postal.md#snd-un-code-postal-cc1d22> "우편번호") |  | [🔊](Media/adresse-actuelle-numero-rue-appartement--00cd1c.m4a) |
-| [Numéro](<3 Vocabulaire/3 Mots/N/numéro.md#snd-numero-391d87> "번호") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [téléphone](<3 Vocabulaire/3 Mots/T/téléphone.md#snd-telephone-210a95> "전화") ([domicile](<3 Vocabulaire/3 Mots/D/domicile.md#snd-le-domicile-6fe644> "집, 주거지")) |  | [🔊](Media/numero-de-telephone-domicile-8f4393.m4a) |
-| [Numéro](<3 Vocabulaire/3 Mots/N/numéro.md#snd-numero-391d87> "번호") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [téléphone](<3 Vocabulaire/3 Mots/T/téléphone.md#snd-telephone-210a95> "전화") ([cellulaire](<3 Vocabulaire/3 Mots/C/cellulaire.md#snd-cellulaire-805d08> "휴대전화")) |  | [🔊](Media/numero-de-telephone-cellulaire-06e5bd.m4a) |
-| [Date](<3 Vocabulaire/3 Mots/D/date.md#snd-date-5fc732> "날짜") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [naissance](<3 Vocabulaire/3 Mots/N/naissance.md#snd-naissance-d932cb> "출생, 탄생") ([année](<3 Vocabulaire/3 Mots/A/année.md#snd-annee-c63b2d> "해, 년") / [mois](<3 Vocabulaire/3 Mots/M/mois.md#snd-mois-a3d51f> "달, 월") / [jour](<3 Vocabulaire/3 Mots/J/jour.md#snd-jour-7751a4> "날, 일")) |  | [🔊](Media/date-de-naissance-annee-mois-jour-fc5457.m4a) |
-| [Sexe](<3 Vocabulaire/3 Mots/S/sexe.md#snd-le-sexe-cf145e> "성별") : F / M |  | [🔊](Media/sexe-aadd61.m4a) |
-| [Âge](<3 Vocabulaire/3 Mots/A/âge.md#snd-age-bfb7c7> "나이") |  | [🔊](Media/age-0187c2.m4a) |
-| [Courriel](<3 Vocabulaire/3 Mots/C/courriel.md#snd-courriel-7c91b5> "이메일") |  | [🔊](Media/courriel-eca890.m4a) |
+| Fiche |
+| --- |
+| [Nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [famille](<3 Vocabulaire/3 Mots/F/famille.md#snd-famille-ed81c0> "가족") [🔊](Media/nom-de-famille-4e5839.m4a) |
+| [Prénom](<3 Vocabulaire/3 Mots/P/prénom.md#snd-prenom-d82d2b> "이름 (성을 뺀 이름)") [🔊](Media/prenom-d82d2b.m4a) |
+| [Adresse](<3 Vocabulaire/3 Mots/A/adresse.md#snd-adresse-4bef6b> "주소") [actuelle](<3 Vocabulaire/3 Mots/A/actuel.md#snd-actuel-d04fe4> "현재의") : [numéro](<3 Vocabulaire/3 Mots/N/numéro.md#snd-numero-391d87> "번호"), [rue](<3 Vocabulaire/3 Mots/R/rue.md#snd-rue-a7dc58> "길, 거리"), [appartement](<3 Vocabulaire/3 Mots/A/appartement.md#snd-appartement-8eb1b8> "아파트 (한 세대), 집 호수"), [ville](<3 Vocabulaire/3 Mots/V/ville.md#snd-ville-2e8bb9> "도시"), [code postal](<3 Vocabulaire/3 Mots/C/code postal.md#snd-un-code-postal-cc1d22> "우편번호") [🔊](Media/adresse-actuelle-numero-rue-appartement--00cd1c.m4a) |
+| [Numéro](<3 Vocabulaire/3 Mots/N/numéro.md#snd-numero-391d87> "번호") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [téléphone](<3 Vocabulaire/3 Mots/T/téléphone.md#snd-telephone-210a95> "전화") ([domicile](<3 Vocabulaire/3 Mots/D/domicile.md#snd-le-domicile-6fe644> "집, 주거지")) [🔊](Media/numero-de-telephone-domicile-8f4393.m4a) |
+| [Numéro](<3 Vocabulaire/3 Mots/N/numéro.md#snd-numero-391d87> "번호") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [téléphone](<3 Vocabulaire/3 Mots/T/téléphone.md#snd-telephone-210a95> "전화") ([cellulaire](<3 Vocabulaire/3 Mots/C/cellulaire.md#snd-cellulaire-805d08> "휴대전화")) [🔊](Media/numero-de-telephone-cellulaire-06e5bd.m4a) |
+| [Date](<3 Vocabulaire/3 Mots/D/date.md#snd-date-5fc732> "날짜") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [naissance](<3 Vocabulaire/3 Mots/N/naissance.md#snd-naissance-d932cb> "출생, 탄생") ([année](<3 Vocabulaire/3 Mots/A/année.md#snd-annee-c63b2d> "해, 년") / [mois](<3 Vocabulaire/3 Mots/M/mois.md#snd-mois-a3d51f> "달, 월") / [jour](<3 Vocabulaire/3 Mots/J/jour.md#snd-jour-7751a4> "날, 일")) [🔊](Media/date-de-naissance-annee-mois-jour-fc5457.m4a) |
+| [Sexe](<3 Vocabulaire/3 Mots/S/sexe.md#snd-le-sexe-cf145e> "성별") : F / M [🔊](Media/sexe-aadd61.m4a) |
+| [Âge](<3 Vocabulaire/3 Mots/A/âge.md#snd-age-bfb7c7> "나이") [🔊](Media/age-bfb7c7.m4a) |
+| [Courriel](<3 Vocabulaire/3 Mots/C/courriel.md#snd-courriel-7c91b5> "이메일") [🔊](Media/courriel-7c91b5.m4a) |
 
 [Maintenant](<3 Vocabulaire/3 Mots/M/maintenant.md#snd-maintenant-66b37b> "지금, 이제"), [remplissez](<3 Vocabulaire/3 Mots/R/remplir.md#snd-remplissez-ee908d> "remplir · 채우다, 작성하다") [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [formulaire](<3 Vocabulaire/3 Mots/F/formulaire.md#snd-formulaire-909ade> "서식, 신청서") [avec](<3 Vocabulaire/3 Mots/A/avec.md#snd-avec-ba36fe> "~와 함께") [vos](<3 Vocabulaire/3 Mots/V/vos.md#snd-vos-aa3807> "당신의, 너희의 (복수 명사 앞)") [informations](<3 Vocabulaire/3 Mots/I/information.md#snd-informations-16f0ad> "une information · 정보") [personnelles](<3 Vocabulaire/3 Mots/P/personnel.md#snd-personnelles-bea584> "personnel(le) · 개인의"). [🔊](Media/maintenant-remplissez-le-formulaire-avec-1a119f.m4a)
 
@@ -308,77 +306,77 @@ tags: [francisation, cours, explication]
 ## 단어
 
 > [!example]- 등록
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[centre\|un centre]] | [🔊 œ̃ sɑ̃tʁ](Media/un-centre-e26118.m4a) | 센터, 중심 · *centre* |
-> | [[sportif\|sportif / sportive]] | [🔊 spɔʁtif](Media/sportif-0381e3.m4a) | 운동의, 운동을 좋아하는 · *sporty* |
-> | [[quartier\|un quartier]] | [🔊 œ̃ kaʁtje](Media/un-quartier-5f2401.m4a) | 동네 · *quarter* |
-> | [[s'abonner]] | [🔊 sabɔne](Media/s-abonner-72e617.m4a) | 회원 가입하다, 구독하다 |
-> | [[gym\|le gym]] | [🔊 lə dʒim](Media/le-gym-c3b734.m4a) | 헬스장 · *gym* |
-> | [[formulaire\|un formulaire]] | [🔊 œ̃ fɔʁmylɛʁ](Media/un-formulaire-21b53a.m4a) | 서식, 신청서 |
-> | [[inscription\|une inscription]] | [🔊 ynɛ̃skʁipsjɔ̃](Media/une-inscription-47da0d.m4a) | 등록 · *inscription* |
-> | [[abonnement\|un abonnement]] | [🔊 œ̃n‿abɔnmɑ̃](Media/un-abonnement-64f5f5.m4a) | 정기 회원권, 구독 |
-> | [[annuel\|annuel(le)]] | [🔊 anɥɛl](Media/annuel-0f9e41.m4a) | 매년의, 연간 · *annual* |
-> | [[mensuel\|mensuel(le)]] | [🔊 mɑ̃sɥɛl](Media/mensuel-7e7565.m4a) | 매달의, 월간 |
-> | [[gratuit\|gratuit(e)]] | [🔊 ɡʁatɥi](Media/gratuit-59a8c7.m4a) | 무료의 |
-> | [[dollar\|un dollar]] | [🔊 œ̃ dɔlaʁ](Media/un-dollar-aa01a2.m4a) | 달러 · *dollar* |
-> | [[par]] | [🔊 paʁ](Media/par-d01826.m4a) | ~마다, ~으로 |
-> | [[combien]] | [🔊 kɔ̃bjɛ̃](Media/combien-71d769.m4a) | 얼마, 몇 |
-> | [[courriel\|un courriel]] | [🔊 œ̃ kuʁjɛl](Media/un-courriel-72d3b9.m4a) | 이메일 |
-> | [[domicile\|le domicile]] | [🔊 lə dɔmisil](Media/le-domicile-6fe644.m4a) | 집, 주거지 |
-> | [[actuel\|actuel(le)]] | [🔊 aktɥɛl](Media/actuel-d04fe4.m4a) | 현재의 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[centre\|un centre]] [🔊](Media/un-centre-e26118.m4a) | 센터, 중심 · *centre* |
+> | [[sportif\|sportif / sportive]] [🔊](Media/sportif-0381e3.m4a) | 운동의, 운동을 좋아하는 · *sporty* |
+> | [[quartier\|un quartier]] [🔊](Media/un-quartier-5f2401.m4a) | 동네 · *quarter* |
+> | [[s'abonner]] [🔊](Media/s-abonner-72e617.m4a) | 회원 가입하다, 구독하다 |
+> | [[gym\|le gym]] [🔊](Media/le-gym-c3b734.m4a) | 헬스장 · *gym* |
+> | [[formulaire\|un formulaire]] [🔊](Media/un-formulaire-21b53a.m4a) | 서식, 신청서 |
+> | [[inscription\|une inscription]] [🔊](Media/une-inscription-47da0d.m4a) | 등록 · *inscription* |
+> | [[abonnement\|un abonnement]] [🔊](Media/un-abonnement-64f5f5.m4a) | 정기 회원권, 구독 |
+> | [[annuel\|annuel(le)]] [🔊](Media/annuel-0f9e41.m4a) | 매년의, 연간 · *annual* |
+> | [[mensuel\|mensuel(le)]] [🔊](Media/mensuel-7e7565.m4a) | 매달의, 월간 |
+> | [[gratuit\|gratuit(e)]] [🔊](Media/gratuit-59a8c7.m4a) | 무료의 |
+> | [[dollar\|un dollar]] [🔊](Media/un-dollar-aa01a2.m4a) | 달러 · *dollar* |
+> | [[par]] [🔊](Media/par-d01826.m4a) | ~마다, ~으로 |
+> | [[combien]] [🔊](Media/combien-71d769.m4a) | 얼마, 몇 |
+> | [[courriel\|un courriel]] [🔊](Media/un-courriel-72d3b9.m4a) | 이메일 |
+> | [[domicile\|le domicile]] [🔊](Media/le-domicile-6fe644.m4a) | 집, 주거지 |
+> | [[actuel\|actuel(le)]] [🔊](Media/actuel-d04fe4.m4a) | 현재의 |
 
 > [!example]- 서류 칸
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[renseignement\|un renseignement]] | [🔊 œ̃ ʁɑ̃sɛɲmɑ̃](Media/un-renseignement-d3d80e.m4a) | 정보, 안내 |
-> | [[personnel\|personnel(le)]] | [🔊 pɛʁsɔnɛl](Media/personnel-f82366.m4a) | 개인의 · *personal* |
-> | [[information\|une information]] | [🔊 ynɛ̃fɔʁmasjɔ̃](Media/une-information-a67188.m4a) | 정보 · *information* |
-> | [[nom\|un nom]] | [🔊 œ̃ nɔ̃](Media/un-nom-3fe218.m4a) | 이름 |
-> | [[prénom\|un prénom]] | [🔊 œ̃ pʁenɔ̃](Media/un-prenom-a205eb.m4a) | 이름 (성을 뺀 이름) |
-> | [[nationalité\|une nationalité]] | [🔊 yn nasjɔnalite](Media/une-nationalite-6da5ef.m4a) | 국적 · *nationality* |
-> | [[citoyenneté\|la citoyenneté]] | [🔊 la sitwajɛnte](Media/la-citoyennete-103ecd.m4a) | 시민권 · *citizen* |
-> | [[adresse\|une adresse]] | [🔊 ynadʁɛs](Media/une-adresse-9f738b.m4a) | 주소 · *address* |
-> | [[code postal\|un code postal]] | [🔊 œ̃ kɔd pɔstal](Media/un-code-postal-cc1d22.m4a) | 우편번호 |
-> | [[date\|une date]] | [🔊 yn dat](Media/une-date-ff5be7.m4a) | 날짜 · *date* |
-> | [[naissance\|la naissance]] | [🔊 la nɛsɑ̃s](Media/la-naissance-8493f9.m4a) | 출생, 탄생 |
-> | [[ville\|une ville]] | [🔊 yn vil](Media/une-ville-5b2815.m4a) | 도시 |
-> | [[numéro\|un numéro]] | [🔊 œ̃ nymeʁo](Media/un-numero-51f314.m4a) | 번호 |
-> | [[téléphone\|un téléphone]] | [🔊 œ̃ telefɔn](Media/un-telephone-bdd741.m4a) | 전화 · *telephone* |
-> | [[cellulaire\|un cellulaire]] | [🔊 œ̃ selylɛʁ](Media/un-cellulaire-cbbe76.m4a) | 휴대전화 |
-> | [[sexe\|le sexe]] | [🔊 lə sɛks](Media/le-sexe-cf145e.m4a) | 성별 · *sex* |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[renseignement\|un renseignement]] [🔊](Media/un-renseignement-d3d80e.m4a) | 정보, 안내 |
+> | [[personnel\|personnel(le)]] [🔊](Media/personnel-f82366.m4a) | 개인의 · *personal* |
+> | [[information\|une information]] [🔊](Media/une-information-a67188.m4a) | 정보 · *information* |
+> | [[nom\|un nom]] [🔊](Media/un-nom-3fe218.m4a) | 이름 |
+> | [[prénom\|un prénom]] [🔊](Media/un-prenom-a205eb.m4a) | 이름 (성을 뺀 이름) |
+> | [[nationalité\|une nationalité]] [🔊](Media/une-nationalite-6da5ef.m4a) | 국적 · *nationality* |
+> | [[citoyenneté\|la citoyenneté]] [🔊](Media/la-citoyennete-103ecd.m4a) | 시민권 · *citizen* |
+> | [[adresse\|une adresse]] [🔊](Media/une-adresse-9f738b.m4a) | 주소 · *address* |
+> | [[code postal\|un code postal]] [🔊](Media/un-code-postal-cc1d22.m4a) | 우편번호 |
+> | [[date\|une date]] [🔊](Media/une-date-ff5be7.m4a) | 날짜 · *date* |
+> | [[naissance\|la naissance]] [🔊](Media/la-naissance-8493f9.m4a) | 출생, 탄생 |
+> | [[ville\|une ville]] [🔊](Media/une-ville-5b2815.m4a) | 도시 |
+> | [[numéro\|un numéro]] [🔊](Media/un-numero-51f314.m4a) | 번호 |
+> | [[téléphone\|un téléphone]] [🔊](Media/un-telephone-bdd741.m4a) | 전화 · *telephone* |
+> | [[cellulaire\|un cellulaire]] [🔊](Media/un-cellulaire-cbbe76.m4a) | 휴대전화 |
+> | [[sexe\|le sexe]] [🔊](Media/le-sexe-cf145e.m4a) | 성별 · *sex* |
 
 > [!example]- 혼인 상태
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[célibataire]] | [🔊 selibatɛʁ](Media/celibataire-f1bc64.m4a) | 미혼의, 싱글 |
-> | [[marié\|marié(e)]] | [🔊 maʁje](Media/marie-e49c65.m4a) | 결혼한 (기혼) · *married* |
-> | [[divorcé\|divorcé(e)]] | [🔊 divɔʁse](Media/divorce-4332d5.m4a) | 이혼한 · *divorced* |
-> | [[séparé\|séparé(e)]] | [🔊 sepaʁe](Media/separe-faa761.m4a) | 별거 중인 · *separated* |
-> | [[veuf\|veuf / veuve]] | [🔊 vœf](Media/veuf-f90b2f.m4a) | 배우자를 잃은 (사별한) |
-> | [[couple\|un couple]] | [🔊 œ̃ kupl](Media/un-couple-c7b7c2.m4a) | 커플, 부부 · *couple* |
-> | [[chum\|un chum]] | [🔊 œ̃ tʃɔm](Media/un-chum-297b9c.m4a) | 남자친구 (퀘벡), 친구 |
-> | [[blonde\|une blonde]] | [🔊 yn blɔ̃d](Media/une-blonde-9935e2.m4a) | 여자친구 (퀘벡) |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[célibataire]] [🔊](Media/celibataire-f1bc64.m4a) | 미혼의, 싱글 |
+> | [[marié\|marié(e)]] [🔊](Media/marie-e49c65.m4a) | 결혼한 (기혼) · *married* |
+> | [[divorcé\|divorcé(e)]] [🔊](Media/divorce-4332d5.m4a) | 이혼한 · *divorced* |
+> | [[séparé\|séparé(e)]] [🔊](Media/separe-faa761.m4a) | 별거 중인 · *separated* |
+> | [[veuf\|veuf / veuve]] [🔊](Media/veuf-f90b2f.m4a) | 배우자를 잃은 (사별한) |
+> | [[couple\|un couple]] [🔊](Media/un-couple-c7b7c2.m4a) | 커플, 부부 · *couple* |
+> | [[chum\|un chum]] [🔊](Media/un-chum-297b9c.m4a) | 남자친구 (퀘벡), 친구 |
+> | [[blonde\|une blonde]] [🔊](Media/une-blonde-9935e2.m4a) | 여자친구 (퀘벡) |
 
 > [!example]- 지시문 · 그 밖
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[compléter]] | [🔊 kɔ̃plete](Media/completer-211691.m4a) | 채우다, 완성하다 · *complete* |
-> | [[choisir]] | [🔊 ʃwaziʁ](Media/choisir-1ed980.m4a) | 고르다 |
-> | [[surligner]] | [🔊 syʁliɲe](Media/surligner-926a31.m4a) | 형광펜으로 칠하다 |
-> | [[pratiquer]] | [🔊 pʁatike](Media/pratiquer-dece4b.m4a) | 연습하다 · *practise* |
-> | [[équipe\|une équipe]] | [🔊 ynekip](Media/une-equipe-8d6334.m4a) | 팀, 조 |
-> | [[partenaire\|un/une partenaire]] | [🔊 œ̃ paʁtənɛʁ](Media/un-partenaire-f4c7ab.m4a) | 짝, 파트너 |
-> | [[enchanté\|enchanté(e)]] | [🔊 ɑ̃ʃɑ̃te](Media/enchante-fd4027.m4a) | 만나서 반가워요 |
-> | [[dame\|une dame]] | [🔊 yn dam](Media/une-dame-807bfc.m4a) | 부인, 여성 (공손한 말) |
-> | [[capable]] | [🔊 kapabl](Media/capable-bb3e0d.m4a) | ~할 수 있는 · *able* |
-> | [[tableau\|un tableau]] | [🔊 œ̃ tablo](Media/un-tableau-031f83.m4a) | 표, 칠판 · *table* |
-> | [[abréviation\|une abréviation]] | [🔊 ynabʁevjasjɔ̃](Media/une-abreviation-75c9ba.m4a) | 줄임말 · *abbreviation* |
-> | [[formel\|formel(le)]] | [🔊 fɔʁmɛl](Media/formel-c2cfe0.m4a) | 격식 있는 (존댓말) · *formal* |
-> | [[informel\|informel(le)]] | [🔊 ɛ̃fɔʁmɛl](Media/informel-f116ba.m4a) | 편한 (반말) · *informal* |
-> | [[crayon\|un crayon]] | [🔊 œ̃ kʁɛjɔ̃](Media/un-crayon-2b77b7.m4a) | 연필 |
-> | [[auto\|une auto]] | [🔊 ynoto](Media/une-auto-4e897b.m4a) | 자동차 |
-> | [[transcrire]] | [🔊 tʁɑ̃skʁiʁ](Media/transcrire-b8203e.m4a) | 옮겨 적다 · *transcribe* |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[compléter]] [🔊](Media/completer-211691.m4a) | 채우다, 완성하다 · *complete* |
+> | [[choisir]] [🔊](Media/choisir-1ed980.m4a) | 고르다 |
+> | [[surligner]] [🔊](Media/surligner-926a31.m4a) | 형광펜으로 칠하다 |
+> | [[pratiquer]] [🔊](Media/pratiquer-dece4b.m4a) | 연습하다 · *practise* |
+> | [[équipe\|une équipe]] [🔊](Media/une-equipe-8d6334.m4a) | 팀, 조 |
+> | [[partenaire\|un/une partenaire]] [🔊](Media/un-partenaire-f4c7ab.m4a) | 짝, 파트너 |
+> | [[enchanté\|enchanté(e)]] [🔊](Media/enchante-fd4027.m4a) | 만나서 반가워요 |
+> | [[dame\|une dame]] [🔊](Media/une-dame-807bfc.m4a) | 부인, 여성 (공손한 말) |
+> | [[capable]] [🔊](Media/capable-bb3e0d.m4a) | ~할 수 있는 · *able* |
+> | [[tableau\|un tableau]] [🔊](Media/un-tableau-031f83.m4a) | 표, 칠판 · *table* |
+> | [[abréviation\|une abréviation]] [🔊](Media/une-abreviation-75c9ba.m4a) | 줄임말 · *abbreviation* |
+> | [[formel\|formel(le)]] [🔊](Media/formel-c2cfe0.m4a) | 격식 있는 (존댓말) · *formal* |
+> | [[informel\|informel(le)]] [🔊](Media/informel-f116ba.m4a) | 편한 (반말) · *informal* |
+> | [[crayon\|un crayon]] [🔊](Media/un-crayon-2b77b7.m4a) | 연필 |
+> | [[auto\|une auto]] [🔊](Media/une-auto-4e897b.m4a) | 자동차 |
+> | [[transcrire]] [🔊](Media/transcrire-b8203e.m4a) | 옮겨 적다 · *transcribe* |
 
 ## 문법
 

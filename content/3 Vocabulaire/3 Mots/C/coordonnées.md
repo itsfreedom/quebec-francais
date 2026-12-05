@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["coordonnees", "les coordonnées"]
 ---
-les coordonnées [🔊 le kɔɔʁdɔne](Media/les-coordonnees-52504b.m4a) · des coordonnées [🔊 de kɔɔʁdɔne](Media/des-coordonnees-44e178.m4a)
+les coordonnées [🔊](Media/les-coordonnees-52504b.m4a) · des coordonnées [🔊](Media/des-coordonnees-44e178.m4a)
 
 **les coordonnées** · *명사 · 여성*
 

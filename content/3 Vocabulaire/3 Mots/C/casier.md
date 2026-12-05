@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["un casier"]
 ---
-un casier [🔊 œ̃ kazje](Media/un-casier-746707.m4a) · les casiers [🔊 le kazje](Media/les-casiers-2d434e.m4a)
+un casier [🔊](Media/un-casier-746707.m4a) · les casiers [🔊](Media/les-casiers-2d434e.m4a)
 
 **un casier** · *명사 · 남성*
 

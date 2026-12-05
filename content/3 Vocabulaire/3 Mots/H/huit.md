@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɥit](Media/huit-0a753c.m4a)
-
-**huit** · *숫자*
+**huit** [🔊](Media/huit-0a753c.m4a) · *숫자*
 
 ## 뜻
 1. 8

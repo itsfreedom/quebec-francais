@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 sɑ̃](Media/cent-2d95b1.m4a)
-
-**cent** · *숫자*
+**cent** [🔊](Media/cent-2d95b1.m4a) · *숫자*
 
 ## 뜻
 1. 100

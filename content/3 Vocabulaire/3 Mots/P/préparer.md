@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["preparer"]
 ---
-[🔊 pʁepaʁe](Media/preparer-0609cf.m4a)
-
-**préparer** · *동사*
+**préparer** [🔊](Media/preparer-0609cf.m4a) · *동사*
 
 ## 뜻
 1. 준비하다

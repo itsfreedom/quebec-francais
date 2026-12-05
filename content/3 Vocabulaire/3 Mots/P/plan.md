@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["un plan"]
 ---
-un plan [🔊 œ̃ plɑ̃](Media/un-plan-49d4fd.m4a) · les plans [🔊 le plɑ̃](Media/les-plans-abe5c0.m4a)
+un plan [🔊](Media/un-plan-49d4fd.m4a) · les plans [🔊](Media/les-plans-abe5c0.m4a)
 
 **un plan** · *명사 · 남성*
 

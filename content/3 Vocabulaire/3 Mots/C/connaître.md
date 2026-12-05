@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["connaitre"]
 ---
-[🔊 kɔnɛtʁ](Media/connaitre-9d4b52.m4a)
-
-**connaître** · *동사*
+**connaître** [🔊](Media/connaitre-9d4b52.m4a) · *동사*
 
 ## 뜻
 1. 알다 (사람 · 장소 · 낱말)

@@ -35,9 +35,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["repondre"]
 ---
-[🔊 ʁepɔ̃dʁ](Media/repondre-e3a81f.m4a)
-
-**répondre** · *동사*
+**répondre** [🔊](Media/repondre-e3a81f.m4a) · *동사*
 
 ## 뜻
 1. 대답하다
@@ -46,9 +44,9 @@ aliases: ["repondre"]
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| répondez | [🔊 ʁepɔ̃de](Media/repondez-f08112.m4a) | 대답하세요 |
+| 형태 | 뜻 |
+| --- | --- |
+| répondez [🔊](Media/repondez-f08112.m4a) | 대답하세요 |
 
 ## 예문
 - **Répondez aux questions.** — 질문에 대답하세요.

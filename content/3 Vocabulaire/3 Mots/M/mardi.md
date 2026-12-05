@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le mardi"]
 ---
-[🔊 lə maʁdi](Media/le-mardi-71608d.m4a)
-
-**le mardi** · *명사 · 남성*
+**le mardi** [🔊](Media/le-mardi-71608d.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 화요일

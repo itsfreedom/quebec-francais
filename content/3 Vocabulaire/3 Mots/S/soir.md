@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["le soir"]
 ---
-un soir [🔊 œ̃ swaʁ](Media/un-soir-5cdffb.m4a) · les soirs [🔊 le swaʁ](Media/les-soirs-1324ba.m4a)
+un soir [🔊](Media/un-soir-5cdffb.m4a) · les soirs [🔊](Media/les-soirs-1324ba.m4a)
 
 **le soir** · *명사 · 남성*
 

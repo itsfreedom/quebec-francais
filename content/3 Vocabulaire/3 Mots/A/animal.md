@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["l'animal"]
 ---
-l'animal [🔊 lanimal](Media/l-animal-e08ab0.m4a) · un animal [🔊 œ̃n‿animal](Media/un-animal-af8cfb.m4a) · les animaux [🔊 lez‿animo](Media/les-animaux-bcf9f2.m4a)
+l'animal [🔊](Media/l-animal-e08ab0.m4a) · un animal [🔊](Media/un-animal-af8cfb.m4a) · les animaux [🔊](Media/les-animaux-bcf9f2.m4a)
 
 **l'animal** · *명사 · 남성*
 

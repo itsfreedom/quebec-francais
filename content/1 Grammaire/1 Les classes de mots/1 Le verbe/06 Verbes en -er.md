@@ -11,7 +11,7 @@ aliases: [Verbes en -er, Verbes du 1er groupe, 1군 동사, -er 동사, parler, 
 # Verbes du 1er groupe (-er 동사 · 규칙 동사)
 
 > [!important] 원형 끝 **-er**를 떼고 → **-e · -es · -e · -ons · -ez · -ent**
-> 소리 나는 건 **-ons [ɔ̃]**, **-ez [e]** 두 개뿐이에요. -e · -es · -ent는 모두 소리가 없어요.
+> 소리 나는 건 **-ons**, **-ez** 두 개뿐이에요. -e · -es · -ent는 모두 소리가 없어요.
 
 | 주어 | [[parler]] (말하다) | [[habiter]] (살다) |
 |---|---|---|
@@ -22,7 +22,7 @@ aliases: [Verbes en -er, Verbes du 1er groupe, 1군 동사, -er 동사, parler, 
 | [[vous]] | parl**ez** | [[vous]]‿habit**ez** |
 | [[ils]] / [[elles]] | parl**ent** | [[ils]]‿habit**ent** |
 
-> [!tip] [[habiter]]는 h를 읽지 않아서 **[[je|j']][[habiter|habite]]** ([[je]] → [[je|j']]) · [[nous]]‿[[habiter|habitons]] [nuzabitɔ̃] (연음)
+> [!tip] [[habiter]]는 h를 읽지 않아서 **[[je|j']][[habiter|habite]]** ([[je]] → [[je|j']]) · [[nous]]‿[[habiter|habitons]] (연음)
 
 ## 문장으로
 - [[je|Je]] [[parler|parle]] [[français]]. · [[tu|Tu]] [[parler|parles]] [[anglais]]. · [[il|Il]] [[parler|parle]] [[espagnol]].

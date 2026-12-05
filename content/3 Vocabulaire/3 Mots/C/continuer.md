@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kɔ̃tinɥe](Media/continuer-43e72b.m4a)
-
-**continuer** · *동사*
+**continuer** [🔊](Media/continuer-43e72b.m4a) · *동사*
 
 ## 뜻
 1. 계속하다, 계속 가다

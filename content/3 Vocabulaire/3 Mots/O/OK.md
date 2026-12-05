@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["ok"]
 ---
-[🔊 oke](Media/ok-e0aa02.m4a)
-
-**OK** · *감탄사*
+**OK** [🔊](Media/ok-e0aa02.m4a) · *감탄사*
 
 ## 뜻
 1. 좋아요, 알았어요

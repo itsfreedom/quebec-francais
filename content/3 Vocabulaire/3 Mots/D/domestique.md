@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 dɔmɛstik](Media/domestique-17fe03.m4a)
-
-**domestique** · *형용사 · 남녀 공통*
+**domestique** [🔊](Media/domestique-17fe03.m4a) · *형용사 · 남녀 공통*
 
 ## 뜻
 1. 집에서 기르는 (un animal domestique: 반려동물)

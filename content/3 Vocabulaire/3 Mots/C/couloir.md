@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["un couloir"]
 ---
-un couloir [🔊 œ̃ kulwaʁ](Media/un-couloir-d991c0.m4a) · les couloirs [🔊 le kulwaʁ](Media/les-couloirs-b63d94.m4a)
+un couloir [🔊](Media/un-couloir-d991c0.m4a) · les couloirs [🔊](Media/les-couloirs-b63d94.m4a)
 
 **un couloir** · *명사 · 남성*
 

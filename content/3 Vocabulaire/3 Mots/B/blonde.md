@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la blonde"]
 ---
-une blonde [🔊 yn blɔ̃d](Media/une-blonde-9935e2.m4a) · les blondes [🔊 le blɔ̃d](Media/les-blondes-c99795.m4a)
+une blonde [🔊](Media/une-blonde-9935e2.m4a) · les blondes [🔊](Media/les-blondes-c99795.m4a)
 
 **la blonde** · *명사 · 여성*
 

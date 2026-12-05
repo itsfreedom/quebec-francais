@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le lit"]
 ---
-un lit [🔊 œ̃ li](Media/un-lit-3ed318.m4a) · les lits [🔊 le li](Media/les-lits-4feec0.m4a)
+un lit [🔊](Media/un-lit-3ed318.m4a) · les lits [🔊](Media/les-lits-4feec0.m4a)
 
 **le lit** · *명사 · 남성*
 

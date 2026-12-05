@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le chiffre"]
 ---
-un chiffre [🔊 œ̃ ʃifʁ](Media/un-chiffre-982cbb.m4a) · les chiffres [🔊 le ʃifʁ](Media/les-chiffres-848ead.m4a)
+un chiffre [🔊](Media/un-chiffre-982cbb.m4a) · les chiffres [🔊](Media/les-chiffres-848ead.m4a)
 
 **le chiffre** · *명사 · 남성*
 

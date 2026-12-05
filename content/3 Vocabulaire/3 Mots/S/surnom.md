@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["le surnom"]
 ---
-un surnom [🔊 œ̃ syʁnɔ̃](Media/un-surnom-bf1145.m4a) · les surnoms [🔊 le syʁnɔ̃](Media/les-surnoms-f8e22c.m4a)
+un surnom [🔊](Media/un-surnom-bf1145.m4a) · les surnoms [🔊](Media/les-surnoms-f8e22c.m4a)
 
 **le surnom** · *명사 · 남성*
 

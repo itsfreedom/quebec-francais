@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le vent"]
 ---
-[🔊 lə vɑ̃](Media/le-vent-447174.m4a)
-
-**le vent** · *명사 · 남성*
+**le vent** [🔊](Media/le-vent-447174.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 바람

@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la francisation"]
 ---
-une francisation [🔊 yn fʁɑ̃sizasjɔ̃](Media/une-francisation-dd71c3.m4a) · les francisations [🔊 le fʁɑ̃sizasjɔ̃](Media/les-francisations-f501ef.m4a)
+une francisation [🔊](Media/une-francisation-dd71c3.m4a) · les francisations [🔊](Media/les-francisations-f501ef.m4a)
 
 **la francisation** · *명사 · 여성*
 

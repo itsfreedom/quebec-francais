@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 alo](Media/allo-ce92c2.m4a)
-
-**allo** · *감탄사*
+**allo** [🔊](Media/allo-ce92c2.m4a) · *감탄사*
 
 ## 뜻
 1. 여보세요
@@ -44,7 +42,7 @@ aliases: []
 - **Allo, Marie ! Tu vas bien ?** — 안녕, 마리! 잘 지내?
 
 ## 발음 · 쓰임
-닫힌 [o]. [[05 Accent québécois|퀘벡]]에서 인사로 많이 써요
+닫힌. [[05 Accent québécois|퀘벡]]에서 인사로 많이 써요
 
 ---
 📂 주제: [[01 Salutations|Salutations]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]

@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 italjɛ̃](Media/italien-19cb29.m4a)
-
-**italien** · *형용사 · 남성* · 여성형 **italienne**
+**italien** [🔊](Media/italien-19cb29.m4a) · *형용사 · 남성* · 여성형 **italienne**
 
 ## 뜻
 1. 이탈리아의

@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la droite"]
 ---
-[🔊 la dʁwat](Media/la-droite-c58ac3.m4a)
-
-**la droite** · *명사 · 여성*
+**la droite** [🔊](Media/la-droite-c58ac3.m4a) · *명사 · 여성*
 
 ## 뜻
 1. 오른쪽 (à droite: 오른쪽에)

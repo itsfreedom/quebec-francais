@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'appartement"]
 ---
-l'appartement [🔊 lapaʁtəmɑ̃](Media/l-appartement-1c91e0.m4a) · un appartement [🔊 œ̃n‿apaʁtəmɑ̃](Media/un-appartement-464654.m4a) · les appartements [🔊 lez‿apaʁtəmɑ̃](Media/les-appartements-b76d39.m4a)
+l'appartement [🔊](Media/l-appartement-1c91e0.m4a) · un appartement [🔊](Media/un-appartement-464654.m4a) · les appartements [🔊](Media/les-appartements-b76d39.m4a)
 
 **l'appartement** · *명사 · 남성*
 

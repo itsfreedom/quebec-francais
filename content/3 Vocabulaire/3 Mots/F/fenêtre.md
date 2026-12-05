@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["fenetre", "une fenêtre"]
 ---
-une fenêtre [🔊 yn fənɛtʁ](Media/une-fenetre-342fe0.m4a) · les fenêtres [🔊 le fənɛtʁ](Media/les-fenetres-35efd9.m4a)
+une fenêtre [🔊](Media/une-fenetre-342fe0.m4a) · les fenêtres [🔊](Media/les-fenetres-35efd9.m4a)
 
 **une fenêtre** · *명사 · 여성*
 

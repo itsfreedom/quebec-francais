@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 pʁɑ̃dʁ](Media/prendre-3798c8.m4a)
-
-**prendre** · *동사*
+**prendre** [🔊](Media/prendre-3798c8.m4a) · *동사*
 
 ## 뜻
 1. 타다, 잡다, 가지다

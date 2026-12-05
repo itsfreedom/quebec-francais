@@ -10,19 +10,19 @@ aliases: [Verbe avoir, avoir 동사, être ou avoir]
 ---
 [[01 Verbe être|être]]와 함께 가장 중요한 불규칙 동사예요.
 
-| 주어 | [[avoir]] | 발음 |
-|---|---|---|
-| [[je\|j']] | **[[avoir\|ai]]** | [ʒe] |
-| [[tu]] | **[[avoir\|as]]** | [ty a] |
-| [[il]] / [[elle]] / [[on]] | **[[avoir\|a]]** | [il a] |
-| [[nous]] | **[[avoir\|avons]]** | [nuzavɔ̃] |
-| [[vous]] | **[[avoir\|avez]]** | [vuzave] |
-| [[ils]] / [[elles]] | **[[avoir\|ont]]** | [ilzɔ̃] |
+| 주어 | [[avoir]] |
+| --- | --- |
+| [[je\|j']] | **[[avoir\|ai]]** |
+| [[tu]] | **[[avoir\|as]]** |
+| [[il]] / [[elle]] / [[on]] | **[[avoir\|a]]** |
+| [[nous]] | **[[avoir\|avons]]** |
+| [[vous]] | **[[avoir\|avez]]** |
+| [[ils]] / [[elles]] | **[[avoir\|ont]]** |
 
 > [!tip] 발음
 > - [[je]] + [[avoir|ai]] → **[[je|j']][[avoir|ai]]** ([[02 Élision|Élision]])
 > - [[nous]]‿[[avoir|avons]], [[vous]]‿[[avoir|avez]], [[ils]]‿[[avoir|ont]]는 이어서 읽어요 → [[01 Liaison|Liaison]]
-> - [[ils]] **[[avoir|ont]]** [ilzɔ̃] ≠ [[ils]] **[[être|sont]]** [il sɔ̃] ([[être]]). z 소리가 있으면 [[avoir]]예요.
+> - [[ils]] **[[avoir|ont]]** ≠ [[ils]] **[[être|sont]]** ([[être]]). z 소리가 있으면 [[avoir]]예요.
 
 ## être 일까, avoir 일까?
 

@@ -17,7 +17,7 @@ aliases: [Quel et quelle, Adjectifs interrogatifs, 의문형용사, quel quelle]
 | 남성 | **[[quel]]** | **[[quel\|Quel]]** [[jour]] [[être\|sommes]]-[[nous]] ? ([[le]] [[jour]]) |
 | 여성 | **[[quel\|quelle]]** | **[[quel\|Quelle]]** [[date]] [[être\|sommes]]-[[nous]] ? ([[le\|la]] [[date]]) |
 
-발음은 둘 다 [kɛl]로 같아요. 쓸 때만 달라요.
+발음은 둘 다로 같아요. 쓸 때만 달라요.
 
 ## 복수: quels · quelles (11/26)
 
@@ -28,7 +28,7 @@ aliases: [Quel et quelle, Adjectifs interrogatifs, 의문형용사, quel quelle]
 
 - [[vous|Vous]] [[parler|parlez]] **[[quel|quelles]]** [[langue|langues]] ? ([[les]] [[langue|langues]], 여성 복수)
 - **[[quel|Quelle]]** [[être|est]] [[ton|ta]] [[profession]] ? · **[[quel|Quelle]]** [[être|est]] [[ton|ta]] [[nationalité]] ?
-- 넷 다 소리는 [kɛl]. 모음 앞 복수만 [kɛlz]: [[quel|quels]]‿[[ami|amis]]
+- 넷 다 소리는. 모음 앞 복수만: [[quel|quels]]‿[[ami|amis]]
 
 ## 신상 질문에서
 

@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["le pied"]
 ---
-un pied [🔊 œ̃ pje](Media/un-pied-8e19b8.m4a) · les pieds [🔊 le pje](Media/les-pieds-6afb84.m4a)
+un pied [🔊](Media/un-pied-8e19b8.m4a) · les pieds [🔊](Media/les-pieds-6afb84.m4a)
 
 **le pied** · *명사 · 남성*
 

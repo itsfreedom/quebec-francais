@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 familjal](Media/familial-1d679c.m4a)
-
-**familial** · *형용사 · 남성* · 여성형 **familiale**
+**familial** [🔊](Media/familial-1d679c.m4a) · *형용사 · 남성* · 여성형 **familiale**
 
 ## 뜻
 1. 가족의

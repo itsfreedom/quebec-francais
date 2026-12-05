@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɑ̃ɡɔlɛ](Media/angolais-fc37a2.m4a)
-
-**angolais** · *형용사 · 남성* · 여성형 **angolaise**
+**angolais** [🔊](Media/angolais-fc37a2.m4a) · *형용사 · 남성* · 여성형 **angolaise**
 
 ## 뜻
 1. 앙골라 사람
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| angolaise | [🔊 ɑ̃ɡɔlɛz](Media/angolaise-56c863.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| angolaise [🔊](Media/angolaise-56c863.m4a) | 여성형 |
 
 ## 예문
 - **Il est angolais.** — 그는 앙골라 사람이에요.

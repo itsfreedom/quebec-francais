@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le/la fleuriste"]
 ---
-un fleuriste [🔊 œ̃ flœʁist](Media/un-fleuriste-08858e.m4a) · une fleuriste [🔊 yn flœʁist](Media/une-fleuriste-f731ad.m4a) · les fleuristes [🔊 le flœʁist](Media/les-fleuristes-f5833c.m4a)
+un fleuriste [🔊](Media/un-fleuriste-08858e.m4a) · une fleuriste [🔊](Media/une-fleuriste-f731ad.m4a) · les fleuristes [🔊](Media/les-fleuristes-f5833c.m4a)
 
 **le/la fleuriste** · *명사 · 남녀 공통*
 

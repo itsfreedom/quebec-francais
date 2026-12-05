@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["ca"]
 ---
-[🔊 sa](Media/ca-25596d.m4a)
-
-**ça** · *대명사*
+**ça** [🔊](Media/ca-25596d.m4a) · *대명사*
 
 ## 뜻
 1. 그것
@@ -47,7 +45,7 @@ aliases: ["ca"]
 - **Ça s'écrit comment ?** — 그거 어떻게 써요?
 
 ## 발음 · 쓰임
-ç = 항상 [s] ([[02 Accents|C cédille]])
+ç = 항상 ([[02 Accents|C cédille]])
 
 ---
 📂 주제: [[02 Pronoms|Pronoms]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

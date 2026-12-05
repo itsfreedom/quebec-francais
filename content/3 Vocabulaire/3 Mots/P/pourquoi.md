@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 puʁkwa](Media/pourquoi-09f5f3.m4a)
-
-**pourquoi** · *부사*
+**pourquoi** [🔊](Media/pourquoi-09f5f3.m4a) · *부사*
 
 ## 뜻
 1. 왜

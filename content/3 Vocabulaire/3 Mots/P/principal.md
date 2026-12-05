@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 pʁɛ̃sipal](Media/principal-e7d715.m4a)
-
-**principal** · *형용사 · 남성* · 여성형 **principale**
+**principal** [🔊](Media/principal-e7d715.m4a) · *형용사 · 남성* · 여성형 **principale**
 
 ## 뜻
 1. 주된 (entrée principale 정문)

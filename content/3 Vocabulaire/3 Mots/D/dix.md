@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 dis](Media/dix-569c81.m4a)
-
-**dix** · *숫자*
+**dix** [🔊](Media/dix-569c81.m4a) · *숫자*
 
 ## 뜻
 1. 10

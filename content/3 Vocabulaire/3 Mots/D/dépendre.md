@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["dependre"]
 ---
-[🔊 depɑ̃dʁ](Media/dependre-eac0c1.m4a)
-
-**dépendre** · *동사*
+**dépendre** [🔊](Media/dependre-eac0c1.m4a) · *동사*
 
 ## 뜻
 1. ~에 달려 있다

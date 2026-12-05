@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["une base"]
 ---
-une base [🔊 yn baz](Media/une-base-5fdd23.m4a) · les bases [🔊 le baz](Media/les-bases-3d7fcd.m4a)
+une base [🔊](Media/une-base-5fdd23.m4a) · les bases [🔊](Media/les-bases-3d7fcd.m4a)
 
 **une base** · *명사 · 여성*
 

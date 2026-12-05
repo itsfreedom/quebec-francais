@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le lieu"]
 ---
-un lieu [🔊 œ̃ ljø](Media/un-lieu-9b0c47.m4a) · les lieux [🔊 le ljø](Media/les-lieux-af19e0.m4a)
+un lieu [🔊](Media/un-lieu-9b0c47.m4a) · les lieux [🔊](Media/les-lieux-af19e0.m4a)
 
 **le lieu** · *명사 · 남성*
 

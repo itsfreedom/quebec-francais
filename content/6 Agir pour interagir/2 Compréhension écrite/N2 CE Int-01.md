@@ -29,11 +29,11 @@ tags: [agir]
 **포인트**
 - 구어체 이메일: *Salut*, *à+* (= à plus tard), *stp* (= s'il te plaît), *Bisous*.
 - 구어 부정문은 `ne`를 빼요: *Inquiète-toi pas* (= Ne t'inquiète pas), *j'ai pas le temps* (= je n'ai pas le temps).
-- [k] 소리는 c, qu, ch(일부)로 써요: **c**adeau, Mexi**qu**e, **c**arte, o**cc**upe.
+- 소리는 c, qu, ch(일부)로 써요: **c**adeau, Mexi**qu**e, **c**arte, o**cc**upe.
 
 ## 복습
 1. 주소 변경 양식에서 "언제부터 바꿀지" 쓰는 칸의 표현은?
 2. `j'ai pas le temps`를 문어체로 바꾸면?
-3. 다음 단어 중 [k] 소리가 나는 것은? *ça, carte, ancienne, coloc*
+3. 다음 단어 중 소리가 나는 것은? *ça, carte, ancienne, coloc*
 4. `à+`, `stp`는 무슨 뜻이에요?
 5. 새 주소를 프랑스어 순서대로 써 보세요: (번지) (거리) (호수) (도시) (우편번호)

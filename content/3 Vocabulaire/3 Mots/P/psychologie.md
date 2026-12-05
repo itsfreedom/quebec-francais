@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la psychologie"]
 ---
-[🔊 la psikɔlɔʒi](Media/la-psychologie-e6d6ef.m4a)
-
-**la psychologie** · *명사 · 여성*
+**la psychologie** [🔊](Media/la-psychologie-e6d6ef.m4a) · *명사 · 여성*
 
 ## 뜻
 1. 심리학

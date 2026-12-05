@@ -31,7 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'ouvrier"]
 ---
-l'ouvrier [🔊 luvʁije](Media/l-ouvrier-69ca6d.m4a) · un ouvrier [🔊 œ̃n‿uvʁije](Media/un-ouvrier-f8f476.m4a) · les ouvriers [🔊 lez‿uvʁije](Media/les-ouvriers-8bd2d7.m4a)
+l'ouvrier [🔊](Media/l-ouvrier-69ca6d.m4a) · un ouvrier [🔊](Media/un-ouvrier-f8f476.m4a) · les ouvriers [🔊](Media/les-ouvriers-8bd2d7.m4a)
 
 **l'ouvrier** · *명사 · 남성* · 여성형 **ouvrière**
 
@@ -42,15 +42,15 @@ l'ouvrier [🔊 luvʁije](Media/l-ouvrier-69ca6d.m4a) · un ouvrier [🔊 œ̃n�
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| ouvrière | [🔊 uvʁijɛʁ](Media/ouvriere-2526e4.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| ouvrière [🔊](Media/ouvriere-2526e4.m4a) | 여성형 |
 
 ## 예문
 - **Il est ouvrier dans une usine.** — 그는 공장 노동자예요.
 
 ## 발음 · 쓰임
-남성 → 여성: -er → **-ère** [e] → [ɛʁ]
+남성 → 여성: -er → **-ère**
 
 ---
 📂 주제: [[19 Professions|Professions]] · 🔤 [[3 Vocabulaire/3 Mots/index#O|사전 O]]

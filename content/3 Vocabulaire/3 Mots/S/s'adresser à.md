@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["sadresser"]
 ---
-[🔊 sadʁese a](Media/s-adresser-a-5565c1.m4a)
-
-**s'adresser à** · *동사*
+**s'adresser à** [🔊](Media/s-adresser-a-5565c1.m4a) · *동사*
 
 ## 뜻
 1. ~에게 말하다

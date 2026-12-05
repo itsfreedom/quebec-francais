@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["un chef"]
 ---
-un chef [🔊 œ̃ ʃɛf](Media/un-chef-e918ce.m4a) · les chefs [🔊 le ʃɛf](Media/les-chefs-0cca1b.m4a)
+un chef [🔊](Media/un-chef-e918ce.m4a) · les chefs [🔊](Media/les-chefs-0cca1b.m4a)
 
 **un chef** · *명사 · 남성* · 여성형 **cheffe**
 

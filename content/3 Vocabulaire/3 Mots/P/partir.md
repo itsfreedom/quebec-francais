@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 paʁtiʁ](Media/partir-cf5f1c.m4a)
-
-**partir** · *동사*
+**partir** [🔊](Media/partir-cf5f1c.m4a) · *동사*
 
 ## 뜻
 1. 떠나다, 출발하다

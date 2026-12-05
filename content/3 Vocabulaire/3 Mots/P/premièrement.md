@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["premierement"]
 ---
-[🔊 pʁəmjɛʁmɑ̃](Media/premierement-76f6f1.m4a)
-
-**premièrement** · *부사*
+**premièrement** [🔊](Media/premierement-76f6f1.m4a) · *부사*
 
 ## 뜻
 1. 먼저, 첫째로

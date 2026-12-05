@@ -13,8 +13,6 @@ tags: [francisation, cours, explication]
 - 대답: **[Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [m'](<3 Vocabulaire/3 Mots/S/s'appeler.md#snd-appelle-d65b3c> "s'appeler · 이름이 ~이다")[appelle](<3 Vocabulaire/3 Mots/S/s'appeler.md#snd-appelle-d65b3c> "s'appeler · 이름이 ~이다")…** [🔊](Media/je-m-appelle-38ab6c.m4a) · **[Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [viens](<3 Vocabulaire/3 Mots/V/venir.md#snd-viens-13c031> "venir · 오다") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의")…** [🔊](Media/je-viens-de-797f0e.m4a) · **[Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다")…** [🔊](Media/je-suis-d3bedf.m4a) · **[Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [parle](<3 Vocabulaire/3 Mots/P/parler.md#snd-parle-dd0c3a> "parler · 말하다")…** [🔊](Media/je-parle-d1168c.m4a) · **[Mon](<3 Vocabulaire/3 Mots/M/mon.md#snd-mon-197639> "나의 (남성 명사 앞)") [adresse](<3 Vocabulaire/3 Mots/A/adresse.md#snd-adresse-4bef6b> "주소") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다")…** [🔊](Media/mon-adresse-est-43617f.m4a)
 - **[être](<3 Vocabulaire/3 Mots/E/être.md#snd-etre-1e529d> "~이다, 있다")** = 정체 · 상태 · 장소: **[Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [malade](<3 Vocabulaire/3 Mots/M/malade.md#snd-malade-72f0ec> "아픈").** [🔊](Media/je-suis-malade-94918b.m4a) / **[avoir](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avoir-f6d928> "가지다, 있다")** = 소유 · 나이 · 느낌: **[J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [faim](<3 Vocabulaire/3 Mots/F/faim.md#snd-faim-23b2dd> "배고픔").** [🔊](Media/j-ai-faim-0b3d1e.m4a)
 
-📎 **수업 자료**: 📄 Questions d'identité (프린트) · 테마: [[Cours/Thèmes/04 Identité|04 · Identité]] · [[Cours/Thèmes/05 Nationalité|05 · Nationalité]] · [[Cours/Thèmes/06 Langues|06 · Langues]] · [[Cours/Thèmes/08 État civil|08 · État civil]] · [[Cours/Thèmes/09 Jours et mois|09 · Jours et mois]] · [[Cours/Thèmes/11 Être et avoir|11 · Être et avoir]]
-
 ## Questions d'identité générales
 
 **[Donner](<3 Vocabulaire/3 Mots/D/donner.md#snd-donner-e04c7a> "주다, (정보를) 말하다, 알려 주다") [son](<3 Vocabulaire/3 Mots/S/son.md#snd-son-498d3c> "그의, 그녀의 (남성 명사 앞)") [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") [au](<3 Vocabulaire/3 Mots/A/à.md#snd-au-8bcc25> "à · ~에, ~에서, ~로") [complet](<3 Vocabulaire/3 Mots/C/complet.md#snd-complet-20796c> "완전한, 전부의") : [Prénom](<3 Vocabulaire/3 Mots/P/prénom.md#snd-prenom-d82d2b> "이름 (성을 뺀 이름)") [Nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름").** [🔊](Media/donner-son-nom-au-complet-prenom-nom-339c7c.m4a)
@@ -75,13 +73,13 @@ tags: [francisation, cours, explication]
 > 사는 도시와 주소 말하기
 > 제 주소는 캐나다 퀘벡주 몬트리올, 라페 길 100번지 5호예요. (만든 예)
 
-| Abréviation | Mot | 🔊 |
-|---|---|---|
-| ch. | [chemin](<3 Vocabulaire/3 Mots/C/chemin.md#snd-chemin-ef1210> "길 (줄임 ch.)") | [🔊](Media/chemin-ef1210.m4a) |
-| boul. | [boulevard](<3 Vocabulaire/3 Mots/B/boulevard.md#snd-boulevard-0c34e2> "큰길, 대로 (줄임 boul.)") | [🔊](Media/boulevard-0c34e2.m4a) |
-| [rue](<3 Vocabulaire/3 Mots/R/rue.md#snd-rue-a7dc58> "길, 거리") | [rue](<3 Vocabulaire/3 Mots/R/rue.md#snd-rue-a7dc58> "길, 거리") | [🔊](Media/rue-a7dc58.m4a) |
-| MTL | [Montréal](<3 Vocabulaire/3 Mots/M/Montréal.md#snd-montreal-e1dfd1> "몬트리올 (도시)") | [🔊](Media/montreal-6c9b44.m4a) |
-| QC | [Québec](<3 Vocabulaire/3 Mots/Q/Québec.md#snd-le-quebec-25080f> "퀘벡 (주), 퀘벡시 (도시, 관사 없이)") | [🔊](Media/quebec-3f7ce0.m4a) |
+| Abréviation | Mot |
+| --- | --- |
+| ch. | [chemin](<3 Vocabulaire/3 Mots/C/chemin.md#snd-chemin-ef1210> "길 (줄임 ch.)") [🔊](Media/chemin-ef1210.m4a) |
+| boul. | [boulevard](<3 Vocabulaire/3 Mots/B/boulevard.md#snd-boulevard-0c34e2> "큰길, 대로 (줄임 boul.)") [🔊](Media/boulevard-0c34e2.m4a) |
+| [rue](<3 Vocabulaire/3 Mots/R/rue.md#snd-rue-a7dc58> "길, 거리") [🔊](Media/rue-a7dc58.m4a) | [rue](<3 Vocabulaire/3 Mots/R/rue.md#snd-rue-a7dc58> "길, 거리") [🔊](Media/rue-a7dc58.m4a) |
+| MTL | [Montréal](<3 Vocabulaire/3 Mots/M/Montréal.md#snd-montreal-e1dfd1> "몬트리올 (도시)") [🔊](Media/montreal-e1dfd1.m4a) |
+| QC | [Québec](<3 Vocabulaire/3 Mots/Q/Québec.md#snd-le-quebec-25080f> "퀘벡 (주), 퀘벡시 (도시, 관사 없이)") [🔊](Media/le-quebec-25080f.m4a) |
 
 > [!abstract]- 번역
 > 주소 줄임말: ch. = 길([chemin](<3 Vocabulaire/3 Mots/C/chemin.md#snd-chemin-ef1210> "길 (줄임 ch.)")) · boul. = 큰길([boulevard](<3 Vocabulaire/3 Mots/B/boulevard.md#snd-boulevard-0c34e2> "큰길, 대로 (줄임 boul.)")) · [rue](<3 Vocabulaire/3 Mots/R/rue.md#snd-rue-a7dc58> "길, 거리") = 길 · MTL = 몬트리올 · QC = 퀘벡
@@ -118,12 +116,12 @@ tags: [francisation, cours, explication]
 
 **[Donner](<3 Vocabulaire/3 Mots/D/donner.md#snd-donner-e04c7a> "주다, (정보를) 말하다, 알려 주다") [les](<3 Vocabulaire/3 Mots/L/les.md#snd-les-3f816a> "그 (복수 정관사)") [dates](<3 Vocabulaire/3 Mots/D/date.md#snd-dates-7877ad> "une date · 날짜") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [chaque](<3 Vocabulaire/3 Mots/C/chaque.md#snd-chaque-1ca4d2> "각각의, ~마다") [saison](<3 Vocabulaire/3 Mots/S/saison.md#snd-une-saison-f47038> "계절").** [🔊](Media/donner-les-dates-de-chaque-saison-1d424c.m4a)
 
-| Saison | Dates | 🔊 |
-|---|---|---|
-| [automne](<3 Vocabulaire/3 Mots/A/automne.md#snd-l-automne-ac8aad> "가을") | [du](<3 Vocabulaire/3 Mots/D/du.md#snd-du-13a014> "~의, ~에서 (de + le)") 21 [septembre](<3 Vocabulaire/3 Mots/S/septembre.md#snd-septembre-b18a3a> "9월") [au](<3 Vocabulaire/3 Mots/A/à.md#snd-au-8bcc25> "à · ~에, ~에서, ~로") 20 [décembre](<3 Vocabulaire/3 Mots/D/décembre.md#snd-decembre-6a671d> "12월") | [🔊](Media/automne-du-21-septembre-au-20-decembre-afa5ab.m4a) |
-| [hiver](<3 Vocabulaire/3 Mots/H/hiver.md#snd-l-hiver-41129d> "겨울") | [du](<3 Vocabulaire/3 Mots/D/du.md#snd-du-13a014> "~의, ~에서 (de + le)") 21 [décembre](<3 Vocabulaire/3 Mots/D/décembre.md#snd-decembre-6a671d> "12월") [au](<3 Vocabulaire/3 Mots/A/à.md#snd-au-8bcc25> "à · ~에, ~에서, ~로") 20 [mars](<3 Vocabulaire/3 Mots/M/mars.md#snd-mars-68834f> "3월") | [🔊](Media/hiver-du-21-decembre-au-20-mars-df761d.m4a) |
-| [printemps](<3 Vocabulaire/3 Mots/P/printemps.md#snd-un-printemps-5854ab> "봄") | [du](<3 Vocabulaire/3 Mots/D/du.md#snd-du-13a014> "~의, ~에서 (de + le)") 21 [mars](<3 Vocabulaire/3 Mots/M/mars.md#snd-mars-68834f> "3월") [au](<3 Vocabulaire/3 Mots/A/à.md#snd-au-8bcc25> "à · ~에, ~에서, ~로") 20 [juin](<3 Vocabulaire/3 Mots/J/juin.md#snd-juin-2bc13d> "6월") | [🔊](Media/printemps-du-21-mars-au-20-juin-d3662f.m4a) |
-| [été](<3 Vocabulaire/3 Mots/E/été.md#snd-ete-deaf6a> "여름") | [du](<3 Vocabulaire/3 Mots/D/du.md#snd-du-13a014> "~의, ~에서 (de + le)") 21 [juin](<3 Vocabulaire/3 Mots/J/juin.md#snd-juin-2bc13d> "6월") [au](<3 Vocabulaire/3 Mots/A/à.md#snd-au-8bcc25> "à · ~에, ~에서, ~로") 20 [septembre](<3 Vocabulaire/3 Mots/S/septembre.md#snd-septembre-b18a3a> "9월") | [🔊](Media/ete-du-21-juin-au-20-septembre-6f694a.m4a) |
+| Saison | Dates |
+| --- | --- |
+| [automne](<3 Vocabulaire/3 Mots/A/automne.md#snd-l-automne-ac8aad> "가을") [🔊](Media/l-automne-ac8aad.m4a) | [du](<3 Vocabulaire/3 Mots/D/du.md#snd-du-13a014> "~의, ~에서 (de + le)") 21 [septembre](<3 Vocabulaire/3 Mots/S/septembre.md#snd-septembre-b18a3a> "9월") [au](<3 Vocabulaire/3 Mots/A/à.md#snd-au-8bcc25> "à · ~에, ~에서, ~로") 20 [décembre](<3 Vocabulaire/3 Mots/D/décembre.md#snd-decembre-6a671d> "12월") |
+| [hiver](<3 Vocabulaire/3 Mots/H/hiver.md#snd-l-hiver-41129d> "겨울") [🔊](Media/l-hiver-41129d.m4a) | [du](<3 Vocabulaire/3 Mots/D/du.md#snd-du-13a014> "~의, ~에서 (de + le)") 21 [décembre](<3 Vocabulaire/3 Mots/D/décembre.md#snd-decembre-6a671d> "12월") [au](<3 Vocabulaire/3 Mots/A/à.md#snd-au-8bcc25> "à · ~에, ~에서, ~로") 20 [mars](<3 Vocabulaire/3 Mots/M/mars.md#snd-mars-68834f> "3월") |
+| [printemps](<3 Vocabulaire/3 Mots/P/printemps.md#snd-un-printemps-5854ab> "봄") [🔊](Media/un-printemps-5854ab.m4a) | [du](<3 Vocabulaire/3 Mots/D/du.md#snd-du-13a014> "~의, ~에서 (de + le)") 21 [mars](<3 Vocabulaire/3 Mots/M/mars.md#snd-mars-68834f> "3월") [au](<3 Vocabulaire/3 Mots/A/à.md#snd-au-8bcc25> "à · ~에, ~에서, ~로") 20 [juin](<3 Vocabulaire/3 Mots/J/juin.md#snd-juin-2bc13d> "6월") |
+| [été](<3 Vocabulaire/3 Mots/E/été.md#snd-ete-deaf6a> "여름") [🔊](Media/ete-deaf6a.m4a) | [du](<3 Vocabulaire/3 Mots/D/du.md#snd-du-13a014> "~의, ~에서 (de + le)") 21 [juin](<3 Vocabulaire/3 Mots/J/juin.md#snd-juin-2bc13d> "6월") [au](<3 Vocabulaire/3 Mots/A/à.md#snd-au-8bcc25> "à · ~에, ~에서, ~로") 20 [septembre](<3 Vocabulaire/3 Mots/S/septembre.md#snd-septembre-b18a3a> "9월") |
 
 > [!abstract]- 번역
 > 계절별 날짜 말하기
@@ -132,37 +130,37 @@ tags: [francisation, cours, explication]
 
 ## Le verbe être au présent
 
-| Sujet | Être | 🔊 |
-|---|---|---|
-| [je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") | [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") | [🔊](Media/je-suis-950155.m4a) |
-| [tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") | [es](<3 Vocabulaire/3 Mots/E/être.md#snd-es-12470f> "être · ~이다, 있다") | [🔊](Media/tu-es-e64875.m4a) |
-| [il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") | [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") | [🔊](Media/il-est-429bdb.m4a) |
-| [nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") | [sommes](<3 Vocabulaire/3 Mots/E/être.md#snd-sommes-ff5480> "être · ~이다, 있다") | [🔊](Media/nous-sommes-3e4959.m4a) |
-| [vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") | [êtes](<3 Vocabulaire/3 Mots/E/être.md#snd-etes-89ffef> "être · ~이다, 있다") | [🔊](Media/vous-etes-0d9bf3.m4a) |
-| [ils](<3 Vocabulaire/3 Mots/I/ils.md#snd-ils-f86d49> "그들은") | [sont](<3 Vocabulaire/3 Mots/E/être.md#snd-sont-2a9d03> "être · ~이다, 있다") | [🔊](Media/ils-sont-8e22cb.m4a) |
+| Sujet | Être |
+| --- | --- |
+| [je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [🔊](Media/je-79563e.m4a) | [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [🔊](Media/suis-3927fe.m4a) |
+| [tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") [🔊](Media/tu-b6b4ce.m4a) | [es](<3 Vocabulaire/3 Mots/E/être.md#snd-es-12470f> "être · ~이다, 있다") [🔊](Media/es-12470f.m4a) |
+| [il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") [🔊](Media/il-4605f6.m4a) | [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [🔊](Media/est-1c52bd.m4a) |
+| [nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") [🔊](Media/nous-23300e.m4a) | [sommes](<3 Vocabulaire/3 Mots/E/être.md#snd-sommes-ff5480> "être · ~이다, 있다") [🔊](Media/sommes-ff5480.m4a) |
+| [vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") [🔊](Media/vous-593ffa.m4a) | [êtes](<3 Vocabulaire/3 Mots/E/être.md#snd-etes-89ffef> "être · ~이다, 있다") [🔊](Media/etes-89ffef.m4a) |
+| [ils](<3 Vocabulaire/3 Mots/I/ils.md#snd-ils-f86d49> "그들은") [🔊](Media/ils-f86d49.m4a) | [sont](<3 Vocabulaire/3 Mots/E/être.md#snd-sont-2a9d03> "être · ~이다, 있다") [🔊](Media/sont-2a9d03.m4a) |
 
-| Phrase | Emploi | 🔊 |
-|---|---|---|
-| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [chinoise](<3 Vocabulaire/3 Mots/C/chinois.md#snd-chinoise-a81bd6> "중국 사람, 중국어"). | [identité](<3 Vocabulaire/3 Mots/I/identité.md#snd-identite-b9c998> "신원, 정체") | [🔊](Media/je-suis-chinoise-6909d8.m4a) |
-| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [iranien](<3 Vocabulaire/3 Mots/I/iranien.md#snd-iranien-add134> "이란 사람"). | [identité](<3 Vocabulaire/3 Mots/I/identité.md#snd-identite-b9c998> "신원, 정체") | [🔊](Media/je-suis-iranien-d457e6.m4a) |
-| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [étudiante](<3 Vocabulaire/3 Mots/E/étudiant.md#snd-etudiante-cb87b8> "학생 (대학생)"). | [identité](<3 Vocabulaire/3 Mots/I/identité.md#snd-identite-b9c998> "신원, 정체") | [🔊](Media/je-suis-etudiante-a68c4d.m4a) |
-| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [érythréenne](<3 Vocabulaire/3 Mots/E/érythréen.md#snd-erythreen-0b68e5> "에리트레아 사람"). | [identité](<3 Vocabulaire/3 Mots/I/identité.md#snd-identite-b9c998> "신원, 정체") | [🔊](Media/je-suis-erythreenne-9b731c.m4a) |
-| [Nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") [sommes](<3 Vocabulaire/3 Mots/E/être.md#snd-sommes-ff5480> "être · ~이다, 있다") [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") 25 [novembre](<3 Vocabulaire/3 Mots/N/novembre.md#snd-novembre-732cad> "11월") [aujourd'hui](<3 Vocabulaire/3 Mots/A/aujourd'hui.md#snd-aujourd-hui-874ced> "오늘"). | [situation](<3 Vocabulaire/3 Mots/S/situation.md#snd-une-situation-68337d> "상황") | [🔊](Media/nous-sommes-le-25-novembre-aujourd-hui-db7006.m4a) |
-| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [une](<3 Vocabulaire/3 Mots/U/un.md#snd-une-92df19> "un · 1, 한, 하나 (부정관사)") [femme](<3 Vocabulaire/3 Mots/F/femme.md#snd-femme-9c2918> "여자, 아내"). | [identité](<3 Vocabulaire/3 Mots/I/identité.md#snd-identite-b9c998> "신원, 정체") | [🔊](Media/je-suis-une-femme-29df61.m4a) |
-| [Nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") [sommes](<3 Vocabulaire/3 Mots/E/être.md#snd-sommes-ff5480> "être · ~이다, 있다") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [bons](<3 Vocabulaire/3 Mots/B/bon.md#snd-bons-1ccb09> "bon(ne) · 좋은, 맛있는") [amis](<3 Vocabulaire/3 Mots/A/ami.md#snd-amis-5ffc23> "un(e) ami(e) · 친구"). | [état](<3 Vocabulaire/3 Mots/E/état.md#snd-un-etat-e78cb1> "상태") | [🔊](Media/nous-sommes-de-bons-amis-2b9551.m4a) |
-| [Elle](<3 Vocabulaire/3 Mots/E/elle.md#snd-elle-1aec34> "그녀는") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [célibataire](<3 Vocabulaire/3 Mots/C/célibataire.md#snd-celibataire-f1bc64> "미혼의, 싱글"). | [état](<3 Vocabulaire/3 Mots/E/état.md#snd-un-etat-e78cb1> "상태") | [🔊](Media/elle-est-celibataire-babe52.m4a) |
-| [Ils](<3 Vocabulaire/3 Mots/I/ils.md#snd-ils-f86d49> "그들은") [sont](<3 Vocabulaire/3 Mots/E/être.md#snd-sont-2a9d03> "être · ~이다, 있다") [à](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [Montréal](<3 Vocabulaire/3 Mots/M/Montréal.md#snd-montreal-e1dfd1> "몬트리올 (도시)"). | [situation](<3 Vocabulaire/3 Mots/S/situation.md#snd-une-situation-68337d> "상황") | [🔊](Media/ils-sont-a-montreal-56ab3c.m4a) |
-| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [marié](<3 Vocabulaire/3 Mots/M/marié.md#snd-marie-e49c65> "결혼한 (기혼)")(e). | [état](<3 Vocabulaire/3 Mots/E/état.md#snd-un-etat-e78cb1> "상태") | [🔊](Media/je-suis-marie-e-4aa954.m4a) |
-| [Elle](<3 Vocabulaire/3 Mots/E/elle.md#snd-elle-1aec34> "그녀는") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [professeure](<3 Vocabulaire/3 Mots/P/professeur.md#snd-professeure-6c1c1e> "선생님, 교수"). | [identité](<3 Vocabulaire/3 Mots/I/identité.md#snd-identite-b9c998> "신원, 정체") | [🔊](Media/elle-est-professeure-209964.m4a) |
-| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [malade](<3 Vocabulaire/3 Mots/M/malade.md#snd-malade-72f0ec> "아픈"). | [état](<3 Vocabulaire/3 Mots/E/état.md#snd-un-etat-e78cb1> "상태") | [🔊](Media/je-suis-malade-94918b.m4a) |
-| [Tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") [es](<3 Vocabulaire/3 Mots/E/être.md#snd-es-12470f> "être · ~이다, 있다") [très](<3 Vocabulaire/3 Mots/T/très.md#snd-tres-9a2a96> "매우, 아주") [belle](<3 Vocabulaire/3 Mots/B/beau.md#snd-belle-3feb2d> "아름다운, 멋진"). | [description](<3 Vocabulaire/3 Mots/D/description.md#snd-une-description-0dd056> "묘사, 설명") | [🔊](Media/tu-es-tres-belle-115efc.m4a) |
-| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [peintre](<3 Vocabulaire/3 Mots/P/peintre.md#snd-un-peintre-647db5> "화가, 페인트공"). | [identité](<3 Vocabulaire/3 Mots/I/identité.md#snd-identite-b9c998> "신원, 정체") | [🔊](Media/je-suis-peintre-3345ef.m4a) |
-| [Elle](<3 Vocabulaire/3 Mots/E/elle.md#snd-elle-1aec34> "그녀는") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [au](<3 Vocabulaire/3 Mots/A/à.md#snd-au-8bcc25> "à · ~에, ~에서, ~로") [travail](<3 Vocabulaire/3 Mots/T/travail.md#snd-un-travail-594ccb> "일, 직장"). | [situation](<3 Vocabulaire/3 Mots/S/situation.md#snd-une-situation-68337d> "상황") | [🔊](Media/elle-est-au-travail-19a9e3.m4a) |
-| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [physiothérapeute](<3 Vocabulaire/3 Mots/P/physiothérapeute.md#snd-un-physiotherapeute-9d9cc8> "물리치료사"). | [identité](<3 Vocabulaire/3 Mots/I/identité.md#snd-identite-b9c998> "신원, 정체") | [🔊](Media/je-suis-physiotherapeute-0cb613.m4a) |
-| [Nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") [sommes](<3 Vocabulaire/3 Mots/E/être.md#snd-sommes-ff5480> "être · ~이다, 있다") [étudiants](<3 Vocabulaire/3 Mots/E/étudiant.md#snd-etudiants-3a1439> "un(e) étudiant(e) · 학생 (대학생)"). | [identité](<3 Vocabulaire/3 Mots/I/identité.md#snd-identite-b9c998> "신원, 정체") | [🔊](Media/nous-sommes-etudiants-5a15a9.m4a) |
-| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [cheffe](<3 Vocabulaire/3 Mots/C/chef.md#snd-un-chef-e918ce> "주방장 (chef cuisinier), 우두머리") [cuisinière](<3 Vocabulaire/3 Mots/C/cuisinier.md#snd-cuisiniere-3ea4cf> "요리사"). | [identité](<3 Vocabulaire/3 Mots/I/identité.md#snd-identite-b9c998> "신원, 정체") | [🔊](Media/je-suis-cheffe-cuisiniere-a65909.m4a) |
-| [Nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") [sommes](<3 Vocabulaire/3 Mots/E/être.md#snd-sommes-ff5480> "être · ~이다, 있다") [voisins](<3 Vocabulaire/3 Mots/V/voisin.md#snd-un-voisin-735c52> "un(e) voisin(e) · 이웃"). | [situation](<3 Vocabulaire/3 Mots/S/situation.md#snd-une-situation-68337d> "상황") | [🔊](Media/nous-sommes-voisins-d90f60.m4a) |
-| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [contente](<3 Vocabulaire/3 Mots/C/content.md#snd-content-9a0364> "기쁜, 만족한"). | [état](<3 Vocabulaire/3 Mots/E/état.md#snd-un-etat-e78cb1> "상태") | [🔊](Media/je-suis-contente-1602b2.m4a) |
+| Phrase | Emploi |
+| --- | --- |
+| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [chinoise](<3 Vocabulaire/3 Mots/C/chinois.md#snd-chinoise-a81bd6> "중국 사람, 중국어"). | [identité](<3 Vocabulaire/3 Mots/I/identité.md#snd-identite-b9c998> "신원, 정체") [🔊](Media/identite-b9c998.m4a) |
+| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [iranien](<3 Vocabulaire/3 Mots/I/iranien.md#snd-iranien-add134> "이란 사람"). | [identité](<3 Vocabulaire/3 Mots/I/identité.md#snd-identite-b9c998> "신원, 정체") [🔊](Media/identite-b9c998.m4a) |
+| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [étudiante](<3 Vocabulaire/3 Mots/E/étudiant.md#snd-etudiante-cb87b8> "학생 (대학생)"). | [identité](<3 Vocabulaire/3 Mots/I/identité.md#snd-identite-b9c998> "신원, 정체") [🔊](Media/identite-b9c998.m4a) |
+| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [érythréenne](<3 Vocabulaire/3 Mots/E/érythréen.md#snd-erythreen-0b68e5> "에리트레아 사람"). | [identité](<3 Vocabulaire/3 Mots/I/identité.md#snd-identite-b9c998> "신원, 정체") [🔊](Media/identite-b9c998.m4a) |
+| [Nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") [sommes](<3 Vocabulaire/3 Mots/E/être.md#snd-sommes-ff5480> "être · ~이다, 있다") [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") 25 [novembre](<3 Vocabulaire/3 Mots/N/novembre.md#snd-novembre-732cad> "11월") [aujourd'hui](<3 Vocabulaire/3 Mots/A/aujourd'hui.md#snd-aujourd-hui-874ced> "오늘"). | [situation](<3 Vocabulaire/3 Mots/S/situation.md#snd-une-situation-68337d> "상황") [🔊](Media/une-situation-68337d.m4a) |
+| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [une](<3 Vocabulaire/3 Mots/U/un.md#snd-une-92df19> "un · 1, 한, 하나 (부정관사)") [femme](<3 Vocabulaire/3 Mots/F/femme.md#snd-femme-9c2918> "여자, 아내"). | [identité](<3 Vocabulaire/3 Mots/I/identité.md#snd-identite-b9c998> "신원, 정체") [🔊](Media/identite-b9c998.m4a) |
+| [Nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") [sommes](<3 Vocabulaire/3 Mots/E/être.md#snd-sommes-ff5480> "être · ~이다, 있다") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [bons](<3 Vocabulaire/3 Mots/B/bon.md#snd-bons-1ccb09> "bon(ne) · 좋은, 맛있는") [amis](<3 Vocabulaire/3 Mots/A/ami.md#snd-amis-5ffc23> "un(e) ami(e) · 친구"). | [état](<3 Vocabulaire/3 Mots/E/état.md#snd-un-etat-e78cb1> "상태") [🔊](Media/un-etat-e78cb1.m4a) |
+| [Elle](<3 Vocabulaire/3 Mots/E/elle.md#snd-elle-1aec34> "그녀는") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [célibataire](<3 Vocabulaire/3 Mots/C/célibataire.md#snd-celibataire-f1bc64> "미혼의, 싱글"). | [état](<3 Vocabulaire/3 Mots/E/état.md#snd-un-etat-e78cb1> "상태") [🔊](Media/un-etat-e78cb1.m4a) |
+| [Ils](<3 Vocabulaire/3 Mots/I/ils.md#snd-ils-f86d49> "그들은") [sont](<3 Vocabulaire/3 Mots/E/être.md#snd-sont-2a9d03> "être · ~이다, 있다") [à](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [Montréal](<3 Vocabulaire/3 Mots/M/Montréal.md#snd-montreal-e1dfd1> "몬트리올 (도시)"). | [situation](<3 Vocabulaire/3 Mots/S/situation.md#snd-une-situation-68337d> "상황") [🔊](Media/une-situation-68337d.m4a) |
+| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [marié](<3 Vocabulaire/3 Mots/M/marié.md#snd-marie-e49c65> "결혼한 (기혼)")(e). | [état](<3 Vocabulaire/3 Mots/E/état.md#snd-un-etat-e78cb1> "상태") [🔊](Media/un-etat-e78cb1.m4a) |
+| [Elle](<3 Vocabulaire/3 Mots/E/elle.md#snd-elle-1aec34> "그녀는") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [professeure](<3 Vocabulaire/3 Mots/P/professeur.md#snd-professeure-6c1c1e> "선생님, 교수"). | [identité](<3 Vocabulaire/3 Mots/I/identité.md#snd-identite-b9c998> "신원, 정체") [🔊](Media/identite-b9c998.m4a) |
+| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [malade](<3 Vocabulaire/3 Mots/M/malade.md#snd-malade-72f0ec> "아픈"). | [état](<3 Vocabulaire/3 Mots/E/état.md#snd-un-etat-e78cb1> "상태") [🔊](Media/un-etat-e78cb1.m4a) |
+| [Tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") [es](<3 Vocabulaire/3 Mots/E/être.md#snd-es-12470f> "être · ~이다, 있다") [très](<3 Vocabulaire/3 Mots/T/très.md#snd-tres-9a2a96> "매우, 아주") [belle](<3 Vocabulaire/3 Mots/B/beau.md#snd-belle-3feb2d> "아름다운, 멋진"). | [description](<3 Vocabulaire/3 Mots/D/description.md#snd-une-description-0dd056> "묘사, 설명") [🔊](Media/une-description-0dd056.m4a) |
+| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [peintre](<3 Vocabulaire/3 Mots/P/peintre.md#snd-un-peintre-647db5> "화가, 페인트공"). | [identité](<3 Vocabulaire/3 Mots/I/identité.md#snd-identite-b9c998> "신원, 정체") [🔊](Media/identite-b9c998.m4a) |
+| [Elle](<3 Vocabulaire/3 Mots/E/elle.md#snd-elle-1aec34> "그녀는") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [au](<3 Vocabulaire/3 Mots/A/à.md#snd-au-8bcc25> "à · ~에, ~에서, ~로") [travail](<3 Vocabulaire/3 Mots/T/travail.md#snd-un-travail-594ccb> "일, 직장"). | [situation](<3 Vocabulaire/3 Mots/S/situation.md#snd-une-situation-68337d> "상황") [🔊](Media/une-situation-68337d.m4a) |
+| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [physiothérapeute](<3 Vocabulaire/3 Mots/P/physiothérapeute.md#snd-un-physiotherapeute-9d9cc8> "물리치료사"). | [identité](<3 Vocabulaire/3 Mots/I/identité.md#snd-identite-b9c998> "신원, 정체") [🔊](Media/identite-b9c998.m4a) |
+| [Nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") [sommes](<3 Vocabulaire/3 Mots/E/être.md#snd-sommes-ff5480> "être · ~이다, 있다") [étudiants](<3 Vocabulaire/3 Mots/E/étudiant.md#snd-etudiants-3a1439> "un(e) étudiant(e) · 학생 (대학생)"). | [identité](<3 Vocabulaire/3 Mots/I/identité.md#snd-identite-b9c998> "신원, 정체") [🔊](Media/identite-b9c998.m4a) |
+| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [cheffe](<3 Vocabulaire/3 Mots/C/chef.md#snd-un-chef-e918ce> "주방장 (chef cuisinier), 우두머리") [cuisinière](<3 Vocabulaire/3 Mots/C/cuisinier.md#snd-cuisiniere-3ea4cf> "요리사"). | [identité](<3 Vocabulaire/3 Mots/I/identité.md#snd-identite-b9c998> "신원, 정체") [🔊](Media/identite-b9c998.m4a) |
+| [Nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") [sommes](<3 Vocabulaire/3 Mots/E/être.md#snd-sommes-ff5480> "être · ~이다, 있다") [voisins](<3 Vocabulaire/3 Mots/V/voisin.md#snd-un-voisin-735c52> "un(e) voisin(e) · 이웃"). | [situation](<3 Vocabulaire/3 Mots/S/situation.md#snd-une-situation-68337d> "상황") [🔊](Media/une-situation-68337d.m4a) |
+| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [contente](<3 Vocabulaire/3 Mots/C/content.md#snd-content-9a0364> "기쁜, 만족한"). | [état](<3 Vocabulaire/3 Mots/E/état.md#snd-un-etat-e78cb1> "상태") [🔊](Media/un-etat-e78cb1.m4a) |
 
 > [!abstract]- 번역
 > 저는 중국 사람(여)이에요. · 저는 이란 사람(남)이에요. · 저는 학생(여)이에요. · 저는 에리트레아 사람(여)이에요.
@@ -174,35 +172,35 @@ tags: [francisation, cours, explication]
 
 ## Le verbe avoir au présent
 
-| Sujet | Avoir | 🔊 |
-|---|---|---|
-| [j'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는") | [ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") | [🔊](Media/j-ai-552d0b.m4a) |
-| [tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") | [as](<3 Vocabulaire/3 Mots/A/avoir.md#snd-as-f970e2> "avoir · 가지다, 있다") | [🔊](Media/tu-as-1e54f1.m4a) |
-| [il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") | [[avoir\|a]] | [🔊](Media/il-a-3bc667.m4a) |
-| [nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") | [avons](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avons-e5aac0> "avoir · 가지다, 있다") | [🔊](Media/nous-avons-097f11.m4a) |
-| [vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") | [avez](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avez-b9f28d> "avoir · 가지다, 있다") | [🔊](Media/vous-avez-2d7f88.m4a) |
-| [ils](<3 Vocabulaire/3 Mots/I/ils.md#snd-ils-f86d49> "그들은") | [ont](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ont-826371> "avoir · 가지다, 있다") | [🔊](Media/ils-ont-e0f766.m4a) |
+| Sujet | Avoir |
+| --- | --- |
+| [j'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는") [🔊](Media/je-79563e.m4a) | [ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [🔊](Media/ai-4921c0.m4a) |
+| [tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") [🔊](Media/tu-b6b4ce.m4a) | [as](<3 Vocabulaire/3 Mots/A/avoir.md#snd-as-f970e2> "avoir · 가지다, 있다") [🔊](Media/as-f970e2.m4a) |
+| [il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") [🔊](Media/il-4605f6.m4a) | [[avoir\|a]] |
+| [nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") [🔊](Media/nous-23300e.m4a) | [avons](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avons-e5aac0> "avoir · 가지다, 있다") [🔊](Media/avons-e5aac0.m4a) |
+| [vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") [🔊](Media/vous-593ffa.m4a) | [avez](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avez-b9f28d> "avoir · 가지다, 있다") [🔊](Media/avez-b9f28d.m4a) |
+| [ils](<3 Vocabulaire/3 Mots/I/ils.md#snd-ils-f86d49> "그들은") [🔊](Media/ils-f86d49.m4a) | [ont](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ont-826371> "avoir · 가지다, 있다") [🔊](Media/ont-826371.m4a) |
 
-| Phrase | Emploi | 🔊 |
-|---|---|---|
-| [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [livre](<3 Vocabulaire/3 Mots/L/livre.md#snd-un-livre-60ea94> "책"). | [possession](<3 Vocabulaire/3 Mots/P/possession.md#snd-une-possession-2b5656> "소유") | [🔊](Media/j-ai-un-livre-69aa01.m4a) |
-| [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [sommeil](<3 Vocabulaire/3 Mots/S/sommeil.md#snd-un-sommeil-0b5eff> "잠, 졸음"). | [sensation](<3 Vocabulaire/3 Mots/S/sensation.md#snd-une-sensation-c1ca0b> "느낌, 감각") | [🔊](Media/j-ai-sommeil-783f9a.m4a) |
-| [Nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") [avons](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avons-e5aac0> "avoir · 가지다, 있다") [faim](<3 Vocabulaire/3 Mots/F/faim.md#snd-faim-23b2dd> "배고픔"). | [sensation](<3 Vocabulaire/3 Mots/S/sensation.md#snd-une-sensation-c1ca0b> "느낌, 감각") | [🔊](Media/nous-avons-faim-c5c219.m4a) |
-| [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [une](<3 Vocabulaire/3 Mots/U/un.md#snd-une-92df19> "un · 1, 한, 하나 (부정관사)") [bouteille](<3 Vocabulaire/3 Mots/B/bouteille.md#snd-une-bouteille-3dea17> "병") [orange](<3 Vocabulaire/3 Mots/O/orange.md#snd-orange-fe01d6> "주황색의"). | [possession](<3 Vocabulaire/3 Mots/P/possession.md#snd-une-possession-2b5656> "소유") | [🔊](Media/j-ai-une-bouteille-orange-51cc91.m4a) |
-| [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [stylo](<3 Vocabulaire/3 Mots/S/stylo.md#snd-un-stylo-74a669> "펜, 볼펜"). | [possession](<3 Vocabulaire/3 Mots/P/possession.md#snd-une-possession-2b5656> "소유") | [🔊](Media/j-ai-un-stylo-dec749.m4a) |
-| [Il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") [a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다") [cinq](<3 Vocabulaire/3 Mots/C/cinq.md#snd-cinq-bfe30f> "5") [ans](<3 Vocabulaire/3 Mots/A/an.md#snd-ans-1298cb> "un an · 해, 살 (나이)"). | [âge](<3 Vocabulaire/3 Mots/A/âge.md#snd-age-bfb7c7> "나이") | [🔊](Media/il-a-cinq-ans-1b6447.m4a) |
-| [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [mal](<3 Vocabulaire/3 Mots/M/mal.md#snd-un-mal-26aa21> "아픔") [à](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") [gorge](<3 Vocabulaire/3 Mots/G/gorge.md#snd-une-gorge-e70528> "목 (목구멍)"). | [sensation](<3 Vocabulaire/3 Mots/S/sensation.md#snd-une-sensation-c1ca0b> "느낌, 감각") | [🔊](Media/j-ai-mal-a-la-gorge-4b78c2.m4a) |
-| [Tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") [as](<3 Vocabulaire/3 Mots/A/avoir.md#snd-as-f970e2> "avoir · 가지다, 있다") [une](<3 Vocabulaire/3 Mots/U/un.md#snd-une-92df19> "un · 1, 한, 하나 (부정관사)") [belle](<3 Vocabulaire/3 Mots/B/beau.md#snd-belle-3feb2d> "아름다운, 멋진") [maison](<3 Vocabulaire/3 Mots/M/maison.md#snd-maison-1f2e01> "집"). | [possession](<3 Vocabulaire/3 Mots/P/possession.md#snd-une-possession-2b5656> "소유") | [🔊](Media/tu-as-une-belle-maison-c13a37.m4a) |
-| [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [soif](<3 Vocabulaire/3 Mots/S/soif.md#snd-soif-7d4fc7> "목마름"). | [sensation](<3 Vocabulaire/3 Mots/S/sensation.md#snd-une-sensation-c1ca0b> "느낌, 감각") | [🔊](Media/j-ai-soif-b96874.m4a) |
-| [Elle](<3 Vocabulaire/3 Mots/E/elle.md#snd-elle-1aec34> "그녀는") [a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다") [une](<3 Vocabulaire/3 Mots/U/un.md#snd-une-92df19> "un · 1, 한, 하나 (부정관사)") [voiture](<3 Vocabulaire/3 Mots/V/voiture.md#snd-une-voiture-20f9fb> "자동차"). | [possession](<3 Vocabulaire/3 Mots/P/possession.md#snd-une-possession-2b5656> "소유") | [🔊](Media/elle-a-une-voiture-be7b3f.m4a) |
-| [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [cellulaire](<3 Vocabulaire/3 Mots/C/cellulaire.md#snd-cellulaire-805d08> "휴대전화"). | [possession](<3 Vocabulaire/3 Mots/P/possession.md#snd-une-possession-2b5656> "소유") | [🔊](Media/j-ai-un-cellulaire-f41f10.m4a) |
-| [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [une](<3 Vocabulaire/3 Mots/U/un.md#snd-une-92df19> "un · 1, 한, 하나 (부정관사)") [voiture](<3 Vocabulaire/3 Mots/V/voiture.md#snd-une-voiture-20f9fb> "자동차"). | [possession](<3 Vocabulaire/3 Mots/P/possession.md#snd-une-possession-2b5656> "소유") | [🔊](Media/j-ai-une-voiture-74a3d3.m4a) |
-| [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [une](<3 Vocabulaire/3 Mots/U/un.md#snd-une-92df19> "un · 1, 한, 하나 (부정관사)") [bouteille](<3 Vocabulaire/3 Mots/B/bouteille.md#snd-une-bouteille-3dea17> "병") [d'](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "de · ~에서 (출신), ~의")[eau](<3 Vocabulaire/3 Mots/E/eau.md#snd-eau-d7ebc8> "물"). | [possession](<3 Vocabulaire/3 Mots/P/possession.md#snd-une-possession-2b5656> "소유") | [🔊](Media/j-ai-une-bouteille-d-eau-51cb44.m4a) |
-| [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [deux](<3 Vocabulaire/3 Mots/D/deux.md#snd-deux-f83815> "2") [guitares](<3 Vocabulaire/3 Mots/G/guitare.md#snd-guitares-54720d> "une guitare · 기타 (악기)"). | [possession](<3 Vocabulaire/3 Mots/P/possession.md#snd-une-possession-2b5656> "소유") | [🔊](Media/j-ai-deux-guitares-999d22.m4a) |
-| [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [chapeau](<3 Vocabulaire/3 Mots/C/chapeau.md#snd-un-chapeau-5f07dc> "모자"). | [possession](<3 Vocabulaire/3 Mots/P/possession.md#snd-une-possession-2b5656> "소유") | [🔊](Media/j-ai-un-chapeau-4f16af.m4a) |
-| [Elle](<3 Vocabulaire/3 Mots/E/elle.md#snd-elle-1aec34> "그녀는") [a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [chien](<3 Vocabulaire/3 Mots/C/chien.md#snd-un-chien-81a9d0> "개"). | [possession](<3 Vocabulaire/3 Mots/P/possession.md#snd-une-possession-2b5656> "소유") | [🔊](Media/elle-a-un-chien-2a37e1.m4a) |
-| [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [professeur](<3 Vocabulaire/3 Mots/P/professeur.md#snd-professeur-a1c3fb> "선생님, 교수"). | [possession](<3 Vocabulaire/3 Mots/P/possession.md#snd-une-possession-2b5656> "소유") | [🔊](Media/j-ai-un-professeur-6b7935.m4a) |
-| [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [chat](<3 Vocabulaire/3 Mots/C/chat.md#snd-un-chat-d5f1e5> "고양이"). | [possession](<3 Vocabulaire/3 Mots/P/possession.md#snd-une-possession-2b5656> "소유") | [🔊](Media/j-ai-un-chat-be4620.m4a) |
+| Phrase | Emploi |
+| --- | --- |
+| [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [livre](<3 Vocabulaire/3 Mots/L/livre.md#snd-un-livre-60ea94> "책"). | [possession](<3 Vocabulaire/3 Mots/P/possession.md#snd-une-possession-2b5656> "소유") [🔊](Media/une-possession-2b5656.m4a) |
+| [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [sommeil](<3 Vocabulaire/3 Mots/S/sommeil.md#snd-un-sommeil-0b5eff> "잠, 졸음"). | [sensation](<3 Vocabulaire/3 Mots/S/sensation.md#snd-une-sensation-c1ca0b> "느낌, 감각") [🔊](Media/une-sensation-c1ca0b.m4a) |
+| [Nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") [avons](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avons-e5aac0> "avoir · 가지다, 있다") [faim](<3 Vocabulaire/3 Mots/F/faim.md#snd-faim-23b2dd> "배고픔"). | [sensation](<3 Vocabulaire/3 Mots/S/sensation.md#snd-une-sensation-c1ca0b> "느낌, 감각") [🔊](Media/une-sensation-c1ca0b.m4a) |
+| [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [une](<3 Vocabulaire/3 Mots/U/un.md#snd-une-92df19> "un · 1, 한, 하나 (부정관사)") [bouteille](<3 Vocabulaire/3 Mots/B/bouteille.md#snd-une-bouteille-3dea17> "병") [orange](<3 Vocabulaire/3 Mots/O/orange.md#snd-orange-fe01d6> "주황색의"). | [possession](<3 Vocabulaire/3 Mots/P/possession.md#snd-une-possession-2b5656> "소유") [🔊](Media/une-possession-2b5656.m4a) |
+| [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [stylo](<3 Vocabulaire/3 Mots/S/stylo.md#snd-un-stylo-74a669> "펜, 볼펜"). | [possession](<3 Vocabulaire/3 Mots/P/possession.md#snd-une-possession-2b5656> "소유") [🔊](Media/une-possession-2b5656.m4a) |
+| [Il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") [a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다") [cinq](<3 Vocabulaire/3 Mots/C/cinq.md#snd-cinq-bfe30f> "5") [ans](<3 Vocabulaire/3 Mots/A/an.md#snd-ans-1298cb> "un an · 해, 살 (나이)"). | [âge](<3 Vocabulaire/3 Mots/A/âge.md#snd-age-bfb7c7> "나이") [🔊](Media/age-bfb7c7.m4a) |
+| [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [mal](<3 Vocabulaire/3 Mots/M/mal.md#snd-un-mal-26aa21> "아픔") [à](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") [gorge](<3 Vocabulaire/3 Mots/G/gorge.md#snd-une-gorge-e70528> "목 (목구멍)"). | [sensation](<3 Vocabulaire/3 Mots/S/sensation.md#snd-une-sensation-c1ca0b> "느낌, 감각") [🔊](Media/une-sensation-c1ca0b.m4a) |
+| [Tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") [as](<3 Vocabulaire/3 Mots/A/avoir.md#snd-as-f970e2> "avoir · 가지다, 있다") [une](<3 Vocabulaire/3 Mots/U/un.md#snd-une-92df19> "un · 1, 한, 하나 (부정관사)") [belle](<3 Vocabulaire/3 Mots/B/beau.md#snd-belle-3feb2d> "아름다운, 멋진") [maison](<3 Vocabulaire/3 Mots/M/maison.md#snd-maison-1f2e01> "집"). | [possession](<3 Vocabulaire/3 Mots/P/possession.md#snd-une-possession-2b5656> "소유") [🔊](Media/une-possession-2b5656.m4a) |
+| [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [soif](<3 Vocabulaire/3 Mots/S/soif.md#snd-soif-7d4fc7> "목마름"). | [sensation](<3 Vocabulaire/3 Mots/S/sensation.md#snd-une-sensation-c1ca0b> "느낌, 감각") [🔊](Media/une-sensation-c1ca0b.m4a) |
+| [Elle](<3 Vocabulaire/3 Mots/E/elle.md#snd-elle-1aec34> "그녀는") [a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다") [une](<3 Vocabulaire/3 Mots/U/un.md#snd-une-92df19> "un · 1, 한, 하나 (부정관사)") [voiture](<3 Vocabulaire/3 Mots/V/voiture.md#snd-une-voiture-20f9fb> "자동차"). | [possession](<3 Vocabulaire/3 Mots/P/possession.md#snd-une-possession-2b5656> "소유") [🔊](Media/une-possession-2b5656.m4a) |
+| [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [cellulaire](<3 Vocabulaire/3 Mots/C/cellulaire.md#snd-cellulaire-805d08> "휴대전화"). | [possession](<3 Vocabulaire/3 Mots/P/possession.md#snd-une-possession-2b5656> "소유") [🔊](Media/une-possession-2b5656.m4a) |
+| [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [une](<3 Vocabulaire/3 Mots/U/un.md#snd-une-92df19> "un · 1, 한, 하나 (부정관사)") [voiture](<3 Vocabulaire/3 Mots/V/voiture.md#snd-une-voiture-20f9fb> "자동차"). | [possession](<3 Vocabulaire/3 Mots/P/possession.md#snd-une-possession-2b5656> "소유") [🔊](Media/une-possession-2b5656.m4a) |
+| [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [une](<3 Vocabulaire/3 Mots/U/un.md#snd-une-92df19> "un · 1, 한, 하나 (부정관사)") [bouteille](<3 Vocabulaire/3 Mots/B/bouteille.md#snd-une-bouteille-3dea17> "병") [d'](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "de · ~에서 (출신), ~의")[eau](<3 Vocabulaire/3 Mots/E/eau.md#snd-eau-d7ebc8> "물"). | [possession](<3 Vocabulaire/3 Mots/P/possession.md#snd-une-possession-2b5656> "소유") [🔊](Media/une-possession-2b5656.m4a) |
+| [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [deux](<3 Vocabulaire/3 Mots/D/deux.md#snd-deux-f83815> "2") [guitares](<3 Vocabulaire/3 Mots/G/guitare.md#snd-guitares-54720d> "une guitare · 기타 (악기)"). | [possession](<3 Vocabulaire/3 Mots/P/possession.md#snd-une-possession-2b5656> "소유") [🔊](Media/une-possession-2b5656.m4a) |
+| [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [chapeau](<3 Vocabulaire/3 Mots/C/chapeau.md#snd-un-chapeau-5f07dc> "모자"). | [possession](<3 Vocabulaire/3 Mots/P/possession.md#snd-une-possession-2b5656> "소유") [🔊](Media/une-possession-2b5656.m4a) |
+| [Elle](<3 Vocabulaire/3 Mots/E/elle.md#snd-elle-1aec34> "그녀는") [a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [chien](<3 Vocabulaire/3 Mots/C/chien.md#snd-un-chien-81a9d0> "개"). | [possession](<3 Vocabulaire/3 Mots/P/possession.md#snd-une-possession-2b5656> "소유") [🔊](Media/une-possession-2b5656.m4a) |
+| [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [professeur](<3 Vocabulaire/3 Mots/P/professeur.md#snd-professeur-a1c3fb> "선생님, 교수"). | [possession](<3 Vocabulaire/3 Mots/P/possession.md#snd-une-possession-2b5656> "소유") [🔊](Media/une-possession-2b5656.m4a) |
+| [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [chat](<3 Vocabulaire/3 Mots/C/chat.md#snd-un-chat-d5f1e5> "고양이"). | [possession](<3 Vocabulaire/3 Mots/P/possession.md#snd-une-possession-2b5656> "소유") [🔊](Media/une-possession-2b5656.m4a) |
 
 > [!abstract]- 번역
 > 저는 책이 있어요. · 저는 졸려요. · 우리는 배고파요. · 저는 주황색 병이 있어요. · 저는 펜이 있어요. · 그는 다섯 살이에요.
@@ -214,94 +212,94 @@ tags: [francisation, cours, explication]
 ## 단어
 
 > [!example]- 질문 단어
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[donner]] | [🔊 dɔne](Media/donner-e04c7a.m4a) | 주다, (정보를) 말하다, 알려 주다 |
-> | [[nom\|un nom]] | [🔊 œ̃ nɔ̃](Media/un-nom-3fe218.m4a) | 이름 |
-> | [[complet\|complet / complète]] | [🔊 kɔ̃plɛ](Media/complet-20796c.m4a) | 완전한, 전부의 · *complete* |
-> | [[prénom\|un prénom]] | [🔊 œ̃ pʁenɔ̃](Media/un-prenom-a205eb.m4a) | 이름 (성을 뺀 이름) |
-> | [[lieu\|un lieu]] | [🔊 œ̃ ljø](Media/un-lieu-9b0c47.m4a) | 장소 |
-> | [[naissance\|la naissance]] | [🔊 la nɛsɑ̃s](Media/la-naissance-8493f9.m4a) | 출생, 탄생 |
-> | [[pays\|un pays]] | [🔊 œ̃ pei](Media/un-pays-0a3c21.m4a) | 나라 |
-> | [[origine\|l'origine]] (f.) | [🔊 lɔʁiʒin](Media/l-origine-39dc38.m4a) | 출신 · *origin* |
-> | [[nationalité\|une nationalité]] | [🔊 yn nasjɔnalite](Media/une-nationalite-6da5ef.m4a) | 국적 · *nationality* |
-> | [[profession\|une profession]] | [🔊 yn pʁɔfɛsjɔ̃](Media/une-profession-606863.m4a) | 직업 · *profession* |
-> | [[état civil\|l'état civil]] (m.) | [🔊 leta sivil](Media/l-etat-civil-a2c0f9.m4a) | 혼인 상태 (결혼 여부) |
-> | [[situation\|une situation]] | [🔊 yn sitɥasjɔ̃](Media/une-situation-68337d.m4a) | 상황 · *situation* |
-> | [[familial\|familial(e)]] | [🔊 familjal](Media/familial-1d679c.m4a) | 가족의 · *family* |
-> | [[langue\|une langue]] | [🔊 yn lɑ̃ɡ](Media/une-langue-882f02.m4a) | 언어 · *language* |
-> | [[maternel\|maternel(le)]] | [🔊 matɛʁnɛl](Media/maternel-c4570e.m4a) | 어머니의 · *maternal* |
-> | [[parler]] | [🔊 paʁle](Media/parler-4cecc2.m4a) | 말하다 |
-> | [[ville\|une ville]] | [🔊 yn vil](Media/une-ville-5b2815.m4a) | 도시 |
-> | [[résidence\|une résidence]] | [🔊 yn ʁezidɑ̃s](Media/une-residence-e58241.m4a) | 거주, 사는 곳 · *residence* |
-> | [[adresse\|une adresse]] | [🔊 ynadʁɛs](Media/une-adresse-9f738b.m4a) | 주소 · *address* |
-> | [[appartement\|un appartement]] | [🔊 œ̃n‿apaʁtəmɑ̃](Media/un-appartement-464654.m4a) | 아파트 (한 세대), 집 호수 · *apartment* |
-> | [[nommer]] | [🔊 nɔme](Media/nommer-45420e.m4a) | 이름을 대다, 부르다 |
-> | [[état\|un état]] | [🔊 œ̃n‿eta](Media/un-etat-e78cb1.m4a) | 상태 |
-> | [[description\|une description]] | [🔊 yn dɛskʁipsjɔ̃](Media/une-description-0dd056.m4a) | 묘사, 설명 · *description* |
-> | [[possession\|une possession]] | [🔊 yn pɔsesjɔ̃](Media/une-possession-2b5656.m4a) | 소유 · *possession* |
-> | [[sensation\|une sensation]] | [🔊 yn sɑ̃sasjɔ̃](Media/une-sensation-c1ca0b.m4a) | 느낌, 감각 · *sensation* |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[donner]] [🔊](Media/donner-e04c7a.m4a) | 주다, (정보를) 말하다, 알려 주다 |
+> | [[nom\|un nom]] [🔊](Media/un-nom-3fe218.m4a) | 이름 |
+> | [[complet\|complet / complète]] [🔊](Media/complet-20796c.m4a) | 완전한, 전부의 · *complete* |
+> | [[prénom\|un prénom]] [🔊](Media/un-prenom-a205eb.m4a) | 이름 (성을 뺀 이름) |
+> | [[lieu\|un lieu]] [🔊](Media/un-lieu-9b0c47.m4a) | 장소 |
+> | [[naissance\|la naissance]] [🔊](Media/la-naissance-8493f9.m4a) | 출생, 탄생 |
+> | [[pays\|un pays]] [🔊](Media/un-pays-0a3c21.m4a) | 나라 |
+> | [[origine\|l'origine]] (f.) [🔊](Media/l-origine-39dc38.m4a) | 출신 · *origin* |
+> | [[nationalité\|une nationalité]] [🔊](Media/une-nationalite-6da5ef.m4a) | 국적 · *nationality* |
+> | [[profession\|une profession]] [🔊](Media/une-profession-606863.m4a) | 직업 · *profession* |
+> | [[état civil\|l'état civil]] (m.) [🔊](Media/l-etat-civil-a2c0f9.m4a) | 혼인 상태 (결혼 여부) |
+> | [[situation\|une situation]] [🔊](Media/une-situation-68337d.m4a) | 상황 · *situation* |
+> | [[familial\|familial(e)]] [🔊](Media/familial-1d679c.m4a) | 가족의 · *family* |
+> | [[langue\|une langue]] [🔊](Media/une-langue-882f02.m4a) | 언어 · *language* |
+> | [[maternel\|maternel(le)]] [🔊](Media/maternel-c4570e.m4a) | 어머니의 · *maternal* |
+> | [[parler]] [🔊](Media/parler-4cecc2.m4a) | 말하다 |
+> | [[ville\|une ville]] [🔊](Media/une-ville-5b2815.m4a) | 도시 |
+> | [[résidence\|une résidence]] [🔊](Media/une-residence-e58241.m4a) | 거주, 사는 곳 · *residence* |
+> | [[adresse\|une adresse]] [🔊](Media/une-adresse-9f738b.m4a) | 주소 · *address* |
+> | [[appartement\|un appartement]] [🔊](Media/un-appartement-464654.m4a) | 아파트 (한 세대), 집 호수 · *apartment* |
+> | [[nommer]] [🔊](Media/nommer-45420e.m4a) | 이름을 대다, 부르다 |
+> | [[état\|un état]] [🔊](Media/un-etat-e78cb1.m4a) | 상태 |
+> | [[description\|une description]] [🔊](Media/une-description-0dd056.m4a) | 묘사, 설명 · *description* |
+> | [[possession\|une possession]] [🔊](Media/une-possession-2b5656.m4a) | 소유 · *possession* |
+> | [[sensation\|une sensation]] [🔊](Media/une-sensation-c1ca0b.m4a) | 느낌, 감각 · *sensation* |
 
 > [!example]- 주소
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[chemin\|un chemin]] | [🔊 œ̃ ʃəmɛ̃](Media/un-chemin-fdc8bb.m4a) | 길 (줄임 ch.) |
-> | [[boulevard\|un boulevard]] | [🔊 œ̃ bulvaʁ](Media/un-boulevard-ab4bb8.m4a) | 큰길, 대로 (줄임 boul.) · *boulevard* |
-> | [[rue\|une rue]] | [🔊 yn ʁy](Media/une-rue-ae1aaa.m4a) | 길, 거리 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[chemin\|un chemin]] [🔊](Media/un-chemin-fdc8bb.m4a) | 길 (줄임 ch.) |
+> | [[boulevard\|un boulevard]] [🔊](Media/un-boulevard-ab4bb8.m4a) | 큰길, 대로 (줄임 boul.) · *boulevard* |
+> | [[rue\|une rue]] [🔊](Media/une-rue-ae1aaa.m4a) | 길, 거리 |
 
 > [!example]- 때
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[jour\|un jour]] | [🔊 œ̃ ʒuʁ](Media/un-jour-e950cd.m4a) | 날, 일 |
-> | [[semaine\|une semaine]] | [🔊 yn səmɛn](Media/une-semaine-c5f117.m4a) | 주, 일주일 |
-> | [[mois\|un mois]] | [🔊 œ̃ mwa](Media/un-mois-8376b3.m4a) | 달, 월 |
-> | [[année\|une année]] | [🔊 ynane](Media/une-annee-71d4e9.m4a) | 해, 년 |
-> | [[saison\|une saison]] | [🔊 yn sɛzɔ̃](Media/une-saison-f47038.m4a) | 계절 · *season* |
-> | [[automne\|un automne]] | [🔊 œ̃n‿otɔn](Media/un-automne-dfca4d.m4a) | 가을 · *autumn* |
-> | [[hiver\|un hiver]] | [🔊 œ̃n‿ivɛʁ](Media/un-hiver-835bac.m4a) | 겨울 |
-> | [[printemps\|un printemps]] | [🔊 œ̃ pʁɛ̃tɑ̃](Media/un-printemps-5854ab.m4a) | 봄 |
-> | [[été\|un été]] | [🔊 œ̃n‿ete](Media/un-ete-4ed1d9.m4a) | 여름 |
-> | [[date\|une date]] | [🔊 yn dat](Media/une-date-ff5be7.m4a) | 날짜 · *date* |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[jour\|un jour]] [🔊](Media/un-jour-e950cd.m4a) | 날, 일 |
+> | [[semaine\|une semaine]] [🔊](Media/une-semaine-c5f117.m4a) | 주, 일주일 |
+> | [[mois\|un mois]] [🔊](Media/un-mois-8376b3.m4a) | 달, 월 |
+> | [[année\|une année]] [🔊](Media/une-annee-71d4e9.m4a) | 해, 년 |
+> | [[saison\|une saison]] [🔊](Media/une-saison-f47038.m4a) | 계절 · *season* |
+> | [[automne\|un automne]] [🔊](Media/un-automne-dfca4d.m4a) | 가을 · *autumn* |
+> | [[hiver\|un hiver]] [🔊](Media/un-hiver-835bac.m4a) | 겨울 |
+> | [[printemps\|un printemps]] [🔊](Media/un-printemps-5854ab.m4a) | 봄 |
+> | [[été\|un été]] [🔊](Media/un-ete-4ed1d9.m4a) | 여름 |
+> | [[date\|une date]] [🔊](Media/une-date-ff5be7.m4a) | 날짜 · *date* |
 
 > [!example]- 예문 단어
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[éthiopien\|éthiopien(ne)]] | [🔊 etjɔpjɛ̃](Media/ethiopien-6993e4.m4a) | 에티오피아 사람 · *Ethiopian* |
-> | [[iranien\|iranien(ne)]] | [🔊 iʁanjɛ̃](Media/iranien-add134.m4a) | 이란 사람 · *Iranian* |
-> | [[coréen\|coréen(ne)]] | [🔊 kɔʁeɛ̃](Media/coreen-9c306a.m4a) | 한국 사람, 한국어 |
-> | [[ukrainien\|ukrainien(ne)]] | [🔊 ykʁɛnjɛ̃](Media/ukrainien-94c8c1.m4a) | 우크라이나 사람, 우크라이나어 · *Ukrainian* |
-> | [[érythréen\|érythréen(ne)]] | [🔊 eʁitʁeɛ̃](Media/erythreen-0b68e5.m4a) | 에리트레아 사람 |
-> | [[chinois\|chinois(e)]] | [🔊 ʃinwa](Media/chinois-237864.m4a) | 중국 사람, 중국어 |
-> | [[informaticien\|un(e) informaticien(ne)]] | [🔊 œ̃n‿ɛ̃fɔʁmatisjɛ̃](Media/un-informaticien-d980da.m4a) | IT 전문가, 프로그래머 |
-> | [[chef\|un(e) chef(fe)]] | [🔊 œ̃ ʃɛf](Media/un-chef-e918ce.m4a) | 주방장 ([chef](<3 Vocabulaire/3 Mots/C/chef.md#snd-un-chef-e918ce> "주방장 (chef cuisinier), 우두머리") [cuisinier](<3 Vocabulaire/3 Mots/C/cuisinier.md#snd-cuisinier-c62bbb> "요리사")), 우두머리 · *chef* |
-> | [[cuisinier\|un cuisinier / une cuisinière]] | [🔊 œ̃ kɥizinje](Media/un-cuisinier-f6f355.m4a) | 요리사 |
-> | [[secrétaire\|un/une secrétaire]] | [🔊 œ̃ səkʁetɛʁ](Media/un-secretaire-973b77.m4a) | 비서, 사무 직원 · *secretary* |
-> | [[cinéaste\|un/une cinéaste]] | [🔊 œ̃ sineast](Media/un-cineaste-2648c5.m4a) | 영화감독, 영화인 |
-> | [[marié\|marié(e)]] | [🔊 maʁje](Media/marie-e49c65.m4a) | 결혼한 (기혼) · *married* |
-> | [[célibataire]] | [🔊 selibatɛʁ](Media/celibataire-f1bc64.m4a) | 미혼의, 싱글 |
-> | [[persan\|le persan]] | [🔊 lə pɛʁsɑ̃](Media/le-persan-36be45.m4a) | 페르시아어 (이란어) · *Persian* |
-> | [[mandarin\|le mandarin]] | [🔊 lə mɑ̃daʁɛ̃](Media/le-mandarin-06053e.m4a) | 중국어 (표준어) · *Mandarin* |
-> | [[malade]] | [🔊 malad](Media/malade-72f0ec.m4a) | 아픈 |
-> | [[peintre\|un/une peintre]] | [🔊 œ̃ pɛ̃tʁ](Media/un-peintre-647db5.m4a) | 화가, 페인트공 |
-> | [[physiothérapeute\|un/une physiothérapeute]] | [🔊 œ̃ fizjoteʁapøt](Media/un-physiotherapeute-9d9cc8.m4a) | 물리치료사 · *physiotherapist* |
-> | [[voisin\|un(e) voisin(e)]] | [🔊 œ̃ vwazɛ̃](Media/un-voisin-735c52.m4a) | 이웃 |
-> | [[content\|content(e)]] | [🔊 kɔ̃tɑ̃](Media/content-9a0364.m4a) | 기쁜, 만족한 |
-> | [[travail\|un travail]] | [🔊 œ̃ tʁavaj](Media/un-travail-594ccb.m4a) | 일, 직장 |
-> | [[sommeil\|un sommeil]] | [🔊 œ̃ sɔmɛj](Media/un-sommeil-0b5eff.m4a) | 잠, 졸음 |
-> | [[faim\|la faim]] | [🔊 la fɛ̃](Media/la-faim-78b9a5.m4a) | 배고픔 |
-> | [[soif\|la soif]] | [🔊 la swaf](Media/la-soif-379d1d.m4a) | 목마름 |
-> | [[bouteille\|une bouteille]] | [🔊 yn butɛj](Media/une-bouteille-3dea17.m4a) | 병 |
-> | [[stylo\|un stylo]] | [🔊 œ̃ stilo](Media/un-stylo-74a669.m4a) | 펜, 볼펜 |
-> | [[mal\|un mal]] | [🔊 œ̃ mal](Media/un-mal-26aa21.m4a) | 아픔 |
-> | [[gorge\|une gorge]] | [🔊 yn ɡɔʁʒ](Media/une-gorge-e70528.m4a) | 목 (목구멍) |
-> | [[livre\|un livre]] | [🔊 œ̃ livʁ](Media/un-livre-60ea94.m4a) | 책 |
-> | [[voiture\|une voiture]] | [🔊 yn vwatyʁ](Media/une-voiture-20f9fb.m4a) | 자동차 |
-> | [[chien\|un(e) chien(ne)]] | [🔊 œ̃ ʃjɛ̃](Media/un-chien-81a9d0.m4a) | 개 |
-> | [[chat\|un chat]] | [🔊 œ̃ ʃa](Media/un-chat-d5f1e5.m4a) | 고양이 · *cat* |
-> | [[orange]] | [🔊 ɔʁɑ̃ʒ](Media/orange-fe01d6.m4a) | 주황색의 · *orange* |
-> | [[cellulaire\|un cellulaire]] | [🔊 œ̃ selylɛʁ](Media/un-cellulaire-cbbe76.m4a) | 휴대전화 |
-> | [[guitare\|une guitare]] | [🔊 yn ɡitaʁ](Media/une-guitare-4a8b4b.m4a) | 기타 (악기) · *guitar* |
-> | [[chapeau\|un chapeau]] | [🔊 œ̃ ʃapo](Media/un-chapeau-5f07dc.m4a) | 모자 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[éthiopien\|éthiopien(ne)]] [🔊](Media/ethiopien-6993e4.m4a) | 에티오피아 사람 · *Ethiopian* |
+> | [[iranien\|iranien(ne)]] [🔊](Media/iranien-add134.m4a) | 이란 사람 · *Iranian* |
+> | [[coréen\|coréen(ne)]] [🔊](Media/coreen-9c306a.m4a) | 한국 사람, 한국어 |
+> | [[ukrainien\|ukrainien(ne)]] [🔊](Media/ukrainien-94c8c1.m4a) | 우크라이나 사람, 우크라이나어 · *Ukrainian* |
+> | [[érythréen\|érythréen(ne)]] [🔊](Media/erythreen-0b68e5.m4a) | 에리트레아 사람 |
+> | [[chinois\|chinois(e)]] [🔊](Media/chinois-237864.m4a) | 중국 사람, 중국어 |
+> | [[informaticien\|un(e) informaticien(ne)]] [🔊](Media/un-informaticien-d980da.m4a) | IT 전문가, 프로그래머 |
+> | [[chef\|un(e) chef(fe)]] [🔊](Media/un-chef-e918ce.m4a) | 주방장 ([chef](<3 Vocabulaire/3 Mots/C/chef.md#snd-un-chef-e918ce> "주방장 (chef cuisinier), 우두머리") [cuisinier](<3 Vocabulaire/3 Mots/C/cuisinier.md#snd-cuisinier-c62bbb> "요리사")), 우두머리 · *chef* |
+> | [[cuisinier\|un cuisinier / une cuisinière]] [🔊](Media/un-cuisinier-f6f355.m4a) | 요리사 |
+> | [[secrétaire\|un/une secrétaire]] [🔊](Media/un-secretaire-973b77.m4a) | 비서, 사무 직원 · *secretary* |
+> | [[cinéaste\|un/une cinéaste]] [🔊](Media/un-cineaste-2648c5.m4a) | 영화감독, 영화인 |
+> | [[marié\|marié(e)]] [🔊](Media/marie-e49c65.m4a) | 결혼한 (기혼) · *married* |
+> | [[célibataire]] [🔊](Media/celibataire-f1bc64.m4a) | 미혼의, 싱글 |
+> | [[persan\|le persan]] [🔊](Media/le-persan-36be45.m4a) | 페르시아어 (이란어) · *Persian* |
+> | [[mandarin\|le mandarin]] [🔊](Media/le-mandarin-06053e.m4a) | 중국어 (표준어) · *Mandarin* |
+> | [[malade]] [🔊](Media/malade-72f0ec.m4a) | 아픈 |
+> | [[peintre\|un/une peintre]] [🔊](Media/un-peintre-647db5.m4a) | 화가, 페인트공 |
+> | [[physiothérapeute\|un/une physiothérapeute]] [🔊](Media/un-physiotherapeute-9d9cc8.m4a) | 물리치료사 · *physiotherapist* |
+> | [[voisin\|un(e) voisin(e)]] [🔊](Media/un-voisin-735c52.m4a) | 이웃 |
+> | [[content\|content(e)]] [🔊](Media/content-9a0364.m4a) | 기쁜, 만족한 |
+> | [[travail\|un travail]] [🔊](Media/un-travail-594ccb.m4a) | 일, 직장 |
+> | [[sommeil\|un sommeil]] [🔊](Media/un-sommeil-0b5eff.m4a) | 잠, 졸음 |
+> | [[faim\|la faim]] [🔊](Media/la-faim-78b9a5.m4a) | 배고픔 |
+> | [[soif\|la soif]] [🔊](Media/la-soif-379d1d.m4a) | 목마름 |
+> | [[bouteille\|une bouteille]] [🔊](Media/une-bouteille-3dea17.m4a) | 병 |
+> | [[stylo\|un stylo]] [🔊](Media/un-stylo-74a669.m4a) | 펜, 볼펜 |
+> | [[mal\|un mal]] [🔊](Media/un-mal-26aa21.m4a) | 아픔 |
+> | [[gorge\|une gorge]] [🔊](Media/une-gorge-e70528.m4a) | 목 (목구멍) |
+> | [[livre\|un livre]] [🔊](Media/un-livre-60ea94.m4a) | 책 |
+> | [[voiture\|une voiture]] [🔊](Media/une-voiture-20f9fb.m4a) | 자동차 |
+> | [[chien\|un(e) chien(ne)]] [🔊](Media/un-chien-81a9d0.m4a) | 개 |
+> | [[chat\|un chat]] [🔊](Media/un-chat-d5f1e5.m4a) | 고양이 · *cat* |
+> | [[orange]] [🔊](Media/orange-fe01d6.m4a) | 주황색의 · *orange* |
+> | [[cellulaire\|un cellulaire]] [🔊](Media/un-cellulaire-cbbe76.m4a) | 휴대전화 |
+> | [[guitare\|une guitare]] [🔊](Media/une-guitare-4a8b4b.m4a) | 기타 (악기) · *guitar* |
+> | [[chapeau\|un chapeau]] [🔊](Media/un-chapeau-5f07dc.m4a) | 모자 |
 
 ## 문법
 

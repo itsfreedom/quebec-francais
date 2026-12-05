@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["une oreille"]
 ---
-une oreille [🔊 ynɔʁɛj](Media/une-oreille-2ad353.m4a) · les oreilles [🔊 lez‿ɔʁɛj](Media/les-oreilles-525554.m4a)
+une oreille [🔊](Media/une-oreille-2ad353.m4a) · les oreilles [🔊](Media/les-oreilles-525554.m4a)
 
 **une oreille** · *명사 · 여성*
 

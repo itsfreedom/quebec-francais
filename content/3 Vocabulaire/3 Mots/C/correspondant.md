@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kɔʁɛspɔ̃dɑ̃](Media/correspondant-97e40f.m4a)
-
-**correspondant** · *형용사 · 남성* · 여성형 **correspondante**
+**correspondant** [🔊](Media/correspondant-97e40f.m4a) · *형용사 · 남성* · 여성형 **correspondante**
 
 ## 뜻
 1. 알맞은, 해당하는

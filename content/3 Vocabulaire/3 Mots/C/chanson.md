@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["une chanson"]
 ---
-une chanson [🔊 yn ʃɑ̃sɔ̃](Media/une-chanson-e1a095.m4a) · les chansons [🔊 le ʃɑ̃sɔ̃](Media/les-chansons-0a0a67.m4a)
+une chanson [🔊](Media/une-chanson-e1a095.m4a) · les chansons [🔊](Media/les-chansons-0a0a67.m4a)
 
 **une chanson** · *명사 · 여성*
 

@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kɔ̃te](Media/compter-873545.m4a)
-
-**compter** · *동사*
+**compter** [🔊](Media/compter-873545.m4a) · *동사*
 
 ## 뜻
 1. 세다

@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 liʁ](Media/lire-62db9e.m4a)
-
-**lire** · *동사*
+**lire** [🔊](Media/lire-62db9e.m4a) · *동사*
 
 ## 뜻
 1. 읽다
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| lisez | [🔊 lize](Media/lisez-113019.m4a) | 읽으세요 |
+| 형태 | 뜻 |
+| --- | --- |
+| lisez [🔊](Media/lisez-113019.m4a) | 읽으세요 |
 
 ## 예문
 - **Lisez le texte.** — 글을 읽으세요.

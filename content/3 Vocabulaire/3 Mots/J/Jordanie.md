@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["jordanie", "la Jordanie"]
 ---
-[🔊 la ʒɔʁdani](Media/la-jordanie-4174f4.m4a)
-
-**la Jordanie** · *명사 · 여성*
+**la Jordanie** [🔊](Media/la-jordanie-4174f4.m4a) · *명사 · 여성*
 
 ## 뜻
 1. 요르단

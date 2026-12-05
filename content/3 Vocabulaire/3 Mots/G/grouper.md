@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɡʁupe](Media/grouper-cd5a71.m4a)
-
-**grouper** · *동사*
+**grouper** [🔊](Media/grouper-cd5a71.m4a) · *동사*
 
 ## 뜻
 1. 묶다

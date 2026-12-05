@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["le sommeil"]
 ---
-un sommeil [🔊 œ̃ sɔmɛj](Media/un-sommeil-0b5eff.m4a) · les sommeils [🔊 le sɔmɛj](Media/les-sommeils-cf1f3e.m4a)
+un sommeil [🔊](Media/un-sommeil-0b5eff.m4a) · les sommeils [🔊](Media/les-sommeils-cf1f3e.m4a)
 
 **le sommeil** · *명사 · 남성*
 

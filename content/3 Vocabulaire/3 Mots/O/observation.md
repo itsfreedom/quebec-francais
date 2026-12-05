@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["une observation"]
 ---
-une observation [🔊 ynɔpsɛʁvasjɔ̃](Media/une-observation-ac6c55.m4a) · les observations [🔊 lez‿ɔpsɛʁvasjɔ̃](Media/les-observations-61e561.m4a)
+une observation [🔊](Media/une-observation-ac6c55.m4a) · les observations [🔊](Media/les-observations-61e561.m4a)
 
 **une observation** · *명사 · 여성*
 

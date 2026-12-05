@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 sɛz](Media/seize-859446.m4a)
-
-**seize** · *숫자*
+**seize** [🔊](Media/seize-859446.m4a) · *숫자*
 
 ## 뜻
 1. 16

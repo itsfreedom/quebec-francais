@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["un fumoir"]
 ---
-un fumoir [🔊 œ̃ fymwaʁ](Media/un-fumoir-bfcf00.m4a) · les fumoirs [🔊 le fymwaʁ](Media/les-fumoirs-c4e416.m4a)
+un fumoir [🔊](Media/un-fumoir-bfcf00.m4a) · les fumoirs [🔊](Media/les-fumoirs-c4e416.m4a)
 
 **un fumoir** · *명사 · 남성*
 

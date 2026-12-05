@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 suliɲe](Media/souligner-0fb377.m4a)
-
-**souligner** · *동사*
+**souligner** [🔊](Media/souligner-0fb377.m4a) · *동사*
 
 ## 뜻
 1. 밑줄 긋다

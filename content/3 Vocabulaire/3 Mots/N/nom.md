@@ -33,7 +33,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le nom"]
 ---
-un nom [🔊 œ̃ nɔ̃](Media/un-nom-3fe218.m4a) · les noms [🔊 le nɔ̃](Media/les-noms-4428cb.m4a)
+un nom [🔊](Media/un-nom-3fe218.m4a) · les noms [🔊](Media/les-noms-4428cb.m4a)
 
 **le nom** · *명사 · 남성*
 

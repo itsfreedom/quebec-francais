@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 sœlmɑ̃](Media/seulement-946f82.m4a)
-
-**seulement** · *부사*
+**seulement** [🔊](Media/seulement-946f82.m4a) · *부사*
 
 ## 뜻
 1. ~만, 오직

@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 vɛʁ](Media/vers-3bae61.m4a)
-
-**vers** · *전치사*
+**vers** [🔊](Media/vers-3bae61.m4a) · *전치사*
 
 ## 뜻
 1. ~ 쪽으로, ~에게

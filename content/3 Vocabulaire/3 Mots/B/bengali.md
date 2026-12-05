@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le bengali"]
 ---
-[🔊 lə bɛ̃ɡali](Media/le-bengali-e0de4e.m4a)
-
-**le bengali** · *명사 · 남성*
+**le bengali** [🔊](Media/le-bengali-e0de4e.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 벵골어

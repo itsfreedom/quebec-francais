@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la rue"]
 ---
-une rue [🔊 yn ʁy](Media/une-rue-ae1aaa.m4a) · les rues [🔊 le ʁy](Media/les-rues-9c652e.m4a)
+une rue [🔊](Media/une-rue-ae1aaa.m4a) · les rues [🔊](Media/les-rues-9c652e.m4a)
 
 **la rue** · *명사 · 여성*
 

@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["une phrase"]
 ---
-une phrase [🔊 yn fʁaz](Media/une-phrase-0f9a1c.m4a) · les phrases [🔊 le fʁaz](Media/les-phrases-e6afbb.m4a)
+une phrase [🔊](Media/une-phrase-0f9a1c.m4a) · les phrases [🔊](Media/les-phrases-e6afbb.m4a)
 
 **une phrase** · *명사 · 여성*
 

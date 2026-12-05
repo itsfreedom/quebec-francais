@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le persan"]
 ---
-[🔊 lə pɛʁsɑ̃](Media/le-persan-36be45.m4a)
-
-**le persan** · *명사 · 남성*
+**le persan** [🔊](Media/le-persan-36be45.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 페르시아어 (이란어)

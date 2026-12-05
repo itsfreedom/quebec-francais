@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le sport"]
 ---
-[🔊 lə spɔʁ](Media/le-sport-c199f5.m4a)
-
-**le sport** · *명사 · 남성*
+**le sport** [🔊](Media/le-sport-c199f5.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 운동

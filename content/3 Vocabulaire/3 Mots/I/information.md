@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["une information"]
 ---
-une information [🔊 ynɛ̃fɔʁmasjɔ̃](Media/une-information-a67188.m4a) · les informations [🔊 lez‿ɛ̃fɔʁmasjɔ̃](Media/les-informations-178906.m4a)
+une information [🔊](Media/une-information-a67188.m4a) · les informations [🔊](Media/les-informations-178906.m4a)
 
 **une information** · *명사 · 여성*
 

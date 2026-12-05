@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["francais"]
 ---
-[🔊 fʁɑ̃sɛ](Media/francais-616e89.m4a)
-
-**français** · *형용사 · 남성* · 여성형 **française**
+**français** [🔊](Media/francais-616e89.m4a) · *형용사 · 남성* · 여성형 **française**
 
 ## 뜻
 1. 프랑스어

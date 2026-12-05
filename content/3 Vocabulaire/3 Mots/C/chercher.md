@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʃɛʁʃe](Media/chercher-afbe97.m4a)
-
-**chercher** · *동사*
+**chercher** [🔊](Media/chercher-afbe97.m4a) · *동사*
 
 ## 뜻
 1. 찾다

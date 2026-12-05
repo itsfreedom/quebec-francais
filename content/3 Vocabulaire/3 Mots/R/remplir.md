@@ -33,9 +33,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʁɑ̃pliʁ](Media/remplir-8235c8.m4a)
-
-**remplir** · *동사*
+**remplir** [🔊](Media/remplir-8235c8.m4a) · *동사*
 
 ## 뜻
 1. 채우다
@@ -45,9 +43,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| remplissez | [🔊 ʁɑ̃plise](Media/remplissez-ee908d.m4a) | 작성하세요 |
+| 형태 | 뜻 |
+| --- | --- |
+| remplissez [🔊](Media/remplissez-ee908d.m4a) | 작성하세요 |
 
 ## 예문
 - **Remplissez le formulaire.** — 신청서를 작성하세요.

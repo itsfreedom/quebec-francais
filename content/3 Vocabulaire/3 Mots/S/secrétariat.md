@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["secretariat", "le secrétariat"]
 ---
-[🔊 lə səkʁetaʁja](Media/le-secretariat-186062.m4a)
-
-**le secrétariat** · *명사 · 남성*
+**le secrétariat** [🔊](Media/le-secretariat-186062.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 사무실 (학교 · 기관)

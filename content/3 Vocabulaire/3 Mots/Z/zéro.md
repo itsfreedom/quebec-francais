@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["zero"]
 ---
-[🔊 zeʁo](Media/zero-9b9a02.m4a)
-
-**zéro** · *숫자*
+**zéro** [🔊](Media/zero-9b9a02.m4a) · *숫자*
 
 ## 뜻
 1. 0

@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 pʁəmje](Media/premier-7168f8.m4a)
-
-**premier** · *형용사 · 남성* · 여성형 **première**
+**premier** [🔊](Media/premier-7168f8.m4a) · *형용사 · 남성* · 여성형 **première**
 
 ## 뜻
 1. 첫 번째의
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| première | [🔊 pʁəmjɛʁ](Media/premiere-818bbb.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| première [🔊](Media/premiere-818bbb.m4a) | 여성형 |
 
 ## 예문
 - **La première invitée s'appelle Sophie.** — 첫 번째 손님 이름은 소피예요.

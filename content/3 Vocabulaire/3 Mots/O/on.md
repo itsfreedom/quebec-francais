@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɔ̃](Media/on-ed2b5c.m4a)
-
-**on** · *대명사*
+**on** [🔊](Media/on-ed2b5c.m4a) · *대명사*
 
 ## 뜻
 1. 우리는 (말할 때)

@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["vietnam", "le Vietnam"]
 ---
-[🔊 lə vjɛtnam](Media/le-vietnam-fa8753.m4a)
-
-**le Vietnam** · *명사 · 남성*
+**le Vietnam** [🔊](Media/le-vietnam-fa8753.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 베트남

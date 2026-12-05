@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'aide"]
 ---
-[🔊 lɛd](Media/l-aide-a2c282.m4a)
-
-**l'aide** · *명사 · 여성*
+**l'aide** [🔊](Media/l-aide-a2c282.m4a) · *명사 · 여성*
 
 ## 뜻
 1. 도움

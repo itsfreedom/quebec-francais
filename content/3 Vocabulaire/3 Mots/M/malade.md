@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 malad](Media/malade-72f0ec.m4a)
-
-**malade** · *형용사 · 남녀 공통*
+**malade** [🔊](Media/malade-72f0ec.m4a) · *형용사 · 남녀 공통*
 
 ## 뜻
 1. 아픈

@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 sɔmaljɛ̃](Media/somalien-ba9630.m4a)
-
-**somalien** · *형용사 · 남성* · 여성형 **somalienne**
+**somalien** [🔊](Media/somalien-ba9630.m4a) · *형용사 · 남성* · 여성형 **somalienne**
 
 ## 뜻
 1. 소말리아 사람
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| somalienne | [🔊 sɔmaljɛn](Media/somalienne-b4277f.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| somalienne [🔊](Media/somalienne-b4277f.m4a) | 여성형 |
 
 ## 예문
 - **Elle est somalienne.** — 그녀는 소말리아 사람이에요.

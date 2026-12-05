@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["une bulle"]
 ---
-une bulle [🔊 yn byl](Media/une-bulle-79d329.m4a) · les bulles [🔊 le byl](Media/les-bulles-152d84.m4a)
+une bulle [🔊](Media/une-bulle-79d329.m4a) · les bulles [🔊](Media/les-bulles-152d84.m4a)
 
 **une bulle** · *명사 · 여성*
 

@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["sil-te-plait"]
 ---
-[🔊 sil tə plɛ](Media/s-il-te-plait-e7699a.m4a)
-
-**s'il te plaît** · *감탄사*
+**s'il te plaît** [🔊](Media/s-il-te-plait-e7699a.m4a) · *감탄사*
 
 ## 뜻
 1. 부탁해 (tu에게)

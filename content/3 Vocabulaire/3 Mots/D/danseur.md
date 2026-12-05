@@ -31,7 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le danseur"]
 ---
-un danseur [🔊 œ̃ dɑ̃sœʁ](Media/un-danseur-c79421.m4a) · les danseurs [🔊 le dɑ̃sœʁ](Media/les-danseurs-ff982f.m4a)
+un danseur [🔊](Media/un-danseur-c79421.m4a) · les danseurs [🔊](Media/les-danseurs-ff982f.m4a)
 
 **le danseur** · *명사 · 남성* · 여성형 **danseuse**
 
@@ -42,15 +42,15 @@ un danseur [🔊 œ̃ dɑ̃sœʁ](Media/un-danseur-c79421.m4a) · les danseurs [
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| danseuse | [🔊 dɑ̃søz](Media/danseuse-c8497b.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| danseuse [🔊](Media/danseuse-c8497b.m4a) | 여성형 |
 
 ## 예문
 - **Elle est danseuse.** — 그녀는 무용수예요.
 
 ## 발음 · 쓰임
-남성 → 여성: -eur [œʁ] → **-euse** [øz]
+남성 → 여성: -eur → **-euse**
 
 ---
 📂 주제: [[19 Professions|Professions]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

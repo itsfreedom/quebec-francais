@@ -13,8 +13,6 @@ tags: [francisation, cours]
 - 달 앞에는 en: en novembre (= au mois de novembre).
 - le lundi = 월요일마다, lundi = 이번 월요일.
 
-📎 **수업 자료**: [[20261130_Jours-mois-date.pdf|📄 Jours-mois-date.pdf]] · [[20261118_digne_dattention_1_p8-12.pdf|📄 digne_dattention_1_p8-12.pdf]] · [[20261120_FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf|📄 FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf]]
-
 ## 연습
 
 ### 📝 Les jours, les mois et la date · 날짜 말하기 (프린트)
@@ -141,72 +139,72 @@ tags: [francisation, cours]
 ## 단어 (44)
 
 > [!example]- 요일 (7)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[lundi\|le lundi]] | [🔊 lə lœ̃di](Media/le-lundi-7499e0.m4a) | 월요일 |
-> | [[mardi\|le mardi]] | [🔊 lə maʁdi](Media/le-mardi-71608d.m4a) | 화요일 |
-> | [[mercredi\|le mercredi]] | [🔊 lə mɛʁkʁədi](Media/le-mercredi-22b9ba.m4a) | 수요일 |
-> | [[jeudi\|le jeudi]] | [🔊 lə ʒødi](Media/le-jeudi-602d7a.m4a) | 목요일 |
-> | [[vendredi\|le vendredi]] | [🔊 lə vɑ̃dʁədi](Media/le-vendredi-a8ed86.m4a) | 금요일 |
-> | [[samedi\|le samedi]] | [🔊 lə samdi](Media/le-samedi-d88e59.m4a) | 토요일 |
-> | [[dimanche\|le dimanche]] | [🔊 lə dimɑ̃ʃ](Media/le-dimanche-699482.m4a) | 일요일 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[lundi\|le lundi]] [🔊](Media/le-lundi-7499e0.m4a) | 월요일 |
+> | [[mardi\|le mardi]] [🔊](Media/le-mardi-71608d.m4a) | 화요일 |
+> | [[mercredi\|le mercredi]] [🔊](Media/le-mercredi-22b9ba.m4a) | 수요일 |
+> | [[jeudi\|le jeudi]] [🔊](Media/le-jeudi-602d7a.m4a) | 목요일 |
+> | [[vendredi\|le vendredi]] [🔊](Media/le-vendredi-a8ed86.m4a) | 금요일 |
+> | [[samedi\|le samedi]] [🔊](Media/le-samedi-d88e59.m4a) | 토요일 |
+> | [[dimanche\|le dimanche]] [🔊](Media/le-dimanche-699482.m4a) | 일요일 |
 
 > [!example]- 달 (12)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[janvier]] | [🔊 ʒɑ̃vje](Media/janvier-76951e.m4a) | 1월 · *January* |
-> | [[février]] | [🔊 fevʁije](Media/fevrier-c83e04.m4a) | 2월 · *February* |
-> | [[mars]] | [🔊 maʁs](Media/mars-68834f.m4a) | 3월 · *March* |
-> | [[avril]] | [🔊 avʁil](Media/avril-c7e55c.m4a) | 4월 · *April* |
-> | [[mai]] | [🔊 mɛ](Media/mai-2b2858.m4a) | 5월 · *May* |
-> | [[juin]] | [🔊 ʒɥɛ̃](Media/juin-2bc13d.m4a) | 6월 · *June* |
-> | [[juillet]] | [🔊 ʒɥijɛ](Media/juillet-40df84.m4a) | 7월 · *July* |
-> | [[août]] | [🔊 u](Media/aout-3daa4c.m4a) | 8월 · *August* |
-> | [[septembre]] | [🔊 sɛptɑ̃bʁ](Media/septembre-b18a3a.m4a) | 9월 · *September* |
-> | [[octobre]] | [🔊 ɔktɔbʁ](Media/octobre-e13b12.m4a) | 10월 · *October* |
-> | [[novembre]] | [🔊 nɔvɑ̃bʁ](Media/novembre-732cad.m4a) | 11월 · *November* |
-> | [[décembre]] | [🔊 desɑ̃bʁ](Media/decembre-6a671d.m4a) | 12월 · *December* |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[janvier]] [🔊](Media/janvier-76951e.m4a) | 1월 · *January* |
+> | [[février]] [🔊](Media/fevrier-c83e04.m4a) | 2월 · *February* |
+> | [[mars]] [🔊](Media/mars-68834f.m4a) | 3월 · *March* |
+> | [[avril]] [🔊](Media/avril-c7e55c.m4a) | 4월 · *April* |
+> | [[mai]] [🔊](Media/mai-2b2858.m4a) | 5월 · *May* |
+> | [[juin]] [🔊](Media/juin-2bc13d.m4a) | 6월 · *June* |
+> | [[juillet]] [🔊](Media/juillet-40df84.m4a) | 7월 · *July* |
+> | [[août]] [🔊](Media/aout-3daa4c.m4a) | 8월 · *August* |
+> | [[septembre]] [🔊](Media/septembre-b18a3a.m4a) | 9월 · *September* |
+> | [[octobre]] [🔊](Media/octobre-e13b12.m4a) | 10월 · *October* |
+> | [[novembre]] [🔊](Media/novembre-732cad.m4a) | 11월 · *November* |
+> | [[décembre]] [🔊](Media/decembre-6a671d.m4a) | 12월 · *December* |
 
 > [!example]- 명사 (14)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[aide\|l'aide]] (f.) | [🔊 lɛd](Media/l-aide-a2c282.m4a) | 도움 |
-> | [[flèche\|une flèche]] | [🔊 yn flɛʃ](Media/une-fleche-d866e0.m4a) | 화살표 |
-> | [[mot\|un mot]] | [🔊 œ̃ mo](Media/un-mot-2a774c.m4a) | 단어, 낱말 |
-> | [[jour\|un jour]] | [🔊 œ̃ ʒuʁ](Media/un-jour-e950cd.m4a) | 날, 일 |
-> | [[mois\|un mois]] | [🔊 œ̃ mwa](Media/un-mois-8376b3.m4a) | 달, 월 |
-> | [[année\|une année]] | [🔊 ynane](Media/une-annee-71d4e9.m4a) | 해, 년 |
-> | [[enfant\|un/une enfant]] | [🔊 œ̃n‿ɑ̃fɑ̃](Media/un-enfant-11181b.m4a) | 아이, 자녀 |
-> | [[parent\|un parent]] | [🔊 œ̃ paʁɑ̃](Media/un-parent-bbeafc.m4a) | 부모 (한 사람) · *parent* |
-> | [[frère\|un frère]] | [🔊 œ̃ fʁɛʁ](Media/un-frere-619283.m4a) | 형제 (형·오빠·남동생) |
-> | [[date\|une date]] | [🔊 yn dat](Media/une-date-ff5be7.m4a) | 날짜 · *date* |
-> | [[naissance\|la naissance]] | [🔊 la nɛsɑ̃s](Media/la-naissance-8493f9.m4a) | 출생, 탄생 |
-> | [[sœur\|une sœur]] | [🔊 yn sœʁ](Media/une-sur-f8bb08.m4a) | 자매 (언니·누나·여동생) |
-> | [[anniversaire\|un anniversaire]] | [🔊 œ̃n‿anivɛʁsɛʁ](Media/un-anniversaire-c4f428.m4a) | 생일 |
-> | [[semaine\|une semaine]] | [🔊 yn səmɛn](Media/une-semaine-c5f117.m4a) | 주, 일주일 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[aide\|l'aide]] (f.) [🔊](Media/l-aide-a2c282.m4a) | 도움 |
+> | [[flèche\|une flèche]] [🔊](Media/une-fleche-d866e0.m4a) | 화살표 |
+> | [[mot\|un mot]] [🔊](Media/un-mot-2a774c.m4a) | 단어, 낱말 |
+> | [[jour\|un jour]] [🔊](Media/un-jour-e950cd.m4a) | 날, 일 |
+> | [[mois\|un mois]] [🔊](Media/un-mois-8376b3.m4a) | 달, 월 |
+> | [[année\|une année]] [🔊](Media/une-annee-71d4e9.m4a) | 해, 년 |
+> | [[enfant\|un/une enfant]] [🔊](Media/un-enfant-11181b.m4a) | 아이, 자녀 |
+> | [[parent\|un parent]] [🔊](Media/un-parent-bbeafc.m4a) | 부모 (한 사람) · *parent* |
+> | [[frère\|un frère]] [🔊](Media/un-frere-619283.m4a) | 형제 (형·오빠·남동생) |
+> | [[date\|une date]] [🔊](Media/une-date-ff5be7.m4a) | 날짜 · *date* |
+> | [[naissance\|la naissance]] [🔊](Media/la-naissance-8493f9.m4a) | 출생, 탄생 |
+> | [[sœur\|une sœur]] [🔊](Media/une-sur-f8bb08.m4a) | 자매 (언니·누나·여동생) |
+> | [[anniversaire\|un anniversaire]] [🔊](Media/un-anniversaire-c4f428.m4a) | 생일 |
+> | [[semaine\|une semaine]] [🔊](Media/une-semaine-c5f117.m4a) | 주, 일주일 |
 
 > [!example]- 동사 (5)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[associer]] | [🔊 asosje](Media/associer-af8b94.m4a) | 연결하다, 짝짓다 · *associate* |
-> | [[être]] | [🔊 ɛtʁ](Media/etre-1e529d.m4a) | ~이다, 있다 |
-> | [[avoir]] | [🔊 avwaʁ](Media/avoir-f6d928.m4a) | 가지다, 있다 |
-> | [[aller]] | [🔊 ale](Media/aller-299d26.m4a) | 가다 |
-> | [[dire]] | [🔊 diʁ](Media/dire-2fca68.m4a) | 말하다 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[associer]] [🔊](Media/associer-af8b94.m4a) | 연결하다, 짝짓다 · *associate* |
+> | [[être]] [🔊](Media/etre-1e529d.m4a) | ~이다, 있다 |
+> | [[avoir]] [🔊](Media/avoir-f6d928.m4a) | 가지다, 있다 |
+> | [[aller]] [🔊](Media/aller-299d26.m4a) | 가다 |
+> | [[dire]] [🔊](Media/dire-2fca68.m4a) | 말하다 |
 
 > [!example]- 형용사 (1)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[identique]] | [🔊 idɑ̃tik](Media/identique-8bfc0d.m4a) | 똑같은 · *identical* |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[identique]] [🔊](Media/identique-8bfc0d.m4a) | 똑같은 · *identical* |
 
 > [!example]- 그 밖 (부사 · 대명사 · 전치사 …) (5)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[aujourd'hui]] | [🔊 oʒuʁdɥi](Media/aujourd-hui-874ced.m4a) | 오늘 |
-> | [[hier]] | [🔊 jɛʁ](Media/hier-240723.m4a) | 어제 |
-> | [[demain]] | [🔊 dəmɛ̃](Media/demain-2fdb30.m4a) | 내일 |
-> | [[avant-hier]] | [🔊 avɑ̃tjɛʁ](Media/avant-hier-b20963.m4a) | 그저께 |
-> | [[après-demain]] | [🔊 apʁɛdəmɛ̃](Media/apres-demain-d12610.m4a) | 모레 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[aujourd'hui]] [🔊](Media/aujourd-hui-874ced.m4a) | 오늘 |
+> | [[hier]] [🔊](Media/hier-240723.m4a) | 어제 |
+> | [[demain]] [🔊](Media/demain-2fdb30.m4a) | 내일 |
+> | [[avant-hier]] [🔊](Media/avant-hier-b20963.m4a) | 그저께 |
+> | [[après-demain]] [🔊](Media/apres-demain-d12610.m4a) | 모레 |
 
 ## 문법
 

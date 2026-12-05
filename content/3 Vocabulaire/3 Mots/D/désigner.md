@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["designer"]
 ---
-[🔊 deziɲe](Media/designer-6164db.m4a)
-
-**désigner** · *동사*
+**désigner** [🔊](Media/designer-6164db.m4a) · *동사*
 
 ## 뜻
 1. 가리키다, 뜻하다

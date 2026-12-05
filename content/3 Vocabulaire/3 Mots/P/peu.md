@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 pø](Media/peu-a9539d.m4a)
-
-**peu** · *부사*
+**peu** [🔊](Media/peu-a9539d.m4a) · *부사*
 
 ## 뜻
 1. 조금, 별로

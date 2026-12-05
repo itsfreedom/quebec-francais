@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 malɡaʃ](Media/malgache-59d886.m4a)
-
-**malgache** · *형용사 · 남녀 공통*
+**malgache** [🔊](Media/malgache-59d886.m4a) · *형용사 · 남녀 공통*
 
 ## 뜻
 1. 마다가스카르 사람

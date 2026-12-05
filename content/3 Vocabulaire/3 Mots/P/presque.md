@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 pʁɛsk](Media/presque-5c8b40.m4a)
-
-**presque** · *부사*
+**presque** [🔊](Media/presque-5c8b40.m4a) · *부사*
 
 ## 뜻
 1. 거의

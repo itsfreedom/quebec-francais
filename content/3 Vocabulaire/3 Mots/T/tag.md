@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["le tag"]
 ---
-un tag [🔊 œ̃ taɡ](Media/un-tag-8cf608.m4a) · les tags [🔊 le taɡ](Media/les-tags-85ddce.m4a)
+un tag [🔊](Media/un-tag-8cf608.m4a) · les tags [🔊](Media/les-tags-85ddce.m4a)
 
 **le tag** · *명사 · 남성*
 

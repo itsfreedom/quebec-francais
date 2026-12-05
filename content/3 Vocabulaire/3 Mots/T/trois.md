@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 tʁwa](Media/trois-df8091.m4a)
-
-**trois** · *숫자*
+**trois** [🔊](Media/trois-df8091.m4a) · *숫자*
 
 ## 뜻
 1. 3

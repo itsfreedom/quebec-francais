@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 savwaʁ](Media/savoir-68cdd2.m4a)
-
-**savoir** · *동사*
+**savoir** [🔊](Media/savoir-68cdd2.m4a) · *동사*
 
 ## 뜻
 1. 알다
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| je sais | [🔊 ʒə sɛ](Media/je-sais-f248ea.m4a) | 나는 안다 |
+| 형태 | 뜻 |
+| --- | --- |
+| je sais [🔊](Media/je-sais-f248ea.m4a) | 나는 안다 |
 
 ## 예문
 - **Je ne sais pas.** — 모르겠어요.

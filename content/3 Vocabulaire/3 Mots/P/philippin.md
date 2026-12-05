@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 filipɛ̃](Media/philippin-5839bf.m4a)
-
-**philippin** · *형용사 · 남성* · 여성형 **philippine**
+**philippin** [🔊](Media/philippin-5839bf.m4a) · *형용사 · 남성* · 여성형 **philippine**
 
 ## 뜻
 1. 필리핀 사람
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| philippine | [🔊 filipin](Media/philippine-9ab9d8.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| philippine [🔊](Media/philippine-9ab9d8.m4a) | 여성형 |
 
 ## 예문
 - **Elle est philippine.** — 그녀는 필리핀 사람이에요.

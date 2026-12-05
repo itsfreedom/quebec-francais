@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kɔʁɛktəmɑ̃](Media/correctement-5f7b97.m4a)
-
-**correctement** · *부사*
+**correctement** [🔊](Media/correctement-5f7b97.m4a) · *부사*
 
 ## 뜻
 1. 바르게

@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɑ̃vwaje](Media/envoyer-ce0b7d.m4a)
-
-**envoyer** · *동사*
+**envoyer** [🔊](Media/envoyer-ce0b7d.m4a) · *동사*
 
 ## 뜻
 1. 보내다
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| envoyez | [🔊 ɑ̃vwaje](Media/envoyez-43d373.m4a) | 보내세요 |
+| 형태 | 뜻 |
+| --- | --- |
+| envoyez [🔊](Media/envoyez-43d373.m4a) | 보내세요 |
 
 ## 예문
 - **Envoyez le document à votre professeur.** — 선생님께 자료를 보내세요.

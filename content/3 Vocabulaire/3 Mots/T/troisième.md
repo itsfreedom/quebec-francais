@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["troisieme"]
 ---
-[🔊 tʁwazjɛm](Media/troisieme-659349.m4a)
-
-**troisième** · *형용사 · 남녀 공통*
+**troisième** [🔊](Media/troisieme-659349.m4a) · *형용사 · 남녀 공통*
 
 ## 뜻
 1. 세 번째의
@@ -40,7 +38,7 @@ aliases: ["troisieme"]
 - **Voici la troisième invitée.** — 세 번째 손님이에요.
 
 ## 발음 · 쓰임
-trois → troisième (s = [z])
+trois → troisième
 
 ---
 📂 주제: [[05 Nombres|Nombres]] · 🔤 [[3 Vocabulaire/3 Mots/index#T|사전 T]]

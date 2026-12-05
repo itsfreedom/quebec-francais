@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la famille"]
 ---
-une famille [🔊 yn famij](Media/une-famille-3fadf8.m4a) · les familles [🔊 le famij](Media/les-familles-fc1f1c.m4a)
+une famille [🔊](Media/une-famille-3fadf8.m4a) · les familles [🔊](Media/les-familles-fc1f1c.m4a)
 
 **la famille** · *명사 · 여성*
 
@@ -43,7 +43,7 @@ une famille [🔊 yn famij](Media/une-famille-3fadf8.m4a) · les familles [🔊 
 - **Mon nom de famille s'écrit K-I-M.** — 내 성은 K-I-M으로 써요.
 
 ## 발음 · 쓰임
-ille = [ij] ([[03 Voyelles composées|Voyelles composées]])
+ille ([[03 Voyelles composées|Voyelles composées]])
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#F|사전 F]]

@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɑ̃ʁəʒistʁe](Media/enregistrer-2aa6f9.m4a)
-
-**enregistrer** · *동사*
+**enregistrer** [🔊](Media/enregistrer-2aa6f9.m4a) · *동사*
 
 ## 뜻
 1. 녹음하다
@@ -43,9 +41,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| enregistrez | [🔊 ɑ̃ʁəʒistʁe](Media/enregistrez-cc4312.m4a) | 녹음하세요 |
+| 형태 | 뜻 |
+| --- | --- |
+| enregistrez [🔊](Media/enregistrez-cc4312.m4a) | 녹음하세요 |
 
 ## 예문
 - **Enregistrez votre voix.** — 목소리를 녹음하세요.

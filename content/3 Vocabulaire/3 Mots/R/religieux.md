@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʁəliʒjø](Media/religieux-67215f.m4a)
-
-**religieux** · *형용사 · 남성* · 여성형 **religieuse**
+**religieux** [🔊](Media/religieux-67215f.m4a) · *형용사 · 남성* · 여성형 **religieuse**
 
 ## 뜻
 1. 종교의, 종교적인

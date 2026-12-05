@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le bout"]
 ---
-un bout [🔊 œ̃ bu](Media/un-bout-3e63e8.m4a) · les bouts [🔊 le bu](Media/les-bouts-6f252d.m4a)
+un bout [🔊](Media/un-bout-3e63e8.m4a) · les bouts [🔊](Media/les-bouts-6f252d.m4a)
 
 **le bout** · *명사 · 남성*
 

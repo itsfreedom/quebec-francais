@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɡʁɑ̃](Media/grand-662f00.m4a)
-
-**grand** · *형용사 · 남성* · 여성형 **grande**
+**grand** [🔊](Media/grand-662f00.m4a) · *형용사 · 남성* · 여성형 **grande**
 
 ## 뜻
 1. 큰, (키가) 큰 (Quand je serai grande: 내가 크면)

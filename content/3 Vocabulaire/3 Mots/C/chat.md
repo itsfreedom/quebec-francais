@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["un chat"]
 ---
-un chat [🔊 œ̃ ʃa](Media/un-chat-d5f1e5.m4a) · les chats [🔊 le ʃa](Media/les-chats-901032.m4a)
+un chat [🔊](Media/un-chat-d5f1e5.m4a) · les chats [🔊](Media/les-chats-901032.m4a)
 
 **un chat** · *명사 · 남성*
 

@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["frequent"]
 ---
-[🔊 fʁekɑ̃](Media/frequent-fcbc4b.m4a)
-
-**fréquent** · *형용사 · 남성* · 여성형 **fréquente**
+**fréquent** [🔊](Media/frequent-fcbc4b.m4a) · *형용사 · 남성* · 여성형 **fréquente**
 
 ## 뜻
 1. 자주 있는

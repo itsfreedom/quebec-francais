@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 dəmi](Media/demi-a64c9e.m4a)
-
-**demi** · *형용사 · 남성* · 여성형 **demie**
+**demi** [🔊](Media/demi-a64c9e.m4a) · *형용사 · 남성* · 여성형 **demie**
 
 ## 뜻
 1. 반 (quatre ans et demi: 4살 반)

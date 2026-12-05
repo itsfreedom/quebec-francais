@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 dɔʁmiʁ](Media/dormir-bb3a21.m4a)
-
-**dormir** · *동사*
+**dormir** [🔊](Media/dormir-bb3a21.m4a) · *동사*
 
 ## 뜻
 1. 자다
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| il dort | [🔊 il dɔʁ](Media/il-dort-1258f0.m4a) | 그가 자다 |
+| 형태 | 뜻 |
+| --- | --- |
+| il dort [🔊](Media/il-dort-1258f0.m4a) | 그가 자다 |
 
 ## 예문
 - **Il dort bien.** — 그는 잘 자요.

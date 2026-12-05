@@ -13,8 +13,6 @@ tags: [francisation, cours, explication]
 - **[AVOIR](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avoir-f6d928> "가지다, 있다") = [ce](<3 Vocabulaire/3 Mots/C/ce.md#snd-ce-9b5394> "이것, 그것") [que](<3 Vocabulaire/3 Mots/Q/que.md#snd-que-8cfbcf> "~라는 것, 무엇") [l'](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (모음 앞 정관사 le · la)")[on](<3 Vocabulaire/3 Mots/O/on.md#snd-on-ed2b5c> "우리는 (말할 때), 사람들은") [a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다")** [🔊](Media/avoir-ce-que-l-on-a-ccf71a.m4a): 소유 · 나이 · 필요 · 자주 쓰는 표현
 - 영어 to be ↔ 불어 [avoir](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avoir-f6d928> "가지다, 있다"): **[J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [faim](<3 Vocabulaire/3 Mots/F/faim.md#snd-faim-23b2dd> "배고픔").** [🔊](Media/j-ai-faim-0b3d1e.m4a) · **[Elle](<3 Vocabulaire/3 Mots/E/elle.md#snd-elle-1aec34> "그녀는") [a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다") 40 [ans](<3 Vocabulaire/3 Mots/A/an.md#snd-ans-1298cb> "un an · 해, 살 (나이)").** [🔊](Media/elle-a-40-ans-94058c.m4a)
 
-📎 **수업 자료**: 📄 Être et avoir (프린트) · 테마: [[Cours/Thèmes/11 Être et avoir|11 · Être et avoir]] · [[Cours/Thèmes/04 Identité|04 · Identité]]
-
 ## ÊTRE et AVOIR : la base de toute la grammaire française
 
 [En](<3 Vocabulaire/3 Mots/E/en.md#snd-en-9cfefe> "~에(서), ~로 (언어 · 달)") [français](<3 Vocabulaire/3 Mots/F/français.md#snd-francais-616e89> "프랑스어, 프랑스의"), [être](<3 Vocabulaire/3 Mots/E/être.md#snd-etre-1e529d> "~이다, 있다") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [avoir](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avoir-f6d928> "가지다, 있다") [sont](<3 Vocabulaire/3 Mots/E/être.md#snd-sont-2a9d03> "être · ~이다, 있다") [les](<3 Vocabulaire/3 Mots/L/les.md#snd-les-3f816a> "그 (복수 정관사)") [deux](<3 Vocabulaire/3 Mots/D/deux.md#snd-deux-f83815> "2") [verbes](<3 Vocabulaire/3 Mots/V/verbe.md#snd-un-verbe-42f642> "un verbe · 동사") [les](<3 Vocabulaire/3 Mots/L/les.md#snd-les-3f816a> "그 (복수 정관사)") [plus](<3 Vocabulaire/3 Mots/P/plus.md#snd-plus-d7d18c> "(ne … plus) 더 이상 ~않다") [importants](<3 Vocabulaire/3 Mots/I/important.md#snd-important-48818f> "important(e) · 중요한"). [Ils](<3 Vocabulaire/3 Mots/I/ils.md#snd-ils-f86d49> "그들은") [servent](<3 Vocabulaire/3 Mots/S/servir.md#snd-servir-629fe6> "servir · 쓰이다, 도움이 되다 (servir à ~하는 데 쓰이다), (음식을) 내다") : [🔊](Media/en-francais-etre-et-avoir-sont-les-deux--26fb68.m4a)
@@ -129,14 +127,14 @@ tags: [francisation, cours, explication]
 
 ## 4. La conjugaison au présent
 
-| ÊTRE | | 🔊 | AVOIR | | 🔊 |
-|---|---|---|---|---|---|
-| [je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") | **[suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다")** | [🔊](Media/je-suis-950155.m4a) | [j'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는") | **[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다")** | [🔊](Media/j-ai-552d0b.m4a) |
-| [tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") | **[es](<3 Vocabulaire/3 Mots/E/être.md#snd-es-12470f> "être · ~이다, 있다")** | [🔊](Media/tu-es-e64875.m4a) | [tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") | **[as](<3 Vocabulaire/3 Mots/A/avoir.md#snd-as-f970e2> "avoir · 가지다, 있다")** | [🔊](Media/tu-as-1e54f1.m4a) |
-| [il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") / [elle](<3 Vocabulaire/3 Mots/E/elle.md#snd-elle-1aec34> "그녀는") / [on](<3 Vocabulaire/3 Mots/O/on.md#snd-on-ed2b5c> "우리는 (말할 때), 사람들은") | **[est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다")** | [🔊](Media/il-est-429bdb.m4a) | [il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") / [elle](<3 Vocabulaire/3 Mots/E/elle.md#snd-elle-1aec34> "그녀는") / [on](<3 Vocabulaire/3 Mots/O/on.md#snd-on-ed2b5c> "우리는 (말할 때), 사람들은") | **[[avoir\|a]]** | [🔊](Media/il-a-3bc667.m4a) |
-| [nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") | **[sommes](<3 Vocabulaire/3 Mots/E/être.md#snd-sommes-ff5480> "être · ~이다, 있다")** | [🔊](Media/nous-sommes-3e4959.m4a) | [nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") | **[avons](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avons-e5aac0> "avoir · 가지다, 있다")** | [🔊](Media/nous-avons-097f11.m4a) |
-| [vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") | **[êtes](<3 Vocabulaire/3 Mots/E/être.md#snd-etes-89ffef> "être · ~이다, 있다")** | [🔊](Media/vous-etes-0d9bf3.m4a) | [vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") | **[avez](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avez-b9f28d> "avoir · 가지다, 있다")** | [🔊](Media/vous-avez-2d7f88.m4a) |
-| [ils](<3 Vocabulaire/3 Mots/I/ils.md#snd-ils-f86d49> "그들은") / [elles](<3 Vocabulaire/3 Mots/E/elles.md#snd-elles-610795> "그녀들은, 그것들은 (여성 복수)") | **[sont](<3 Vocabulaire/3 Mots/E/être.md#snd-sont-2a9d03> "être · ~이다, 있다")** | [🔊](Media/ils-sont-8e22cb.m4a) | [ils](<3 Vocabulaire/3 Mots/I/ils.md#snd-ils-f86d49> "그들은") / [elles](<3 Vocabulaire/3 Mots/E/elles.md#snd-elles-610795> "그녀들은, 그것들은 (여성 복수)") | **[ont](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ont-826371> "avoir · 가지다, 있다")** | [🔊](Media/ils-ont-e0f766.m4a) |
+| ÊTRE |  | AVOIR |  |
+| --- | --- | --- | --- |
+| [je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [🔊](Media/je-79563e.m4a) | **[suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다")** [🔊](Media/suis-3927fe.m4a) | [j'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는") [🔊](Media/je-79563e.m4a) | **[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다")** [🔊](Media/ai-4921c0.m4a) |
+| [tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") [🔊](Media/tu-b6b4ce.m4a) | **[es](<3 Vocabulaire/3 Mots/E/être.md#snd-es-12470f> "être · ~이다, 있다")** [🔊](Media/es-12470f.m4a) | [tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") [🔊](Media/tu-b6b4ce.m4a) | **[as](<3 Vocabulaire/3 Mots/A/avoir.md#snd-as-f970e2> "avoir · 가지다, 있다")** [🔊](Media/as-f970e2.m4a) |
+| [il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") / [elle](<3 Vocabulaire/3 Mots/E/elle.md#snd-elle-1aec34> "그녀는") / [on](<3 Vocabulaire/3 Mots/O/on.md#snd-on-ed2b5c> "우리는 (말할 때), 사람들은") | **[est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다")** [🔊](Media/est-1c52bd.m4a) | [il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") / [elle](<3 Vocabulaire/3 Mots/E/elle.md#snd-elle-1aec34> "그녀는") / [on](<3 Vocabulaire/3 Mots/O/on.md#snd-on-ed2b5c> "우리는 (말할 때), 사람들은") | **[[avoir\|a]]** [🔊](Media/il-a-3bc667.m4a) |
+| [nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") [🔊](Media/nous-23300e.m4a) | **[sommes](<3 Vocabulaire/3 Mots/E/être.md#snd-sommes-ff5480> "être · ~이다, 있다")** [🔊](Media/sommes-ff5480.m4a) | [nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") [🔊](Media/nous-23300e.m4a) | **[avons](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avons-e5aac0> "avoir · 가지다, 있다")** [🔊](Media/avons-e5aac0.m4a) |
+| [vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") [🔊](Media/vous-593ffa.m4a) | **[êtes](<3 Vocabulaire/3 Mots/E/être.md#snd-etes-89ffef> "être · ~이다, 있다")** [🔊](Media/etes-89ffef.m4a) | [vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") [🔊](Media/vous-593ffa.m4a) | **[avez](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avez-b9f28d> "avoir · 가지다, 있다")** [🔊](Media/avez-b9f28d.m4a) |
+| [ils](<3 Vocabulaire/3 Mots/I/ils.md#snd-ils-f86d49> "그들은") / [elles](<3 Vocabulaire/3 Mots/E/elles.md#snd-elles-610795> "그녀들은, 그것들은 (여성 복수)") | **[sont](<3 Vocabulaire/3 Mots/E/être.md#snd-sont-2a9d03> "être · ~이다, 있다")** [🔊](Media/sont-2a9d03.m4a) | [ils](<3 Vocabulaire/3 Mots/I/ils.md#snd-ils-f86d49> "그들은") / [elles](<3 Vocabulaire/3 Mots/E/elles.md#snd-elles-610795> "그녀들은, 그것들은 (여성 복수)") | **[ont](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ont-826371> "avoir · 가지다, 있다")** [🔊](Media/ont-826371.m4a) |
 
 **[Remarque](<3 Vocabulaire/3 Mots/R/remarque.md#snd-une-remarque-1a4dd1> "참고, 주의할 점") [importante](<3 Vocabulaire/3 Mots/I/important.md#snd-important-48818f> "중요한")** [🔊](Media/remarque-importante-afda8d.m4a)
 
@@ -253,12 +251,12 @@ tags: [francisation, cours, explication]
 
 ## 9. Les erreurs typiques des débutants
 
-| Incorrect | Correct | 🔊 |
-|---|---|---|
-| ~~[Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [faim](<3 Vocabulaire/3 Mots/F/faim.md#snd-faim-23b2dd> "배고픔")~~ | **[J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [faim](<3 Vocabulaire/3 Mots/F/faim.md#snd-faim-23b2dd> "배고픔")** | [🔊](Media/j-ai-faim-0b3d1e.m4a) |
-| ~~[Elle](<3 Vocabulaire/3 Mots/E/elle.md#snd-elle-1aec34> "그녀는") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") 18 [ans](<3 Vocabulaire/3 Mots/A/an.md#snd-ans-1298cb> "un an · 해, 살 (나이)")~~ | **[Elle](<3 Vocabulaire/3 Mots/E/elle.md#snd-elle-1aec34> "그녀는") [a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다") 18 [ans](<3 Vocabulaire/3 Mots/A/an.md#snd-ans-1298cb> "un an · 해, 살 (나이)")** | [🔊](Media/elle-a-18-ans-2f5063.m4a) |
-| ~~[J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [fatiguée](<3 Vocabulaire/3 Mots/F/fatigué.md#snd-fatiguee-0c139f> "피곤한")~~ | **[Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [fatiguée](<3 Vocabulaire/3 Mots/F/fatigué.md#snd-fatiguee-0c139f> "피곤한")** | [🔊](Media/je-suis-fatiguee-0c7f35.m4a) |
-| ~~[Nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") [avons](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avons-e5aac0> "avoir · 가지다, 있다") [contents](<3 Vocabulaire/3 Mots/C/content.md#snd-contents-98bf7d> "content(e) · 기쁜, 만족한")~~ | **[Nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") [sommes](<3 Vocabulaire/3 Mots/E/être.md#snd-sommes-ff5480> "être · ~이다, 있다") [contents](<3 Vocabulaire/3 Mots/C/content.md#snd-contents-98bf7d> "content(e) · 기쁜, 만족한")** | [🔊](Media/nous-sommes-contents-09fb74.m4a) |
+| Incorrect | Correct |
+| --- | --- |
+| ~~[Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [faim](<3 Vocabulaire/3 Mots/F/faim.md#snd-faim-23b2dd> "배고픔")~~ | **[J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [faim](<3 Vocabulaire/3 Mots/F/faim.md#snd-faim-23b2dd> "배고픔")** [🔊](Media/j-ai-faim-0b3d1e.m4a) |
+| ~~[Elle](<3 Vocabulaire/3 Mots/E/elle.md#snd-elle-1aec34> "그녀는") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") 18 [ans](<3 Vocabulaire/3 Mots/A/an.md#snd-ans-1298cb> "un an · 해, 살 (나이)")~~ | **[Elle](<3 Vocabulaire/3 Mots/E/elle.md#snd-elle-1aec34> "그녀는") [a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다") 18 [ans](<3 Vocabulaire/3 Mots/A/an.md#snd-ans-1298cb> "un an · 해, 살 (나이)")** [🔊](Media/elle-a-18-ans-2f5063.m4a) |
+| ~~[J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [fatiguée](<3 Vocabulaire/3 Mots/F/fatigué.md#snd-fatiguee-0c139f> "피곤한")~~ | **[Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [fatiguée](<3 Vocabulaire/3 Mots/F/fatigué.md#snd-fatiguee-0c139f> "피곤한")** [🔊](Media/je-suis-fatiguee-0c7f35.m4a) |
+| ~~[Nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") [avons](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avons-e5aac0> "avoir · 가지다, 있다") [contents](<3 Vocabulaire/3 Mots/C/content.md#snd-contents-98bf7d> "content(e) · 기쁜, 만족한")~~ | **[Nous](<3 Vocabulaire/3 Mots/N/nous.md#snd-nous-23300e> "우리는") [sommes](<3 Vocabulaire/3 Mots/E/être.md#snd-sommes-ff5480> "être · ~이다, 있다") [contents](<3 Vocabulaire/3 Mots/C/content.md#snd-contents-98bf7d> "content(e) · 기쁜, 만족한")** [🔊](Media/nous-sommes-contents-09fb74.m4a) |
 
 > [!abstract]- 번역
 > 처음 배우는 사람이 자주 하는 실수: 틀림 → 맞음
@@ -289,80 +287,80 @@ tags: [francisation, cours, explication]
 ## 단어
 
 > [!example]- 설명 단어
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[base\|une base]] | [🔊 yn baz](Media/une-base-5fdd23.m4a) | 기초, 바탕 · *base* |
-> | [[grammaire\|une grammaire]] | [🔊 yn ɡʁamɛʁ](Media/une-grammaire-39e6ec.m4a) | 문법 · *grammar* |
-> | [[verbe\|un verbe]] | [🔊 œ̃ vɛʁb](Media/un-verbe-42f642.m4a) | 동사 · *verb* |
-> | [[servir]] | [🔊 sɛʁviʁ](Media/servir-629fe6.m4a) | 쓰이다, 도움이 되다 ([servir](<3 Vocabulaire/3 Mots/S/servir.md#snd-servir-629fe6> "쓰이다, 도움이 되다 (servir à ~하는 데 쓰이다), (음식을) 내다") [à](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") ~하는 데 쓰이다), (음식을) 내다 · *serve* |
-> | [[falloir]] | [🔊 falwaʁ](Media/falloir-9fdd50.m4a) | ~해야 한다 ([il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") [faut](<3 Vocabulaire/3 Mots/F/falloir.md#snd-falloir-9fdd50> "falloir · ~해야 한다 (il faut)")) |
-> | [[exprimer]] | [🔊 ɛkspʁime](Media/exprimer-3cc794.m4a) | 나타내다, 표현하다 |
-> | [[posséder]] | [🔊 pɔsede](Media/posseder-1e87fa.m4a) | 가지다, 소유하다 · *possess* |
-> | [[trouver]] | [🔊 tʁuve](Media/trouver-2be91e.m4a) | 찾다, 발견하다 |
-> | [[important\|important(e)]] | [🔊 ɛ̃pɔʁtɑ̃](Media/important-48818f.m4a) | 중요한 · *important* |
-> | [[communiquer]] | [🔊 kɔmynike](Media/communiquer-1a8614.m4a) | 소통하다 · *communicate* |
-> | [[construire]] | [🔊 kɔ̃stʁɥiʁ](Media/construire-1295fa.m4a) | 만들다, 짓다 |
-> | [[phrase\|une phrase]] | [🔊 yn fʁaz](Media/une-phrase-0f9a1c.m4a) | 문장 |
-> | [[simple]] | [🔊 sɛ̃pl](Media/simple-8dbdda.m4a) | 간단한, 쉬운 · *simple* |
-> | [[former]] | [🔊 fɔʁme](Media/former-1259cc.m4a) | 만들다, 이루다 · *form* |
-> | [[verbal\|verbal(e)]] | [🔊 vɛʁbal](Media/verbal-9fee99.m4a) | 동사의 ([temps](<3 Vocabulaire/3 Mots/T/temps.md#snd-le-temps-802f4b> "시간, 날씨") [verbaux](<3 Vocabulaire/3 Mots/V/verbal.md#snd-verbal-9fee99> "verbal(e) · 동사의 (temps verbaux 시제)") 시제) · *verbal* |
-> | [[mémoriser]] | [🔊 memɔʁize](Media/memoriser-f9becf.m4a) | 외우다 · *memorize* |
-> | [[conjugaison\|une conjugaison]] | [🔊 yn kɔ̃ʒyɡɛzɔ̃](Media/une-conjugaison-de0432.m4a) | (동사) 활용 · *conjugation* |
-> | [[comprendre]] | [🔊 kɔ̃pʁɑ̃dʁ](Media/comprendre-8f8f74.m4a) | 이해하다 · *comprehend* |
-> | [[logique\|une logique]] | [🔊 yn lɔʒik](Media/une-logique-204dce.m4a) | 논리 |
-> | [[différence\|une différence]] | [🔊 yn difeʁɑ̃s](Media/une-difference-a2fc2b.m4a) | 차이 · *difference* |
-> | [[identité\|l'identité]] (f.) | [🔊 lidɑ̃tite](Media/l-identite-aa43f7.m4a) | 신원, 정체 · *identity* |
-> | [[description\|une description]] | [🔊 yn dɛskʁipsjɔ̃](Media/une-description-0dd056.m4a) | 묘사, 설명 · *description* |
-> | [[état\|un état]] | [🔊 œ̃n‿eta](Media/un-etat-e78cb1.m4a) | 상태 |
-> | [[situation\|une situation]] | [🔊 yn sitɥasjɔ̃](Media/une-situation-68337d.m4a) | 상황 · *situation* |
-> | [[possession\|une possession]] | [🔊 yn pɔsesjɔ̃](Media/une-possession-2b5656.m4a) | 소유 · *possession* |
-> | [[sensation\|une sensation]] | [🔊 yn sɑ̃sasjɔ̃](Media/une-sensation-c1ca0b.m4a) | 느낌, 감각 · *sensation* |
-> | [[besoin\|un besoin]] | [🔊 œ̃ bəzwɛ̃](Media/un-besoin-8f0b84.m4a) | 필요 |
-> | [[âge\|l'âge]] (m.) | [🔊 lɑʒ](Media/l-age-88a520.m4a) | 나이 · *age* |
-> | [[émotion\|une émotion]] | [🔊 ynemosjɔ̃](Media/une-emotion-f5e2ae.m4a) | 감정 · *emotion* |
-> | [[lieu\|un lieu]] | [🔊 œ̃ ljø](Media/un-lieu-9b0c47.m4a) | 장소 |
-> | [[expression\|une expression]] | [🔊 ynɛkspʁesjɔ̃](Media/une-expression-f21304.m4a) | 표현 · *expression* |
-> | [[forme\|une forme]] | [🔊 yn fɔʁm](Media/une-forme-701f1a.m4a) | 형태 · *form* |
-> | [[irrégulier\|irrégulier / irrégulière]] | [🔊 iʁeɡylje](Media/irregulier-b0f541.m4a) | 불규칙한 · *irregular* |
-> | [[régulier\|régulier / régulière]] | [🔊 ʁeɡylje](Media/regulier-8f9905.m4a) | 규칙적인 · *regular* |
-> | [[remarque\|une remarque]] | [🔊 yn ʁəmaʁk](Media/une-remarque-1a4dd1.m4a) | 참고, 주의할 점 · *remark* |
-> | [[observation\|une observation]] | [🔊 ynɔpsɛʁvasjɔ̃](Media/une-observation-ac6c55.m4a) | 관찰 · *observation* |
-> | [[distinction\|une distinction]] | [🔊 yn distɛ̃ksjɔ̃](Media/une-distinction-0033d2.m4a) | 구분 · *distinction* |
-> | [[difficulté\|une difficulté]] | [🔊 yn difikylte](Media/une-difficulte-8a1215.m4a) | 어려움 · *difficulty* |
-> | [[apprenant\|un(e) apprenant(e)]] | [🔊 œ̃n‿apʁənɑ̃](Media/un-apprenant-d40069.m4a) | 배우는 사람, 학습자 |
-> | [[adjectif\|un adjectif]] | [🔊 œ̃n‿adʒɛktif](Media/un-adjectif-78972b.m4a) | 형용사 · *adjective* |
-> | [[nom\|un nom]] | [🔊 œ̃ nɔ̃](Media/un-nom-3fe218.m4a) | 이름 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[base\|une base]] [🔊](Media/une-base-5fdd23.m4a) | 기초, 바탕 · *base* |
+> | [[grammaire\|une grammaire]] [🔊](Media/une-grammaire-39e6ec.m4a) | 문법 · *grammar* |
+> | [[verbe\|un verbe]] [🔊](Media/un-verbe-42f642.m4a) | 동사 · *verb* |
+> | [[servir]] [🔊](Media/servir-629fe6.m4a) | 쓰이다, 도움이 되다 ([servir](<3 Vocabulaire/3 Mots/S/servir.md#snd-servir-629fe6> "쓰이다, 도움이 되다 (servir à ~하는 데 쓰이다), (음식을) 내다") [à](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") ~하는 데 쓰이다), (음식을) 내다 · *serve* |
+> | [[falloir]] [🔊](Media/falloir-9fdd50.m4a) | ~해야 한다 ([il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") [faut](<3 Vocabulaire/3 Mots/F/falloir.md#snd-falloir-9fdd50> "falloir · ~해야 한다 (il faut)")) |
+> | [[exprimer]] [🔊](Media/exprimer-3cc794.m4a) | 나타내다, 표현하다 |
+> | [[posséder]] [🔊](Media/posseder-1e87fa.m4a) | 가지다, 소유하다 · *possess* |
+> | [[trouver]] [🔊](Media/trouver-2be91e.m4a) | 찾다, 발견하다 |
+> | [[important\|important(e)]] [🔊](Media/important-48818f.m4a) | 중요한 · *important* |
+> | [[communiquer]] [🔊](Media/communiquer-1a8614.m4a) | 소통하다 · *communicate* |
+> | [[construire]] [🔊](Media/construire-1295fa.m4a) | 만들다, 짓다 |
+> | [[phrase\|une phrase]] [🔊](Media/une-phrase-0f9a1c.m4a) | 문장 |
+> | [[simple]] [🔊](Media/simple-8dbdda.m4a) | 간단한, 쉬운 · *simple* |
+> | [[former]] [🔊](Media/former-1259cc.m4a) | 만들다, 이루다 · *form* |
+> | [[verbal\|verbal(e)]] [🔊](Media/verbal-9fee99.m4a) | 동사의 ([temps](<3 Vocabulaire/3 Mots/T/temps.md#snd-le-temps-802f4b> "시간, 날씨") [verbaux](<3 Vocabulaire/3 Mots/V/verbal.md#snd-verbal-9fee99> "verbal(e) · 동사의 (temps verbaux 시제)") 시제) · *verbal* |
+> | [[mémoriser]] [🔊](Media/memoriser-f9becf.m4a) | 외우다 · *memorize* |
+> | [[conjugaison\|une conjugaison]] [🔊](Media/une-conjugaison-de0432.m4a) | (동사) 활용 · *conjugation* |
+> | [[comprendre]] [🔊](Media/comprendre-8f8f74.m4a) | 이해하다 · *comprehend* |
+> | [[logique\|une logique]] [🔊](Media/une-logique-204dce.m4a) | 논리 |
+> | [[différence\|une différence]] [🔊](Media/une-difference-a2fc2b.m4a) | 차이 · *difference* |
+> | [[identité\|l'identité]] (f.) [🔊](Media/l-identite-aa43f7.m4a) | 신원, 정체 · *identity* |
+> | [[description\|une description]] [🔊](Media/une-description-0dd056.m4a) | 묘사, 설명 · *description* |
+> | [[état\|un état]] [🔊](Media/un-etat-e78cb1.m4a) | 상태 |
+> | [[situation\|une situation]] [🔊](Media/une-situation-68337d.m4a) | 상황 · *situation* |
+> | [[possession\|une possession]] [🔊](Media/une-possession-2b5656.m4a) | 소유 · *possession* |
+> | [[sensation\|une sensation]] [🔊](Media/une-sensation-c1ca0b.m4a) | 느낌, 감각 · *sensation* |
+> | [[besoin\|un besoin]] [🔊](Media/un-besoin-8f0b84.m4a) | 필요 |
+> | [[âge\|l'âge]] (m.) [🔊](Media/l-age-88a520.m4a) | 나이 · *age* |
+> | [[émotion\|une émotion]] [🔊](Media/une-emotion-f5e2ae.m4a) | 감정 · *emotion* |
+> | [[lieu\|un lieu]] [🔊](Media/un-lieu-9b0c47.m4a) | 장소 |
+> | [[expression\|une expression]] [🔊](Media/une-expression-f21304.m4a) | 표현 · *expression* |
+> | [[forme\|une forme]] [🔊](Media/une-forme-701f1a.m4a) | 형태 · *form* |
+> | [[irrégulier\|irrégulier / irrégulière]] [🔊](Media/irregulier-b0f541.m4a) | 불규칙한 · *irregular* |
+> | [[régulier\|régulier / régulière]] [🔊](Media/regulier-8f9905.m4a) | 규칙적인 · *regular* |
+> | [[remarque\|une remarque]] [🔊](Media/une-remarque-1a4dd1.m4a) | 참고, 주의할 점 · *remark* |
+> | [[observation\|une observation]] [🔊](Media/une-observation-ac6c55.m4a) | 관찰 · *observation* |
+> | [[distinction\|une distinction]] [🔊](Media/une-distinction-0033d2.m4a) | 구분 · *distinction* |
+> | [[difficulté\|une difficulté]] [🔊](Media/une-difficulte-8a1215.m4a) | 어려움 · *difficulty* |
+> | [[apprenant\|un(e) apprenant(e)]] [🔊](Media/un-apprenant-d40069.m4a) | 배우는 사람, 학습자 |
+> | [[adjectif\|un adjectif]] [🔊](Media/un-adjectif-78972b.m4a) | 형용사 · *adjective* |
+> | [[nom\|un nom]] [🔊](Media/un-nom-3fe218.m4a) | 이름 |
 
 > [!example]- [avoir](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avoir-f6d928> "가지다, 있다") 표현
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[faim\|la faim]] | [🔊 la fɛ̃](Media/la-faim-78b9a5.m4a) | 배고픔 |
-> | [[soif\|la soif]] | [🔊 la swaf](Media/la-soif-379d1d.m4a) | 목마름 |
-> | [[peur\|la peur]] | [🔊 la pœʁ](Media/la-peur-2ea03d.m4a) | 두려움 |
-> | [[chaud\|un chaud]] | [🔊 œ̃ ʃo](Media/un-chaud-e44eb3.m4a) | 더위 |
-> | [[froid\|le froid]] | [🔊 lə fʁwa](Media/le-froid-d9bdf9.m4a) | 추위 |
-> | [[sommeil\|un sommeil]] | [🔊 œ̃ sɔmɛj](Media/un-sommeil-0b5eff.m4a) | 잠, 졸음 |
-> | [[raison\|une raison]] | [🔊 yn ʁɛzɔ̃](Media/une-raison-260947.m4a) | 이유, 옳음 · *reason* |
-> | [[tort\|un tort]] | [🔊 œ̃ tɔʁ](Media/un-tort-c10229.m4a) | 잘못 |
-> | [[chance\|une chance]] | [🔊 yn ʃɑ̃s](Media/une-chance-d68258.m4a) | 운, 행운 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[faim\|la faim]] [🔊](Media/la-faim-78b9a5.m4a) | 배고픔 |
+> | [[soif\|la soif]] [🔊](Media/la-soif-379d1d.m4a) | 목마름 |
+> | [[peur\|la peur]] [🔊](Media/la-peur-2ea03d.m4a) | 두려움 |
+> | [[chaud\|un chaud]] [🔊](Media/un-chaud-e44eb3.m4a) | 더위 |
+> | [[froid\|le froid]] [🔊](Media/le-froid-d9bdf9.m4a) | 추위 |
+> | [[sommeil\|un sommeil]] [🔊](Media/un-sommeil-0b5eff.m4a) | 잠, 졸음 |
+> | [[raison\|une raison]] [🔊](Media/une-raison-260947.m4a) | 이유, 옳음 · *reason* |
+> | [[tort\|un tort]] [🔊](Media/un-tort-c10229.m4a) | 잘못 |
+> | [[chance\|une chance]] [🔊](Media/une-chance-d68258.m4a) | 운, 행운 |
 
 > [!example]- 예문 단어
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[fatigué\|fatigué(e)]] | [🔊 fatiɡe](Media/fatigue-4297e1.m4a) | 피곤한 |
-> | [[gentil\|gentil(le)]] | [🔊 ʒɑ̃ti](Media/gentil-c4b250.m4a) | 친절한, 착한 |
-> | [[médecin\|un médecin]] | [🔊 œ̃ mɛdsɛ̃](Media/un-medecin-15034d.m4a) | 의사 |
-> | [[grand\|grand(e)]] | [🔊 ɡʁɑ̃](Media/grand-662f00.m4a) | 큰, (키가) 큰 ([Quand](<3 Vocabulaire/3 Mots/Q/quand.md#snd-quand-ece202> "언제") [je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [serai](<3 Vocabulaire/3 Mots/E/être.md#snd-serai-9bfd0f> "être · ~이다, 있다") [grande](<3 Vocabulaire/3 Mots/G/grand.md#snd-grand-662f00> "큰, (키가) 큰 (Quand je serai grande: 내가 크면)"): 내가 크면) |
-> | [[calme]] | [🔊 kalm](Media/calme-cb2a43.m4a) | 차분한, 조용한 · *calm* |
-> | [[heureux\|heureux / heureuse]] | [🔊 øʁø](Media/heureux-c26042.m4a) | 행복한 |
-> | [[stressé\|stressé(e)]] | [🔊 stʁese](Media/stresse-1fcfe9.m4a) | 스트레스 받은 · *stressed* |
-> | [[maison\|une maison]] | [🔊 yn mɛzɔ̃](Media/une-maison-770823.m4a) | 집 |
-> | [[ordinateur\|un ordinateur]] | [🔊 œ̃n‿ɔʁdinatœʁ](Media/un-ordinateur-b97fb4.m4a) | 컴퓨터 |
-> | [[problème\|un problème]] | [🔊 œ̃ pʁɔblɛm](Media/un-probleme-75c15a.m4a) | 문제 · *problem* |
-> | [[intelligent\|intelligent(e)]] | [🔊 ɛ̃teliʒɑ̃](Media/intelligent-598981.m4a) | 똑똑한 · *intelligent* |
-> | [[avocat\|un(e) avocat(e)]] | [🔊 œ̃n‿avɔka](Media/un-avocat-091e6d.m4a) | 변호사 |
-> | [[idée\|une idée]] | [🔊 ynide](Media/une-idee-930bbc.m4a) | 생각, 아이디어 · *idea* |
-> | [[question\|une question]] | [🔊 yn kɛstjɔ̃](Media/une-question-672704.m4a) | 질문 · *question* |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[fatigué\|fatigué(e)]] [🔊](Media/fatigue-4297e1.m4a) | 피곤한 |
+> | [[gentil\|gentil(le)]] [🔊](Media/gentil-c4b250.m4a) | 친절한, 착한 |
+> | [[médecin\|un médecin]] [🔊](Media/un-medecin-15034d.m4a) | 의사 |
+> | [[grand\|grand(e)]] [🔊](Media/grand-662f00.m4a) | 큰, (키가) 큰 ([Quand](<3 Vocabulaire/3 Mots/Q/quand.md#snd-quand-ece202> "언제") [je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [serai](<3 Vocabulaire/3 Mots/E/être.md#snd-serai-9bfd0f> "être · ~이다, 있다") [grande](<3 Vocabulaire/3 Mots/G/grand.md#snd-grand-662f00> "큰, (키가) 큰 (Quand je serai grande: 내가 크면)"): 내가 크면) |
+> | [[calme]] [🔊](Media/calme-cb2a43.m4a) | 차분한, 조용한 · *calm* |
+> | [[heureux\|heureux / heureuse]] [🔊](Media/heureux-c26042.m4a) | 행복한 |
+> | [[stressé\|stressé(e)]] [🔊](Media/stresse-1fcfe9.m4a) | 스트레스 받은 · *stressed* |
+> | [[maison\|une maison]] [🔊](Media/une-maison-770823.m4a) | 집 |
+> | [[ordinateur\|un ordinateur]] [🔊](Media/un-ordinateur-b97fb4.m4a) | 컴퓨터 |
+> | [[problème\|un problème]] [🔊](Media/un-probleme-75c15a.m4a) | 문제 · *problem* |
+> | [[intelligent\|intelligent(e)]] [🔊](Media/intelligent-598981.m4a) | 똑똑한 · *intelligent* |
+> | [[avocat\|un(e) avocat(e)]] [🔊](Media/un-avocat-091e6d.m4a) | 변호사 |
+> | [[idée\|une idée]] [🔊](Media/une-idee-930bbc.m4a) | 생각, 아이디어 · *idea* |
+> | [[question\|une question]] [🔊](Media/une-question-672704.m4a) | 질문 · *question* |
 
 ## 문법
 

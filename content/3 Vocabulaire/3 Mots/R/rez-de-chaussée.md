@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["rez-de-chaussee", "le rez-de-chaussée"]
 ---
-un rez-de-chaussée [🔊 œ̃ ʁed ʃose](Media/un-rez-de-chaussee-0f9436.m4a) · les rez-de-chaussées [🔊 le ʁed ʃose](Media/les-rez-de-chaussees-053166.m4a)
+un rez-de-chaussée [🔊](Media/un-rez-de-chaussee-0f9436.m4a) · les rez-de-chaussées [🔊](Media/les-rez-de-chaussees-053166.m4a)
 
 **le rez-de-chaussée** · *명사 · 남성*
 

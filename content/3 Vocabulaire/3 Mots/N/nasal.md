@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 nazal](Media/nasal-9f8bf5.m4a)
-
-**nasal** · *형용사 · 남성* · 여성형 **nasale**
+**nasal** [🔊](Media/nasal-9f8bf5.m4a) · *형용사 · 남성* · 여성형 **nasale**
 
 ## 뜻
 1. 콧소리의

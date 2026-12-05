@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 maʁs](Media/mars-68834f.m4a)
-
-**mars** · *명사 · 남성*
+**mars** [🔊](Media/mars-68834f.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 3월

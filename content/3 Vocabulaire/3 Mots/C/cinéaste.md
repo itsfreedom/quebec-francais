@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["cineaste", "le/la cinéaste"]
 ---
-un cinéaste [🔊 œ̃ sineast](Media/un-cineaste-2648c5.m4a) · une cinéaste [🔊 yn sineast](Media/une-cineaste-17c36e.m4a) · les cinéastes [🔊 le sineast](Media/les-cineastes-bbc3ee.m4a)
+un cinéaste [🔊](Media/un-cineaste-2648c5.m4a) · une cinéaste [🔊](Media/une-cineaste-17c36e.m4a) · les cinéastes [🔊](Media/les-cineastes-bbc3ee.m4a)
 
 **le/la cinéaste** · *명사 · 남녀 공통*
 

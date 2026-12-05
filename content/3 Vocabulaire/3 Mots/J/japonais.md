@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʒapɔnɛ](Media/japonais-2ff198.m4a)
-
-**japonais** · *형용사 · 남성* · 여성형 **japonaise**
+**japonais** [🔊](Media/japonais-2ff198.m4a) · *형용사 · 남성* · 여성형 **japonaise**
 
 ## 뜻
 1. 일본 사람
@@ -43,9 +41,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| japonaise | [🔊 ʒapɔnɛz](Media/japonaise-4281b8.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| japonaise [🔊](Media/japonaise-4281b8.m4a) | 여성형 |
 
 ## 예문
 - **Elle est japonaise.** — 그녀는 일본 사람이에요.

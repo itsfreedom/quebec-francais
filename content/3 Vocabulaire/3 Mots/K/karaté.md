@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["karate", "le karaté"]
 ---
-[🔊 lə kaʁate](Media/le-karate-8183eb.m4a)
-
-**le karaté** · *명사 · 남성*
+**le karaté** [🔊](Media/le-karate-8183eb.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 가라테

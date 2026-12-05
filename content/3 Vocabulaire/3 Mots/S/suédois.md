@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["suedois"]
 ---
-[🔊 sɥedwa](Media/suedois-072668.m4a)
-
-**suédois** · *형용사 · 남성* · 여성형 **suédoise**
+**suédois** [🔊](Media/suedois-072668.m4a) · *형용사 · 남성* · 여성형 **suédoise**
 
 ## 뜻
 1. 스웨덴 사람
@@ -43,9 +41,9 @@ aliases: ["suedois"]
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| suédoise | [🔊 sɥedwaz](Media/suedoise-0f3d72.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| suédoise [🔊](Media/suedoise-0f3d72.m4a) | 여성형 |
 
 ## 예문
 - **Il est suédois.** — 그는 스웨덴 사람이에요.

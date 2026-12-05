@@ -31,7 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'avocat"]
 ---
-l'avocat [🔊 lavɔka](Media/l-avocat-121bfe.m4a) · un avocat [🔊 œ̃n‿avɔka](Media/un-avocat-091e6d.m4a) · les avocats [🔊 lez‿avɔka](Media/les-avocats-0fd798.m4a)
+l'avocat [🔊](Media/l-avocat-121bfe.m4a) · un avocat [🔊](Media/un-avocat-091e6d.m4a) · les avocats [🔊](Media/les-avocats-0fd798.m4a)
 
 **l'avocat** · *명사 · 남성* · 여성형 **avocate**
 
@@ -42,9 +42,9 @@ l'avocat [🔊 lavɔka](Media/l-avocat-121bfe.m4a) · un avocat [🔊 œ̃n‿av
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| avocate | [🔊 avɔkat](Media/avocate-5a9666.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| avocate [🔊](Media/avocate-5a9666.m4a) | 여성형 |
 
 ## 예문
 - **Elle est avocate.** — 그녀는 변호사예요.

@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 də](Media/de-5f02f0.m4a)
-
-**de** · *전치사*
+**de** [🔊](Media/de-5f02f0.m4a) · *전치사*
 
 ## 뜻
 1. ~에서 (출신)

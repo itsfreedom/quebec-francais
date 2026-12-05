@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["un lien"]
 ---
-un lien [🔊 œ̃ ljɛ̃](Media/un-lien-2110b3.m4a) · les liens [🔊 le ljɛ̃](Media/les-liens-eec2b8.m4a)
+un lien [🔊](Media/un-lien-2110b3.m4a) · les liens [🔊](Media/les-liens-eec2b8.m4a)
 
 **un lien** · *명사 · 남성*
 

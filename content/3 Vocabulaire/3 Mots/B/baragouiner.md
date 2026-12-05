@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 baʁaɡwine](Media/baragouiner-bc36d9.m4a)
-
-**baragouiner** · *동사*
+**baragouiner** [🔊](Media/baragouiner-bc36d9.m4a) · *동사*
 
 ## 뜻
 1. (외국어를) 서툴게 하다

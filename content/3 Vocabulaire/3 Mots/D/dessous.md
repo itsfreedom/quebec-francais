@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 dəsu](Media/dessous-bf79e5.m4a)
-
-**dessous** · *부사*
+**dessous** [🔊](Media/dessous-bf79e5.m4a) · *부사*
 
 ## 뜻
 1. 아래에 (ci-dessous 아래의)

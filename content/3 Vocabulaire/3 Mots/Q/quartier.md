@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le quartier"]
 ---
-un quartier [🔊 œ̃ kaʁtje](Media/un-quartier-5f2401.m4a) · les quartiers [🔊 le kaʁtje](Media/les-quartiers-57765a.m4a)
+un quartier [🔊](Media/un-quartier-5f2401.m4a) · les quartiers [🔊](Media/les-quartiers-57765a.m4a)
 
 **le quartier** · *명사 · 남성*
 

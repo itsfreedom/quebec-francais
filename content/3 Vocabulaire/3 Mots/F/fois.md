@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["une fois"]
 ---
-une fois [🔊 yn fwa](Media/une-fois-196d84.m4a) · les fois [🔊 le fwa](Media/les-fois-8741a9.m4a)
+une fois [🔊](Media/une-fois-196d84.m4a) · les fois [🔊](Media/les-fois-8741a9.m4a)
 
 **une fois** · *명사 · 여성*
 

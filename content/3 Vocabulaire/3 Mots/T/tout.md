@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 tu](Media/tout-8fee03.m4a)
-
-**tout** · *대명사*
+**tout** [🔊](Media/tout-8fee03.m4a) · *대명사*
 
 ## 뜻
 1. 모두

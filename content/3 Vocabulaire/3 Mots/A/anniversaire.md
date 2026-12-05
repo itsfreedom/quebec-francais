@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["l'anniversaire"]
 ---
-l'anniversaire [🔊 lanivɛʁsɛʁ](Media/l-anniversaire-44b4ce.m4a) · un anniversaire [🔊 œ̃n‿anivɛʁsɛʁ](Media/un-anniversaire-c4f428.m4a) · les anniversaires [🔊 lez‿anivɛʁsɛʁ](Media/les-anniversaires-0b6c2b.m4a)
+l'anniversaire [🔊](Media/l-anniversaire-44b4ce.m4a) · un anniversaire [🔊](Media/un-anniversaire-c4f428.m4a) · les anniversaires [🔊](Media/les-anniversaires-0b6c2b.m4a)
 
 **l'anniversaire** · *명사 · 남성*
 

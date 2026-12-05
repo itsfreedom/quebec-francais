@@ -47,45 +47,45 @@ tags: [agir]
 **📚 단어 (21)**
 
 > [!example]- 인사 (2)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[monsieur]] | [🔊 məsjø](Media/monsieur-d8187c.m4a) | ~씨, 선생님 (남성 존칭) |
-> | [[oui]] | [🔊 wi](Media/oui-b2a5ab.m4a) | 네 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[monsieur]] [🔊](Media/monsieur-d8187c.m4a) | ~씨, 선생님 (남성 존칭) |
+> | [[oui]] [🔊](Media/oui-b2a5ab.m4a) | 네 |
 
 > [!example]- 숫자 (1)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[premier\|premier / première]] | [🔊 pʁəmje](Media/premier-7168f8.m4a) | 첫 번째의 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[premier\|premier / première]] [🔊](Media/premier-7168f8.m4a) | 첫 번째의 |
 
 > [!example]- 명사 (6)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[registrariat\|un registrariat]] | [🔊 œ̃ ʁeʒistʁaʁja](Media/un-registrariat-22b5fa.m4a) | 🍁 (대학) 학적과 · *registrar's office* |
-> | [[étage\|un étage]] | [🔊 œ̃n‿etaʒ](Media/un-etage-af67cf.m4a) | 층 |
-> | [[escalier\|un escalier]] | [🔊 œ̃n‿ɛskalje](Media/un-escalier-b0245a.m4a) | 계단 |
-> | [[ascenseur\|un ascenseur]] | [🔊 œ̃n‿asɑ̃sœʁ](Media/un-ascenseur-85fbfa.m4a) | 엘리베이터 |
-> | [[sortie\|une sortie]] | [🔊 yn sɔʁti](Media/une-sortie-8c6dc3.m4a) | 출구 |
-> | [[droite\|la droite]] | [🔊 la dʁwat](Media/la-droite-c58ac3.m4a) | 오른쪽 (à droite: 오른쪽에) |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[registrariat\|un registrariat]] [🔊](Media/un-registrariat-22b5fa.m4a) | 🍁 (대학) 학적과 · *registrar's office* |
+> | [[étage\|un étage]] [🔊](Media/un-etage-af67cf.m4a) | 층 |
+> | [[escalier\|un escalier]] [🔊](Media/un-escalier-b0245a.m4a) | 계단 |
+> | [[ascenseur\|un ascenseur]] [🔊](Media/un-ascenseur-85fbfa.m4a) | 엘리베이터 |
+> | [[sortie\|une sortie]] [🔊](Media/une-sortie-8c6dc3.m4a) | 출구 |
+> | [[droite\|la droite]] [🔊](Media/la-droite-c58ac3.m4a) | 오른쪽 (à droite: 오른쪽에) |
 
 > [!example]- 동사 (5)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[excuser]] | [🔊 ɛkskyze](Media/excuser-123c89.m4a) | 용서하다 (Excusez-moi: 실례합니다) · *excuse* |
-> | [[savoir]] | [🔊 savwaʁ](Media/savoir-68cdd2.m4a) | 알다 |
-> | [[prendre]] | [🔊 pʁɑ̃dʁ](Media/prendre-3798c8.m4a) | 타다, 잡다, 가지다 |
-> | [[aller]] | [🔊 ale](Media/aller-299d26.m4a) | 가다 |
-> | [[passer]] | [🔊 pase](Media/passer-e72477.m4a) | 지나가다 · *pass* |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[excuser]] [🔊](Media/excuser-123c89.m4a) | 용서하다 (Excusez-moi: 실례합니다) · *excuse* |
+> | [[savoir]] [🔊](Media/savoir-68cdd2.m4a) | 알다 |
+> | [[prendre]] [🔊](Media/prendre-3798c8.m4a) | 타다, 잡다, 가지다 |
+> | [[aller]] [🔊](Media/aller-299d26.m4a) | 가다 |
+> | [[passer]] [🔊](Media/passer-e72477.m4a) | 지나가다 · *pass* |
 
 > [!example]- 그 밖 (부사 · 대명사 · 전치사 …) (7)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[où]] | [🔊 u](Media/ou-5ac527.m4a) | 어디 |
-> | [[puis]] | [🔊 pɥi](Media/puis-691937.m4a) | 그 다음에 |
-> | [[là]] | [🔊 la](Media/la-7c9ac3.m4a) | 거기, 저기 |
-> | [[donc]] | [🔊 dɔ̃k](Media/donc-9ffc65.m4a) | 그러니까, 그래서 |
-> | [[devant]] | [🔊 dəvɑ̃](Media/devant-ff42a8.m4a) | ~ 앞에 |
-> | [[juste]] | [🔊 ʒyst](Media/juste-709dab.m4a) | 그냥, 딱, 바로 · *just* |
-> | [[avant]] | [🔊 avɑ̃](Media/avant-a5dba9.m4a) | ~ 전에, ~ 앞에 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[où]] [🔊](Media/ou-5ac527.m4a) | 어디 |
+> | [[puis]] [🔊](Media/puis-691937.m4a) | 그 다음에 |
+> | [[là]] [🔊](Media/la-7c9ac3.m4a) | 거기, 저기 |
+> | [[donc]] [🔊](Media/donc-9ffc65.m4a) | 그러니까, 그래서 |
+> | [[devant]] [🔊](Media/devant-ff42a8.m4a) | ~ 앞에 |
+> | [[juste]] [🔊](Media/juste-709dab.m4a) | 그냥, 딱, 바로 · *just* |
+> | [[avant]] [🔊](Media/avant-a5dba9.m4a) | ~ 전에, ~ 앞에 |
 
 ### 부분 2
 
@@ -106,41 +106,41 @@ tags: [agir]
 **📚 단어 (17)**
 
 > [!example]- 인사 (2)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[monsieur]] | [🔊 məsjø](Media/monsieur-d8187c.m4a) | ~씨, 선생님 (남성 존칭) |
-> | [[au revoir]] | [🔊 o ʁəvwaʁ](Media/au-revoir-9f1c99.m4a) | 안녕히 가세요, 안녕히 계세요 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[monsieur]] [🔊](Media/monsieur-d8187c.m4a) | ~씨, 선생님 (남성 존칭) |
+> | [[au revoir]] [🔊](Media/au-revoir-9f1c99.m4a) | 안녕히 가세요, 안녕히 계세요 |
 
 > [!example]- 숫자 (1)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[premier\|premier / première]] | [🔊 pʁəmje](Media/premier-7168f8.m4a) | 첫 번째의 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[premier\|premier / première]] [🔊](Media/premier-7168f8.m4a) | 첫 번째의 |
 
 > [!example]- 명사 (5)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[escalier\|un escalier]] | [🔊 œ̃n‿ɛskalje](Media/un-escalier-b0245a.m4a) | 계단 |
-> | [[étage\|un étage]] | [🔊 œ̃n‿etaʒ](Media/un-etage-af67cf.m4a) | 층 |
-> | [[ascenseur\|un ascenseur]] | [🔊 œ̃n‿asɑ̃sœʁ](Media/un-ascenseur-85fbfa.m4a) | 엘리베이터 |
-> | [[sortie\|une sortie]] | [🔊 yn sɔʁti](Media/une-sortie-8c6dc3.m4a) | 출구 |
-> | [[droite\|la droite]] | [🔊 la dʁwat](Media/la-droite-c58ac3.m4a) | 오른쪽 (à droite: 오른쪽에) |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[escalier\|un escalier]] [🔊](Media/un-escalier-b0245a.m4a) | 계단 |
+> | [[étage\|un étage]] [🔊](Media/un-etage-af67cf.m4a) | 층 |
+> | [[ascenseur\|un ascenseur]] [🔊](Media/un-ascenseur-85fbfa.m4a) | 엘리베이터 |
+> | [[sortie\|une sortie]] [🔊](Media/une-sortie-8c6dc3.m4a) | 출구 |
+> | [[droite\|la droite]] [🔊](Media/la-droite-c58ac3.m4a) | 오른쪽 (à droite: 오른쪽에) |
 
 > [!example]- 동사 (3)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[descendre]] | [🔊 desɑ̃dʁ](Media/descendre-d8666e.m4a) | 내려가다 |
-> | [[passer]] | [🔊 pase](Media/passer-e72477.m4a) | 지나가다 · *pass* |
-> | [[remercier]] | [🔊 ʁəmɛʁsje](Media/remercier-379a18.m4a) | 감사하다 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[descendre]] [🔊](Media/descendre-d8666e.m4a) | 내려가다 |
+> | [[passer]] [🔊](Media/passer-e72477.m4a) | 지나가다 · *pass* |
+> | [[remercier]] [🔊](Media/remercier-379a18.m4a) | 감사하다 |
 
 > [!example]- 그 밖 (부사 · 대명사 · 전치사 …) (6)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[donc]] | [🔊 dɔ̃k](Media/donc-9ffc65.m4a) | 그러니까, 그래서 |
-> | [[ensuite]] | [🔊 ɑ̃sɥit](Media/ensuite-8ebcf3.m4a) | 그다음에 |
-> | [[devant]] | [🔊 dəvɑ̃](Media/devant-ff42a8.m4a) | ~ 앞에 |
-> | [[juste]] | [🔊 ʒyst](Media/juste-709dab.m4a) | 그냥, 딱, 바로 · *just* |
-> | [[avant]] | [🔊 avɑ̃](Media/avant-a5dba9.m4a) | ~ 전에, ~ 앞에 |
-> | [[rien]] | [🔊 ʁjɛ̃](Media/rien-8dda99.m4a) | 아무것도 (없다) |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[donc]] [🔊](Media/donc-9ffc65.m4a) | 그러니까, 그래서 |
+> | [[ensuite]] [🔊](Media/ensuite-8ebcf3.m4a) | 그다음에 |
+> | [[devant]] [🔊](Media/devant-ff42a8.m4a) | ~ 앞에 |
+> | [[juste]] [🔊](Media/juste-709dab.m4a) | 그냥, 딱, 바로 · *just* |
+> | [[avant]] [🔊](Media/avant-a5dba9.m4a) | ~ 전에, ~ 앞에 |
+> | [[rien]] [🔊](Media/rien-8dda99.m4a) | 아무것도 (없다) |
 
 ## 복습
 1. 한국식 1층, 2층, 지하를 프랑스어로?

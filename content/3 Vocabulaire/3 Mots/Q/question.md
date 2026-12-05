@@ -31,7 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la question"]
 ---
-une question [🔊 yn kɛstjɔ̃](Media/une-question-672704.m4a) · les questions [🔊 le kɛstjɔ̃](Media/les-questions-a3d30f.m4a)
+une question [🔊](Media/une-question-672704.m4a) · les questions [🔊](Media/les-questions-a3d30f.m4a)
 
 **la question** · *명사 · 여성*
 

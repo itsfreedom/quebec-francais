@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 mɛ](Media/mai-2b2858.m4a)
-
-**mai** · *명사 · 남성*
+**mai** [🔊](Media/mai-2b2858.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 5월
@@ -43,7 +41,7 @@ aliases: []
 - **Il fait beau en mai.** — 5월에는 날씨가 좋아요.
 
 ## 발음 · 쓰임
-ai = [ɛ] ([[03 Voyelles composées|Voyelles composées]])
+ai ([[03 Voyelles composées|Voyelles composées]])
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]

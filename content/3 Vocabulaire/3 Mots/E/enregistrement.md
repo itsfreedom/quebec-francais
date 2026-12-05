@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["un enregistrement"]
 ---
-un enregistrement [🔊 œ̃n‿ɑ̃ʁəʒistʁəmɑ̃](Media/un-enregistrement-c64177.m4a) · les enregistrements [🔊 lez‿ɑ̃ʁəʒistʁəmɑ̃](Media/les-enregistrements-993c38.m4a)
+un enregistrement [🔊](Media/un-enregistrement-c64177.m4a) · les enregistrements [🔊](Media/les-enregistrements-993c38.m4a)
 
 **un enregistrement** · *명사 · 남성*
 

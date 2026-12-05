@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["drole"]
 ---
-[🔊 dʁol](Media/drole-2c3c12.m4a)
-
-**drôle** · *형용사 · 남녀 공통*
+**drôle** [🔊](Media/drole-2c3c12.m4a) · *형용사 · 남녀 공통*
 
 ## 뜻
 1. 웃긴

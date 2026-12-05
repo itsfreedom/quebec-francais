@@ -67,80 +67,80 @@ tags: [agir]
 **📚 단어 (48)**
 
 > [!example]- 달 (1)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[mars]] | [🔊 maʁs](Media/mars-68834f.m4a) | 3월 · *March* |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[mars]] [🔊](Media/mars-68834f.m4a) | 3월 · *March* |
 
 > [!example]- 숫자 (2)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[troisième]] | [🔊 tʁwazjɛm](Media/troisieme-659349.m4a) | 세 번째의 |
-> | [[trois]] | [🔊 tʁwa](Media/trois-df8091.m4a) | 3 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[troisième]] [🔊](Media/troisieme-659349.m4a) | 세 번째의 |
+> | [[trois]] [🔊](Media/trois-df8091.m4a) | 3 |
 
 > [!example]- 나라 · 언어 (3)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[irlandais\|irlandais(e)]] | [🔊 iʁlɑ̃dɛ](Media/irlandais-094765.m4a) | 아일랜드의, 아일랜드 사람 |
-> | [[franco-ontarien\|franco-ontarien(ne)]] | [🔊 fʁɑ̃ko ɔ̃taʁjɛ̃](Media/franco-ontarien-8a00db.m4a) | 온타리오의 프랑스어권 사람 · *Franco-Ontarian* |
-> | [[québécois\|québécois(e)]] | [🔊 kebekwa](Media/quebecois-262dba.m4a) | 퀘벡 사람, 퀘벡의 · *Quebecer* |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[irlandais\|irlandais(e)]] [🔊](Media/irlandais-094765.m4a) | 아일랜드의, 아일랜드 사람 |
+> | [[franco-ontarien\|franco-ontarien(ne)]] [🔊](Media/franco-ontarien-8a00db.m4a) | 온타리오의 프랑스어권 사람 · *Franco-Ontarian* |
+> | [[québécois\|québécois(e)]] [🔊](Media/quebecois-262dba.m4a) | 퀘벡 사람, 퀘벡의 · *Quebecer* |
 
 > [!example]- 명사 (27)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[question\|une question]] | [🔊 yn kɛstjɔ̃](Media/une-question-672704.m4a) | 질문 · *question* |
-> | [[prénom\|un prénom]] | [🔊 œ̃ pʁenɔ̃](Media/un-prenom-a205eb.m4a) | 이름 (성을 뺀 이름) |
-> | [[surnom\|un surnom]] | [🔊 œ̃ syʁnɔ̃](Media/un-surnom-bf1145.m4a) | 별명 |
-> | [[âge\|l'âge]] (m.) | [🔊 lɑʒ](Media/l-age-88a520.m4a) | 나이 · *age* |
-> | [[an\|un an]] | [🔊 œ̃n‿ɑ̃](Media/un-an-4e5605.m4a) | 해, 살 (나이) |
-> | [[date\|une date]] | [🔊 yn dat](Media/une-date-ff5be7.m4a) | 날짜 · *date* |
-> | [[fête\|une fête]] | [🔊 yn fɛt](Media/une-fete-3f317c.m4a) | 파티, 축제 · 🍁 생일 (ma date de fête) |
-> | [[origine\|l'origine]] (f.) | [🔊 lɔʁiʒin](Media/l-origine-39dc38.m4a) | 출신 · *origin* |
-> | [[misère\|la misère]] | [🔊 la mizɛʁ](Media/la-misere-2075d7.m4a) | 고생, 가난 · 🍁 avoir de la misère à: ~하기 힘들다 |
-> | [[sang\|le sang]] | [🔊 lə sɑ̃](Media/le-sang-c25f09.m4a) | 피, 혈통 |
-> | [[grands-parents\|des grands-parents]] (m.) | [🔊 de ɡʁɑ̃paʁɑ̃](Media/des-grands-parents-81f4cf.m4a) | 조부모님 · *grandparents* |
-> | [[vie\|une vie]] | [🔊 yn vi](Media/une-vie-224701.m4a) | 삶, 인생 |
-> | [[année\|une année]] | [🔊 ynane](Media/une-annee-71d4e9.m4a) | 해, 년 |
-> | [[bac\|un bac]] | [🔊 œ̃ bak](Media/un-bac-f7672f.m4a) | 🍁 학사 과정 (대학) |
-> | [[hâte\|la hâte]] | [🔊 la ɑt](Media/la-hate-ced6c8.m4a) | 서두름 · avoir hâte de: ~가 몹시 기다려지다 · *haste* |
-> | [[taille\|une taille]] | [🔊 yn taj](Media/une-taille-39a61f.m4a) | 키, 크기 |
-> | [[pied\|un pied]] | [🔊 œ̃ pje](Media/un-pied-8e19b8.m4a) | 발 · 피트 (길이) |
-> | [[frère\|un frère]] | [🔊 œ̃ fʁɛʁ](Media/un-frere-619283.m4a) | 형제 (형·오빠·남동생) |
-> | [[sœur\|une sœur]] | [🔊 yn sœʁ](Media/une-sur-f8bb08.m4a) | 자매 (언니·누나·여동생) |
-> | [[couple\|un couple]] | [🔊 œ̃ kupl](Media/un-couple-c7b7c2.m4a) | 커플, 부부 · *couple* |
-> | [[région\|une région]] | [🔊 yn ʁeʒjɔ̃](Media/une-region-8084ab.m4a) | 지역 · *region* |
-> | [[capitale\|une capitale]] | [🔊 yn kapital](Media/une-capitale-369977.m4a) | 수도 · *capital* |
-> | [[animal\|un animal]] | [🔊 œ̃n‿animal](Media/un-animal-af8cfb.m4a) | 동물 (복수 animaux) · *animal* |
-> | [[chatte\|une chatte]] | [🔊 yn ʃat](Media/une-chatte-b8f12f.m4a) | 암고양이 |
-> | [[nom\|un nom]] | [🔊 œ̃ nɔ̃](Media/un-nom-3fe218.m4a) | 이름 |
-> | [[pointure\|une pointure]] | [🔊 yn pwɛ̃tyʁ](Media/une-pointure-8999fa.m4a) | 신발 사이즈 |
-> | [[soulier\|un soulier]] | [🔊 œ̃ sulje](Media/un-soulier-fac348.m4a) | 🍁 신발 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[question\|une question]] [🔊](Media/une-question-672704.m4a) | 질문 · *question* |
+> | [[prénom\|un prénom]] [🔊](Media/un-prenom-a205eb.m4a) | 이름 (성을 뺀 이름) |
+> | [[surnom\|un surnom]] [🔊](Media/un-surnom-bf1145.m4a) | 별명 |
+> | [[âge\|l'âge]] (m.) [🔊](Media/l-age-88a520.m4a) | 나이 · *age* |
+> | [[an\|un an]] [🔊](Media/un-an-4e5605.m4a) | 해, 살 (나이) |
+> | [[date\|une date]] [🔊](Media/une-date-ff5be7.m4a) | 날짜 · *date* |
+> | [[fête\|une fête]] [🔊](Media/une-fete-3f317c.m4a) | 파티, 축제 · 🍁 생일 (ma date de fête) |
+> | [[origine\|l'origine]] (f.) [🔊](Media/l-origine-39dc38.m4a) | 출신 · *origin* |
+> | [[misère\|la misère]] [🔊](Media/la-misere-2075d7.m4a) | 고생, 가난 · 🍁 avoir de la misère à: ~하기 힘들다 |
+> | [[sang\|le sang]] [🔊](Media/le-sang-c25f09.m4a) | 피, 혈통 |
+> | [[grands-parents\|des grands-parents]] (m.) [🔊](Media/des-grands-parents-81f4cf.m4a) | 조부모님 · *grandparents* |
+> | [[vie\|une vie]] [🔊](Media/une-vie-224701.m4a) | 삶, 인생 |
+> | [[année\|une année]] [🔊](Media/une-annee-71d4e9.m4a) | 해, 년 |
+> | [[bac\|un bac]] [🔊](Media/un-bac-f7672f.m4a) | 🍁 학사 과정 (대학) |
+> | [[hâte\|la hâte]] [🔊](Media/la-hate-ced6c8.m4a) | 서두름 · avoir hâte de: ~가 몹시 기다려지다 · *haste* |
+> | [[taille\|une taille]] [🔊](Media/une-taille-39a61f.m4a) | 키, 크기 |
+> | [[pied\|un pied]] [🔊](Media/un-pied-8e19b8.m4a) | 발 · 피트 (길이) |
+> | [[frère\|un frère]] [🔊](Media/un-frere-619283.m4a) | 형제 (형·오빠·남동생) |
+> | [[sœur\|une sœur]] [🔊](Media/une-sur-f8bb08.m4a) | 자매 (언니·누나·여동생) |
+> | [[couple\|un couple]] [🔊](Media/un-couple-c7b7c2.m4a) | 커플, 부부 · *couple* |
+> | [[région\|une région]] [🔊](Media/une-region-8084ab.m4a) | 지역 · *region* |
+> | [[capitale\|une capitale]] [🔊](Media/une-capitale-369977.m4a) | 수도 · *capital* |
+> | [[animal\|un animal]] [🔊](Media/un-animal-af8cfb.m4a) | 동물 (복수 animaux) · *animal* |
+> | [[chatte\|une chatte]] [🔊](Media/une-chatte-b8f12f.m4a) | 암고양이 |
+> | [[nom\|un nom]] [🔊](Media/un-nom-3fe218.m4a) | 이름 |
+> | [[pointure\|une pointure]] [🔊](Media/une-pointure-8999fa.m4a) | 신발 사이즈 |
+> | [[soulier\|un soulier]] [🔊](Media/un-soulier-fac348.m4a) | 🍁 신발 |
 
 > [!example]- 동사 (8)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[définir]] | [🔊 definiʁ](Media/definir-ce6aeb.m4a) | 정의하다 (se définir: 자기를 ~라고 말하다) · *define* |
-> | [[naître]] | [🔊 nɛtʁ](Media/naitre-34e8d8.m4a) | 태어나다 |
-> | [[vivre]] | [🔊 vivʁ](Media/vivre-e037b0.m4a) | 살다 |
-> | [[finir]] | [🔊 finiʁ](Media/finir-6fdd63.m4a) | 끝내다 · *finish* |
-> | [[mesurer]] | [🔊 məzyʁe](Media/mesurer-4d9bc3.m4a) | (키가) ~이다, 재다 · *measure* |
-> | [[habiter]] | [🔊 abite](Media/habiter-ed9477.m4a) | 살다, 거주하다 |
-> | [[s'appeler]] | [🔊 saple](Media/s-appeler-c5a4b3.m4a) | 이름이 ~이다 |
-> | [[porter]] | [🔊 pɔʁte](Media/porter-fde27e.m4a) | (옷 · 신발을) 입다, 신다 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[définir]] [🔊](Media/definir-ce6aeb.m4a) | 정의하다 (se définir: 자기를 ~라고 말하다) · *define* |
+> | [[naître]] [🔊](Media/naitre-34e8d8.m4a) | 태어나다 |
+> | [[vivre]] [🔊](Media/vivre-e037b0.m4a) | 살다 |
+> | [[finir]] [🔊](Media/finir-6fdd63.m4a) | 끝내다 · *finish* |
+> | [[mesurer]] [🔊](Media/mesurer-4d9bc3.m4a) | (키가) ~이다, 재다 · *measure* |
+> | [[habiter]] [🔊](Media/habiter-ed9477.m4a) | 살다, 거주하다 |
+> | [[s'appeler]] [🔊](Media/s-appeler-c5a4b3.m4a) | 이름이 ~이다 |
+> | [[porter]] [🔊](Media/porter-fde27e.m4a) | (옷 · 신발을) 입다, 신다 |
 
 > [!example]- 형용사 (2)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[national\|national(e)]] | [🔊 nasjɔnal](Media/national-f82d71.m4a) | 나라의, 국가의 (la capitale nationale: 수도권) · *national* |
-> | [[domestique]] | [🔊 dɔmɛstik](Media/domestique-17fe03.m4a) | 집에서 기르는 (un animal domestique: 반려동물) · *domestic* |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[national\|national(e)]] [🔊](Media/national-f82d71.m4a) | 나라의, 국가의 (la capitale nationale: 수도권) · *national* |
+> | [[domestique]] [🔊](Media/domestique-17fe03.m4a) | 집에서 기르는 (un animal domestique: 반려동물) · *domestic* |
 
 > [!example]- 그 밖 (부사 · 대명사 · 전치사 …) (5)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[jamais]] | [🔊 ʒamɛ](Media/jamais-02edcd.m4a) | 한 번도 (ne … jamais: 절대 ~않다) |
-> | [[vraiment]] | [🔊 vʁɛmɑ̃](Media/vraiment-131d91.m4a) | 정말 |
-> | [[juste]] | [🔊 ʒyst](Media/juste-709dab.m4a) | 그냥, 딱, 바로 · *just* |
-> | [[encore]] | [🔊 ɑ̃kɔʁ](Media/encore-84f9bd.m4a) | 아직, 또 |
-> | [[presque]] | [🔊 pʁɛsk](Media/presque-5c8b40.m4a) | 거의 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[jamais]] [🔊](Media/jamais-02edcd.m4a) | 한 번도 (ne … jamais: 절대 ~않다) |
+> | [[vraiment]] [🔊](Media/vraiment-131d91.m4a) | 정말 |
+> | [[juste]] [🔊](Media/juste-709dab.m4a) | 그냥, 딱, 바로 · *just* |
+> | [[encore]] [🔊](Media/encore-84f9bd.m4a) | 아직, 또 |
+> | [[presque]] [🔊](Media/presque-5c8b40.m4a) | 거의 |
 
 ### Angélique
 
@@ -183,80 +183,80 @@ tags: [agir]
 **📚 단어 (44)**
 
 > [!example]- 인사 (1)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[coucou]] | [🔊 kuku](Media/coucou-721a9b.m4a) | 안녕! (아주 친한 사이) |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[coucou]] [🔊](Media/coucou-721a9b.m4a) | 안녕! (아주 친한 사이) |
 
 > [!example]- 달 (1)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[janvier]] | [🔊 ʒɑ̃vje](Media/janvier-76951e.m4a) | 1월 · *January* |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[janvier]] [🔊](Media/janvier-76951e.m4a) | 1월 · *January* |
 
 > [!example]- 숫자 (1)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[mètre\|un mètre]] | [🔊 œ̃ mɛtʁ](Media/un-metre-ab5d8e.m4a) | 미터 (1 m 69 = un mètre soixante-neuf) · *metre* |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[mètre\|un mètre]] [🔊](Media/un-metre-ab5d8e.m4a) | 미터 (1 m 69 = un mètre soixante-neuf) · *metre* |
 
 > [!example]- 직업 (1)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[infirmier\|un infirmier / une infirmière]] | [🔊 œ̃n‿ɛ̃fiʁmje](Media/un-infirmier-31436f.m4a) | 간호사 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[infirmier\|un infirmier / une infirmière]] [🔊](Media/un-infirmier-31436f.m4a) | 간호사 |
 
 > [!example]- 명사 (24)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[fille\|une fille]] | [🔊 yn fij](Media/une-fille-c7829a.m4a) | 딸, 소녀 |
-> | [[chaîne\|une chaîne]] | [🔊 yn ʃɛn](Media/une-chaine-b48a42.m4a) | (TV · 유튜브) 채널, 사슬 · *channel* |
-> | [[présentation\|une présentation]] | [🔊 yn pʁezɑ̃tasjɔ̃](Media/une-presentation-263c39.m4a) | 소개, 발표 · *presentation* |
-> | [[question\|une question]] | [🔊 yn kɛstjɔ̃](Media/une-question-672704.m4a) | 질문 · *question* |
-> | [[prénom\|un prénom]] | [🔊 œ̃ pʁenɔ̃](Media/un-prenom-a205eb.m4a) | 이름 (성을 뺀 이름) |
-> | [[surnom\|un surnom]] | [🔊 œ̃ syʁnɔ̃](Media/un-surnom-bf1145.m4a) | 별명 |
-> | [[âge\|l'âge]] (m.) | [🔊 lɑʒ](Media/l-age-88a520.m4a) | 나이 · *age* |
-> | [[an\|un an]] | [🔊 œ̃n‿ɑ̃](Media/un-an-4e5605.m4a) | 해, 살 (나이) |
-> | [[anniversaire\|un anniversaire]] | [🔊 œ̃n‿anivɛʁsɛʁ](Media/un-anniversaire-c4f428.m4a) | 생일 |
-> | [[origine\|l'origine]] (f.) | [🔊 lɔʁiʒin](Media/l-origine-39dc38.m4a) | 출신 · *origin* |
-> | [[année\|une année]] | [🔊 ynane](Media/une-annee-71d4e9.m4a) | 해, 년 |
-> | [[école\|une école]] | [🔊 ynekɔl](Media/une-ecole-761192.m4a) | 학교 · *school* |
-> | [[mois\|un mois]] | [🔊 œ̃ mwa](Media/un-mois-8376b3.m4a) | 달, 월 |
-> | [[faculté\|une faculté]] | [🔊 yn fakylte](Media/une-faculte-a60dc0.m4a) | (대학) 단과대학, 학부 · *faculty* |
-> | [[psychologie\|la psychologie]] | [🔊 la psikɔlɔʒi](Media/la-psychologie-e6d6ef.m4a) | 심리학 · *psychology* |
-> | [[concours\|un concours]] | [🔊 œ̃ kɔ̃kuʁ](Media/un-concours-905fe7.m4a) | (선발) 시험, 대회 |
-> | [[taille\|une taille]] | [🔊 yn taj](Media/une-taille-39a61f.m4a) | 키, 크기 |
-> | [[frère\|un frère]] | [🔊 œ̃ fʁɛʁ](Media/un-frere-619283.m4a) | 형제 (형·오빠·남동생) |
-> | [[sœur\|une sœur]] | [🔊 yn sœʁ](Media/une-sur-f8bb08.m4a) | 자매 (언니·누나·여동생) |
-> | [[couple\|un couple]] | [🔊 œ̃ kupl](Media/un-couple-c7b7c2.m4a) | 커플, 부부 · *couple* |
-> | [[animal\|un animal]] | [🔊 œ̃n‿animal](Media/un-animal-af8cfb.m4a) | 동물 (복수 animaux) · *animal* |
-> | [[femelle\|une femelle]] | [🔊 yn fəmɛl](Media/une-femelle-648729.m4a) | 암컷 · *female* |
-> | [[pointure\|une pointure]] | [🔊 yn pwɛ̃tyʁ](Media/une-pointure-8999fa.m4a) | 신발 사이즈 |
-> | [[chaussure\|une chaussure]] | [🔊 yn ʃosyʁ](Media/une-chaussure-2ad688.m4a) | 신발 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[fille\|une fille]] [🔊](Media/une-fille-c7829a.m4a) | 딸, 소녀 |
+> | [[chaîne\|une chaîne]] [🔊](Media/une-chaine-b48a42.m4a) | (TV · 유튜브) 채널, 사슬 · *channel* |
+> | [[présentation\|une présentation]] [🔊](Media/une-presentation-263c39.m4a) | 소개, 발표 · *presentation* |
+> | [[question\|une question]] [🔊](Media/une-question-672704.m4a) | 질문 · *question* |
+> | [[prénom\|un prénom]] [🔊](Media/un-prenom-a205eb.m4a) | 이름 (성을 뺀 이름) |
+> | [[surnom\|un surnom]] [🔊](Media/un-surnom-bf1145.m4a) | 별명 |
+> | [[âge\|l'âge]] (m.) [🔊](Media/l-age-88a520.m4a) | 나이 · *age* |
+> | [[an\|un an]] [🔊](Media/un-an-4e5605.m4a) | 해, 살 (나이) |
+> | [[anniversaire\|un anniversaire]] [🔊](Media/un-anniversaire-c4f428.m4a) | 생일 |
+> | [[origine\|l'origine]] (f.) [🔊](Media/l-origine-39dc38.m4a) | 출신 · *origin* |
+> | [[année\|une année]] [🔊](Media/une-annee-71d4e9.m4a) | 해, 년 |
+> | [[école\|une école]] [🔊](Media/une-ecole-761192.m4a) | 학교 · *school* |
+> | [[mois\|un mois]] [🔊](Media/un-mois-8376b3.m4a) | 달, 월 |
+> | [[faculté\|une faculté]] [🔊](Media/une-faculte-a60dc0.m4a) | (대학) 단과대학, 학부 · *faculty* |
+> | [[psychologie\|la psychologie]] [🔊](Media/la-psychologie-e6d6ef.m4a) | 심리학 · *psychology* |
+> | [[concours\|un concours]] [🔊](Media/un-concours-905fe7.m4a) | (선발) 시험, 대회 |
+> | [[taille\|une taille]] [🔊](Media/une-taille-39a61f.m4a) | 키, 크기 |
+> | [[frère\|un frère]] [🔊](Media/un-frere-619283.m4a) | 형제 (형·오빠·남동생) |
+> | [[sœur\|une sœur]] [🔊](Media/une-sur-f8bb08.m4a) | 자매 (언니·누나·여동생) |
+> | [[couple\|un couple]] [🔊](Media/un-couple-c7b7c2.m4a) | 커플, 부부 · *couple* |
+> | [[animal\|un animal]] [🔊](Media/un-animal-af8cfb.m4a) | 동물 (복수 animaux) · *animal* |
+> | [[femelle\|une femelle]] [🔊](Media/une-femelle-648729.m4a) | 암컷 · *female* |
+> | [[pointure\|une pointure]] [🔊](Media/une-pointure-8999fa.m4a) | 신발 사이즈 |
+> | [[chaussure\|une chaussure]] [🔊](Media/une-chaussure-2ad688.m4a) | 신발 |
 
 > [!example]- 동사 (7)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[débuter]] | [🔊 debyte](Media/debuter-b686bb.m4a) | 시작하다 |
-> | [[s'appeler]] | [🔊 saple](Media/s-appeler-c5a4b3.m4a) | 이름이 ~이다 |
-> | [[plaire]] | [🔊 plɛʁ](Media/plaire-4dab53.m4a) | 마음에 들다 |
-> | [[arrêter]] | [🔊 aʁete](Media/arreter-853e06.m4a) | 그만두다, 멈추다 |
-> | [[préparer]] | [🔊 pʁepaʁe](Media/preparer-0609cf.m4a) | 준비하다 · *prepare* |
-> | [[habiter]] | [🔊 abite](Media/habiter-ed9477.m4a) | 살다, 거주하다 |
-> | [[dépendre]] | [🔊 depɑ̃dʁ](Media/dependre-eac0c1.m4a) | ~에 달려 있다 · *depend* |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[débuter]] [🔊](Media/debuter-b686bb.m4a) | 시작하다 |
+> | [[s'appeler]] [🔊](Media/s-appeler-c5a4b3.m4a) | 이름이 ~이다 |
+> | [[plaire]] [🔊](Media/plaire-4dab53.m4a) | 마음에 들다 |
+> | [[arrêter]] [🔊](Media/arreter-853e06.m4a) | 그만두다, 멈추다 |
+> | [[préparer]] [🔊](Media/preparer-0609cf.m4a) | 준비하다 · *prepare* |
+> | [[habiter]] [🔊](Media/habiter-ed9477.m4a) | 살다, 거주하다 |
+> | [[dépendre]] [🔊](Media/dependre-eac0c1.m4a) | ~에 달려 있다 · *depend* |
 
 > [!example]- 형용사 (4)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[particulier\|particulier / particulière]] | [🔊 paʁtikylje](Media/particulier-1f4165.m4a) | 특별한, 독특한 · *particular* |
-> | [[petit\|petit(e)]] | [🔊 pəti](Media/petit-e3ab6d.m4a) | 작은 |
-> | [[demi\|demi(e)]] | [🔊 dəmi](Media/demi-a64c9e.m4a) | 반 (quatre ans et demi: 4살 반) |
-> | [[domestique]] | [🔊 dɔmɛstik](Media/domestique-17fe03.m4a) | 집에서 기르는 (un animal domestique: 반려동물) · *domestic* |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[particulier\|particulier / particulière]] [🔊](Media/particulier-1f4165.m4a) | 특별한, 독특한 · *particular* |
+> | [[petit\|petit(e)]] [🔊](Media/petit-e3ab6d.m4a) | 작은 |
+> | [[demi\|demi(e)]] [🔊](Media/demi-a64c9e.m4a) | 반 (quatre ans et demi: 4살 반) |
+> | [[domestique]] [🔊](Media/domestique-17fe03.m4a) | 집에서 기르는 (un animal domestique: 반려동물) · *domestic* |
 
 > [!example]- 그 밖 (부사 · 대명사 · 전치사 …) (5)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[aujourd'hui]] | [🔊 oʒuʁdɥi](Media/aujourd-hui-874ced.m4a) | 오늘 |
-> | [[plus]] | [🔊 ply](Media/plus-d7d18c.m4a) | (ne … plus) 더 이상 ~않다 |
-> | [[bientôt]] | [🔊 bjɛ̃to](Media/bientot-65232e.m4a) | 곧 |
-> | [[depuis]] | [🔊 dəpɥi](Media/depuis-2540c3.m4a) | ~부터, ~ 이후로, ~ 전부터 |
-> | [[près]] | [🔊 pʁɛ](Media/pres-1e318a.m4a) | 가까이 (près de: ~ 근처에) |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[aujourd'hui]] [🔊](Media/aujourd-hui-874ced.m4a) | 오늘 |
+> | [[plus]] [🔊](Media/plus-d7d18c.m4a) | (ne … plus) 더 이상 ~않다 |
+> | [[bientôt]] [🔊](Media/bientot-65232e.m4a) | 곧 |
+> | [[depuis]] [🔊](Media/depuis-2540c3.m4a) | ~부터, ~ 이후로, ~ 전부터 |
+> | [[près]] [🔊](Media/pres-1e318a.m4a) | 가까이 (près de: ~ 근처에) |
 
 ## 복습
 1. 빈칸에 mon/ma/ton/ta: ___ sœur (나의), ___ frère (너의), ___ adresse (나의)

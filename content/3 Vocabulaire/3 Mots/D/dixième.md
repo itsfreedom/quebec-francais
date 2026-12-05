@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["dixieme"]
 ---
-[🔊 dizjɛm](Media/dixieme-18cc21.m4a)
-
-**dixième** · *형용사 · 남녀 공통*
+**dixième** [🔊](Media/dixieme-18cc21.m4a) · *형용사 · 남녀 공통*
 
 ## 뜻
 1. 열 번째의
@@ -40,7 +38,7 @@ aliases: ["dixieme"]
 - **C'est la dixième porte.** — 열 번째 문이에요.
 
 ## 발음 · 쓰임
-dix → dixième (x = [z])
+dix → dixième
 
 ---
 📂 주제: [[05 Nombres|Nombres]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

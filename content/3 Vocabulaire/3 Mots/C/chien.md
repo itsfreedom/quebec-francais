@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["un chien"]
 ---
-un chien [🔊 œ̃ ʃjɛ̃](Media/un-chien-81a9d0.m4a) · les chiens [🔊 le ʃjɛ̃](Media/les-chiens-c34767.m4a)
+un chien [🔊](Media/un-chien-81a9d0.m4a) · les chiens [🔊](Media/les-chiens-c34767.m4a)
 
 **un chien** · *명사 · 남성* · 여성형 **chienne**
 

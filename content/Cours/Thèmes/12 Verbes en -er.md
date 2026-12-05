@@ -10,8 +10,6 @@ tags: [francisation, cours]
 - -er를 떼고 -e · -es · -e · -ons · -ez · -ent.
 - 소리 나는 어미는 -ons, -ez 둘뿐이에요.
 
-📎 **수업 자료**: [[20261126_Pronom-interrogatif.pdf|📄 Pronom-interrogatif.pdf]]
-
 ## 연습
 
 ### 🔤 Les verbes · 동사
@@ -36,41 +34,41 @@ tags: [francisation, cours]
 
 #### ✏️ « Habiter » 채우기
 
-| | | | |
-|---|---|---|---|
-| J'habit__ | Tu habit__ | Il / elle / on habit__ | |
-| Nous habit__ | Vous habit__ | Ils / elles habit__ | |
+|  |  |  |
+| --- | --- | --- |
+| J'habit__ | Tu habit__ | Il / elle / on habit__ |
+| Nous habit__ | Vous habit__ | Ils / elles habit__ |
 
 > [!tip] parler와 똑같이 **-e · -es · -e · -ons · -ez · -ent**. h를 읽지 않아서 **j'habite**
 
 ## 단어 (11)
 
 > [!example]- 명사 (5)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[verbe\|un verbe]] | [🔊 œ̃ vɛʁb](Media/un-verbe-42f642.m4a) | 동사 · *verb* |
-> | [[groupe\|un groupe]] | [🔊 œ̃ ɡʁup](Media/un-groupe-8866f9.m4a) | 그룹, 무리 · *group* |
-> | [[personne\|une personne]] | [🔊 yn pɛʁsɔn](Media/une-personne-eb9e79.m4a) | 사람, (문법) 인칭 · *person* |
-> | [[singulier\|un singulier]] | [🔊 œ̃ sɛ̃ɡylje](Media/un-singulier-ed47a5.m4a) | 단수 · *singular* |
-> | [[pluriel\|un pluriel]] | [🔊 œ̃ plyʁjɛl](Media/un-pluriel-4615f3.m4a) | 복수 · *plural* |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[verbe\|un verbe]] [🔊](Media/un-verbe-42f642.m4a) | 동사 · *verb* |
+> | [[groupe\|un groupe]] [🔊](Media/un-groupe-8866f9.m4a) | 그룹, 무리 · *group* |
+> | [[personne\|une personne]] [🔊](Media/une-personne-eb9e79.m4a) | 사람, (문법) 인칭 · *person* |
+> | [[singulier\|un singulier]] [🔊](Media/un-singulier-ed47a5.m4a) | 단수 · *singular* |
+> | [[pluriel\|un pluriel]] [🔊](Media/un-pluriel-4615f3.m4a) | 복수 · *plural* |
 
 > [!example]- 동사 (3)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[habiter]] | [🔊 abite](Media/habiter-ed9477.m4a) | 살다, 거주하다 |
-> | [[être]] | [🔊 ɛtʁ](Media/etre-1e529d.m4a) | ~이다, 있다 |
-> | [[avoir]] | [🔊 avwaʁ](Media/avoir-f6d928.m4a) | 가지다, 있다 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[habiter]] [🔊](Media/habiter-ed9477.m4a) | 살다, 거주하다 |
+> | [[être]] [🔊](Media/etre-1e529d.m4a) | ~이다, 있다 |
+> | [[avoir]] [🔊](Media/avoir-f6d928.m4a) | 가지다, 있다 |
 
 > [!example]- 형용사 (2)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[régulier\|régulier / régulière]] | [🔊 ʁeɡylje](Media/regulier-8f9905.m4a) | 규칙적인 · *regular* |
-> | [[particulier\|particulier / particulière]] | [🔊 paʁtikylje](Media/particulier-1f4165.m4a) | 특별한, 독특한 · *particular* |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[régulier\|régulier / régulière]] [🔊](Media/regulier-8f9905.m4a) | 규칙적인 · *regular* |
+> | [[particulier\|particulier / particulière]] [🔊](Media/particulier-1f4165.m4a) | 특별한, 독특한 · *particular* |
 
 > [!example]- 그 밖 (부사 · 대명사 · 전치사 …) (1)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[elles]] | [🔊 ɛl](Media/elles-610795.m4a) | 그녀들은, 그것들은 (여성 복수) |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[elles]] [🔊](Media/elles-610795.m4a) | 그녀들은, 그것들은 (여성 복수) |
 
 ## 문법
 

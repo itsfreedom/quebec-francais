@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 tʁɑ̃skʁiʁ](Media/transcrire-b8203e.m4a)
-
-**transcrire** · *동사*
+**transcrire** [🔊](Media/transcrire-b8203e.m4a) · *동사*
 
 ## 뜻
 1. 옮겨 적다
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| transcrivez | [🔊 tʁɑ̃skʁive](Media/transcrivez-0ef34b.m4a) | 옮겨 적으세요 |
+| 형태 | 뜻 |
+| --- | --- |
+| transcrivez [🔊](Media/transcrivez-0ef34b.m4a) | 옮겨 적으세요 |
 
 ## 예문
 - **Transcrivez le dialogue.** — 대화를 옮겨 적으세요.

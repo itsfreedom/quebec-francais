@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["une capsule"]
 ---
-une capsule [🔊 yn kapsyl](Media/une-capsule-f6db2e.m4a) · les capsules [🔊 le kapsyl](Media/les-capsules-80e0f6.m4a)
+une capsule [🔊](Media/une-capsule-f6db2e.m4a) · les capsules [🔊](Media/les-capsules-80e0f6.m4a)
 
 **une capsule** · *명사 · 여성*
 

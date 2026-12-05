@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la voix"]
 ---
-une voix [🔊 yn vwa](Media/une-voix-e08ed1.m4a) · les voix [🔊 le vwa](Media/les-voix-70f561.m4a)
+une voix [🔊](Media/une-voix-e08ed1.m4a) · les voix [🔊](Media/les-voix-70f561.m4a)
 
 **la voix** · *명사 · 여성*
 

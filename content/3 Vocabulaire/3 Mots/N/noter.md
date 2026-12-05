@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 nɔte](Media/noter-4cc687.m4a)
-
-**noter** · *동사*
+**noter** [🔊](Media/noter-4cc687.m4a) · *동사*
 
 ## 뜻
 1. 적다, 메모하다

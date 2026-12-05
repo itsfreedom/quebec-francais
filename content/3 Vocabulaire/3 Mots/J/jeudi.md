@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le jeudi"]
 ---
-[🔊 lə ʒødi](Media/le-jeudi-602d7a.m4a)
-
-**le jeudi** · *명사 · 남성*
+**le jeudi** [🔊](Media/le-jeudi-602d7a.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 목요일
@@ -40,7 +38,7 @@ aliases: ["le jeudi"]
 - **J'ai un cours le jeudi.** — 목요일에 수업이 있어요.
 
 ## 발음 · 쓰임
-eu = [ø] ([[03 Voyelles composées|Voyelles composées]])
+eu ([[03 Voyelles composées|Voyelles composées]])
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#J|사전 J]]

@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["completer"]
 ---
-[🔊 kɔ̃plete](Media/completer-211691.m4a)
-
-**compléter** · *동사*
+**compléter** [🔊](Media/completer-211691.m4a) · *동사*
 
 ## 뜻
 1. 채우다
@@ -43,9 +41,9 @@ aliases: ["completer"]
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| complétez | [🔊 kɔ̃plete](Media/completez-338dae.m4a) | 채우세요 |
+| 형태 | 뜻 |
+| --- | --- |
+| complétez [🔊](Media/completez-338dae.m4a) | 채우세요 |
 
 ## 예문
 - **Complétez la fiche.** — 카드를 채우세요.

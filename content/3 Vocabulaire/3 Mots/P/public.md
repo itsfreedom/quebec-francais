@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 pyblik](Media/public-4c9184.m4a)
-
-**public** · *형용사 · 남성* · 여성형 **publique**
+**public** [🔊](Media/public-4c9184.m4a) · *형용사 · 남성* · 여성형 **publique**
 
 ## 뜻
 1. 공공의

@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["une forme"]
 ---
-une forme [🔊 yn fɔʁm](Media/une-forme-701f1a.m4a) · les formes [🔊 le fɔʁm](Media/les-formes-f24f82.m4a)
+une forme [🔊](Media/une-forme-701f1a.m4a) · les formes [🔊](Media/les-formes-f24f82.m4a)
 
 **une forme** · *명사 · 여성*
 

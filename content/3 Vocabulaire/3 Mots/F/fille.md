@@ -33,7 +33,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la fille"]
 ---
-une fille [🔊 yn fij](Media/une-fille-c7829a.m4a) · les filles [🔊 le fij](Media/les-filles-ed9949.m4a)
+une fille [🔊](Media/une-fille-c7829a.m4a) · les filles [🔊](Media/les-filles-ed9949.m4a)
 
 **la fille** · *명사 · 여성*
 

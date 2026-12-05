@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la classe"]
 ---
-une classe [🔊 yn klas](Media/une-classe-89da80.m4a) · les classes [🔊 le klas](Media/les-classes-4ab589.m4a)
+une classe [🔊](Media/une-classe-89da80.m4a) · les classes [🔊](Media/les-classes-4ab589.m4a)
 
 **la classe** · *명사 · 여성*
 

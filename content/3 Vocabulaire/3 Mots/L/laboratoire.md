@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le laboratoire"]
 ---
-un laboratoire [🔊 œ̃ labɔʁatwaʁ](Media/un-laboratoire-e529c5.m4a) · les laboratoires [🔊 le labɔʁatwaʁ](Media/les-laboratoires-57d3df.m4a)
+un laboratoire [🔊](Media/un-laboratoire-e529c5.m4a) · les laboratoires [🔊](Media/les-laboratoires-57d3df.m4a)
 
 **le laboratoire** · *명사 · 남성*
 

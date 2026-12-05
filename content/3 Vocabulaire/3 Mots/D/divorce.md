@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["divorce-n", "un divorce"]
 ---
-un divorce [🔊 œ̃ divɔʁs](Media/un-divorce-e97f0b.m4a) · les divorces [🔊 le divɔʁs](Media/les-divorces-4c9ff4.m4a)
+un divorce [🔊](Media/un-divorce-e97f0b.m4a) · les divorces [🔊](Media/les-divorces-4c9ff4.m4a)
 
 **un divorce** · *명사 · 남성*
 

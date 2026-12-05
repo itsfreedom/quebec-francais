@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 eseje](Media/essayer-b8c722.m4a)
-
-**essayer** · *동사*
+**essayer** [🔊](Media/essayer-b8c722.m4a) · *동사*
 
 ## 뜻
 1. 해 보다

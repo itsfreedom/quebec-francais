@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɑ̃sɑ̃bl](Media/ensemble-52406e.m4a)
-
-**ensemble** · *부사*
+**ensemble** [🔊](Media/ensemble-52406e.m4a) · *부사*
 
 ## 뜻
 1. 함께, 같이

@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la guitare"]
 ---
-une guitare [🔊 yn ɡitaʁ](Media/une-guitare-4a8b4b.m4a) · les guitares [🔊 le ɡitaʁ](Media/les-guitares-4ebcf5.m4a)
+une guitare [🔊](Media/une-guitare-4a8b4b.m4a) · les guitares [🔊](Media/les-guitares-4ebcf5.m4a)
 
 **la guitare** · *명사 · 여성*
 
@@ -40,7 +40,7 @@ une guitare [🔊 yn ɡitaʁ](Media/une-guitare-4a8b4b.m4a) · les guitares [�
 - **Je joue de la guitare.** — 나는 기타를 쳐요.
 
 ## 발음 · 쓰임
-gu + i = [ɡ] (u는 읽지 않아요)
+gu + i (u는 읽지 않아요)
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#G|사전 G]]

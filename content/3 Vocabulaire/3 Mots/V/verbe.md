@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le verbe"]
 ---
-un verbe [🔊 œ̃ vɛʁb](Media/un-verbe-42f642.m4a) · les verbes [🔊 le vɛʁb](Media/les-verbes-99fc11.m4a)
+un verbe [🔊](Media/un-verbe-42f642.m4a) · les verbes [🔊](Media/les-verbes-99fc11.m4a)
 
 **le verbe** · *명사 · 남성*
 

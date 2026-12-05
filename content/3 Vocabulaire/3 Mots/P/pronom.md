@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["un pronom"]
 ---
-un pronom [🔊 œ̃ pʁɔnɔ̃](Media/un-pronom-b52777.m4a) · les pronoms [🔊 le pʁɔnɔ̃](Media/les-pronoms-86e51b.m4a)
+un pronom [🔊](Media/un-pronom-b52777.m4a) · les pronoms [🔊](Media/les-pronoms-86e51b.m4a)
 
 **un pronom** · *명사 · 남성*
 

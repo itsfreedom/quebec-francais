@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 finiʁ](Media/finir-6fdd63.m4a)
-
-**finir** · *동사*
+**finir** [🔊](Media/finir-6fdd63.m4a) · *동사*
 
 ## 뜻
 1. 끝내다

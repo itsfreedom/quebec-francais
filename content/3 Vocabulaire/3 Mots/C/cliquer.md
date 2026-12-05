@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 klike](Media/cliquer-46e9de.m4a)
-
-**cliquer** · *동사*
+**cliquer** [🔊](Media/cliquer-46e9de.m4a) · *동사*
 
 ## 뜻
 1. 클릭하다
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| cliquez ici | [🔊 klike isi](Media/cliquez-ici-72b24e.m4a) | 여기를 클릭하세요 |
+| 형태 | 뜻 |
+| --- | --- |
+| cliquez ici [🔊](Media/cliquez-ici-72b24e.m4a) | 여기를 클릭하세요 |
 
 ## 예문
 - **Cliquez ici.** — 여기를 클릭하세요.

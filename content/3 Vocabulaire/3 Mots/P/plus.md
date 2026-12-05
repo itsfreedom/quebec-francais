@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ply](Media/plus-d7d18c.m4a)
-
-**plus** · *부사*
+**plus** [🔊](Media/plus-d7d18c.m4a) · *부사*
 
 ## 뜻
 1. (ne … plus) 더 이상 ~않다

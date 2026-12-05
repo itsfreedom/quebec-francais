@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le fond"]
 ---
-[🔊 lə fɔ̃](Media/le-fond-f1d527.m4a)
-
-**le fond** · *명사 · 남성*
+**le fond** [🔊](Media/le-fond-f1d527.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 바닥

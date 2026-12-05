@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["divorce"]
 ---
-[🔊 divɔʁse](Media/divorce-4332d5.m4a)
-
-**divorcé** · *형용사 · 남성* · 여성형 **divorcée**
+**divorcé** [🔊](Media/divorce-4332d5.m4a) · *형용사 · 남성* · 여성형 **divorcée**
 
 ## 뜻
 1. 이혼한

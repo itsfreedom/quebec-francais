@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 paʁ](Media/par-d01826.m4a)
-
-**par** · *전치사*
+**par** [🔊](Media/par-d01826.m4a) · *전치사*
 
 ## 뜻
 1. ~마다

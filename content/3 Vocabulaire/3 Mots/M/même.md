@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["meme"]
 ---
-[🔊 mɛm](Media/meme-cd8c58.m4a)
-
-**même** · *형용사 · 남녀 공통*
+**même** [🔊](Media/meme-cd8c58.m4a) · *형용사 · 남녀 공통*
 
 ## 뜻
 1. 같은, ~ 자신 (Très bien, vous-même ? 잘 지내요, 당신은요?)

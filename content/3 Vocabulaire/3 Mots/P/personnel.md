@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 pɛʁsɔnɛl](Media/personnel-f82366.m4a)
-
-**personnel** · *형용사 · 남성* · 여성형 **personnelle**
+**personnel** [🔊](Media/personnel-f82366.m4a) · *형용사 · 남성* · 여성형 **personnelle**
 
 ## 뜻
 1. 개인의

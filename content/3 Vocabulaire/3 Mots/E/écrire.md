@@ -37,9 +37,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["ecrire"]
 ---
-[🔊 ekʁiʁ](Media/ecrire-91ceb2.m4a)
-
-**écrire** · *동사*
+**écrire** [🔊](Media/ecrire-91ceb2.m4a) · *동사*
 
 ## 뜻
 1. 쓰다
@@ -48,10 +46,10 @@ aliases: ["ecrire"]
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| écrivez | [🔊 ekʁive](Media/ecrivez-2a1e9b.m4a) | 쓰세요 |
-| ça s'écrit | [🔊 sa sekʁi](Media/ca-s-ecrit-0ff182.m4a) | 그건 ~라고 쓴다 |
+| 형태 | 뜻 |
+| --- | --- |
+| écrivez [🔊](Media/ecrivez-2a1e9b.m4a) | 쓰세요 |
+| ça s'écrit [🔊](Media/ca-s-ecrit-0ff182.m4a) | 그건 ~라고 쓴다 |
 
 ## 예문
 - **Écrivez votre nom.** — 이름을 쓰세요.

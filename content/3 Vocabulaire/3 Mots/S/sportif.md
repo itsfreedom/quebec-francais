@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 spɔʁtif](Media/sportif-0381e3.m4a)
-
-**sportif** · *형용사 · 남성* · 여성형 **sportive**
+**sportif** [🔊](Media/sportif-0381e3.m4a) · *형용사 · 남성* · 여성형 **sportive**
 
 ## 뜻
 1. 운동의

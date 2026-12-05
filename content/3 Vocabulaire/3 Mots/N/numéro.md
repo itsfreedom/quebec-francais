@@ -31,7 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["numero", "le numéro"]
 ---
-un numéro [🔊 œ̃ nymeʁo](Media/un-numero-51f314.m4a) · les numéros [🔊 le nymeʁo](Media/les-numeros-e870c5.m4a)
+un numéro [🔊](Media/un-numero-51f314.m4a) · les numéros [🔊](Media/les-numeros-e870c5.m4a)
 
 **le numéro** · *명사 · 남성*
 

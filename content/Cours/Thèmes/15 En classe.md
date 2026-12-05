@@ -10,8 +10,6 @@ tags: [francisation, cours]
 - 모르면 묻기: Pouvez-vous répéter ? · Comment on dit … en français ?
 - 지시문은 -ez 명령형: Écoutez, Répétez, Écrivez …
 
-📎 **수업 자료**: [[20261120_FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf|📄 FIA330_1_Education_Inscrip_PO1CO1_CE1PE1.pdf]]
-
 ## 연습
 
 ### Rappel · 수업 시간에 쓰는 말
@@ -40,24 +38,24 @@ tags: [francisation, cours]
 ## 단어 (12)
 
 > [!example]- 직업 (1)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[professeur\|un(e) professeur(e)]] | [🔊 œ̃ pʁɔfesœʁ](Media/un-professeur-87a7e0.m4a) | 선생님, 교수 · *professor* |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[professeur\|un(e) professeur(e)]] [🔊](Media/un-professeur-87a7e0.m4a) | 선생님, 교수 · *professor* |
 
 > [!example]- 동사 (11)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[savoir]] | [🔊 savwaʁ](Media/savoir-68cdd2.m4a) | 알다 |
-> | [[pouvoir]] | [🔊 puvwaʁ](Media/pouvoir-a7675d.m4a) | ~할 수 있다 |
-> | [[dire]] | [🔊 diʁ](Media/dire-2fca68.m4a) | 말하다 |
-> | [[comprendre]] | [🔊 kɔ̃pʁɑ̃dʁ](Media/comprendre-8f8f74.m4a) | 이해하다 · *comprehend* |
-> | [[répéter]] | [🔊 ʁepete](Media/repeter-2544d0.m4a) | 따라 하다, 반복하다 · *repeat* |
-> | [[écrire]] | [🔊 ekʁiʁ](Media/ecrire-91ceb2.m4a) | 쓰다 |
-> | [[prononcer]] | [🔊 pʁɔnɔ̃se](Media/prononcer-2734cd.m4a) | 발음하다 · *pronounce* |
-> | [[enregistrer]] | [🔊 ɑ̃ʁəʒistʁe](Media/enregistrer-2aa6f9.m4a) | 녹음하다, 저장하다 |
-> | [[envoyer]] | [🔊 ɑ̃vwaje](Media/envoyer-ce0b7d.m4a) | 보내다 |
-> | [[observer]] | [🔊 ɔpsɛʁve](Media/observer-dfda0d.m4a) | 관찰하다, 잘 보다 · *observe* |
-> | [[écouter]] | [🔊 ekute](Media/ecouter-170290.m4a) | 듣다 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[savoir]] [🔊](Media/savoir-68cdd2.m4a) | 알다 |
+> | [[pouvoir]] [🔊](Media/pouvoir-a7675d.m4a) | ~할 수 있다 |
+> | [[dire]] [🔊](Media/dire-2fca68.m4a) | 말하다 |
+> | [[comprendre]] [🔊](Media/comprendre-8f8f74.m4a) | 이해하다 · *comprehend* |
+> | [[répéter]] [🔊](Media/repeter-2544d0.m4a) | 따라 하다, 반복하다 · *repeat* |
+> | [[écrire]] [🔊](Media/ecrire-91ceb2.m4a) | 쓰다 |
+> | [[prononcer]] [🔊](Media/prononcer-2734cd.m4a) | 발음하다 · *pronounce* |
+> | [[enregistrer]] [🔊](Media/enregistrer-2aa6f9.m4a) | 녹음하다, 저장하다 |
+> | [[envoyer]] [🔊](Media/envoyer-ce0b7d.m4a) | 보내다 |
+> | [[observer]] [🔊](Media/observer-dfda0d.m4a) | 관찰하다, 잘 보다 · *observe* |
+> | [[écouter]] [🔊](Media/ecouter-170290.m4a) | 듣다 |
 
 ## 문법
 

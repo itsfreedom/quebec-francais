@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 paʁtikylje](Media/particulier-1f4165.m4a)
-
-**particulier** · *형용사 · 남성* · 여성형 **particulière**
+**particulier** [🔊](Media/particulier-1f4165.m4a) · *형용사 · 남성* · 여성형 **particulière**
 
 ## 뜻
 1. 특별한, 독특한

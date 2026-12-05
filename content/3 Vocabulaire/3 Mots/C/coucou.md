@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kuku](Media/coucou-721a9b.m4a)
-
-**coucou** · *감탄사*
+**coucou** [🔊](Media/coucou-721a9b.m4a) · *감탄사*
 
 ## 뜻
 1. 안녕! (아주 친한 사이)

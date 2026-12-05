@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 sɔne](Media/sonner-1f1efe.m4a)
-
-**sonner** · *동사*
+**sonner** [🔊](Media/sonner-1f1efe.m4a) · *동사*
 
 ## 뜻
 1. (초인종을) 누르다, 울리다

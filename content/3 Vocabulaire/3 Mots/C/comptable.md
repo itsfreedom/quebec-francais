@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le/la comptable"]
 ---
-un comptable [🔊 œ̃ kɔ̃tabl](Media/un-comptable-a3a9f6.m4a) · une comptable [🔊 yn kɔ̃tabl](Media/une-comptable-c98c94.m4a) · les comptables [🔊 le kɔ̃tabl](Media/les-comptables-0a4351.m4a)
+un comptable [🔊](Media/un-comptable-a3a9f6.m4a) · une comptable [🔊](Media/une-comptable-c98c94.m4a) · les comptables [🔊](Media/les-comptables-0a4351.m4a)
 
 **le/la comptable** · *명사 · 남녀 공통*
 
@@ -40,7 +40,7 @@ un comptable [🔊 œ̃ kɔ̃tabl](Media/un-comptable-a3a9f6.m4a) · une comptab
 - **Mon mari est comptable.** — 내 남편은 회계사예요.
 
 ## 발음 · 쓰임
-p는 읽지 않아요: [kɔ̃tabl]
+p는 읽지 않아요
 
 ---
 📂 주제: [[19 Professions|Professions]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

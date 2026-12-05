@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["une bouteille"]
 ---
-une bouteille [🔊 yn butɛj](Media/une-bouteille-3dea17.m4a) · les bouteilles [🔊 le butɛj](Media/les-bouteilles-4a79af.m4a)
+une bouteille [🔊](Media/une-bouteille-3dea17.m4a) · les bouteilles [🔊](Media/les-bouteilles-4a79af.m4a)
 
 **une bouteille** · *명사 · 여성*
 

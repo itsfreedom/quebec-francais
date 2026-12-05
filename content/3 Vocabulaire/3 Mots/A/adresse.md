@@ -33,7 +33,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'adresse"]
 ---
-l'adresse [🔊 ladʁɛs](Media/l-adresse-85a4ec.m4a) · une adresse [🔊 ynadʁɛs](Media/une-adresse-9f738b.m4a) · les adresses [🔊 lez‿adʁɛs](Media/les-adresses-10cc9d.m4a)
+l'adresse [🔊](Media/l-adresse-85a4ec.m4a) · une adresse [🔊](Media/une-adresse-9f738b.m4a) · les adresses [🔊](Media/les-adresses-10cc9d.m4a)
 
 **l'adresse** · *명사 · 여성*
 

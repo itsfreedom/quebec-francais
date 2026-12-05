@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["ukraine", "l'Ukraine"]
 ---
-[🔊 lykʁɛn](Media/l-ukraine-ae4cdd.m4a)
-
-**l'Ukraine** · *명사 · 여성*
+**l'Ukraine** [🔊](Media/l-ukraine-ae4cdd.m4a) · *명사 · 여성*
 
 ## 뜻
 1. 우크라이나

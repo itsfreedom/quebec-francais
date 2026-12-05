@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["tout-le-monde"]
 ---
-[🔊 tu lə mɔ̃d](Media/tout-le-monde-74288c.m4a)
-
-**tout le monde** · *대명사*
+**tout le monde** [🔊](Media/tout-le-monde-74288c.m4a) · *대명사*
 
 ## 뜻
 1. 모두, 모든 사람

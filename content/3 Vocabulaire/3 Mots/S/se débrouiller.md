@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["se-debrouiller"]
 ---
-[🔊 sə debʁuje](Media/se-debrouiller-055774.m4a)
-
-**se débrouiller** · *동사*
+**se débrouiller** [🔊](Media/se-debrouiller-055774.m4a) · *동사*
 
 ## 뜻
 1. (그럭저럭) 해내다, 꽤 하다
@@ -42,9 +40,9 @@ aliases: ["se-debrouiller"]
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| je me débrouille | [🔊 ʒə mə debʁuj](Media/je-me-debrouille-12e00f.m4a) | 나는 꽤 해요 |
+| 형태 | 뜻 |
+| --- | --- |
+| je me débrouille [🔊](Media/je-me-debrouille-12e00f.m4a) | 나는 꽤 해요 |
 
 ## 예문
 - **Je me débrouille bien en français.** — 프랑스어를 꽤 잘해요.

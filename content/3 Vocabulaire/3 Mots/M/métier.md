@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["metier", "le métier"]
 ---
-un métier [🔊 œ̃ metje](Media/un-metier-27bcc9.m4a) · les métiers [🔊 le metje](Media/les-metiers-81c4ea.m4a)
+un métier [🔊](Media/un-metier-27bcc9.m4a) · les métiers [🔊](Media/les-metiers-81c4ea.m4a)
 
 **le métier** · *명사 · 남성*
 

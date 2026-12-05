@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la sortie"]
 ---
-une sortie [🔊 yn sɔʁti](Media/une-sortie-8c6dc3.m4a) · les sorties [🔊 le sɔʁti](Media/les-sorties-fb8271.m4a)
+une sortie [🔊](Media/une-sortie-8c6dc3.m4a) · les sorties [🔊](Media/les-sorties-fb8271.m4a)
 
 **la sortie** · *명사 · 여성*
 

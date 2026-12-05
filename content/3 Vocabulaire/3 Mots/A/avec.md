@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 avɛk](Media/avec-ba36fe.m4a)
-
-**avec** · *전치사*
+**avec** [🔊](Media/avec-ba36fe.m4a) · *전치사*
 
 ## 뜻
 1. ~와 함께

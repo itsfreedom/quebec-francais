@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 tɔɡɔlɛ](Media/togolais-3643ca.m4a)
-
-**togolais** · *형용사 · 남성* · 여성형 **togolaise**
+**togolais** [🔊](Media/togolais-3643ca.m4a) · *형용사 · 남성* · 여성형 **togolaise**
 
 ## 뜻
 1. 토고 사람
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| togolaise | [🔊 tɔɡɔlɛz](Media/togolaise-0bb980.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| togolaise [🔊](Media/togolaise-0bb980.m4a) | 여성형 |
 
 ## 예문
 - **Elle est togolaise.** — 그녀는 토고 사람이에요.

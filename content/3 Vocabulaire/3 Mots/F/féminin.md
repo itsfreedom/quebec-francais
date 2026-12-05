@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["feminin"]
 ---
-[🔊 feminɛ̃](Media/feminin-a31d54.m4a)
-
-**féminin** · *형용사 · 남성* · 여성형 **féminine**
+**féminin** [🔊](Media/feminin-a31d54.m4a) · *형용사 · 남성* · 여성형 **féminine**
 
 ## 뜻
 1. 여성의

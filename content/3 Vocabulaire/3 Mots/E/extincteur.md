@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["un extincteur"]
 ---
-un extincteur [🔊 œ̃n‿ɛkstɛ̃ktœʁ](Media/un-extincteur-dfe169.m4a) · les extincteurs [🔊 lez‿ɛkstɛ̃ktœʁ](Media/les-extincteurs-115266.m4a)
+un extincteur [🔊](Media/un-extincteur-dfe169.m4a) · les extincteurs [🔊](Media/les-extincteurs-115266.m4a)
 
 **un extincteur** · *명사 · 남성*
 

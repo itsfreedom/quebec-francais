@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 madmwazɛl](Media/mademoiselle-b7d84e.m4a)
-
-**mademoiselle** · *명사 · 여성*
+**mademoiselle** [🔊](Media/mademoiselle-b7d84e.m4a) · *명사 · 여성*
 
 ## 뜻
 1. 아가씨 (젊은 여성 존칭)
