@@ -22,7 +22,7 @@ tags: [francisation, cours]
 > [!abstract]- 번역
 > 화살표로 같은 단어끼리 연결하세요.
 
-| MAJUSCULES | minuscules | *cursive* |
+| MAJUSCULES | minuscules | *attachée* |
 |---|---|---|
 | MERCREDI | jeudi | *dimanche* |
 | VENDREDI | vendredi | *lundi* |
@@ -34,7 +34,7 @@ tags: [francisation, cours]
 
 ### ✏️ Associez : les mois · 달
 
-| MAJUSCULES | minuscules | *cursive* |
+| MAJUSCULES | minuscules | *attachée* |
 |---|---|---|
 | JUILLET | août | *janvier* |
 | JUIN | mars | *juillet* |
