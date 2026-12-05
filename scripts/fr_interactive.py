@@ -296,6 +296,32 @@ def dialogue_rows(body):
         out[h+1:h+1] = ['', btn, '']
     return '\n'.join(out)
 
+# 13) 필기체(attachée) 칸은 정말 필기체 글꼴로 (2026-12-05): 머리 칸이 Attachée/Cursive인 표의 그 칸 글자 → <span class="attachee">
+def cursive_cols(body):
+    L = body.split('\n'); out = []; cols = None; pre = None
+    def split(r):
+        return re.split(r'(?<!\\)\|', r)
+    for i, l in enumerate(L):
+        m = re.match(r'^((?:> ?)*)\|(.*)\|\s*$', l)
+        if not m: cols = None; out.append(l); continue
+        cs = split(m.group(2))
+        if cols is None:
+            nxt = L[i + 1] if i + 1 < len(L) else ''
+            if re.match(r'^(?:> ?)*\|[\s:|-]+\|\s*$', nxt):
+                cols = {j for j, c in enumerate(cs) if re.sub(r'[*_\s]', '', c).lower() in ('attachée', 'attachee', 'cursive', 'écritureattachée')}
+            out.append(l); continue
+        if not cols or re.match(r'^[\s:|-]+$', m.group(2)): out.append(l); continue
+        for j in cols:
+            if j >= len(cs) or 'class="attachee"' in cs[j]: continue
+            c = cs[j]
+            mm = re.match(r'^(\s*)(.*?)(\s*(?:\[🔊\]\([^)]*\))?\s*)$', c)
+            txt = mm.group(2).strip()
+            if not txt: continue
+            txt = re.sub(r'^\*([^*]+)\*$', r'\1', txt)
+            cs[j] = f' <span class="attachee">{txt}</span>{mm.group(3) if mm.group(3).strip() else " "}'
+        out.append(m.group(1) + '|' + '|'.join(cs) + '|')
+    return '\n'.join(out)
+
 def transform(t):
     fm, body = frontmatter(t)
     hints = fval(fm, 'words') or []
@@ -427,6 +453,7 @@ def transform(t):
     body = table_gap(body)
     # 12) 설명 노트 대화: 「화자 | 불어 | 🔊」 한 줄씩 + 번역은 줄 밑에 (번역 보기 버튼 하나로 켜고 끔) — 2026-12-04
     body = dialogue_rows(body)
+    body = cursive_cols(body)
     # 8) 한글 발음 표기 빼기 (소리로 들으니까 · 발음기호는 그대로)
     body = strip_hangul(body)
     return head + body

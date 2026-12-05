@@ -414,3 +414,13 @@ a.transclude-src {
 article a.internal[href$=".m4a"] .snd {
   margin: 0 0 0 0.1em;
 }
+
+// 필기체(attachée) 칸: 프랑스 학교 필기체 글꼴 (2026-12-05, fr_interactive.py 13번)
+.attachee,
+.attachee a {
+  font-family: "Playwrite FR Moderne", cursive !important;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 0.95em;
+  line-height: 1.9;
+}
