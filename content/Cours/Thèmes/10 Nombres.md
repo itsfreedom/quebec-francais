@@ -10,46 +10,14 @@ tags: [francisation, cours]
 - 0~16은 외우고, 17부터는 규칙 (dix-sept = 10 + 7).
 - 70 · 80 · 90은 특별해요: soixante-dix, quatre-vingts, quatre-vingt-dix.
 - 전화번호는 세 자리 · 세 자리 · 네 자리로 끊어 읽어요.
-- 나이: J'ai + 숫자 + **ans**. 숫자 끝소리를 ans에 이어 읽어요: deux‿ans [døzɑ̃] · neuf‿ans [nœvɑ̃] (f → [v])
-
-📎 **수업 자료**: [[20261120_Nombres.pdf|📄 Nombres.pdf]] · [[20261118_Phonetique.pdf|📄 Phonetique.pdf]] · [[20261202_Liaison-ages.pdf|📄 Liaison-ages.pdf]]
+- 나이: J'ai + 숫자 + **ans**. 숫자 끝소리를 ans에 이어 읽어요: deux‿ans · neuf‿ans
 
 ## 연습
 
-### 📝 Liaison : les âges · 나이와 이어 읽기 (프린트)
-
-숫자 끝소리를 **ans**에 이어 읽어요 → [[01 Liaison|Liaison]]
-
-| 나이 | 이어 읽기 | 소리 | 이어지는 소리 |
-|---|---|---|---|
-| 1 | un‿an | [🔊 œ̃nɑ̃](Media/un-an-4e5605.m4a) | [n] |
-| 2 | deux‿ans | [🔊 døzɑ̃](Media/deux-ans-eb6441.m4a) | [z] |
-| 3 | trois‿ans | [🔊 tʁwazɑ̃](Media/trois-ans-f69c5f.m4a) | [z] |
-| 4 | quatre‿ans | [🔊 katʁɑ̃](Media/quatre-ans-06b2f5.m4a) | [ʁ] |
-| 5 | cinq‿ans | [🔊 sɛ̃kɑ̃](Media/cinq-ans-eda3b9.m4a) | [k] |
-| 6 | six‿ans | [🔊 sizɑ̃](Media/six-ans-828346.m4a) | [z] |
-| 7 | sept‿ans | [🔊 sɛtɑ̃](Media/sept-ans-cef78f.m4a) | [t] |
-| 8 | huit‿ans | [🔊 ɥitɑ̃](Media/huit-ans-d2d167.m4a) | [t] |
-| 9 | neuf‿ans | [🔊 nœvɑ̃](Media/neuf-ans-30ff89.m4a) | [v] |
-| 10 | dix‿ans | [🔊 dizɑ̃](Media/dix-ans-f04eb5.m4a) | [z] |
-| 11 | onze‿ans | [🔊 ɔ̃zɑ̃](Media/onze-ans-4a2935.m4a) | [z] |
-| 12 | douze‿ans | [🔊 duzɑ̃](Media/douze-ans-293e8e.m4a) | [z] |
-| 13 | treize‿ans | [🔊 tʁɛzɑ̃](Media/treize-ans-fcfe18.m4a) | [z] |
-| 14 | quatorze‿ans | [🔊 katɔʁzɑ̃](Media/quatorze-ans-7d81b2.m4a) | [z] |
-| 15 | quinze‿ans | [🔊 kɛ̃zɑ̃](Media/quinze-ans-bd8be6.m4a) | [z] |
-| 16 | seize‿ans | [🔊 sɛzɑ̃](Media/seize-ans-0d66f0.m4a) | [z] |
-| 17 | dix-sept‿ans | [🔊 disɛtɑ̃](Media/dix-sept-ans-f6e118.m4a) | [t] |
-| 18 | dix-huit‿ans | [🔊 dizɥitɑ̃](Media/dix-huit-ans-303c26.m4a) | [t] |
-| 19 | dix-neuf‿ans | [🔊 diznœvɑ̃](Media/dix-neuf-ans-0d24b7.m4a) | [v] |
-| 20 | vingt‿ans | [🔊 vɛ̃tɑ̃](Media/vingt-ans-35c852.m4a) | [t] |
-| 21 | vingt‿et un‿ans | [🔊 vɛ̃te œ̃nɑ̃](Media/vingt-et-un-ans-46ef73.m4a) | [t] + [n] |
-
-> [!warning] et 뒤에서는 이어 읽지 않아요: vingt‿et / un‿ans (et와 un 사이는 끊어요).
-
 ### 🔢 Les nombres de 1 à 10 · 숫자 1~10
 
-- [[un]] [🔊 œ̃](Media/un-067427.m4a) · [[deux]] [🔊 dø](Media/deux-f83815.m4a) · [[trois]] [🔊 tʁwa](Media/trois-df8091.m4a) · [[quatre]] [🔊 katʁ](Media/quatre-2c862e.m4a) · [[cinq]] [🔊 sɛ̃k](Media/cinq-bfe30f.m4a)
-- [[six]] [🔊 sis](Media/six-f52b5e.m4a) · [[sept]] [🔊 sɛt](Media/sept-abd0df.m4a) · [[huit]] [🔊 ɥit](Media/huit-0a753c.m4a) · [[neuf]] [🔊 nœf](Media/neuf-dc0b8b.m4a) · [[dix]] [🔊 dis](Media/dix-569c81.m4a)
+- [[un]] [🔊](Media/un-067427.m4a) · [[deux]] [🔊](Media/deux-f83815.m4a) · [[trois]] [🔊](Media/trois-df8091.m4a) · [[quatre]] [🔊](Media/quatre-2c862e.m4a) · [[cinq]] [🔊](Media/cinq-bfe30f.m4a)
+- [[six]] [🔊](Media/six-f52b5e.m4a) · [[sept]] [🔊](Media/sept-abd0df.m4a) · [[huit]] [🔊](Media/huit-0a753c.m4a) · [[neuf]] [🔊](Media/neuf-dc0b8b.m4a) · [[dix]] [🔊](Media/dix-569c81.m4a)
 
 ### Le défi · 도전
 
@@ -87,87 +55,87 @@ tags: [francisation, cours]
 > **Mary a neuf ans d'expérience.** → 메리는 경력이 9년이에요.
 
 > [!tip] neuf ans
-> **neuf** 뒤에 ans · heures가 오면 f가 [v]로 바뀌어 이어져요: neuf‿ans [nœvɑ̃] → [[01 Liaison|Liaison]]
+> **neuf** 뒤에 ans · heures가 오면 f가 [v]로 바뀌어 이어져요: neuf‿ans → [[01 Liaison|Liaison]]
 
 ### Les chiffres · 0~9
 
-| 숫자 | 불어 | 발음 |
-|---|---|---|
-| 0 | [[zéro]] | [🔊 zeʁo](Media/zero-9b9a02.m4a) |
-| 1 | [[un]] | [🔊 œ̃](Media/un-067427.m4a) |
-| 2 | [[deux]] | [🔊 dø](Media/deux-f83815.m4a) |
-| 3 | [[trois]] | [🔊 tʁwa](Media/trois-df8091.m4a) |
-| 4 | [[quatre]] | [🔊 katʁ](Media/quatre-2c862e.m4a) |
-| 5 | [[cinq]] | [🔊 sɛ̃k](Media/cinq-bfe30f.m4a) |
-| 6 | [[six]] | [🔊 sis](Media/six-f52b5e.m4a) |
-| 7 | [[sept]] | [🔊 sɛt](Media/sept-abd0df.m4a) |
-| 8 | [[huit]] | [🔊 ɥit](Media/huit-0a753c.m4a) |
-| 9 | [[neuf]] | [🔊 nœf](Media/neuf-dc0b8b.m4a) |
+| 숫자 | 불어 |
+| --- | --- |
+| 0 | [[zéro]] [🔊](Media/zero-9b9a02.m4a) |
+| 1 | [[un]] [🔊](Media/un-067427.m4a) |
+| 2 | [[deux]] [🔊](Media/deux-f83815.m4a) |
+| 3 | [[trois]] [🔊](Media/trois-df8091.m4a) |
+| 4 | [[quatre]] [🔊](Media/quatre-2c862e.m4a) |
+| 5 | [[cinq]] [🔊](Media/cinq-bfe30f.m4a) |
+| 6 | [[six]] [🔊](Media/six-f52b5e.m4a) |
+| 7 | [[sept]] [🔊](Media/sept-abd0df.m4a) |
+| 8 | [[huit]] [🔊](Media/huit-0a753c.m4a) |
+| 9 | [[neuf]] [🔊](Media/neuf-dc0b8b.m4a) |
 
 ### Les nombres · 10~19
 
-| 숫자 | 불어 | 발음 |
-|---|---|---|
-| 10 | [[dix]] | [🔊 dis](Media/dix-569c81.m4a) |
-| 11 | [[onze]] | [🔊 ɔ̃z](Media/onze-0a077f.m4a) |
-| 12 | [[douze]] | [🔊 duz](Media/douze-e3ca7f.m4a) |
-| 13 | [[treize]] | [🔊 tʁɛz](Media/treize-c26f75.m4a) |
-| 14 | [[quatorze]] | [🔊 katɔʁz](Media/quatorze-6cf540.m4a) |
-| 15 | [[quinze]] | [🔊 kɛ̃z](Media/quinze-c56148.m4a) |
-| 16 | [[seize]] | [🔊 sɛz](Media/seize-859446.m4a) |
-| 17 | dix-sept | [🔊 disɛt](Media/dix-sept-9d6688.m4a) |
-| 18 | dix-huit | [🔊 dizɥit](Media/dix-huit-863d3e.m4a) |
-| 19 | dix-neuf | [🔊 diznœf](Media/dix-neuf-b1c1ab.m4a) |
+| 숫자 | 불어 |
+| --- | --- |
+| 10 | [[dix]] [🔊](Media/dix-569c81.m4a) |
+| 11 | [[onze]] [🔊](Media/onze-0a077f.m4a) |
+| 12 | [[douze]] [🔊](Media/douze-e3ca7f.m4a) |
+| 13 | [[treize]] [🔊](Media/treize-c26f75.m4a) |
+| 14 | [[quatorze]] [🔊](Media/quatorze-6cf540.m4a) |
+| 15 | [[quinze]] [🔊](Media/quinze-c56148.m4a) |
+| 16 | [[seize]] [🔊](Media/seize-859446.m4a) |
+| 17 | dix-sept [🔊](Media/dix-sept-9d6688.m4a) |
+| 18 | dix-huit [🔊](Media/dix-huit-863d3e.m4a) |
+| 19 | dix-neuf [🔊](Media/dix-neuf-b1c1ab.m4a) |
 
 > [!tip] 17 · 18 · 19 = dix + sept · huit · neuf
-> dix-huit [dizɥit] · dix-neuf [diznœf]: x가 [z]로 이어져요.
+> dix-huit · dix-neuf: x가 [z]로 이어져요.
 
 ### 20~69 · 같은 규칙
 
-| 숫자 | 불어 | 발음 |
-|---|---|---|
-| 20 | [[vingt]] | [🔊 vɛ̃](Media/vingt-254fe2.m4a) |
-| 21 | vingt-et-un | [🔊 vɛ̃teœ̃](Media/vingt-et-un-dc96ac.m4a) |
-| 22 | vingt-deux | [🔊 vɛ̃tdø](Media/vingt-deux-835db3.m4a) |
-| 23 | vingt-trois | [🔊 vɛ̃tʁwa](Media/vingt-trois-59c261.m4a) |
-| 24 | vingt-quatre | [🔊 vɛ̃tkatʁ](Media/vingt-quatre-d535ad.m4a) |
-| 25 | vingt-cinq | [🔊 vɛ̃tsɛ̃k](Media/vingt-cinq-7f90cb.m4a) |
-| 26 | vingt-six | [🔊 vɛ̃tsis](Media/vingt-six-a65db4.m4a) |
-| 27 | vingt-sept | [🔊 vɛ̃tsɛt](Media/vingt-sept-813206.m4a) |
-| 28 | vingt-huit | [🔊 vɛ̃tɥit](Media/vingt-huit-dd716d.m4a) |
-| 29 | vingt-neuf | [🔊 vɛ̃tnœf](Media/vingt-neuf-cd8ecf.m4a) |
-| 30 | [[trente]] | [🔊 tʁɑ̃t](Media/trente-9b61ba.m4a) |
-| 31 | trente-et-un | [🔊 tʁɑ̃teœ̃](Media/trente-et-un-1236b8.m4a) |
-| 32 | trente-deux | [🔊 tʁɑ̃tdø](Media/trente-deux-a08aca.m4a) |
-| 40 | [[quarante]] | [🔊 kaʁɑ̃t](Media/quarante-3b3131.m4a) |
-| 50 | [[cinquante]] | [🔊 sɛ̃kɑ̃t](Media/cinquante-f58059.m4a) |
-| 60 | [[soixante]] | [🔊 swasɑ̃t](Media/soixante-101866.m4a) |
+| 숫자 | 불어 |
+| --- | --- |
+| 20 | [[vingt]] [🔊](Media/vingt-254fe2.m4a) |
+| 21 | vingt-et-un [🔊](Media/vingt-et-un-dc96ac.m4a) |
+| 22 | vingt-deux [🔊](Media/vingt-deux-835db3.m4a) |
+| 23 | vingt-trois [🔊](Media/vingt-trois-59c261.m4a) |
+| 24 | vingt-quatre [🔊](Media/vingt-quatre-d535ad.m4a) |
+| 25 | vingt-cinq [🔊](Media/vingt-cinq-7f90cb.m4a) |
+| 26 | vingt-six [🔊](Media/vingt-six-a65db4.m4a) |
+| 27 | vingt-sept [🔊](Media/vingt-sept-813206.m4a) |
+| 28 | vingt-huit [🔊](Media/vingt-huit-dd716d.m4a) |
+| 29 | vingt-neuf [🔊](Media/vingt-neuf-cd8ecf.m4a) |
+| 30 | [[trente]] [🔊](Media/trente-9b61ba.m4a) |
+| 31 | trente-et-un [🔊](Media/trente-et-un-1236b8.m4a) |
+| 32 | trente-deux [🔊](Media/trente-deux-a08aca.m4a) |
+| 40 | [[quarante]] [🔊](Media/quarante-3b3131.m4a) |
+| 50 | [[cinquante]] [🔊](Media/cinquante-f58059.m4a) |
+| 60 | [[soixante]] [🔊](Media/soixante-101866.m4a) |
 
 > [!tip] 규칙
 > - 21 · 31 · 41 · 51 · 61은 **et un**: vingt-et-un. 22부터는 줄표만: vingt-deux
-> - vingt 혼자는 t 소리 없음 [vɛ̃], 21~29에서는 t 소리가 나요 [vɛ̃t]
+> - vingt 혼자는 t 소리 없음, 21~29에서는 t 소리가 나요
 
 ### 70~100 · 특별한 숫자
 
-| 숫자 | 불어 | 발음 |
-|---|---|---|
-| 70 | [[soixante-dix]] | [🔊 swasɑ̃tdis](Media/soixante-dix-bd3259.m4a) |
-| 71 | soixante-et-onze | [🔊 swasɑ̃teɔ̃z](Media/soixante-et-onze-d4e93f.m4a) |
-| 72 | soixante-douze | [🔊 swasɑ̃tduz](Media/soixante-douze-bd1baf.m4a) |
-| 73 | soixante-treize | [🔊 swasɑ̃ttʁɛz](Media/soixante-treize-e67ab6.m4a) |
-| 77 | soixante-dix-sept | [🔊 swasɑ̃tdisɛt](Media/soixante-dix-sept-c91382.m4a) |
-| 78 | soixante-dix-huit | [🔊 swasɑ̃tdizɥit](Media/soixante-dix-huit-d24af3.m4a) |
-| 79 | soixante-dix-neuf | [🔊 swasɑ̃tdiznœf](Media/soixante-dix-neuf-6e179f.m4a) |
-| 80 | [[quatre-vingts]] | [🔊 katʁəvɛ̃](Media/quatre-vingts-3f2199.m4a) |
-| 81 | quatre-vingt-un | [🔊 katʁəvɛ̃œ̃](Media/quatre-vingt-un-1d095d.m4a) |
-| 82 | quatre-vingt-deux | [🔊 katʁəvɛ̃dø](Media/quatre-vingt-deux-3834e1.m4a) |
-| 83 | quatre-vingt-trois | [🔊 katʁəvɛ̃tʁwa](Media/quatre-vingt-trois-6ba02c.m4a) |
-| 90 | [[quatre-vingt-dix]] | [🔊 katʁəvɛ̃dis](Media/quatre-vingt-dix-4e532d.m4a) |
-| 91 | quatre-vingt-onze | [🔊 katʁəvɛ̃ɔ̃z](Media/quatre-vingt-onze-fb6110.m4a) |
-| 92 | quatre-vingt-douze | [🔊 katʁəvɛ̃duz](Media/quatre-vingt-douze-ff584d.m4a) |
-| 93 | quatre-vingt-treize | [🔊 katʁəvɛ̃tʁɛz](Media/quatre-vingt-treize-651e8a.m4a) |
-| 99 | quatre-vingt-dix-neuf | [🔊 katʁəvɛ̃diznœf](Media/quatre-vingt-dix-neuf-99b644.m4a) |
-| 100 | [[cent]] | [🔊 sɑ̃](Media/cent-2d95b1.m4a) |
+| 숫자 | 불어 |
+| --- | --- |
+| 70 | [[soixante-dix]] [🔊](Media/soixante-dix-bd3259.m4a) |
+| 71 | soixante-et-onze [🔊](Media/soixante-et-onze-d4e93f.m4a) |
+| 72 | soixante-douze [🔊](Media/soixante-douze-bd1baf.m4a) |
+| 73 | soixante-treize [🔊](Media/soixante-treize-e67ab6.m4a) |
+| 77 | soixante-dix-sept [🔊](Media/soixante-dix-sept-c91382.m4a) |
+| 78 | soixante-dix-huit [🔊](Media/soixante-dix-huit-d24af3.m4a) |
+| 79 | soixante-dix-neuf [🔊](Media/soixante-dix-neuf-6e179f.m4a) |
+| 80 | [[quatre-vingts]] [🔊](Media/quatre-vingts-3f2199.m4a) |
+| 81 | quatre-vingt-un [🔊](Media/quatre-vingt-un-1d095d.m4a) |
+| 82 | quatre-vingt-deux [🔊](Media/quatre-vingt-deux-3834e1.m4a) |
+| 83 | quatre-vingt-trois [🔊](Media/quatre-vingt-trois-6ba02c.m4a) |
+| 90 | [[quatre-vingt-dix]] [🔊](Media/quatre-vingt-dix-4e532d.m4a) |
+| 91 | quatre-vingt-onze [🔊](Media/quatre-vingt-onze-fb6110.m4a) |
+| 92 | quatre-vingt-douze [🔊](Media/quatre-vingt-douze-ff584d.m4a) |
+| 93 | quatre-vingt-treize [🔊](Media/quatre-vingt-treize-651e8a.m4a) |
+| 99 | quatre-vingt-dix-neuf [🔊](Media/quatre-vingt-dix-neuf-99b644.m4a) |
+| 100 | [[cent]] [🔊](Media/cent-2d95b1.m4a) |
 
 > [!tip] 계산하듯 읽어요
 > - 70 = 60 + 10 → soixante-dix · 71 = 60 + 11 → soixante-et-onze
@@ -177,17 +145,17 @@ tags: [francisation, cours]
 
 ### Après 100 · 100 다음
 
-| 숫자 | 불어 | 발음 |
-|---|---|---|
-| 101 | cent un | [🔊 sɑ̃œ̃](Media/cent-un-e284be.m4a) |
-| 102 | cent deux | [🔊 sɑ̃dø](Media/cent-deux-a43130.m4a) |
-| 200 | deux cents | [🔊 døsɑ̃](Media/deux-cents-97aa85.m4a) |
-| 333 | trois cent trente-trois | [🔊 tʁwasɑ̃tʁɑ̃ttʁwa](Media/trois-cent-trente-trois-9ffc18.m4a) |
-| 1 000 | [[mille]] | [🔊 mil](Media/mille-cd827c.m4a) |
-| 2 000 | deux mille | [🔊 dømil](Media/deux-mille-8de82a.m4a) |
-| 10 000 | dix mille | [🔊 dimil](Media/dix-mille-0d1f71.m4a) |
-| 100 000 | cent mille | [🔊 sɑ̃mil](Media/cent-mille-c564c5.m4a) |
-| 1 000 000 | un million | [🔊 œ̃miljɔ̃](Media/un-million-878f4a.m4a) |
+| 숫자 | 불어 |
+| --- | --- |
+| 101 | cent un [🔊](Media/cent-un-e284be.m4a) |
+| 102 | cent deux [🔊](Media/cent-deux-a43130.m4a) |
+| 200 | deux cents [🔊](Media/deux-cents-97aa85.m4a) |
+| 333 | trois cent trente-trois [🔊](Media/trois-cent-trente-trois-9ffc18.m4a) |
+| 1 000 | [[mille]] [🔊](Media/mille-cd827c.m4a) |
+| 2 000 | deux mille [🔊](Media/deux-mille-8de82a.m4a) |
+| 10 000 | dix mille [🔊](Media/dix-mille-0d1f71.m4a) |
+| 100 000 | cent mille [🔊](Media/cent-mille-c564c5.m4a) |
+| 1 000 000 | un million [🔊](Media/un-million-878f4a.m4a) |
 
 > [!tip] s가 붙을 때
 > - cents: 딱 떨어질 때만 s (deux cents), 뒤에 숫자가 오면 없음 (deux cent un)
@@ -203,15 +171,15 @@ tags: [francisation, cours]
 
 | 11~16 | 20~29 | 30~100 | 100 이상 |
 |---|---|---|---|
-| 11 onze [🔊 ɔ̃z](Media/onze-0a077f.m4a) | 20 vingt [🔊 vɛ̃](Media/vingt-254fe2.m4a) | 30 trente [🔊 tʁɑ̃t](Media/trente-9b61ba.m4a) | 200 deux-cents [🔊 dø sɑ̃](Media/deux-cents-d4d1c8.m4a) |
-| 12 douze [🔊 duz](Media/douze-e3ca7f.m4a) | 21 vingt et un [🔊 vɛ̃te œ̃](Media/vingt-et-un-2ea1a4.m4a) | 40 quarante [🔊 kaʁɑ̃t](Media/quarante-3b3131.m4a) | 300 trois-cents [🔊 tʁwa sɑ̃](Media/trois-cents-778b8c.m4a) |
-| 13 treize [🔊 tʁɛz](Media/treize-c26f75.m4a) | 22 vingt-deux [🔊 vɛ̃t dø](Media/vingt-deux-835db3.m4a) | 50 cinquante [🔊 sɛ̃kɑ̃t](Media/cinquante-f58059.m4a) | 1000 mille [🔊 mil](Media/mille-cd827c.m4a) |
-| 14 quatorze [🔊 katɔʁz](Media/quatorze-6cf540.m4a) | 23 vingt-trois [🔊 vɛ̃t tʁwa](Media/vingt-trois-59c261.m4a) | 60 soixante [🔊 swasɑ̃t](Media/soixante-101866.m4a) | 2000 deux-mille [🔊 dø mil](Media/deux-mille-ee56c3.m4a) |
-| 15 quinze [🔊 kɛ̃z](Media/quinze-c56148.m4a) | 24 vingt-quatre [🔊 vɛ̃t katʁ](Media/vingt-quatre-d535ad.m4a) | 70 soixante-dix [🔊 swasɑ̃t dis](Media/soixante-dix-bd3259.m4a) | 3000 trois-mille [🔊 tʁwa mil](Media/trois-mille-3a67c1.m4a) |
-| 16 seize [🔊 sɛz](Media/seize-859446.m4a) | 25 vingt-cinq [🔊 vɛ̃t sɛ̃k](Media/vingt-cinq-7f90cb.m4a) | 80 quatre-vingts [🔊 katʁə vɛ̃](Media/quatre-vingts-3f2199.m4a) | 10 000 dix-mille [di mil] |
-| 17 dix-sept [🔊 di sɛt](Media/dix-sept-9d6688.m4a) | 26 vingt-six [🔊 vɛ̃t sis](Media/vingt-six-a65db4.m4a) | 90 quatre-vingt-dix [🔊 katʁə vɛ̃ dis](Media/quatre-vingt-dix-4e532d.m4a) | 100 000 cent-mille [sɑ̃ mil] |
-| 18 dix-huit [🔊 dizɥit](Media/dix-huit-863d3e.m4a) | 27 vingt-sept [🔊 vɛ̃t sɛt](Media/vingt-sept-813206.m4a) | 100 cent [🔊 sɑ̃](Media/cent-2d95b1.m4a) | 1 000 000 un million [œ̃ miljɔ̃] |
-| 19 dix-neuf [🔊 diznœf](Media/dix-neuf-b1c1ab.m4a) | 28 vingt-huit [🔊 vɛ̃t ɥit](Media/vingt-huit-dd716d.m4a) | | |
+| 11 onze [🔊](Media/onze-0a077f.m4a) | 20 vingt [🔊](Media/vingt-254fe2.m4a) | 30 trente [🔊](Media/trente-9b61ba.m4a) | 200 deux-cents [🔊](Media/deux-cents-d4d1c8.m4a) |
+| 12 douze [🔊](Media/douze-e3ca7f.m4a) | 21 vingt et un [🔊](Media/vingt-et-un-2ea1a4.m4a) | 40 quarante [🔊](Media/quarante-3b3131.m4a) | 300 trois-cents [🔊](Media/trois-cents-778b8c.m4a) |
+| 13 treize [🔊](Media/treize-c26f75.m4a) | 22 vingt-deux [🔊](Media/vingt-deux-835db3.m4a) | 50 cinquante [🔊](Media/cinquante-f58059.m4a) | 1000 mille [🔊](Media/mille-cd827c.m4a) |
+| 14 quatorze [🔊](Media/quatorze-6cf540.m4a) | 23 vingt-trois [🔊](Media/vingt-trois-59c261.m4a) | 60 soixante [🔊](Media/soixante-101866.m4a) | 2000 deux-mille [🔊](Media/deux-mille-ee56c3.m4a) |
+| 15 quinze [🔊](Media/quinze-c56148.m4a) | 24 vingt-quatre [🔊](Media/vingt-quatre-d535ad.m4a) | 70 soixante-dix [🔊](Media/soixante-dix-bd3259.m4a) | 3000 trois-mille [🔊](Media/trois-mille-3a67c1.m4a) |
+| 16 seize [🔊](Media/seize-859446.m4a) | 25 vingt-cinq [🔊](Media/vingt-cinq-7f90cb.m4a) | 80 quatre-vingts [🔊](Media/quatre-vingts-3f2199.m4a) | 10 000 dix-mille |
+| 17 dix-sept [🔊](Media/dix-sept-9d6688.m4a) | 26 vingt-six [🔊](Media/vingt-six-a65db4.m4a) | 90 quatre-vingt-dix [🔊](Media/quatre-vingt-dix-4e532d.m4a) | 100 000 cent-mille |
+| 18 dix-huit [🔊](Media/dix-huit-863d3e.m4a) | 27 vingt-sept [🔊](Media/vingt-sept-813206.m4a) | 100 cent [🔊](Media/cent-2d95b1.m4a) | 1 000 000 un million |
+| 19 dix-neuf [🔊](Media/dix-neuf-b1c1ab.m4a) | 28 vingt-huit [🔊](Media/vingt-huit-dd716d.m4a) | | |
 
 > [!tip] 70 · 80 · 90은 계산식이에요
 > 70 = 60 + 10 (soixante-dix) · 80 = 4 × 20 (quatre-vingts) · 90 = 4 × 20 + 10 (quatre-vingt-dix)
@@ -275,65 +243,95 @@ bureau 330 → **trois cent trente** [🔊](Media/trois-cent-trente-f63eef.m4a)
 > av. = avenue · ch. = chemin · app. = appartement · Ste = Sainte · Ont. = Ontario · Qc = Québec
 > 번지를 맨 앞에 쓰고 쉼표: **255, avenue Laurier Ouest**
 
+### 📝 Liaison : les âges · 나이와 이어 읽기 (프린트)
+
+숫자 끝소리를 **ans**에 이어 읽어요 → [[01 Liaison|Liaison]]
+
+| 나이 | 이어 읽기 |
+| --- | --- |
+| 1 | un‿an [🔊](Media/un-an-4e5605.m4a) |
+| 2 | deux‿ans [🔊](Media/deux-ans-eb6441.m4a) |
+| 3 | trois‿ans [🔊](Media/trois-ans-f69c5f.m4a) |
+| 4 | quatre‿ans [🔊](Media/quatre-ans-06b2f5.m4a) |
+| 5 | cinq‿ans [🔊](Media/cinq-ans-eda3b9.m4a) |
+| 6 | six‿ans [🔊](Media/six-ans-828346.m4a) |
+| 7 | sept‿ans [🔊](Media/sept-ans-cef78f.m4a) |
+| 8 | huit‿ans [🔊](Media/huit-ans-d2d167.m4a) |
+| 9 | neuf‿ans [🔊](Media/neuf-ans-30ff89.m4a) |
+| 10 | dix‿ans [🔊](Media/dix-ans-f04eb5.m4a) |
+| 11 | onze‿ans [🔊](Media/onze-ans-4a2935.m4a) |
+| 12 | douze‿ans [🔊](Media/douze-ans-293e8e.m4a) |
+| 13 | treize‿ans [🔊](Media/treize-ans-fcfe18.m4a) |
+| 14 | quatorze‿ans [🔊](Media/quatorze-ans-7d81b2.m4a) |
+| 15 | quinze‿ans [🔊](Media/quinze-ans-bd8be6.m4a) |
+| 16 | seize‿ans [🔊](Media/seize-ans-0d66f0.m4a) |
+| 17 | dix-sept‿ans [🔊](Media/dix-sept-ans-f6e118.m4a) |
+| 18 | dix-huit‿ans [🔊](Media/dix-huit-ans-303c26.m4a) |
+| 19 | dix-neuf‿ans [🔊](Media/dix-neuf-ans-0d24b7.m4a) |
+| 20 | vingt‿ans [🔊](Media/vingt-ans-35c852.m4a) |
+| 21 | vingt‿et un‿ans [🔊](Media/vingt-et-un-ans-46ef73.m4a) |
+
+> [!warning] et 뒤에서는 이어 읽지 않아요: vingt‿et / un‿ans (et와 un 사이는 끊어요).
+
 ## 단어 (46)
 
 > [!example]- 숫자 (19)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[chiffre\|un chiffre]] | [🔊 œ̃ ʃifʁ](Media/un-chiffre-982cbb.m4a) | 숫자 (0~9 한 자리) |
-> | [[nombre\|un nombre]] | [🔊 œ̃ nɔ̃bʁ](Media/un-nombre-cb0865.m4a) | 수 |
-> | [[onze]] | [🔊 ɔ̃z](Media/onze-0a077f.m4a) | 11 |
-> | [[douze]] | [🔊 duz](Media/douze-e3ca7f.m4a) | 12 |
-> | [[treize]] | [🔊 tʁɛz](Media/treize-c26f75.m4a) | 13 |
-> | [[quatorze]] | [🔊 katɔʁz](Media/quatorze-6cf540.m4a) | 14 |
-> | [[quinze]] | [🔊 kɛ̃z](Media/quinze-c56148.m4a) | 15 |
-> | [[seize]] | [🔊 sɛz](Media/seize-859446.m4a) | 16 |
-> | [[vingt]] | [🔊 vɛ̃](Media/vingt-254fe2.m4a) | 20 |
-> | [[trente]] | [🔊 tʁɑ̃t](Media/trente-9b61ba.m4a) | 30 |
-> | [[quarante]] | [🔊 kaʁɑ̃t](Media/quarante-3b3131.m4a) | 40 |
-> | [[cinquante]] | [🔊 sɛ̃kɑ̃t](Media/cinquante-f58059.m4a) | 50 |
-> | [[soixante]] | [🔊 swasɑ̃t](Media/soixante-101866.m4a) | 60 |
-> | [[soixante-dix]] | [🔊 swasɑ̃t dis](Media/soixante-dix-bd3259.m4a) | 70 |
-> | [[quatre-vingts]] | [🔊 katʁə vɛ̃](Media/quatre-vingts-3f2199.m4a) | 80 |
-> | [[quatre-vingt-dix]] | [🔊 katʁə vɛ̃ dis](Media/quatre-vingt-dix-4e532d.m4a) | 90 |
-> | [[cent]] | [🔊 sɑ̃](Media/cent-2d95b1.m4a) | 100 |
-> | [[mille]] | [🔊 mil](Media/mille-cd827c.m4a) | 1000 |
-> | [[million]] | [🔊 miljɔ̃](Media/million-bafd00.m4a) | 1 000 000 · *million* |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[chiffre\|un chiffre]] [🔊](Media/un-chiffre-982cbb.m4a) | 숫자 (0~9 한 자리) |
+> | [[nombre\|un nombre]] [🔊](Media/un-nombre-cb0865.m4a) | 수 |
+> | [[onze]] [🔊](Media/onze-0a077f.m4a) | 11 |
+> | [[douze]] [🔊](Media/douze-e3ca7f.m4a) | 12 |
+> | [[treize]] [🔊](Media/treize-c26f75.m4a) | 13 |
+> | [[quatorze]] [🔊](Media/quatorze-6cf540.m4a) | 14 |
+> | [[quinze]] [🔊](Media/quinze-c56148.m4a) | 15 |
+> | [[seize]] [🔊](Media/seize-859446.m4a) | 16 |
+> | [[vingt]] [🔊](Media/vingt-254fe2.m4a) | 20 |
+> | [[trente]] [🔊](Media/trente-9b61ba.m4a) | 30 |
+> | [[quarante]] [🔊](Media/quarante-3b3131.m4a) | 40 |
+> | [[cinquante]] [🔊](Media/cinquante-f58059.m4a) | 50 |
+> | [[soixante]] [🔊](Media/soixante-101866.m4a) | 60 |
+> | [[soixante-dix]] [🔊](Media/soixante-dix-bd3259.m4a) | 70 |
+> | [[quatre-vingts]] [🔊](Media/quatre-vingts-3f2199.m4a) | 80 |
+> | [[quatre-vingt-dix]] [🔊](Media/quatre-vingt-dix-4e532d.m4a) | 90 |
+> | [[cent]] [🔊](Media/cent-2d95b1.m4a) | 100 |
+> | [[mille]] [🔊](Media/mille-cd827c.m4a) | 1000 |
+> | [[million]] [🔊](Media/million-bafd00.m4a) | 1 000 000 · *million* |
 
 > [!example]- 명사 (26)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[téléphone\|un téléphone]] | [🔊 œ̃ telefɔn](Media/un-telephone-bdd741.m4a) | 전화 · *telephone* |
-> | [[adresse\|une adresse]] | [🔊 ynadʁɛs](Media/une-adresse-9f738b.m4a) | 주소 · *address* |
-> | [[date\|une date]] | [🔊 yn dat](Media/une-date-ff5be7.m4a) | 날짜 · *date* |
-> | [[lettre\|une lettre]] | [🔊 yn lɛtʁ](Media/une-lettre-708d48.m4a) | 글자, 편지 · *letter* |
-> | [[voix\|une voix]] | [🔊 yn vwa](Media/une-voix-e08ed1.m4a) | 목소리 · *voice* |
-> | [[indicatif régional\|un indicatif régional]] | [🔊 œ̃n‿ɛ̃dikatif ʁeʒjɔnal](Media/un-indicatif-regional-af7790.m4a) | 지역 번호 |
-> | [[poste\|un poste]] | [🔊 œ̃ pɔst](Media/un-poste-8b4fbd.m4a) | (전화) 내선 번호 |
-> | [[numéro\|un numéro]] | [🔊 œ̃ nymeʁo](Media/un-numero-51f314.m4a) | 번호 |
-> | [[coordonnées\|des coordonnées]] (f.) | [🔊 de kɔɔʁdɔne](Media/des-coordonnees-44e178.m4a) | 연락처 (주소 · 전화번호 · 이메일) |
-> | [[habitation\|une habitation]] | [🔊 ynabitasjɔ̃](Media/une-habitation-5194e9.m4a) | 주거, 사는 곳 |
-> | [[immeuble\|un immeuble]] | [🔊 œ̃n‿imœbl](Media/un-immeuble-5d3d02.m4a) | 건물 |
-> | [[logement\|un logement]] | [🔊 œ̃ lɔʒmɑ̃](Media/un-logement-d4da5e.m4a) | 집, 주택 (한 세대) |
-> | [[bureau\|un bureau]] | [🔊 œ̃ byʁo](Media/un-bureau-8520ea.m4a) | 사무실, 책상 |
-> | [[porte\|une porte]] | [🔊 yn pɔʁt](Media/une-porte-c9f5ae.m4a) | 문 |
-> | [[route\|une route]] | [🔊 yn ʁut](Media/une-route-89b952.m4a) | 도로, 길 · *route* |
-> | [[promenade\|une promenade]] | [🔊 yn pʁɔmnad](Media/une-promenade-699377.m4a) | 산책로 (길 이름), 산책 · *promenade* |
-> | [[province\|une province]] | [🔊 yn pʁɔvɛ̃s](Media/une-province-8c89d7.m4a) | 주 (캐나다) · *province* |
-> | [[ouest\|l'ouest]] (m.) | [🔊 lwɛst](Media/l-ouest-0153db.m4a) | 서쪽 |
-> | [[maison\|une maison]] | [🔊 yn mɛzɔ̃](Media/une-maison-770823.m4a) | 집 |
-> | [[rue\|une rue]] | [🔊 yn ʁy](Media/une-rue-ae1aaa.m4a) | 길, 거리 |
-> | [[avenue\|une avenue]] | [🔊 ynavny](Media/une-avenue-6dc1b6.m4a) | 대로, ~가(街) · *avenue* |
-> | [[boulevard\|un boulevard]] | [🔊 œ̃ bulvaʁ](Media/un-boulevard-ab4bb8.m4a) | 큰길, 대로 (줄임 boul.) · *boulevard* |
-> | [[chemin\|un chemin]] | [🔊 œ̃ ʃəmɛ̃](Media/un-chemin-fdc8bb.m4a) | 길 (줄임 ch.) |
-> | [[appartement\|un appartement]] | [🔊 œ̃n‿apaʁtəmɑ̃](Media/un-appartement-464654.m4a) | 아파트 (한 세대), 집 호수 · *apartment* |
-> | [[ville\|une ville]] | [🔊 yn vil](Media/une-ville-5b2815.m4a) | 도시 |
-> | [[code postal\|un code postal]] | [🔊 œ̃ kɔd pɔstal](Media/un-code-postal-cc1d22.m4a) | 우편번호 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[téléphone\|un téléphone]] [🔊](Media/un-telephone-bdd741.m4a) | 전화 · *telephone* |
+> | [[adresse\|une adresse]] [🔊](Media/une-adresse-9f738b.m4a) | 주소 · *address* |
+> | [[date\|une date]] [🔊](Media/une-date-ff5be7.m4a) | 날짜 · *date* |
+> | [[lettre\|une lettre]] [🔊](Media/une-lettre-708d48.m4a) | 글자, 편지 · *letter* |
+> | [[voix\|une voix]] [🔊](Media/une-voix-e08ed1.m4a) | 목소리 · *voice* |
+> | [[indicatif régional\|un indicatif régional]] [🔊](Media/un-indicatif-regional-af7790.m4a) | 지역 번호 |
+> | [[poste\|un poste]] [🔊](Media/un-poste-8b4fbd.m4a) | (전화) 내선 번호 |
+> | [[numéro\|un numéro]] [🔊](Media/un-numero-51f314.m4a) | 번호 |
+> | [[coordonnées\|des coordonnées]] (f.) [🔊](Media/des-coordonnees-44e178.m4a) | 연락처 (주소 · 전화번호 · 이메일) |
+> | [[habitation\|une habitation]] [🔊](Media/une-habitation-5194e9.m4a) | 주거, 사는 곳 |
+> | [[immeuble\|un immeuble]] [🔊](Media/un-immeuble-5d3d02.m4a) | 건물 |
+> | [[logement\|un logement]] [🔊](Media/un-logement-d4da5e.m4a) | 집, 주택 (한 세대) |
+> | [[bureau\|un bureau]] [🔊](Media/un-bureau-8520ea.m4a) | 사무실, 책상 |
+> | [[porte\|une porte]] [🔊](Media/une-porte-c9f5ae.m4a) | 문 |
+> | [[route\|une route]] [🔊](Media/une-route-89b952.m4a) | 도로, 길 · *route* |
+> | [[promenade\|une promenade]] [🔊](Media/une-promenade-699377.m4a) | 산책로 (길 이름), 산책 · *promenade* |
+> | [[province\|une province]] [🔊](Media/une-province-8c89d7.m4a) | 주 (캐나다) · *province* |
+> | [[ouest\|l'ouest]] (m.) [🔊](Media/l-ouest-0153db.m4a) | 서쪽 |
+> | [[maison\|une maison]] [🔊](Media/une-maison-770823.m4a) | 집 |
+> | [[rue\|une rue]] [🔊](Media/une-rue-ae1aaa.m4a) | 길, 거리 |
+> | [[avenue\|une avenue]] [🔊](Media/une-avenue-6dc1b6.m4a) | 대로, ~가(街) · *avenue* |
+> | [[boulevard\|un boulevard]] [🔊](Media/un-boulevard-ab4bb8.m4a) | 큰길, 대로 (줄임 boul.) · *boulevard* |
+> | [[chemin\|un chemin]] [🔊](Media/un-chemin-fdc8bb.m4a) | 길 (줄임 ch.) |
+> | [[appartement\|un appartement]] [🔊](Media/un-appartement-464654.m4a) | 아파트 (한 세대), 집 호수 · *apartment* |
+> | [[ville\|une ville]] [🔊](Media/une-ville-5b2815.m4a) | 도시 |
+> | [[code postal\|un code postal]] [🔊](Media/un-code-postal-cc1d22.m4a) | 우편번호 |
 
 > [!example]- 동사 (1)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[compter]] | [🔊 kɔ̃te](Media/compter-873545.m4a) | 세다, 숫자를 세다 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[compter]] [🔊](Media/compter-873545.m4a) | 세다, 숫자를 세다 |
 
 ## 문법
 

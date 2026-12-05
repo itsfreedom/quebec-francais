@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la semaine"]
 ---
-une semaine [🔊 yn səmɛn](Media/une-semaine-c5f117.m4a) · les semaines [🔊 le səmɛn](Media/les-semaines-d09db0.m4a)
+une semaine [🔊](Media/une-semaine-c5f117.m4a) · les semaines [🔊](Media/les-semaines-d09db0.m4a)
 
 **la semaine** · *명사 · 여성*
 

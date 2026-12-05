@@ -31,7 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["agent-immobilier", "l'agent immobilier"]
 ---
-l'agent immobilier [🔊 laʒɑ̃ imɔbilje](Media/l-agent-immobilier-49473d.m4a) · un agent immobilier [🔊 œ̃n‿aʒɑ̃ imɔbilje](Media/un-agent-immobilier-91bc00.m4a) · les agent immobiliers [🔊 lez‿aʒɑ̃ imɔbilje](Media/les-agent-immobiliers-5aef00.m4a)
+l'agent immobilier [🔊](Media/l-agent-immobilier-49473d.m4a) · un agent immobilier [🔊](Media/un-agent-immobilier-91bc00.m4a) · les agent immobiliers [🔊](Media/les-agent-immobiliers-5aef00.m4a)
 
 **l'agent immobilier** · *명사 · 남성* · 여성형 **agente immobilière**
 
@@ -42,9 +42,9 @@ l'agent immobilier [🔊 laʒɑ̃ imɔbilje](Media/l-agent-immobilier-49473d.m4a
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| agente immobilière | [🔊 aʒɑ̃t imɔbiljɛʁ](Media/agente-immobiliere-af32ce.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| agente immobilière [🔊](Media/agente-immobiliere-af32ce.m4a) | 여성형 |
 
 ## 예문
 - **Elle est agente immobilière à Montréal.** — 그녀는 몬트리올에서 부동산 중개인이에요.

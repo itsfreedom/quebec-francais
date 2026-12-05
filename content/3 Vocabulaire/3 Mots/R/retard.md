@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["le retard"]
 ---
-[🔊 lə ʁətaʁ](Media/le-retard-7b6551.m4a)
-
-**le retard** · *명사 · 남성*
+**le retard** [🔊](Media/le-retard-7b6551.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 늦음 (en retard: 늦은)

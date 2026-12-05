@@ -14,8 +14,6 @@ tags: [francisation, cours]
 - 길 안내 (vous 명령): Tournez à gauche · Continuez · Allez au bout · Montez · Descendez
 - 층: le rez-de-chaussée (RC) · le sous-sol (SS) · le 1er, le 2e étage
 
-📎 **수업 자료**: [[20261202_Education-Orient.pdf|📄 Education-Orient.pdf]]
-
 ## 연습
 
 ### 📝 Lire un pictogramme · 표지판 읽기 (프린트 A)
@@ -189,85 +187,85 @@ h) Où ____ les toilettes des hommes ?
 ## 단어 (65)
 
 > [!example]- 숫자 (8)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[premier\|premier / première]] | [🔊 pʁəmje](Media/premier-7168f8.m4a) | 첫 번째의 |
-> | [[deuxième]] | [🔊 døzjɛm](Media/deuxieme-0d69c6.m4a) | 두 번째의 |
-> | [[troisième]] | [🔊 tʁwazjɛm](Media/troisieme-659349.m4a) | 세 번째의 |
-> | [[quatrième]] | [🔊 katʁijɛm](Media/quatrieme-4519c5.m4a) | 네 번째의 |
-> | [[cinquième]] | [🔊 sɛ̃kjɛm](Media/cinquieme-69072f.m4a) | 다섯 번째의 |
-> | [[dixième]] | [🔊 dizjɛm](Media/dixieme-18cc21.m4a) | 열 번째의 |
-> | [[cinquantième]] | [🔊 sɛ̃kɑ̃tjɛm](Media/cinquantieme-81dba1.m4a) | 쉰 번째의 |
-> | [[dernier\|dernier / dernière]] | [🔊 dɛʁnje](Media/dernier-048c5f.m4a) | 마지막의 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[premier\|premier / première]] [🔊](Media/premier-7168f8.m4a) | 첫 번째의 |
+> | [[deuxième]] [🔊](Media/deuxieme-0d69c6.m4a) | 두 번째의 |
+> | [[troisième]] [🔊](Media/troisieme-659349.m4a) | 세 번째의 |
+> | [[quatrième]] [🔊](Media/quatrieme-4519c5.m4a) | 네 번째의 |
+> | [[cinquième]] [🔊](Media/cinquieme-69072f.m4a) | 다섯 번째의 |
+> | [[dixième]] [🔊](Media/dixieme-18cc21.m4a) | 열 번째의 |
+> | [[cinquantième]] [🔊](Media/cinquantieme-81dba1.m4a) | 쉰 번째의 |
+> | [[dernier\|dernier / dernière]] [🔊](Media/dernier-048c5f.m4a) | 마지막의 |
 
 > [!example]- 명사 (40)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[toilettes\|des toilettes]] (f.) | [🔊 de twalɛt](Media/des-toilettes-51ac36.m4a) | 화장실 |
-> | [[extincteur\|un extincteur]] | [🔊 œ̃n‿ɛkstɛ̃ktœʁ](Media/un-extincteur-dfe169.m4a) | 소화기 |
-> | [[renseignement\|un renseignement]] | [🔊 œ̃ ʁɑ̃sɛɲmɑ̃](Media/un-renseignement-d3d80e.m4a) | 정보, 안내 |
-> | [[accueil\|un accueil]] | [🔊 œ̃n‿akœj](Media/un-accueil-4e87e3.m4a) | 안내 데스크, 맞이하기 |
-> | [[escalier\|un escalier]] | [🔊 œ̃n‿ɛskalje](Media/un-escalier-b0245a.m4a) | 계단 |
-> | [[ascenseur\|un ascenseur]] | [🔊 œ̃n‿asɑ̃sœʁ](Media/un-ascenseur-85fbfa.m4a) | 엘리베이터 |
-> | [[téléphone\|un téléphone]] | [🔊 œ̃ telefɔn](Media/un-telephone-bdd741.m4a) | 전화 · *telephone* |
-> | [[secrétariat\|le secrétariat]] | [🔊 lə səkʁetaʁja](Media/le-secretariat-186062.m4a) | 사무실 (학교 · 기관), 교무실 · *secretariat* |
-> | [[réception\|une réception]] | [🔊 yn ʁesɛpsjɔ̃](Media/une-reception-987761.m4a) | 접수처, 리셉션 · *reception* |
-> | [[sortie\|une sortie]] | [🔊 yn sɔʁti](Media/une-sortie-8c6dc3.m4a) | 출구 |
-> | [[entrée\|une entrée]] | [🔊 ynɑ̃tʁe](Media/une-entree-2cb5bf.m4a) | 입구 |
-> | [[stationnement\|un stationnement]] | [🔊 œ̃ stasjɔnmɑ̃](Media/un-stationnement-886458.m4a) | 🍁 주차장, 주차 |
-> | [[garderie\|une garderie]] | [🔊 yn ɡaʁdəʁi](Media/une-garderie-3efcea.m4a) | 어린이집, 탁아소 |
-> | [[machine distributrice\|une machine distributrice]] | [🔊 yn maʃin distʁibytʁis](Media/une-machine-distributrice-82ae63.m4a) | 🍁 자판기 |
-> | [[cafétéria\|une cafétéria]] | [🔊 yn kafeteʁja](Media/une-cafeteria-b992de.m4a) | 카페테리아, 구내식당 · *cafeteria* |
-> | [[casier\|un casier]] | [🔊 œ̃ kazje](Media/un-casier-746707.m4a) | 사물함 |
-> | [[gymnase\|un gymnase]] | [🔊 œ̃ ʒimnaz](Media/un-gymnase-0bf764.m4a) | 체육관 · *gymnasium* |
-> | [[classe\|une classe]] | [🔊 yn klas](Media/une-classe-89da80.m4a) | 반, 교실, 수업 · *class* |
-> | [[salle\|une salle]] | [🔊 yn sal](Media/une-salle-18a1ca.m4a) | 방, ~실 |
-> | [[bibliothèque\|une bibliothèque]] | [🔊 yn biblijɔtɛk](Media/une-bibliotheque-e75318.m4a) | 도서관 |
-> | [[piscine\|une piscine]] | [🔊 yn pisin](Media/une-piscine-5a3ba6.m4a) | 수영장 |
-> | [[amphithéâtre\|un amphithéâtre]] | [🔊 œ̃n‿ɑ̃fiteɑtʁ](Media/un-amphitheatre-c9b96c.m4a) | 강당, 계단식 강의실 · *amphitheatre* |
-> | [[couloir\|un couloir]] | [🔊 œ̃ kulwaʁ](Media/un-couloir-d991c0.m4a) | 복도 |
-> | [[corridor\|un corridor]] | [🔊 œ̃ kɔʁidɔʁ](Media/un-corridor-2f15a5.m4a) | 복도 (🍁 퀘벡에서 자주) · *corridor* |
-> | [[porte\|une porte]] | [🔊 yn pɔʁt](Media/une-porte-c9f5ae.m4a) | 문 |
-> | [[fenêtre\|une fenêtre]] | [🔊 yn fənɛtʁ](Media/une-fenetre-342fe0.m4a) | 창문 |
-> | [[plan\|un plan]] | [🔊 œ̃ plɑ̃](Media/un-plan-49d4fd.m4a) | 평면도, 지도 |
-> | [[pictogramme\|un pictogramme]] | [🔊 œ̃ piktɔɡʁam](Media/un-pictogramme-682a9c.m4a) | 그림 표지, 픽토그램 · *pictogram* |
-> | [[rez-de-chaussée\|un rez-de-chaussée]] | [🔊 œ̃ ʁed ʃose](Media/un-rez-de-chaussee-0f9436.m4a) | 1층 (땅과 같은 층, RC) |
-> | [[sous-sol\|un sous-sol]] | [🔊 œ̃ susɔl](Media/un-sous-sol-57b618.m4a) | 지하(층) (SS) |
-> | [[étage\|un étage]] | [🔊 œ̃n‿etaʒ](Media/un-etage-af67cf.m4a) | 층 |
-> | [[gauche\|une gauche]] | [🔊 yn ɡoʃ](Media/une-gauche-619486.m4a) | 왼쪽 (à gauche: 왼쪽에) |
-> | [[droite\|la droite]] | [🔊 la dʁwat](Media/la-droite-c58ac3.m4a) | 오른쪽 (à droite: 오른쪽에) |
-> | [[côté\|un côté]] | [🔊 œ̃ kote](Media/un-cote-989ab7.m4a) | 옆, 쪽 (à côté de: ~ 옆에) |
-> | [[centre\|un centre]] | [🔊 œ̃ sɑ̃tʁ](Media/un-centre-e26118.m4a) | 센터, 중심 · *centre* |
-> | [[fond\|le fond]] | [🔊 lə fɔ̃](Media/le-fond-f1d527.m4a) | 바닥, 깊은 곳 |
-> | [[bout\|un bout]] | [🔊 œ̃ bu](Media/un-bout-3e63e8.m4a) | 끝 (au bout de: ~ 끝에) |
-> | [[bord\|un bord]] | [🔊 œ̃ bɔʁ](Media/un-bord-bdeeb8.m4a) | 가장자리 (sur le bord de: ~ 가장자리에) |
-> | [[milieu\|un milieu]] | [🔊 œ̃ miljø](Media/un-milieu-9514f4.m4a) | 가운데 (au milieu de: ~ 가운데에) |
-> | [[coin\|un coin]] | [🔊 œ̃ kwɛ̃](Media/un-coin-541fe4.m4a) | 모퉁이, 구석 (le coin de rue: 길모퉁이) |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[toilettes\|des toilettes]] (f.) [🔊](Media/des-toilettes-51ac36.m4a) | 화장실 |
+> | [[extincteur\|un extincteur]] [🔊](Media/un-extincteur-dfe169.m4a) | 소화기 |
+> | [[renseignement\|un renseignement]] [🔊](Media/un-renseignement-d3d80e.m4a) | 정보, 안내 |
+> | [[accueil\|un accueil]] [🔊](Media/un-accueil-4e87e3.m4a) | 안내 데스크, 맞이하기 |
+> | [[escalier\|un escalier]] [🔊](Media/un-escalier-b0245a.m4a) | 계단 |
+> | [[ascenseur\|un ascenseur]] [🔊](Media/un-ascenseur-85fbfa.m4a) | 엘리베이터 |
+> | [[téléphone\|un téléphone]] [🔊](Media/un-telephone-bdd741.m4a) | 전화 · *telephone* |
+> | [[secrétariat\|le secrétariat]] [🔊](Media/le-secretariat-186062.m4a) | 사무실 (학교 · 기관), 교무실 · *secretariat* |
+> | [[réception\|une réception]] [🔊](Media/une-reception-987761.m4a) | 접수처, 리셉션 · *reception* |
+> | [[sortie\|une sortie]] [🔊](Media/une-sortie-8c6dc3.m4a) | 출구 |
+> | [[entrée\|une entrée]] [🔊](Media/une-entree-2cb5bf.m4a) | 입구 |
+> | [[stationnement\|un stationnement]] [🔊](Media/un-stationnement-886458.m4a) | 🍁 주차장, 주차 |
+> | [[garderie\|une garderie]] [🔊](Media/une-garderie-3efcea.m4a) | 어린이집, 탁아소 |
+> | [[machine distributrice\|une machine distributrice]] [🔊](Media/une-machine-distributrice-82ae63.m4a) | 🍁 자판기 |
+> | [[cafétéria\|une cafétéria]] [🔊](Media/une-cafeteria-b992de.m4a) | 카페테리아, 구내식당 · *cafeteria* |
+> | [[casier\|un casier]] [🔊](Media/un-casier-746707.m4a) | 사물함 |
+> | [[gymnase\|un gymnase]] [🔊](Media/un-gymnase-0bf764.m4a) | 체육관 · *gymnasium* |
+> | [[classe\|une classe]] [🔊](Media/une-classe-89da80.m4a) | 반, 교실, 수업 · *class* |
+> | [[salle\|une salle]] [🔊](Media/une-salle-18a1ca.m4a) | 방, ~실 |
+> | [[bibliothèque\|une bibliothèque]] [🔊](Media/une-bibliotheque-e75318.m4a) | 도서관 |
+> | [[piscine\|une piscine]] [🔊](Media/une-piscine-5a3ba6.m4a) | 수영장 |
+> | [[amphithéâtre\|un amphithéâtre]] [🔊](Media/un-amphitheatre-c9b96c.m4a) | 강당, 계단식 강의실 · *amphitheatre* |
+> | [[couloir\|un couloir]] [🔊](Media/un-couloir-d991c0.m4a) | 복도 |
+> | [[corridor\|un corridor]] [🔊](Media/un-corridor-2f15a5.m4a) | 복도 (🍁 퀘벡에서 자주) · *corridor* |
+> | [[porte\|une porte]] [🔊](Media/une-porte-c9f5ae.m4a) | 문 |
+> | [[fenêtre\|une fenêtre]] [🔊](Media/une-fenetre-342fe0.m4a) | 창문 |
+> | [[plan\|un plan]] [🔊](Media/un-plan-49d4fd.m4a) | 평면도, 지도 |
+> | [[pictogramme\|un pictogramme]] [🔊](Media/un-pictogramme-682a9c.m4a) | 그림 표지, 픽토그램 · *pictogram* |
+> | [[rez-de-chaussée\|un rez-de-chaussée]] [🔊](Media/un-rez-de-chaussee-0f9436.m4a) | 1층 (땅과 같은 층, RC) |
+> | [[sous-sol\|un sous-sol]] [🔊](Media/un-sous-sol-57b618.m4a) | 지하(층) (SS) |
+> | [[étage\|un étage]] [🔊](Media/un-etage-af67cf.m4a) | 층 |
+> | [[gauche\|une gauche]] [🔊](Media/une-gauche-619486.m4a) | 왼쪽 (à gauche: 왼쪽에) |
+> | [[droite\|la droite]] [🔊](Media/la-droite-c58ac3.m4a) | 오른쪽 (à droite: 오른쪽에) |
+> | [[côté\|un côté]] [🔊](Media/un-cote-989ab7.m4a) | 옆, 쪽 (à côté de: ~ 옆에) |
+> | [[centre\|un centre]] [🔊](Media/un-centre-e26118.m4a) | 센터, 중심 · *centre* |
+> | [[fond\|le fond]] [🔊](Media/le-fond-f1d527.m4a) | 바닥, 깊은 곳 |
+> | [[bout\|un bout]] [🔊](Media/un-bout-3e63e8.m4a) | 끝 (au bout de: ~ 끝에) |
+> | [[bord\|un bord]] [🔊](Media/un-bord-bdeeb8.m4a) | 가장자리 (sur le bord de: ~ 가장자리에) |
+> | [[milieu\|un milieu]] [🔊](Media/un-milieu-9514f4.m4a) | 가운데 (au milieu de: ~ 가운데에) |
+> | [[coin\|un coin]] [🔊](Media/un-coin-541fe4.m4a) | 모퉁이, 구석 (le coin de rue: 길모퉁이) |
 
 > [!example]- 동사 (6)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[tourner]] | [🔊 tuʁne](Media/tourner-19754e.m4a) | 돌다, (방향을) 꺾다 · *turn* |
-> | [[continuer]] | [🔊 kɔ̃tinɥe](Media/continuer-43e72b.m4a) | 계속하다, 계속 가다 · *continue* |
-> | [[aller]] | [🔊 ale](Media/aller-299d26.m4a) | 가다 |
-> | [[monter]] | [🔊 mɔ̃te](Media/monter-e51860.m4a) | 올라가다 |
-> | [[descendre]] | [🔊 desɑ̃dʁ](Media/descendre-d8666e.m4a) | 내려가다 |
-> | [[chercher]] | [🔊 ʃɛʁʃe](Media/chercher-afbe97.m4a) | 찾다 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[tourner]] [🔊](Media/tourner-19754e.m4a) | 돌다, (방향을) 꺾다 · *turn* |
+> | [[continuer]] [🔊](Media/continuer-43e72b.m4a) | 계속하다, 계속 가다 · *continue* |
+> | [[aller]] [🔊](Media/aller-299d26.m4a) | 가다 |
+> | [[monter]] [🔊](Media/monter-e51860.m4a) | 올라가다 |
+> | [[descendre]] [🔊](Media/descendre-d8666e.m4a) | 내려가다 |
+> | [[chercher]] [🔊](Media/chercher-afbe97.m4a) | 찾다 |
 
 > [!example]- 그 밖 (부사 · 대명사 · 전치사 …) (11)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[où]] | [🔊 u](Media/ou-5ac527.m4a) | 어디 |
-> | [[dans]] | [🔊 dɑ̃](Media/dans-ef8691.m4a) | ~안에, ~에 |
-> | [[sur]] | [🔊 syʁ](Media/sur-a587b1.m4a) | ~위에, ~에 대해 |
-> | [[au-dessus]] | [🔊 o dəsy](Media/au-dessus-d1f7cf.m4a) | 위쪽에 (au-dessus de: ~ 위쪽에, 닿지 않고) |
-> | [[sous]] | [🔊 su](Media/sous-233172.m4a) | ~ 아래에 |
-> | [[devant]] | [🔊 dəvɑ̃](Media/devant-ff42a8.m4a) | ~ 앞에 |
-> | [[en face]] | [🔊 ɑ̃ fas](Media/en-face-0bd56a.m4a) | 맞은편에 (en face de: ~ 맞은편에) |
-> | [[derrière]] | [🔊 dɛʁjɛʁ](Media/derriere-58baef.m4a) | ~ 뒤에 |
-> | [[entre]] | [🔊 ɑ̃tʁ](Media/entre-d38e89.m4a) | ~ 사이에 |
-> | [[par terre]] | [🔊 paʁ tɛʁ](Media/par-terre-df40d6.m4a) | 바닥에 |
-> | [[tout droit]] | [🔊 tu dʁwa](Media/tout-droit-d86e96.m4a) | 곧장, 똑바로 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[où]] [🔊](Media/ou-5ac527.m4a) | 어디 |
+> | [[dans]] [🔊](Media/dans-ef8691.m4a) | ~안에, ~에 |
+> | [[sur]] [🔊](Media/sur-a587b1.m4a) | ~위에, ~에 대해 |
+> | [[au-dessus]] [🔊](Media/au-dessus-d1f7cf.m4a) | 위쪽에 (au-dessus de: ~ 위쪽에, 닿지 않고) |
+> | [[sous]] [🔊](Media/sous-233172.m4a) | ~ 아래에 |
+> | [[devant]] [🔊](Media/devant-ff42a8.m4a) | ~ 앞에 |
+> | [[en face]] [🔊](Media/en-face-0bd56a.m4a) | 맞은편에 (en face de: ~ 맞은편에) |
+> | [[derrière]] [🔊](Media/derriere-58baef.m4a) | ~ 뒤에 |
+> | [[entre]] [🔊](Media/entre-d38e89.m4a) | ~ 사이에 |
+> | [[par terre]] [🔊](Media/par-terre-df40d6.m4a) | 바닥에 |
+> | [[tout droit]] [🔊](Media/tout-droit-d86e96.m4a) | 곧장, 똑바로 |
 
 ## 문법
 

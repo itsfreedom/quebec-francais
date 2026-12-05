@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la paix"]
 ---
-une paix [🔊 yn pɛ](Media/une-paix-346edf.m4a) · les paix [🔊 le pɛ](Media/les-paix-0d8a7b.m4a)
+une paix [🔊](Media/une-paix-346edf.m4a) · les paix [🔊](Media/les-paix-0d8a7b.m4a)
 
 **la paix** · *명사 · 여성*
 

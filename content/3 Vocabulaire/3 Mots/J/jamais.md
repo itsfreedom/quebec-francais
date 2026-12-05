@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʒamɛ](Media/jamais-02edcd.m4a)
-
-**jamais** · *부사*
+**jamais** [🔊](Media/jamais-02edcd.m4a) · *부사*
 
 ## 뜻
 1. 한 번도 (ne … jamais: 절대 ~않다)

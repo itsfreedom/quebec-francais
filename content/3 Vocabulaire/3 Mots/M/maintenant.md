@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 mɛ̃tnɑ̃](Media/maintenant-66b37b.m4a)
-
-**maintenant** · *부사*
+**maintenant** [🔊](Media/maintenant-66b37b.m4a) · *부사*
 
 ## 뜻
 1. 지금, 이제

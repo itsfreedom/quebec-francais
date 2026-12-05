@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 dɑ̃](Media/dans-ef8691.m4a)
-
-**dans** · *전치사*
+**dans** [🔊](Media/dans-ef8691.m4a) · *전치사*
 
 ## 뜻
 1. ~안에

@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le renseignement"]
 ---
-un renseignement [🔊 œ̃ ʁɑ̃sɛɲmɑ̃](Media/un-renseignement-d3d80e.m4a) · les renseignements [🔊 le ʁɑ̃sɛɲmɑ̃](Media/les-renseignements-0f7baa.m4a)
+un renseignement [🔊](Media/un-renseignement-d3d80e.m4a) · les renseignements [🔊](Media/les-renseignements-0f7baa.m4a)
 
 **le renseignement** · *명사 · 남성*
 
@@ -41,7 +41,7 @@ un renseignement [🔊 œ̃ ʁɑ̃sɛɲmɑ̃](Media/un-renseignement-d3d80e.m4a)
 - **Écrivez vos renseignements personnels.** — 개인 정보를 쓰세요.
 
 ## 발음 · 쓰임
-gn = [ɲ] ([[01 Consonnes|Consonnes]])
+gn ([[01 Consonnes|Consonnes]])
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#R|사전 R]]

@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["fevrier"]
 ---
-[🔊 fevʁije](Media/fevrier-c83e04.m4a)
-
-**février** · *명사 · 남성*
+**février** [🔊](Media/fevrier-c83e04.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 2월

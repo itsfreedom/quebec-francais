@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le sous-sol"]
 ---
-un sous-sol [🔊 œ̃ susɔl](Media/un-sous-sol-57b618.m4a) · les sous-sols [🔊 le susɔl](Media/les-sous-sols-1986d7.m4a)
+un sous-sol [🔊](Media/un-sous-sol-57b618.m4a) · les sous-sols [🔊](Media/les-sous-sols-1986d7.m4a)
 
 **le sous-sol** · *명사 · 남성*
 

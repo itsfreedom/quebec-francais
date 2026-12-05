@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["le fonctionnement"]
 ---
-[🔊 lə fɔ̃ksjɔnmɑ̃](Media/le-fonctionnement-086fa3.m4a)
-
-**le fonctionnement** · *명사 · 남성*
+**le fonctionnement** [🔊](Media/le-fonctionnement-086fa3.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 운영 방식, 돌아가는 방식

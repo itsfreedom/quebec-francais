@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kɔ̃paʁe](Media/comparer-9f89a8.m4a)
-
-**comparer** · *동사*
+**comparer** [🔊](Media/comparer-9f89a8.m4a) · *동사*
 
 ## 뜻
 1. 비교하다

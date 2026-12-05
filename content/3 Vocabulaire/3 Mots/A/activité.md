@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["activite", "l'activité"]
 ---
-l'activité [🔊 laktivite](Media/l-activite-c20d67.m4a) · une activité [🔊 ynaktivite](Media/une-activite-868613.m4a) · les activités [🔊 lez‿aktivite](Media/les-activites-83d5ad.m4a)
+l'activité [🔊](Media/l-activite-c20d67.m4a) · une activité [🔊](Media/une-activite-868613.m4a) · les activités [🔊](Media/les-activites-83d5ad.m4a)
 
 **l'activité** · *명사 · 여성*
 

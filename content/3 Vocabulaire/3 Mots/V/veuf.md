@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 vœf](Media/veuf-f90b2f.m4a)
-
-**veuf** · *형용사 · 남성* · 여성형 **veuve**
+**veuf** [🔊](Media/veuf-f90b2f.m4a) · *형용사 · 남성* · 여성형 **veuve**
 
 ## 뜻
 1. 배우자를 잃은 (사별한)
@@ -40,7 +38,7 @@ aliases: []
 - **Elle est veuve.** — 그녀는 배우자를 잃었어요.
 
 ## 발음 · 쓰임
-여성형 veuve [vœv]
+여성형 veuve
 
 ---
 📂 주제: [[08 État civil et famille|État civil et famille]] · 🔤 [[3 Vocabulaire/3 Mots/index#V|사전 V]]

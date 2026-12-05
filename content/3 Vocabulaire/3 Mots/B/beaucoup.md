@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 boku](Media/beaucoup-e3aa4b.m4a)
-
-**beaucoup** · *부사*
+**beaucoup** [🔊](Media/beaucoup-e3aa4b.m4a) · *부사*
 
 ## 뜻
 1. 많이

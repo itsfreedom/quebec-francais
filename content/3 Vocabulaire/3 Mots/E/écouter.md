@@ -35,9 +35,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["ecouter"]
 ---
-[🔊 ekute](Media/ecouter-170290.m4a)
-
-**écouter** · *동사*
+**écouter** [🔊](Media/ecouter-170290.m4a) · *동사*
 
 ## 뜻
 1. 듣다
@@ -46,9 +44,9 @@ aliases: ["ecouter"]
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| écoutez | [🔊 ekute](Media/ecoutez-1ae2e7.m4a) | 들으세요 |
+| 형태 | 뜻 |
+| --- | --- |
+| écoutez [🔊](Media/ecoutez-1ae2e7.m4a) | 들으세요 |
 
 ## 예문
 - **Écoutez et répétez.** — 듣고 따라 하세요.

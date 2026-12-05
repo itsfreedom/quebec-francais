@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["machine-distributrice", "une machine distributrice"]
 ---
-une machine distributrice [🔊 yn maʃin distʁibytʁis](Media/une-machine-distributrice-82ae63.m4a) · les machine distributrices [🔊 le maʃin distʁibytʁis](Media/les-machine-distributrices-360dd1.m4a)
+une machine distributrice [🔊](Media/une-machine-distributrice-82ae63.m4a) · les machine distributrices [🔊](Media/les-machine-distributrices-360dd1.m4a)
 
 **une machine distributrice** · *명사 · 여성*
 

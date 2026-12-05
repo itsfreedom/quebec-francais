@@ -31,7 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le coiffeur"]
 ---
-un coiffeur [🔊 œ̃ kwafœʁ](Media/un-coiffeur-8ce852.m4a) · les coiffeurs [🔊 le kwafœʁ](Media/les-coiffeurs-e6a667.m4a)
+un coiffeur [🔊](Media/un-coiffeur-8ce852.m4a) · les coiffeurs [🔊](Media/les-coiffeurs-e6a667.m4a)
 
 **le coiffeur** · *명사 · 남성* · 여성형 **coiffeuse**
 
@@ -42,15 +42,15 @@ un coiffeur [🔊 œ̃ kwafœʁ](Media/un-coiffeur-8ce852.m4a) · les coiffeurs 
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| coiffeuse | [🔊 kwaføz](Media/coiffeuse-0084e8.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| coiffeuse [🔊](Media/coiffeuse-0084e8.m4a) | 여성형 |
 
 ## 예문
 - **Il est coiffeur.** — 그는 미용사예요.
 
 ## 발음 · 쓰임
-남성 → 여성: -eur [œʁ] → **-euse** [øz]
+남성 → 여성: -eur → **-euse**
 
 ---
 📂 주제: [[19 Professions|Professions]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

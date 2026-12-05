@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["bientot"]
 ---
-[🔊 bjɛ̃to](Media/bientot-65232e.m4a)
-
-**bientôt** · *부사*
+**bientôt** [🔊](Media/bientot-65232e.m4a) · *부사*
 
 ## 뜻
 1. 곧

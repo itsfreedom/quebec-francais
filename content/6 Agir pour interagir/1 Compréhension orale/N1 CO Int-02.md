@@ -46,49 +46,49 @@ tags: [agir]
 **📚 단어 (21)**
 
 > [!example]- 요일 (2)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[lundi\|le lundi]] | [🔊 lə lœ̃di](Media/le-lundi-7499e0.m4a) | 월요일 |
-> | [[mercredi\|le mercredi]] | [🔊 lə mɛʁkʁədi](Media/le-mercredi-22b9ba.m4a) | 수요일 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[lundi\|le lundi]] [🔊](Media/le-lundi-7499e0.m4a) | 월요일 |
+> | [[mercredi\|le mercredi]] [🔊](Media/le-mercredi-22b9ba.m4a) | 수요일 |
 
 > [!example]- 숫자 (1)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[deux]] | [🔊 dø](Media/deux-f83815.m4a) | 2 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[deux]] [🔊](Media/deux-f83815.m4a) | 2 |
 
 > [!example]- 명사 (9)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[horaire\|un horaire]] | [🔊 œ̃n‿ɔʁɛʁ](Media/un-horaire-270fd3.m4a) | 시간표, (문 여는) 시간 |
-> | [[fonctionnement\|le fonctionnement]] | [🔊 lə fɔ̃ksjɔnmɑ̃](Media/le-fonctionnement-086fa3.m4a) | 운영 방식, 돌아가는 방식 |
-> | [[classe\|une classe]] | [🔊 yn klas](Media/une-classe-89da80.m4a) | 반, 교실, 수업 · *class* |
-> | [[cours\|un cours]] | [🔊 œ̃ kuʁ](Media/un-cours-031b13.m4a) | 수업, 강의 |
-> | [[semaine\|une semaine]] | [🔊 yn səmɛn](Media/une-semaine-c5f117.m4a) | 주, 일주일 |
-> | [[heure\|une heure]] | [🔊 ynœʁ](Media/une-heure-865805.m4a) | 시간, ~시 |
-> | [[pause\|une pause]] | [🔊 yn poz](Media/une-pause-82cb23.m4a) | 쉬는 시간 |
-> | [[minute\|une minute]] | [🔊 yn minyt](Media/une-minute-105931.m4a) | 분 · *minute* |
-> | [[pile\|une pile]] | [🔊 yn pil](Media/une-pile-0b9ed0.m4a) | 건전지, 더미, 정각에 (19 h pile: 7시 정각) |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[horaire\|un horaire]] [🔊](Media/un-horaire-270fd3.m4a) | 시간표, (문 여는) 시간 |
+> | [[fonctionnement\|le fonctionnement]] [🔊](Media/le-fonctionnement-086fa3.m4a) | 운영 방식, 돌아가는 방식 |
+> | [[classe\|une classe]] [🔊](Media/une-classe-89da80.m4a) | 반, 교실, 수업 · *class* |
+> | [[cours\|un cours]] [🔊](Media/un-cours-031b13.m4a) | 수업, 강의 |
+> | [[semaine\|une semaine]] [🔊](Media/une-semaine-c5f117.m4a) | 주, 일주일 |
+> | [[heure\|une heure]] [🔊](Media/une-heure-865805.m4a) | 시간, ~시 |
+> | [[pause\|une pause]] [🔊](Media/une-pause-82cb23.m4a) | 쉬는 시간 |
+> | [[minute\|une minute]] [🔊](Media/une-minute-105931.m4a) | 분 · *minute* |
+> | [[pile\|une pile]] [🔊](Media/une-pile-0b9ed0.m4a) | 건전지, 더미, 정각에 (19 h pile: 7시 정각) |
 
 > [!example]- 동사 (4)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[parler]] | [🔊 paʁle](Media/parler-4cecc2.m4a) | 말하다 |
-> | [[savoir]] | [🔊 savwaʁ](Media/savoir-68cdd2.m4a) | 알다 |
-> | [[commencer]] | [🔊 kɔmɑ̃se](Media/commencer-a5895a.m4a) | 시작하다 |
-> | [[se terminer]] | [🔊 sə tɛʁmine](Media/se-terminer-3d3bb6.m4a) | 끝나다 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[parler]] [🔊](Media/parler-4cecc2.m4a) | 말하다 |
+> | [[savoir]] [🔊](Media/savoir-68cdd2.m4a) | 알다 |
+> | [[commencer]] [🔊](Media/commencer-a5895a.m4a) | 시작하다 |
+> | [[se terminer]] [🔊](Media/se-terminer-3d3bb6.m4a) | 끝나다 |
 
 > [!example]- 형용사 (1)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[important\|important(e)]] | [🔊 ɛ̃pɔʁtɑ̃](Media/important-48818f.m4a) | 중요한 · *important* |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[important\|important(e)]] [🔊](Media/important-48818f.m4a) | 중요한 · *important* |
 
 > [!example]- 그 밖 (부사 · 대명사 · 전치사 …) (4)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[maintenant]] | [🔊 mɛ̃tnɑ̃](Media/maintenant-66b37b.m4a) | 지금, 이제 |
-> | [[comme]] | [🔊 kɔm](Media/comme-791f59.m4a) | ~처럼, ~듯이 |
-> | [[par]] | [🔊 paʁ](Media/par-d01826.m4a) | ~마다, ~으로 |
-> | [[donc]] | [🔊 dɔ̃k](Media/donc-9ffc65.m4a) | 그러니까, 그래서 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[maintenant]] [🔊](Media/maintenant-66b37b.m4a) | 지금, 이제 |
+> | [[comme]] [🔊](Media/comme-791f59.m4a) | ~처럼, ~듯이 |
+> | [[par]] [🔊](Media/par-d01826.m4a) | ~마다, ~으로 |
+> | [[donc]] [🔊](Media/donc-9ffc65.m4a) | 그러니까, 그래서 |
 
 ## 복습
 1. 영상을 보고 채우세요: 수업 시작 __:__, 쉬는 시간 __:__ ~ __:__, 수업 끝 __:__

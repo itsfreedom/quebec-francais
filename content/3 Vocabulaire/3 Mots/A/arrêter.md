@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["arreter"]
 ---
-[🔊 aʁete](Media/arreter-853e06.m4a)
-
-**arrêter** · *동사*
+**arrêter** [🔊](Media/arreter-853e06.m4a) · *동사*
 
 ## 뜻
 1. 그만두다, 멈추다

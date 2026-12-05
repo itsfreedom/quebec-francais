@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la vie"]
 ---
-une vie [🔊 yn vi](Media/une-vie-224701.m4a) · les vies [🔊 le vi](Media/les-vies-3df0fa.m4a)
+une vie [🔊](Media/une-vie-224701.m4a) · les vies [🔊](Media/les-vies-3df0fa.m4a)
 
 **la vie** · *명사 · 여성*
 

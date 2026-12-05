@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɑ̃tʁe](Media/entrer-0cf94b.m4a)
-
-**entrer** · *동사*
+**entrer** [🔊](Media/entrer-0cf94b.m4a) · *동사*
 
 ## 뜻
 1. 들어가다, 들어오다

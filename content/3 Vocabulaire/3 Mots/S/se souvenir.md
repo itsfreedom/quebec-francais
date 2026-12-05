@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["se-souvenir"]
 ---
-[🔊 sə suvniʁ](Media/se-souvenir-89ee0c.m4a)
-
-**se souvenir** · *동사*
+**se souvenir** [🔊](Media/se-souvenir-89ee0c.m4a) · *동사*
 
 ## 뜻
 1. 기억하다

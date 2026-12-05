@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 vɛʁbal](Media/verbal-9fee99.m4a)
-
-**verbal** · *형용사 · 남성* · 여성형 **verbale**
+**verbal** [🔊](Media/verbal-9fee99.m4a) · *형용사 · 남성* · 여성형 **verbale**
 
 ## 뜻
 1. 동사의 (temps verbaux 시제)

@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 osi](Media/aussi-baadce.m4a)
-
-**aussi** · *부사*
+**aussi** [🔊](Media/aussi-baadce.m4a) · *부사*
 
 ## 뜻
 1. ~도, 또한

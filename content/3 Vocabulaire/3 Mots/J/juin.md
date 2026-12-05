@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʒɥɛ̃](Media/juin-2bc13d.m4a)
-
-**juin** · *명사 · 남성*
+**juin** [🔊](Media/juin-2bc13d.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 6월
@@ -40,7 +38,7 @@ aliases: []
 - **L'école finit en juin.** — 학교는 6월에 끝나요.
 
 ## 발음 · 쓰임
-ui = [ɥi]의 반자음 + in [ɛ̃] ([[04 Semi-consonnes|Semi-consonnes]])
+ui의 반자음 + in ([[04 Semi-consonnes|Semi-consonnes]])
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#J|사전 J]]

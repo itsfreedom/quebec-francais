@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 sivil](Media/civil-6af246.m4a)
-
-**civil** · *형용사 · 남성* · 여성형 **civile**
+**civil** [🔊](Media/civil-6af246.m4a) · *형용사 · 남성* · 여성형 **civile**
 
 ## 뜻
 1. 민간의, 민법상의 (mariage civil 민법상 결혼)

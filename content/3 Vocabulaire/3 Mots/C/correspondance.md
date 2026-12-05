@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["une correspondance"]
 ---
-une correspondance [🔊 yn kɔʁɛspɔ̃dɑ̃s](Media/une-correspondance-0610f7.m4a) · les correspondances [🔊 le kɔʁɛspɔ̃dɑ̃s](Media/les-correspondances-c6fd5d.m4a)
+une correspondance [🔊](Media/une-correspondance-0610f7.m4a) · les correspondances [🔊](Media/les-correspondances-c6fd5d.m4a)
 
 **une correspondance** · *명사 · 여성*
 

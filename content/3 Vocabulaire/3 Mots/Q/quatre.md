@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 katʁ](Media/quatre-2c862e.m4a)
-
-**quatre** · *숫자*
+**quatre** [🔊](Media/quatre-2c862e.m4a) · *숫자*
 
 ## 뜻
 1. 4

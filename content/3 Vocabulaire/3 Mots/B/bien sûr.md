@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["bien-sur"]
 ---
-[🔊 bjɛ̃ syʁ](Media/bien-sur-5793f5.m4a)
-
-**bien sûr** · *부사*
+**bien sûr** [🔊](Media/bien-sur-5793f5.m4a) · *부사*
 
 ## 뜻
 1. 물론이죠

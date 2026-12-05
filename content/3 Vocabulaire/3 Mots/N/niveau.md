@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le niveau"]
 ---
-un niveau [🔊 œ̃ nivo](Media/un-niveau-b73e83.m4a) · les niveaux [🔊 le nivo](Media/les-niveaux-f91e63.m4a)
+un niveau [🔊](Media/un-niveau-b73e83.m4a) · les niveaux [🔊](Media/les-niveaux-f91e63.m4a)
 
 **le niveau** · *명사 · 남성*
 

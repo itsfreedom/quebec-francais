@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 lœʁ](Media/leurs-388fcf.m4a)
-
-**leurs** · *한정사*
+**leurs** [🔊](Media/leurs-388fcf.m4a) · *한정사*
 
 ## 뜻
 1. 그들의 (복수 명사 앞)

@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 aʁive](Media/arriver-024b88.m4a)
-
-**arriver** · *동사*
+**arriver** [🔊](Media/arriver-024b88.m4a) · *동사*
 
 ## 뜻
 1. 도착하다, 오다

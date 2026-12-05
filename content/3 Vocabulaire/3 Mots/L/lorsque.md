@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 lɔʁskə](Media/lorsque-85f2a2.m4a)
-
-**lorsque** · *접속사*
+**lorsque** [🔊](Media/lorsque-85f2a2.m4a) · *접속사*
 
 ## 뜻
 1. ~할 때

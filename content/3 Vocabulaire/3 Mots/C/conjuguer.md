@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kɔ̃ʒyɡe](Media/conjuguer-268e20.m4a)
-
-**conjuguer** · *동사*
+**conjuguer** [🔊](Media/conjuguer-268e20.m4a) · *동사*
 
 ## 뜻
 1. (동사를) 활용하다

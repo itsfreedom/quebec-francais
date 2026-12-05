@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["separement"]
 ---
-[🔊 sepaʁemɑ̃](Media/separement-2565ec.m4a)
-
-**séparément** · *부사*
+**séparément** [🔊](Media/separement-2565ec.m4a) · *부사*
 
 ## 뜻
 1. 따로따로, 하나씩

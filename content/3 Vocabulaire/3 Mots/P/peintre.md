@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["le/la peintre"]
 ---
-un peintre [🔊 œ̃ pɛ̃tʁ](Media/un-peintre-647db5.m4a) · une peintre [🔊 yn pɛ̃tʁ](Media/une-peintre-7e77d4.m4a) · les peintres [🔊 le pɛ̃tʁ](Media/les-peintres-814320.m4a)
+un peintre [🔊](Media/un-peintre-647db5.m4a) · une peintre [🔊](Media/une-peintre-7e77d4.m4a) · les peintres [🔊](Media/les-peintres-814320.m4a)
 
 **le/la peintre** · *명사 · 남녀 공통*
 

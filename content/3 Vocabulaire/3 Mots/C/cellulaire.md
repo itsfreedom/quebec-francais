@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le cellulaire"]
 ---
-un cellulaire [🔊 œ̃ selylɛʁ](Media/un-cellulaire-cbbe76.m4a) · les cellulaires [🔊 le selylɛʁ](Media/les-cellulaires-c3d361.m4a)
+un cellulaire [🔊](Media/un-cellulaire-cbbe76.m4a) · les cellulaires [🔊](Media/les-cellulaires-c3d361.m4a)
 
 **le cellulaire** · *명사 · 남성*
 
@@ -40,7 +40,7 @@ un cellulaire [🔊 œ̃ selylɛʁ](Media/un-cellulaire-cbbe76.m4a) · les cellu
 - **Quel est votre numéro de cellulaire ?** — 휴대전화 번호가 어떻게 되세요?
 
 ## 발음 · 쓰임
-🍁 퀘벡에서는 cell [sɛl]이라고도 해요
+🍁 퀘벡에서는 cell이라고도 해요
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 wi](Media/oui-b2a5ab.m4a)
-
-**oui** · *부사*
+**oui** [🔊](Media/oui-b2a5ab.m4a) · *부사*
 
 ## 뜻
 1. 네

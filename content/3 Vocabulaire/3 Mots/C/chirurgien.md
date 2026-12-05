@@ -31,7 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le chirurgien"]
 ---
-un chirurgien [🔊 œ̃ ʃiʁyʁʒjɛ̃](Media/un-chirurgien-96c0cb.m4a) · les chirurgiens [🔊 le ʃiʁyʁʒjɛ̃](Media/les-chirurgiens-e9f7d2.m4a)
+un chirurgien [🔊](Media/un-chirurgien-96c0cb.m4a) · les chirurgiens [🔊](Media/les-chirurgiens-e9f7d2.m4a)
 
 **le chirurgien** · *명사 · 남성* · 여성형 **chirurgienne**
 
@@ -42,15 +42,15 @@ un chirurgien [🔊 œ̃ ʃiʁyʁʒjɛ̃](Media/un-chirurgien-96c0cb.m4a) · les
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| chirurgienne | [🔊 ʃiʁyʁʒjɛn](Media/chirurgienne-c68104.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| chirurgienne [🔊](Media/chirurgienne-c68104.m4a) | 여성형 |
 
 ## 예문
 - **Elle est chirurgienne.** — 그녀는 외과 의사예요.
 
 ## 발음 · 쓰임
-남성 → 여성: -ien [jɛ̃] → **-ienne** [jɛn]
+남성 → 여성: -ien → **-ienne**
 
 ---
 📂 주제: [[19 Professions|Professions]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

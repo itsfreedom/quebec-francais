@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɔʁɑ̃ʒ](Media/orange-fe01d6.m4a)
-
-**orange** · *형용사 · 남녀 공통*
+**orange** [🔊](Media/orange-fe01d6.m4a) · *형용사 · 남녀 공통*
 
 ## 뜻
 1. 주황색의

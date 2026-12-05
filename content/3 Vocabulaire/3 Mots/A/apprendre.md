@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 apʁɑ̃dʁ](Media/apprendre-63035f.m4a)
-
-**apprendre** · *동사*
+**apprendre** [🔊](Media/apprendre-63035f.m4a) · *동사*
 
 ## 뜻
 1. 배우다

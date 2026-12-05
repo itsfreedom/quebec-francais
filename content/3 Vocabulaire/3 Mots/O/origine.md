@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'origine"]
 ---
-[🔊 lɔʁiʒin](Media/l-origine-39dc38.m4a)
-
-**l'origine** · *명사 · 여성*
+**l'origine** [🔊](Media/l-origine-39dc38.m4a) · *명사 · 여성*
 
 ## 뜻
 1. 출신

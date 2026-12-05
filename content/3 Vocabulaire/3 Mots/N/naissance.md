@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la naissance"]
 ---
-[🔊 la nɛsɑ̃s](Media/la-naissance-8493f9.m4a)
-
-**la naissance** · *명사 · 여성*
+**la naissance** [🔊](Media/la-naissance-8493f9.m4a) · *명사 · 여성*
 
 ## 뜻
 1. 출생
@@ -44,7 +42,7 @@ aliases: ["la naissance"]
 - **Je donne ma date de naissance à la secrétaire.** — 비서에게 생년월일을 알려 줘요.
 
 ## 발음 · 쓰임
-ss = [s], an = [ɑ̃] ([[02 Voyelles nasales|Voyelles nasales]]) · 날짜 쓰는 법 → [[06 Temps et jours#📌 날짜 말하는 법|날짜 말하는 법]]
+ss, an ([[02 Voyelles nasales|Voyelles nasales]]) · 날짜 쓰는 법 → [[06 Temps et jours#📌 날짜 말하는 법|날짜 말하는 법]]
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#N|사전 N]]

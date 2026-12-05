@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["une minuscule"]
 ---
-une minuscule [🔊 yn minyskyl](Media/une-minuscule-783ab5.m4a) · les minuscules [🔊 le minyskyl](Media/les-minuscules-51746e.m4a)
+une minuscule [🔊](Media/une-minuscule-783ab5.m4a) · les minuscules [🔊](Media/les-minuscules-51746e.m4a)
 
 **une minuscule** · *명사 · 여성*
 

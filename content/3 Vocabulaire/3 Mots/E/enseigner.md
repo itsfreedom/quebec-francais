@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɑ̃seɲe](Media/enseigner-7d6872.m4a)
-
-**enseigner** · *동사*
+**enseigner** [🔊](Media/enseigner-7d6872.m4a) · *동사*
 
 ## 뜻
 1. 가르치다

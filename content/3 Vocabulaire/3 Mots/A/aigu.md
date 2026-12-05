@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 egy](Media/aigu-2ee509.m4a)
-
-**aigu** · *형용사 · 남성* · 여성형 **aiguë**
+**aigu** [🔊](Media/aigu-2ee509.m4a) · *형용사 · 남성* · 여성형 **aiguë**
 
 ## 뜻
 1. (악센트) 테귀 é

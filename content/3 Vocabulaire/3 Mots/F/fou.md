@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 fu](Media/fou-f4f8fa.m4a)
-
-**fou** · *형용사 · 남성* · 여성형 **folle**
+**fou** [🔊](Media/fou-f4f8fa.m4a) · *형용사 · 남성* · 여성형 **folle**
 
 ## 뜻
 1. 미친

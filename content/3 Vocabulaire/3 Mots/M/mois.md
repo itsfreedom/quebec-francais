@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le mois"]
 ---
-un mois [🔊 œ̃ mwa](Media/un-mois-8376b3.m4a) · les mois [🔊 le mwa](Media/les-mois-f5e083.m4a)
+un mois [🔊](Media/un-mois-8376b3.m4a) · les mois [🔊](Media/les-mois-f5e083.m4a)
 
 **le mois** · *명사 · 남성*
 

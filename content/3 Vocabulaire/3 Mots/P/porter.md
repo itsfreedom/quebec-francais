@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 pɔʁte](Media/porter-fde27e.m4a)
-
-**porter** · *동사*
+**porter** [🔊](Media/porter-fde27e.m4a) · *동사*
 
 ## 뜻
 1. (옷 · 신발을) 입다, 신다

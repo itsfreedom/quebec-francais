@@ -29,7 +29,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["un accent"]
 ---
-un accent [🔊 œ̃n‿aksɑ̃](Media/un-accent-cfc0da.m4a) · les accents [🔊 lez‿aksɑ̃](Media/les-accents-043217.m4a)
+un accent [🔊](Media/un-accent-cfc0da.m4a) · les accents [🔊](Media/les-accents-043217.m4a)
 
 **un accent** · *명사 · 남성*
 

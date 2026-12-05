@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["fete", "la fête"]
 ---
-une fête [🔊 yn fɛt](Media/une-fete-3f317c.m4a) · les fêtes [🔊 le fɛt](Media/les-fetes-1c0ba0.m4a)
+une fête [🔊](Media/une-fete-3f317c.m4a) · les fêtes [🔊](Media/les-fetes-1c0ba0.m4a)
 
 **la fête** · *명사 · 여성*
 

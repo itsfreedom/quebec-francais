@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 məzyʁe](Media/mesurer-4d9bc3.m4a)
-
-**mesurer** · *동사*
+**mesurer** [🔊](Media/mesurer-4d9bc3.m4a) · *동사*
 
 ## 뜻
 1. (키가) ~이다, 재다

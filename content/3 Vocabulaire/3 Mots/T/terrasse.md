@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la terrasse"]
 ---
-une terrasse [🔊 yn tɛʁas](Media/une-terrasse-e1040c.m4a) · les terrasses [🔊 le tɛʁas](Media/les-terrasses-ebc3d0.m4a)
+une terrasse [🔊](Media/une-terrasse-e1040c.m4a) · les terrasses [🔊](Media/les-terrasses-ebc3d0.m4a)
 
 **la terrasse** · *명사 · 여성*
 

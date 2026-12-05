@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 tʁɛz](Media/treize-c26f75.m4a)
-
-**treize** · *숫자*
+**treize** [🔊](Media/treize-c26f75.m4a) · *숫자*
 
 ## 뜻
 1. 13

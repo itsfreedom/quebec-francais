@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["quebec", "le Québec"]
 ---
-[🔊 lə kebɛk](Media/le-quebec-25080f.m4a)
-
-**le Québec** · *명사 · 남성*
+**le Québec** [🔊](Media/le-quebec-25080f.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 퀘벡 (주)

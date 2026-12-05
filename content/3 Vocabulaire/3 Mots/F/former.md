@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 fɔʁme](Media/former-1259cc.m4a)
-
-**former** · *동사*
+**former** [🔊](Media/former-1259cc.m4a) · *동사*
 
 ## 뜻
 1. 만들다, 이루다

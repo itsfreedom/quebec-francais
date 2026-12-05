@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 pɔsibl](Media/possible-6fcc4b.m4a)
-
-**possible** · *형용사 · 남녀 공통*
+**possible** [🔊](Media/possible-6fcc4b.m4a) · *형용사 · 남녀 공통*
 
 ## 뜻
 1. 가능한

@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["tout-droit"]
 ---
-[🔊 tu dʁwa](Media/tout-droit-d86e96.m4a)
-
-**tout droit** · *부사*
+**tout droit** [🔊](Media/tout-droit-d86e96.m4a) · *부사*
 
 ## 뜻
 1. 곧장, 똑바로

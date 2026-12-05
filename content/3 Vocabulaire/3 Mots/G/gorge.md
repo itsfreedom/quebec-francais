@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la gorge"]
 ---
-une gorge [🔊 yn ɡɔʁʒ](Media/une-gorge-e70528.m4a) · les gorges [🔊 le ɡɔʁʒ](Media/les-gorges-eb38ab.m4a)
+une gorge [🔊](Media/une-gorge-e70528.m4a) · les gorges [🔊](Media/les-gorges-eb38ab.m4a)
 
 **la gorge** · *명사 · 여성*
 

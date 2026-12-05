@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le tamoul"]
 ---
-[🔊 lə tamul](Media/le-tamoul-8d0461.m4a)
-
-**le tamoul** · *명사 · 남성*
+**le tamoul** [🔊](Media/le-tamoul-8d0461.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 타밀어

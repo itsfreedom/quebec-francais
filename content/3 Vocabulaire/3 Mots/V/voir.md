@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 vwaʁ](Media/voir-c2679c.m4a)
-
-**voir** · *동사*
+**voir** [🔊](Media/voir-c2679c.m4a) · *동사*
 
 ## 뜻
 1. 보다
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| vous voyez | [🔊 vu vwaje](Media/vous-voyez-20a5f3.m4a) | 당신이 보다 / 보세요 |
+| 형태 | 뜻 |
+| --- | --- |
+| vous voyez [🔊](Media/vous-voyez-20a5f3.m4a) | 당신이 보다 / 보세요 |
 
 ## 예문
 - **Vous voyez la porte ?** — 문 보이세요?

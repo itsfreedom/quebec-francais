@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kɔ̃plɛ](Media/complet-20796c.m4a)
-
-**complet** · *형용사 · 남성* · 여성형 **complète**
+**complet** [🔊](Media/complet-20796c.m4a) · *형용사 · 남성* · 여성형 **complète**
 
 ## 뜻
 1. 완전한, 전부의

@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɑ̃kɔʁ](Media/encore-84f9bd.m4a)
-
-**encore** · *부사*
+**encore** [🔊](Media/encore-84f9bd.m4a) · *부사*
 
 ## 뜻
 1. 아직, 또

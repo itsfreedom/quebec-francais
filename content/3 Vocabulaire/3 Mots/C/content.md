@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kɔ̃tɑ̃](Media/content-9a0364.m4a)
-
-**content** · *형용사 · 남성* · 여성형 **contente**
+**content** [🔊](Media/content-9a0364.m4a) · *형용사 · 남성* · 여성형 **contente**
 
 ## 뜻
 1. 기쁜, 만족한

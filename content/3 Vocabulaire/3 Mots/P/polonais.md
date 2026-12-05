@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 pɔlɔnɛ](Media/polonais-db06c1.m4a)
-
-**polonais** · *형용사 · 남성* · 여성형 **polonaise**
+**polonais** [🔊](Media/polonais-db06c1.m4a) · *형용사 · 남성* · 여성형 **polonaise**
 
 ## 뜻
 1. 폴란드 사람
@@ -43,9 +41,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| polonaise | [🔊 pɔlɔnɛz](Media/polonaise-5d6a41.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| polonaise [🔊](Media/polonaise-5d6a41.m4a) | 여성형 |
 
 ## 예문
 - **Elle est polonaise.** — 그녀는 폴란드 사람이에요.

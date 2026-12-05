@@ -31,7 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'exemple"]
 ---
-l'exemple [🔊 lɛɡzɑ̃pl](Media/l-exemple-3a059d.m4a) · un exemple [🔊 œ̃n‿ɛɡzɑ̃pl](Media/un-exemple-06f2dd.m4a) · les exemples [🔊 lez‿ɛɡzɑ̃pl](Media/les-exemples-6151f5.m4a)
+l'exemple [🔊](Media/l-exemple-3a059d.m4a) · un exemple [🔊](Media/un-exemple-06f2dd.m4a) · les exemples [🔊](Media/les-exemples-6151f5.m4a)
 
 **l'exemple** · *명사 · 남성*
 
@@ -47,7 +47,7 @@ l'exemple [🔊 lɛɡzɑ̃pl](Media/l-exemple-3a059d.m4a) · un exemple [🔊 œ
 - **Lisez l'exemple avant de répondre.** — 대답하기 전에 예를 읽으세요.
 
 ## 발음 · 쓰임
-ex = [ɛɡz], em = [ɑ̃]
+ex, em
 
 ---
 📂 주제: [[18 Consignes|Consignes]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

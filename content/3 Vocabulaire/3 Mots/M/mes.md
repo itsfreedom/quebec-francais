@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 me](Media/mes-d2db8a.m4a)
-
-**mes** · *한정사*
+**mes** [🔊](Media/mes-d2db8a.m4a) · *한정사*
 
 ## 뜻
 1. 나의 (복수 명사 앞)

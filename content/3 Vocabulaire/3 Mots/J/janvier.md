@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʒɑ̃vje](Media/janvier-76951e.m4a)
-
-**janvier** · *명사 · 남성*
+**janvier** [🔊](Media/janvier-76951e.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 1월

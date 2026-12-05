@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 iʁanjɛ̃](Media/iranien-add134.m4a)
-
-**iranien** · *형용사 · 남성* · 여성형 **iranienne**
+**iranien** [🔊](Media/iranien-add134.m4a) · *형용사 · 남성* · 여성형 **iranienne**
 
 ## 뜻
 1. 이란 사람
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| iranienne | [🔊 iʁanjɛn](Media/iranienne-9001fe.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| iranienne [🔊](Media/iranienne-9001fe.m4a) | 여성형 |
 
 ## 예문
 - **Il est iranien.** — 그는 이란 사람이에요.

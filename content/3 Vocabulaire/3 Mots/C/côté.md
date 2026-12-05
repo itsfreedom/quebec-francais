@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["cote", "le côté"]
 ---
-un côté [🔊 œ̃ kote](Media/un-cote-989ab7.m4a) · les côtés [🔊 le kote](Media/les-cotes-4904bd.m4a)
+un côté [🔊](Media/un-cote-989ab7.m4a) · les côtés [🔊](Media/les-cotes-4904bd.m4a)
 
 **le côté** · *명사 · 남성*
 

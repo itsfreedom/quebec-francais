@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʃak](Media/chaque-1ca4d2.m4a)
-
-**chaque** · *형용사*
+**chaque** [🔊](Media/chaque-1ca4d2.m4a) · *형용사*
 
 ## 뜻
 1. 각각의, ~마다

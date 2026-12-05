@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kə](Media/que-8cfbcf.m4a)
-
-**que** · *접속사*
+**que** [🔊](Media/que-8cfbcf.m4a) · *접속사*
 
 ## 뜻
 1. ~라는 것

@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 sɔ̃](Media/son-498d3c.m4a)
-
-**son** · *한정사* · 여성형 **sa**
+**son** [🔊](Media/son-498d3c.m4a) · *한정사* · 여성형 **sa**
 
 ## 뜻
 1. 그의, 그녀의 (남성 명사 앞)

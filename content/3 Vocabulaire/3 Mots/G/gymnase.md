@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["un gymnase"]
 ---
-un gymnase [🔊 œ̃ ʒimnaz](Media/un-gymnase-0bf764.m4a) · les gymnases [🔊 le ʒimnaz](Media/les-gymnases-0525f5.m4a)
+un gymnase [🔊](Media/un-gymnase-0bf764.m4a) · les gymnases [🔊](Media/les-gymnases-0525f5.m4a)
 
 **un gymnase** · *명사 · 남성*
 

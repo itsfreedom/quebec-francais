@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la femelle"]
 ---
-une femelle [🔊 yn fəmɛl](Media/une-femelle-648729.m4a) · les femelles [🔊 le fəmɛl](Media/les-femelles-17fab0.m4a)
+une femelle [🔊](Media/une-femelle-648729.m4a) · les femelles [🔊](Media/les-femelles-17fab0.m4a)
 
 **la femelle** · *명사 · 여성*
 

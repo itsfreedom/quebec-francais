@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["une voiture"]
 ---
-une voiture [🔊 yn vwatyʁ](Media/une-voiture-20f9fb.m4a) · les voitures [🔊 le vwatyʁ](Media/les-voitures-df48ac.m4a)
+une voiture [🔊](Media/une-voiture-20f9fb.m4a) · les voitures [🔊](Media/les-voitures-df48ac.m4a)
 
 **une voiture** · *명사 · 여성*
 

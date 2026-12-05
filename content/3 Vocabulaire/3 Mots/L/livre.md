@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["un livre"]
 ---
-un livre [🔊 œ̃ livʁ](Media/un-livre-60ea94.m4a) · les livres [🔊 le livʁ](Media/les-livres-781773.m4a)
+un livre [🔊](Media/un-livre-60ea94.m4a) · les livres [🔊](Media/les-livres-781773.m4a)
 
 **un livre** · *명사 · 남성*
 

@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["enchante"]
 ---
-[🔊 ɑ̃ʃɑ̃te](Media/enchante-fd4027.m4a)
-
-**enchanté** · *형용사 · 남성* · 여성형 **enchantée**
+**enchanté** [🔊](Media/enchante-fd4027.m4a) · *형용사 · 남성* · 여성형 **enchantée**
 
 ## 뜻
 1. 만나서 반가워요

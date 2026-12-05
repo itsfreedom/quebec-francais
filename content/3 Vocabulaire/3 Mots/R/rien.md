@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʁjɛ̃](Media/rien-8dda99.m4a)
-
-**rien** · *대명사*
+**rien** [🔊](Media/rien-8dda99.m4a) · *대명사*
 
 ## 뜻
 1. 아무것도 (없다)

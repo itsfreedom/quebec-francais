@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 su](Media/sous-233172.m4a)
-
-**sous** · *전치사*
+**sous** [🔊](Media/sous-233172.m4a) · *전치사*
 
 ## 뜻
 1. ~ 아래에

@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 vjɛtnamjɛ̃](Media/vietnamien-866466.m4a)
-
-**vietnamien** · *형용사 · 남성* · 여성형 **vietnamienne**
+**vietnamien** [🔊](Media/vietnamien-866466.m4a) · *형용사 · 남성* · 여성형 **vietnamienne**
 
 ## 뜻
 1. 베트남 사람
@@ -43,9 +41,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| vietnamienne | [🔊 vjɛtnamjɛn](Media/vietnamienne-f6292d.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| vietnamienne [🔊](Media/vietnamienne-f6292d.m4a) | 여성형 |
 
 ## 예문
 - **Elle est vietnamienne.** — 그녀는 베트남 사람이에요.

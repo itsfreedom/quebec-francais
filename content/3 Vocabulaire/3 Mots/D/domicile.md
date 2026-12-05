@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le domicile"]
 ---
-[🔊 lə dɔmisil](Media/le-domicile-6fe644.m4a)
-
-**le domicile** · *명사 · 남성*
+**le domicile** [🔊](Media/le-domicile-6fe644.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 집

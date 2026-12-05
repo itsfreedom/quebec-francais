@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["ethiopien"]
 ---
-[🔊 etjɔpjɛ̃](Media/ethiopien-6993e4.m4a)
-
-**éthiopien** · *형용사 · 남성* · 여성형 **éthiopienne**
+**éthiopien** [🔊](Media/ethiopien-6993e4.m4a) · *형용사 · 남성* · 여성형 **éthiopienne**
 
 ## 뜻
 1. 에티오피아 사람

@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["equipe", "l'équipe"]
 ---
-l'équipe [🔊 lekip](Media/l-equipe-ad6655.m4a) · une équipe [🔊 ynekip](Media/une-equipe-8d6334.m4a) · les équipes [🔊 lez‿ekip](Media/les-equipes-1ff435.m4a)
+l'équipe [🔊](Media/l-equipe-ad6655.m4a) · une équipe [🔊](Media/une-equipe-8d6334.m4a) · les équipes [🔊](Media/les-equipes-1ff435.m4a)
 
 **l'équipe** · *명사 · 여성*
 

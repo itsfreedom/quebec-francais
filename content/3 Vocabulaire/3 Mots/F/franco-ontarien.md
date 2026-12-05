@@ -31,9 +31,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 fʁɑ̃ko ɔ̃taʁjɛ̃](Media/franco-ontarien-8a00db.m4a)
-
-**franco-ontarien** · *형용사 · 남성* · 여성형 **franco-ontarienne**
+**franco-ontarien** [🔊](Media/franco-ontarien-8a00db.m4a) · *형용사 · 남성* · 여성형 **franco-ontarienne**
 
 ## 뜻
 1. 온타리오의 프랑스어권 사람
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| franco-ontarienne | [🔊 fʁɑ̃ko ɔ̃taʁjɛn](Media/franco-ontarienne-44166e.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| franco-ontarienne [🔊](Media/franco-ontarienne-44166e.m4a) | 여성형 |
 
 ## 예문
 - **Elle est franco-ontarienne.** — 그녀는 온타리오의 프랑스어권 사람이에요.

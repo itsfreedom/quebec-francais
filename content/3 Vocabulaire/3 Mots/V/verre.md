@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le verre"]
 ---
-un verre [🔊 œ̃ vɛʁ](Media/un-verre-65298f.m4a) · les verres [🔊 le vɛʁ](Media/les-verres-491ec9.m4a)
+un verre [🔊](Media/un-verre-65298f.m4a) · les verres [🔊](Media/les-verres-491ec9.m4a)
 
 **le verre** · *명사 · 남성*
 

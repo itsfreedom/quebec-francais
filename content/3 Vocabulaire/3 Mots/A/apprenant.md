@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["un apprenant"]
 ---
-un apprenant [🔊 œ̃n‿apʁənɑ̃](Media/un-apprenant-d40069.m4a) · les apprenants [🔊 lez‿apʁənɑ̃](Media/les-apprenants-191925.m4a)
+un apprenant [🔊](Media/un-apprenant-d40069.m4a) · les apprenants [🔊](Media/les-apprenants-191925.m4a)
 
 **un apprenant** · *명사 · 남성* · 여성형 **apprenante**
 

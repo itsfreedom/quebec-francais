@@ -87,71 +87,71 @@ tags: [agir]
 **📚 단어 (39)**
 
 > [!example]- 인사 (2)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[s'il te plaît]] | [🔊 sil tə plɛ](Media/s-il-te-plait-e7699a.m4a) | 부탁해 (tu에게) |
-> | [[bonjour]] | [🔊 bɔ̃ʒuʁ](Media/bonjour-f02368.m4a) | 안녕하세요 (낮 인사) |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[s'il te plaît]] [🔊](Media/s-il-te-plait-e7699a.m4a) | 부탁해 (tu에게) |
+> | [[bonjour]] [🔊](Media/bonjour-f02368.m4a) | 안녕하세요 (낮 인사) |
 
 > [!example]- 나라 · 언어 (3)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[Maroc\|le Maroc]] | [🔊 lə maʁɔk](Media/le-maroc-7f9802.m4a) | 모로코 |
-> | [[pays\|un pays]] | [🔊 œ̃ pei](Media/un-pays-0a3c21.m4a) | 나라 |
-> | [[arabe\|l'arabe]] (m.) | [🔊 laʁab](Media/l-arabe-2d4c68.m4a) | 아랍어 · *Arabic* |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[Maroc\|le Maroc]] [🔊](Media/le-maroc-7f9802.m4a) | 모로코 |
+> | [[pays\|un pays]] [🔊](Media/un-pays-0a3c21.m4a) | 나라 |
+> | [[arabe\|l'arabe]] (m.) [🔊](Media/l-arabe-2d4c68.m4a) | 아랍어 · *Arabic* |
 
 > [!example]- 직업 (1)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[ingénieur\|un(e) ingénieur(e)]] | [🔊 œ̃n‿ɛ̃ʒenjœʁ](Media/un-ingenieur-52b320.m4a) | 엔지니어 · *engineer* |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[ingénieur\|un(e) ingénieur(e)]] [🔊](Media/un-ingenieur-52b320.m4a) | 엔지니어 · *engineer* |
 
 > [!example]- 명사 (9)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[route\|une route]] | [🔊 yn ʁut](Media/une-route-89b952.m4a) | 도로, 길 · *route* |
-> | [[mathématiques\|des mathématiques]] (f.) | [🔊 de matematik](Media/des-mathematiques-92d0dd.m4a) | 수학 · *mathematics* |
-> | [[âge\|l'âge]] (m.) | [🔊 lɑʒ](Media/l-age-88a520.m4a) | 나이 · *age* |
-> | [[an\|un an]] | [🔊 œ̃n‿ɑ̃](Media/un-an-4e5605.m4a) | 해, 살 (나이) |
-> | [[karaté\|le karaté]] | [🔊 lə kaʁate](Media/le-karate-8183eb.m4a) | 가라테 · *karate* |
-> | [[question\|une question]] | [🔊 yn kɛstjɔ̃](Media/une-question-672704.m4a) | 질문 · *question* |
-> | [[nom\|un nom]] | [🔊 œ̃ nɔ̃](Media/un-nom-3fe218.m4a) | 이름 |
-> | [[école\|une école]] | [🔊 ynekɔl](Media/une-ecole-761192.m4a) | 학교 · *school* |
-> | [[maison\|une maison]] | [🔊 yn mɛzɔ̃](Media/une-maison-770823.m4a) | 집 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[route\|une route]] [🔊](Media/une-route-89b952.m4a) | 도로, 길 · *route* |
+> | [[mathématiques\|des mathématiques]] (f.) [🔊](Media/des-mathematiques-92d0dd.m4a) | 수학 · *mathematics* |
+> | [[âge\|l'âge]] (m.) [🔊](Media/l-age-88a520.m4a) | 나이 · *age* |
+> | [[an\|un an]] [🔊](Media/un-an-4e5605.m4a) | 해, 살 (나이) |
+> | [[karaté\|le karaté]] [🔊](Media/le-karate-8183eb.m4a) | 가라테 · *karate* |
+> | [[question\|une question]] [🔊](Media/une-question-672704.m4a) | 질문 · *question* |
+> | [[nom\|un nom]] [🔊](Media/un-nom-3fe218.m4a) | 이름 |
+> | [[école\|une école]] [🔊](Media/une-ecole-761192.m4a) | 학교 · *school* |
+> | [[maison\|une maison]] [🔊](Media/une-maison-770823.m4a) | 집 |
 
 > [!example]- 동사 (14)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[aimer]] | [🔊 eme](Media/aimer-712fb4.m4a) | 좋아하다, 사랑하다 |
-> | [[venir]] | [🔊 vəniʁ](Media/venir-2108a7.m4a) | 오다 |
-> | [[pratiquer]] | [🔊 pʁatike](Media/pratiquer-dece4b.m4a) | 연습하다 · *practise* |
-> | [[poser]] | [🔊 poze](Media/poser-f7370f.m4a) | (질문을) 하다, 놓다 |
-> | [[vouloir]] | [🔊 vulwaʁ](Media/vouloir-b126ec.m4a) | 원하다 |
-> | [[parler]] | [🔊 paʁle](Media/parler-4cecc2.m4a) | 말하다 |
-> | [[apprendre]] | [🔊 apʁɑ̃dʁ](Media/apprendre-63035f.m4a) | 배우다 |
-> | [[aller]] | [🔊 ale](Media/aller-299d26.m4a) | 가다 |
-> | [[enseigner]] | [🔊 ɑ̃seɲe](Media/enseigner-7d6872.m4a) | 가르치다 |
-> | [[savoir]] | [🔊 savwaʁ](Media/savoir-68cdd2.m4a) | 알다 |
-> | [[lire]] | [🔊 liʁ](Media/lire-62db9e.m4a) | 읽다 |
-> | [[écrire]] | [🔊 ekʁiʁ](Media/ecrire-91ceb2.m4a) | 쓰다 |
-> | [[pouvoir]] | [🔊 puvwaʁ](Media/pouvoir-a7675d.m4a) | ~할 수 있다 |
-> | [[dire]] | [🔊 diʁ](Media/dire-2fca68.m4a) | 말하다 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[aimer]] [🔊](Media/aimer-712fb4.m4a) | 좋아하다, 사랑하다 |
+> | [[venir]] [🔊](Media/venir-2108a7.m4a) | 오다 |
+> | [[pratiquer]] [🔊](Media/pratiquer-dece4b.m4a) | 연습하다 · *practise* |
+> | [[poser]] [🔊](Media/poser-f7370f.m4a) | (질문을) 하다, 놓다 |
+> | [[vouloir]] [🔊](Media/vouloir-b126ec.m4a) | 원하다 |
+> | [[parler]] [🔊](Media/parler-4cecc2.m4a) | 말하다 |
+> | [[apprendre]] [🔊](Media/apprendre-63035f.m4a) | 배우다 |
+> | [[aller]] [🔊](Media/aller-299d26.m4a) | 가다 |
+> | [[enseigner]] [🔊](Media/enseigner-7d6872.m4a) | 가르치다 |
+> | [[savoir]] [🔊](Media/savoir-68cdd2.m4a) | 알다 |
+> | [[lire]] [🔊](Media/lire-62db9e.m4a) | 읽다 |
+> | [[écrire]] [🔊](Media/ecrire-91ceb2.m4a) | 쓰다 |
+> | [[pouvoir]] [🔊](Media/pouvoir-a7675d.m4a) | ~할 수 있다 |
+> | [[dire]] [🔊](Media/dire-2fca68.m4a) | 말하다 |
 
 > [!example]- 형용사 (3)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[grand\|grand(e)]] | [🔊 ɡʁɑ̃](Media/grand-662f00.m4a) | 큰, (키가) 큰 (Quand je serai grande: 내가 크면) |
-> | [[petit\|petit(e)]] | [🔊 pəti](Media/petit-e3ab6d.m4a) | 작은 |
-> | [[français\|français(e)]] | [🔊 fʁɑ̃sɛ](Media/francais-616e89.m4a) | 프랑스어, 프랑스의 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[grand\|grand(e)]] [🔊](Media/grand-662f00.m4a) | 큰, (키가) 큰 (Quand je serai grande: 내가 크면) |
+> | [[petit\|petit(e)]] [🔊](Media/petit-e3ab6d.m4a) | 작은 |
+> | [[français\|français(e)]] [🔊](Media/francais-616e89.m4a) | 프랑스어, 프랑스의 |
 
 > [!example]- 그 밖 (부사 · 대명사 · 전치사 …) (7)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[quand]] | [🔊 kɑ̃](Media/quand-ece202.m4a) | 언제 |
-> | [[pourquoi]] | [🔊 puʁkwa](Media/pourquoi-09f5f3.m4a) | 왜 |
-> | [[parce que]] | [🔊 paʁs(ə) kə](Media/parce-que-648d20.m4a) | 왜냐하면, ~니까 |
-> | [[peu]] | [🔊 pø](Media/peu-a9539d.m4a) | 조금, 별로 |
-> | [[avec]] | [🔊 avɛk](Media/avec-ba36fe.m4a) | ~와 함께 |
-> | [[où]] | [🔊 u](Media/ou-5ac527.m4a) | 어디 |
-> | [[donc]] | [🔊 dɔ̃k](Media/donc-9ffc65.m4a) | 그러니까, 그래서 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[quand]] [🔊](Media/quand-ece202.m4a) | 언제 |
+> | [[pourquoi]] [🔊](Media/pourquoi-09f5f3.m4a) | 왜 |
+> | [[parce que]] [🔊](Media/parce-que-648d20.m4a) | 왜냐하면, ~니까 |
+> | [[peu]] [🔊](Media/peu-a9539d.m4a) | 조금, 별로 |
+> | [[avec]] [🔊](Media/avec-ba36fe.m4a) | ~와 함께 |
+> | [[où]] [🔊](Media/ou-5ac527.m4a) | 어디 |
+> | [[donc]] [🔊](Media/donc-9ffc65.m4a) | 그러니까, 그래서 |
 
 ## 복습
 1. "저는 한국에서 왔어요"를 프랑스어로?

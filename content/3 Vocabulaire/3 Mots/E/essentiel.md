@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 esɑ̃sjɛl](Media/essentiel-4f71de.m4a)
-
-**essentiel** · *형용사 · 남성* · 여성형 **essentielle**
+**essentiel** [🔊](Media/essentiel-4f71de.m4a) · *형용사 · 남성* · 여성형 **essentielle**
 
 ## 뜻
 1. 아주 중요한, 꼭 필요한

@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["neerlandais"]
 ---
-[🔊 neɛʁlɑ̃dɛ](Media/neerlandais-38fe97.m4a)
-
-**néerlandais** · *형용사 · 남성* · 여성형 **néerlandaise**
+**néerlandais** [🔊](Media/neerlandais-38fe97.m4a) · *형용사 · 남성* · 여성형 **néerlandaise**
 
 ## 뜻
 1. 네덜란드 사람
@@ -43,9 +41,9 @@ aliases: ["neerlandais"]
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| néerlandaise | [🔊 neɛʁlɑ̃dɛz](Media/neerlandaise-f700a2.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| néerlandaise [🔊](Media/neerlandaise-f700a2.m4a) | 여성형 |
 
 ## 예문
 - **Elle est néerlandaise.** — 그녀는 네덜란드 사람이에요.

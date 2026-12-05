@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʁwɑ̃dɛ](Media/rwandais-2a93e4.m4a)
-
-**rwandais** · *형용사 · 남성* · 여성형 **rwandaise**
+**rwandais** [🔊](Media/rwandais-2a93e4.m4a) · *형용사 · 남성* · 여성형 **rwandaise**
 
 ## 뜻
 1. 르완다 사람
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| rwandaise | [🔊 ʁwɑ̃dɛz](Media/rwandaise-6a8af9.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| rwandaise [🔊](Media/rwandaise-6a8af9.m4a) | 여성형 |
 
 ## 예문
 - **Il est rwandais.** — 그는 르완다 사람이에요.

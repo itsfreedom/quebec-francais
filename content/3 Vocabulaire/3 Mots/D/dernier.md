@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 dɛʁnje](Media/dernier-048c5f.m4a)
-
-**dernier** · *형용사 · 남성* · 여성형 **dernière**
+**dernier** [🔊](Media/dernier-048c5f.m4a) · *형용사 · 남성* · 여성형 **dernière**
 
 ## 뜻
 1. 마지막의
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| dernière | [🔊 dɛʁnjɛʁ](Media/derniere-1c0a97.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| dernière [🔊](Media/derniere-1c0a97.m4a) | 여성형 |
 
 ## 예문
 - **C'est le dernier invité.** — 마지막 손님이에요.

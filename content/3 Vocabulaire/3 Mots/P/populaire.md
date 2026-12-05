@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 pɔpylɛʁ](Media/populaire-526008.m4a)
-
-**populaire** · *형용사 · 남녀 공통*
+**populaire** [🔊](Media/populaire-526008.m4a) · *형용사 · 남녀 공통*
 
 ## 뜻
 1. 인기 있는, 흔한

@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɑ̃tɑ̃dʁ](Media/entendre-92b4b5.m4a)
-
-**entendre** · *동사*
+**entendre** [🔊](Media/entendre-92b4b5.m4a) · *동사*
 
 ## 뜻
 1. 듣다, 들리다

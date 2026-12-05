@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["reperer"]
 ---
-[🔊 ʁəpeʁe](Media/reperer-f8b2f6.m4a)
-
-**repérer** · *동사*
+**repérer** [🔊](Media/reperer-f8b2f6.m4a) · *동사*
 
 ## 뜻
 1. 찾아내다, 알아보다

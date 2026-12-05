@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kɛl](Media/quel-4e1555.m4a)
-
-**quel** · *한정사 · 남성* · 여성형 **quelle**
+**quel** [🔊](Media/quel-4e1555.m4a) · *한정사 · 남성* · 여성형 **quelle**
 
 ## 뜻
 1. 어느

@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["parce-que"]
 ---
-[🔊 paʁs(ə) kə](Media/parce-que-648d20.m4a)
-
-**parce que** · *접속사*
+**parce que** [🔊](Media/parce-que-648d20.m4a) · *접속사*
 
 ## 뜻
 1. 왜냐하면, ~니까

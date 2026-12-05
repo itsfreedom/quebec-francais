@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le/la dentiste"]
 ---
-un dentiste [🔊 œ̃ dɑ̃tist](Media/un-dentiste-ce74b3.m4a) · une dentiste [🔊 yn dɑ̃tist](Media/une-dentiste-5a1009.m4a) · les dentistes [🔊 le dɑ̃tist](Media/les-dentistes-d139d0.m4a)
+un dentiste [🔊](Media/un-dentiste-ce74b3.m4a) · une dentiste [🔊](Media/une-dentiste-5a1009.m4a) · les dentistes [🔊](Media/les-dentistes-d139d0.m4a)
 
 **le/la dentiste** · *명사 · 남녀 공통*
 

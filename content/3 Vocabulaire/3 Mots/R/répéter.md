@@ -35,9 +35,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["repeter"]
 ---
-[🔊 ʁepete](Media/repeter-2544d0.m4a)
-
-**répéter** · *동사*
+**répéter** [🔊](Media/repeter-2544d0.m4a) · *동사*
 
 ## 뜻
 1. 따라 하다
@@ -47,9 +45,9 @@ aliases: ["repeter"]
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| répétez | [🔊 ʁepete](Media/repetez-ccf1a9.m4a) | 따라 하세요 |
+| 형태 | 뜻 |
+| --- | --- |
+| répétez [🔊](Media/repetez-ccf1a9.m4a) | 따라 하세요 |
 
 ## 예문
 - **Écoutez et répétez.** — 듣고 따라 하세요.

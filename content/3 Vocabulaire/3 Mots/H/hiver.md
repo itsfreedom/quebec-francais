@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["l'hiver"]
 ---
-l'hiver [🔊 livɛʁ](Media/l-hiver-41129d.m4a) · un hiver [🔊 œ̃n‿ivɛʁ](Media/un-hiver-835bac.m4a) · les hivers [🔊 lez‿ivɛʁ](Media/les-hivers-5d03ce.m4a)
+l'hiver [🔊](Media/l-hiver-41129d.m4a) · un hiver [🔊](Media/un-hiver-835bac.m4a) · les hivers [🔊](Media/les-hivers-5d03ce.m4a)
 
 **l'hiver** · *명사 · 남성*
 

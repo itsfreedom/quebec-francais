@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le anglais"]
 ---
-[🔊 lə ɑ̃ɡlɛ](Media/le-anglais-fbe94a.m4a)
-
-**le anglais** · *명사 · 남성*
+**le anglais** [🔊](Media/le-anglais-fbe94a.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 영어

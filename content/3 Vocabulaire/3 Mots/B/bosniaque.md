@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 bɔsnjak](Media/bosniaque-970eb3.m4a)
-
-**bosniaque** · *형용사 · 남녀 공통*
+**bosniaque** [🔊](Media/bosniaque-970eb3.m4a) · *형용사 · 남녀 공통*
 
 ## 뜻
 1. 보스니아 사람

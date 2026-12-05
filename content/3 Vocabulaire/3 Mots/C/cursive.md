@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la cursive"]
 ---
-une cursive [🔊 yn kyʁsiv](Media/une-cursive-49abef.m4a) · les cursives [🔊 le kyʁsiv](Media/les-cursives-7590d7.m4a)
+une cursive [🔊](Media/une-cursive-49abef.m4a) · les cursives [🔊](Media/les-cursives-7590d7.m4a)
 
 **la cursive** · *명사 · 여성*
 

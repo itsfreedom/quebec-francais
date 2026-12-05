@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 sɛ̃k](Media/cinq-bfe30f.m4a)
-
-**cinq** · *숫자*
+**cinq** [🔊](Media/cinq-bfe30f.m4a) · *숫자*
 
 ## 뜻
 1. 5

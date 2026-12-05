@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["le cours"]
 ---
-un cours [🔊 œ̃ kuʁ](Media/un-cours-031b13.m4a) · les cours [🔊 le kuʁ](Media/les-cours-1a7e27.m4a)
+un cours [🔊](Media/un-cours-031b13.m4a) · les cours [🔊](Media/les-cours-1a7e27.m4a)
 
 **le cours** · *명사 · 남성*
 

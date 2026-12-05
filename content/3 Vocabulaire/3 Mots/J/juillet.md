@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʒɥijɛ](Media/juillet-40df84.m4a)
-
-**juillet** · *명사 · 남성*
+**juillet** [🔊](Media/juillet-40df84.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 7월
@@ -40,7 +38,7 @@ aliases: []
 - **Il fait chaud en juillet.** — 7월에는 더워요.
 
 ## 발음 · 쓰임
-ill = [ij] ([[03 Voyelles composées|Voyelles composées]])
+ill ([[03 Voyelles composées|Voyelles composées]])
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#J|사전 J]]

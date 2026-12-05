@@ -31,7 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["ecrivain", "l'écrivain"]
 ---
-l'écrivain [🔊 lekʁivɛ̃](Media/l-ecrivain-74e5c2.m4a) · un écrivain [🔊 œ̃n‿ekʁivɛ̃](Media/un-ecrivain-9507dc.m4a) · les écrivains [🔊 lez‿ekʁivɛ̃](Media/les-ecrivains-f5f5e9.m4a)
+l'écrivain [🔊](Media/l-ecrivain-74e5c2.m4a) · un écrivain [🔊](Media/un-ecrivain-9507dc.m4a) · les écrivains [🔊](Media/les-ecrivains-f5f5e9.m4a)
 
 **l'écrivain** · *명사 · 남성* · 여성형 **écrivaine**
 
@@ -42,9 +42,9 @@ l'écrivain [🔊 lekʁivɛ̃](Media/l-ecrivain-74e5c2.m4a) · un écrivain [�
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| écrivaine | [🔊 ekʁivɛn](Media/ecrivaine-0023ec.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| écrivaine [🔊](Media/ecrivaine-0023ec.m4a) | 여성형 |
 
 ## 예문
 - **Elle est écrivaine.** — 그녀는 작가예요.

@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["canada", "le Canada"]
 ---
-[🔊 lə kanada](Media/le-canada-003914.m4a)
-
-**le Canada** · *명사 · 남성*
+**le Canada** [🔊](Media/le-canada-003914.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 캐나다

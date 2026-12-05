@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["passe"]
 ---
-[🔊 pɑse](Media/passe-764a5b.m4a)
-
-**passé** · *형용사 · 남성* · 여성형 **passée**
+**passé** [🔊](Media/passe-764a5b.m4a) · *형용사 · 남성* · 여성형 **passée**
 
 ## 뜻
 1. 지난

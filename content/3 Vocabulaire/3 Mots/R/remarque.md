@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["une remarque"]
 ---
-une remarque [🔊 yn ʁəmaʁk](Media/une-remarque-1a4dd1.m4a) · les remarques [🔊 le ʁəmaʁk](Media/les-remarques-bb77b7.m4a)
+une remarque [🔊](Media/une-remarque-1a4dd1.m4a) · les remarques [🔊](Media/les-remarques-bb77b7.m4a)
 
 **une remarque** · *명사 · 여성*
 

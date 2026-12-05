@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʒyst](Media/juste-709dab.m4a)
-
-**juste** · *부사*
+**juste** [🔊](Media/juste-709dab.m4a) · *부사*
 
 ## 뜻
 1. 그냥, 딱, 바로

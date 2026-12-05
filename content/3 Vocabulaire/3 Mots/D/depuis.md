@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 dəpɥi](Media/depuis-2540c3.m4a)
-
-**depuis** · *전치사*
+**depuis** [🔊](Media/depuis-2540c3.m4a) · *전치사*
 
 ## 뜻
 1. ~부터, ~ 이후로, ~ 전부터

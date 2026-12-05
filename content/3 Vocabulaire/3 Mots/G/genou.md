@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le genou"]
 ---
-un genou [🔊 œ̃ ʒənu](Media/un-genou-6cd528.m4a) · les genous [🔊 le ʒənu](Media/les-genous-220a53.m4a)
+un genou [🔊](Media/un-genou-6cd528.m4a) · les genous [🔊](Media/les-genous-220a53.m4a)
 
 **le genou** · *명사 · 남성*
 

@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 dɔ̃k](Media/donc-9ffc65.m4a)
-
-**donc** · *접속사*
+**donc** [🔊](Media/donc-9ffc65.m4a) · *접속사*
 
 ## 뜻
 1. 그러니까, 그래서

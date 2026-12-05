@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ty](Media/tu-b6b4ce.m4a)
-
-**tu** · *대명사*
+**tu** [🔊](Media/tu-b6b4ce.m4a) · *대명사*
 
 ## 뜻
 1. 너는

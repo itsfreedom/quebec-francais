@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ykʁɛnjɛ̃](Media/ukrainien-94c8c1.m4a)
-
-**ukrainien** · *형용사 · 남성* · 여성형 **ukrainienne**
+**ukrainien** [🔊](Media/ukrainien-94c8c1.m4a) · *형용사 · 남성* · 여성형 **ukrainienne**
 
 ## 뜻
 1. 우크라이나 사람

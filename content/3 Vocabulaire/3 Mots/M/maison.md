@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la maison"]
 ---
-une maison [🔊 yn mɛzɔ̃](Media/une-maison-770823.m4a) · les maisons [🔊 le mɛzɔ̃](Media/les-maisons-c8c0c4.m4a)
+une maison [🔊](Media/une-maison-770823.m4a) · les maisons [🔊](Media/les-maisons-c8c0c4.m4a)
 
 **la maison** · *명사 · 여성*
 
@@ -40,7 +40,7 @@ une maison [🔊 yn mɛzɔ̃](Media/une-maison-770823.m4a) · les maisons [🔊 
 - **J'habite dans une maison.** — 나는 단독 주택에 살아요.
 
 ## 발음 · 쓰임
-모음 사이 s = [z] ([[01 Consonnes|Consonnes]])
+모음 사이 s ([[01 Consonnes|Consonnes]])
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]

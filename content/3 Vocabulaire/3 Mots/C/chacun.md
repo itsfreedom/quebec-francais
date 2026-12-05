@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʃakœ̃](Media/chacun-1ac237.m4a)
-
-**chacun** · *대명사* · 여성형 **chacune**
+**chacun** [🔊](Media/chacun-1ac237.m4a) · *대명사* · 여성형 **chacune**
 
 ## 뜻
 1. 각자, 하나하나

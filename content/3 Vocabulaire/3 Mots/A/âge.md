@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["age", "l'âge"]
 ---
-[🔊 lɑʒ](Media/l-age-88a520.m4a)
-
-**l'âge** · *명사 · 남성*
+**l'âge** [🔊](Media/l-age-88a520.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 나이

@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["le bac"]
 ---
-un bac [🔊 œ̃ bak](Media/un-bac-f7672f.m4a) · les bacs [🔊 le bak](Media/les-bacs-7c9d19.m4a)
+un bac [🔊](Media/un-bac-f7672f.m4a) · les bacs [🔊](Media/les-bacs-7c9d19.m4a)
 
 **le bac** · *명사 · 남성*
 

@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʁys](Media/russe-6f79c3.m4a)
-
-**russe** · *형용사 · 남녀 공통*
+**russe** [🔊](Media/russe-6f79c3.m4a) · *형용사 · 남녀 공통*
 
 ## 뜻
 1. 러시아 사람

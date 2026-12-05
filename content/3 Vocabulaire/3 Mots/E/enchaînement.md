@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["enchainement", "un enchaînement"]
 ---
-un enchaînement [🔊 œ̃n‿ɑ̃ʃɛnmɑ̃](Media/un-enchainement-ad38f8.m4a) · les enchaînements [🔊 lez‿ɑ̃ʃɛnmɑ̃](Media/les-enchainements-0aaaa6.m4a)
+un enchaînement [🔊](Media/un-enchainement-ad38f8.m4a) · les enchaînements [🔊](Media/les-enchainements-0aaaa6.m4a)
 
 **un enchaînement** · *명사 · 남성*
 

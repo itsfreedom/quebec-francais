@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kɔmɛʁsjal](Media/commercial-df2375.m4a)
-
-**commercial** · *형용사 · 남성* · 여성형 **commerciale**
+**commercial** [🔊](Media/commercial-df2375.m4a) · *형용사 · 남성* · 여성형 **commerciale**
 
 ## 뜻
 1. 상업의 (a commercial: @)

@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kɔ̃stʁɥiʁ](Media/construire-1295fa.m4a)
-
-**construire** · *동사*
+**construire** [🔊](Media/construire-1295fa.m4a) · *동사*
 
 ## 뜻
 1. 만들다, 짓다

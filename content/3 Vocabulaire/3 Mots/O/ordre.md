@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["un ordre"]
 ---
-un ordre [🔊 œ̃n‿ɔʁdʁ](Media/un-ordre-37305d.m4a) · les ordres [🔊 lez‿ɔʁdʁ](Media/les-ordres-9a168b.m4a)
+un ordre [🔊](Media/un-ordre-37305d.m4a) · les ordres [🔊](Media/les-ordres-9a168b.m4a)
 
 **un ordre** · *명사 · 남성*
 

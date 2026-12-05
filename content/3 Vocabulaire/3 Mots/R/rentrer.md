@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʁɑ̃tʁe](Media/rentrer-07e33d.m4a)
-
-**rentrer** · *동사*
+**rentrer** [🔊](Media/rentrer-07e33d.m4a) · *동사*
 
 ## 뜻
 1. (안으로) 들어가다, 돌아가다

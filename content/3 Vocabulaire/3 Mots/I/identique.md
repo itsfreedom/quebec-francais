@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 idɑ̃tik](Media/identique-8bfc0d.m4a)
-
-**identique** · *형용사 · 남녀 공통*
+**identique** [🔊](Media/identique-8bfc0d.m4a) · *형용사 · 남녀 공통*
 
 ## 뜻
 1. 똑같은
@@ -40,7 +38,7 @@ aliases: []
 - **Les deux mots sont identiques.** — 두 단어는 똑같아요.
 
 ## 발음 · 쓰임
-en = [ɑ̃] ([[02 Voyelles nasales|Voyelles nasales]]), qu = [k]
+en ([[02 Voyelles nasales|Voyelles nasales]]), qu
 
 ---
 📂 주제: [[18 Consignes|Consignes]] · 🔤 [[3 Vocabulaire/3 Mots/index#I|사전 I]]

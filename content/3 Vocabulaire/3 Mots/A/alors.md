@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 alɔʁ](Media/alors-8af32f.m4a)
-
-**alors** · *부사*
+**alors** [🔊](Media/alors-8af32f.m4a) · *부사*
 
 ## 뜻
 1. 그럼, 자

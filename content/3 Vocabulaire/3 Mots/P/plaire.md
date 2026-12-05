@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 plɛʁ](Media/plaire-4dab53.m4a)
-
-**plaire** · *동사*
+**plaire** [🔊](Media/plaire-4dab53.m4a) · *동사*
 
 ## 뜻
 1. 마음에 들다

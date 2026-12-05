@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 desɑ̃dʁ](Media/descendre-d8666e.m4a)
-
-**descendre** · *동사*
+**descendre** [🔊](Media/descendre-d8666e.m4a) · *동사*
 
 ## 뜻
 1. 내려가다

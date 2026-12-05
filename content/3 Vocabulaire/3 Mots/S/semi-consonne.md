@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["une semi-consonne"]
 ---
-une semi-consonne [🔊 yn səmikɔ̃sɔn](Media/une-semi-consonne-f49e7b.m4a) · les semi-consonnes [🔊 le səmikɔ̃sɔn](Media/les-semi-consonnes-1a7e69.m4a)
+une semi-consonne [🔊](Media/une-semi-consonne-f49e7b.m4a) · les semi-consonnes [🔊](Media/les-semi-consonnes-1a7e69.m4a)
 
 **une semi-consonne** · *명사 · 여성*
 

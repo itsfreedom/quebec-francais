@@ -31,7 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["createur", "le créateur"]
 ---
-un créateur [🔊 œ̃ kʁeatœʁ](Media/un-createur-eb8beb.m4a) · les créateurs [🔊 le kʁeatœʁ](Media/les-createurs-8aec97.m4a)
+un créateur [🔊](Media/un-createur-eb8beb.m4a) · les créateurs [🔊](Media/les-createurs-8aec97.m4a)
 
 **le créateur** · *명사 · 남성* · 여성형 **créatrice**
 
@@ -42,15 +42,15 @@ un créateur [🔊 œ̃ kʁeatœʁ](Media/un-createur-eb8beb.m4a) · les créate
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| créatrice | [🔊 kʁeatʁis](Media/creatrice-cf450c.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| créatrice [🔊](Media/creatrice-cf450c.m4a) | 여성형 |
 
 ## 예문
 - **Elle est créatrice de mode.** — 그녀는 패션 디자이너예요.
 
 ## 발음 · 쓰임
-남성 → 여성: -teur → **-trice** [tʁis]
+남성 → 여성: -teur → **-trice**
 
 ---
 📂 주제: [[19 Professions|Professions]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

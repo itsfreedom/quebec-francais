@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 le](Media/les-3f816a.m4a)
-
-**les** · *관사*
+**les** [🔊](Media/les-3f816a.m4a) · *관사*
 
 ## 뜻
 1. 그 (복수 정관사)
@@ -40,7 +38,7 @@ aliases: []
 - **Les élèves sont dans la classe.** — 학생들이 교실에 있어요.
 
 ## 발음 · 쓰임
-모음 앞에서 이어 읽어요: les‿amis [lezami] ([[01 Liaison|Liaison]])
+모음 앞에서 이어 읽어요: les‿amis ([[01 Liaison|Liaison]])
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#L|사전 L]]

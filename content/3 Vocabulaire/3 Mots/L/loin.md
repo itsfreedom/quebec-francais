@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 lwɛ̃](Media/loin-8cf20e.m4a)
-
-**loin** · *부사*
+**loin** [🔊](Media/loin-8cf20e.m4a) · *부사*
 
 ## 뜻
 1. 멀리 (plus loin 더 나아가)

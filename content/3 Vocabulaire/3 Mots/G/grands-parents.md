@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["les grands-parents"]
 ---
-les grands-parents [🔊 le ɡʁɑ̃paʁɑ̃](Media/les-grands-parents-9e1247.m4a) · des grands-parents [🔊 de ɡʁɑ̃paʁɑ̃](Media/des-grands-parents-81f4cf.m4a)
+les grands-parents [🔊](Media/les-grands-parents-9e1247.m4a) · des grands-parents [🔊](Media/des-grands-parents-81f4cf.m4a)
 
 **les grands-parents** · *명사 · 남성*
 

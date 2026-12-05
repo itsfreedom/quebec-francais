@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["une conjugaison"]
 ---
-une conjugaison [🔊 yn kɔ̃ʒyɡɛzɔ̃](Media/une-conjugaison-de0432.m4a) · les conjugaisons [🔊 le kɔ̃ʒyɡɛzɔ̃](Media/les-conjugaisons-5c61ca.m4a)
+une conjugaison [🔊](Media/une-conjugaison-de0432.m4a) · les conjugaisons [🔊](Media/les-conjugaisons-5c61ca.m4a)
 
 **une conjugaison** · *명사 · 여성*
 

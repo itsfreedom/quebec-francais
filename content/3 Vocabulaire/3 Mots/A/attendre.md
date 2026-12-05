@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 atɑ̃dʁ](Media/attendre-c5ce85.m4a)
-
-**attendre** · *동사*
+**attendre** [🔊](Media/attendre-c5ce85.m4a) · *동사*
 
 ## 뜻
 1. 기다리다

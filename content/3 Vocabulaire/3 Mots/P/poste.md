@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le poste"]
 ---
-un poste [🔊 œ̃ pɔst](Media/un-poste-8b4fbd.m4a) · les postes [🔊 le pɔst](Media/les-postes-942222.m4a)
+un poste [🔊](Media/un-poste-8b4fbd.m4a) · les postes [🔊](Media/les-postes-942222.m4a)
 
 **le poste** · *명사 · 남성*
 

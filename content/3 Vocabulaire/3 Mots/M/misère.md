@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["misere", "la misère"]
 ---
-[🔊 la mizɛʁ](Media/la-misere-2075d7.m4a)
-
-**la misère** · *명사 · 여성*
+**la misère** [🔊](Media/la-misere-2075d7.m4a) · *명사 · 여성*
 
 ## 뜻
 1. 고생, 가난 · 🍁 avoir de la misère à: ~하기 힘들다

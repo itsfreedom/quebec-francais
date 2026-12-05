@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["une appellation"]
 ---
-une appellation [🔊 ynapelasjɔ̃](Media/une-appellation-9daaed.m4a) · les appellations [🔊 lez‿apelasjɔ̃](Media/les-appellations-8b1426.m4a)
+une appellation [🔊](Media/une-appellation-9daaed.m4a) · les appellations [🔊](Media/les-appellations-8b1426.m4a)
 
 **une appellation** · *명사 · 여성*
 

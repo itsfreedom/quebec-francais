@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["une majuscule"]
 ---
-une majuscule [🔊 yn maʒyskyl](Media/une-majuscule-d805e9.m4a) · les majuscules [🔊 le maʒyskyl](Media/les-majuscules-af14e3.m4a)
+une majuscule [🔊](Media/une-majuscule-d805e9.m4a) · les majuscules [🔊](Media/les-majuscules-af14e3.m4a)
 
 **une majuscule** · *명사 · 여성*
 

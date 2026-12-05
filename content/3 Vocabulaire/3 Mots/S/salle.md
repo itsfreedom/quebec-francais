@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["une salle"]
 ---
-une salle [🔊 yn sal](Media/une-salle-18a1ca.m4a) · les salles [🔊 le sal](Media/les-salles-412bd9.m4a)
+une salle [🔊](Media/une-salle-18a1ca.m4a) · les salles [🔊](Media/les-salles-412bd9.m4a)
 
 **une salle** · *명사 · 여성*
 

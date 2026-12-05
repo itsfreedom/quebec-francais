@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 mwa](Media/moi-8f8ad2.m4a)
-
-**moi** · *대명사*
+**moi** [🔊](Media/moi-8f8ad2.m4a) · *대명사*
 
 ## 뜻
 1. 나 (강조할 때)
@@ -40,7 +38,7 @@ aliases: []
 - **Moi, je m'appelle Paul.** — 나는 폴이에요.
 
 ## 발음 · 쓰임
-oi = [wa]. 🍁 구어에서 '모에'로 들리기도 해요 ([[05 Accent québécois|Accent québécois]])
+oi. 🍁 구어에서 '모에'로 들리기도 해요 ([[05 Accent québécois|Accent québécois]])
 
 ---
 📂 주제: [[02 Pronoms|Pronoms]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]

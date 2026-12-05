@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["methode", "une méthode"]
 ---
-une méthode [🔊 yn metɔd](Media/une-methode-7e3cf3.m4a) · les méthodes [🔊 le metɔd](Media/les-methodes-885739.m4a)
+une méthode [🔊](Media/une-methode-7e3cf3.m4a) · les méthodes [🔊](Media/les-methodes-885739.m4a)
 
 **une méthode** · *명사 · 여성*
 

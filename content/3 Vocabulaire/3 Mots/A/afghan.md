@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 afɡɑ̃](Media/afghan-f086b5.m4a)
-
-**afghan** · *형용사 · 남성* · 여성형 **afghane**
+**afghan** [🔊](Media/afghan-f086b5.m4a) · *형용사 · 남성* · 여성형 **afghane**
 
 ## 뜻
 1. 아프가니스탄 사람
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| afghane | [🔊 afɡan](Media/afghane-6b825c.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| afghane [🔊](Media/afghane-6b825c.m4a) | 여성형 |
 
 ## 예문
 - **Il est afghan et elle est afghane.** — 그는 아프가니스탄 사람이고 그녀도 아프가니스탄 사람이에요.

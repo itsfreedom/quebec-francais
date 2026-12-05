@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["definir"]
 ---
-[🔊 definiʁ](Media/definir-ce6aeb.m4a)
-
-**définir** · *동사*
+**définir** [🔊](Media/definir-ce6aeb.m4a) · *동사*
 
 ## 뜻
 1. 정의하다 (se définir: 자기를 ~라고 말하다)

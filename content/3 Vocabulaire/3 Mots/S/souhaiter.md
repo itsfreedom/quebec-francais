@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 swete](Media/souhaiter-c7a2ce.m4a)
-
-**souhaiter** · *동사*
+**souhaiter** [🔊](Media/souhaiter-c7a2ce.m4a) · *동사*
 
 ## 뜻
 1. 바라다, 원하다

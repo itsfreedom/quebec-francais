@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 taʁ](Media/tard-e6dab8.m4a)
-
-**tard** · *부사*
+**tard** [🔊](Media/tard-e6dab8.m4a) · *부사*
 
 ## 뜻
 1. 늦게

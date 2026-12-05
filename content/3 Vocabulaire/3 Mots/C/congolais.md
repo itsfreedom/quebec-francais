@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kɔ̃ɡɔlɛ](Media/congolais-beb067.m4a)
-
-**congolais** · *형용사 · 남성* · 여성형 **congolaise**
+**congolais** [🔊](Media/congolais-beb067.m4a) · *형용사 · 남성* · 여성형 **congolaise**
 
 ## 뜻
 1. 콩고 사람
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| congolaise | [🔊 kɔ̃ɡɔlɛz](Media/congolaise-0c0b46.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| congolaise [🔊](Media/congolaise-0c0b46.m4a) | 여성형 |
 
 ## 예문
 - **Elle est congolaise.** — 그녀는 콩고 사람이에요.

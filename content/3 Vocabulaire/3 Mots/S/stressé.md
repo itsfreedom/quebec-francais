@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["stresse"]
 ---
-[🔊 stʁese](Media/stresse-1fcfe9.m4a)
-
-**stressé** · *형용사 · 남성* · 여성형 **stressée**
+**stressé** [🔊](Media/stresse-1fcfe9.m4a) · *형용사 · 남성* · 여성형 **stressée**
 
 ## 뜻
 1. 스트레스 받은

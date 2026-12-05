@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["le soulier"]
 ---
-un soulier [🔊 œ̃ sulje](Media/un-soulier-fac348.m4a) · les souliers [🔊 le sulje](Media/les-souliers-083710.m4a)
+un soulier [🔊](Media/un-soulier-fac348.m4a) · les souliers [🔊](Media/les-souliers-083710.m4a)
 
 **le soulier** · *명사 · 남성*
 

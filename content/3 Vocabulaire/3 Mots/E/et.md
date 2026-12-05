@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 e](Media/et-4de1b7.m4a)
-
-**et** · *접속사*
+**et** [🔊](Media/et-4de1b7.m4a) · *접속사*
 
 ## 뜻
 1. 그리고

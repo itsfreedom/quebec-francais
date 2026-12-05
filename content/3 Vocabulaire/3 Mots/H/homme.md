@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["un homme"]
 ---
-un homme [🔊 œ̃n‿ɔm](Media/un-homme-27d22b.m4a) · les hommes [🔊 lez‿ɔm](Media/les-hommes-289e4d.m4a)
+un homme [🔊](Media/un-homme-27d22b.m4a) · les hommes [🔊](Media/les-hommes-289e4d.m4a)
 
 **un homme** · *명사 · 남성*
 

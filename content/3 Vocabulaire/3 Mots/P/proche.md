@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 pʁɔʃ](Media/proche-c67df7.m4a)
-
-**proche** · *형용사*
+**proche** [🔊](Media/proche-c67df7.m4a) · *형용사*
 
 ## 뜻
 1. 가까운

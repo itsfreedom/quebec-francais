@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 vɔtʁ](Media/votre-8982fd.m4a)
-
-**votre** · *한정사 · 남녀 공통*
+**votre** [🔊](Media/votre-8982fd.m4a) · *한정사 · 남녀 공통*
 
 ## 뜻
 1. 당신의

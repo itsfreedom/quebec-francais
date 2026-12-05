@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la chose"]
 ---
-une chose [🔊 yn ʃoz](Media/une-chose-a426ae.m4a) · les choses [🔊 le ʃoz](Media/les-choses-104a37.m4a)
+une chose [🔊](Media/une-chose-a426ae.m4a) · les choses [🔊](Media/les-choses-104a37.m4a)
 
 **la chose** · *명사 · 여성*
 

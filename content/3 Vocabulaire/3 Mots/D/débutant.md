@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["debutant", "un débutant"]
 ---
-un débutant [🔊 œ̃ debytɑ̃](Media/un-debutant-1f44d3.m4a) · les débutants [🔊 le debytɑ̃](Media/les-debutants-5b13d9.m4a)
+un débutant [🔊](Media/un-debutant-1f44d3.m4a) · les débutants [🔊](Media/les-debutants-5b13d9.m4a)
 
 **un débutant** · *명사 · 남성* · 여성형 **débutante**
 

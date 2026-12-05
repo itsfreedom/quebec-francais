@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["defi", "un défi"]
 ---
-un défi [🔊 œ̃ defi](Media/un-defi-9f9819.m4a) · les défis [🔊 le defi](Media/les-defis-17d213.m4a)
+un défi [🔊](Media/un-defi-9f9819.m4a) · les défis [🔊](Media/les-defis-17d213.m4a)
 
 **un défi** · *명사 · 남성*
 

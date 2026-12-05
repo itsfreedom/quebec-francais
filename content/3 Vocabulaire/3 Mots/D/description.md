@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["une description"]
 ---
-une description [🔊 yn dɛskʁipsjɔ̃](Media/une-description-0dd056.m4a) · les descriptions [🔊 le dɛskʁipsjɔ̃](Media/les-descriptions-c4f3e6.m4a)
+une description [🔊](Media/une-description-0dd056.m4a) · les descriptions [🔊](Media/les-descriptions-c4f3e6.m4a)
 
 **une description** · *명사 · 여성*
 

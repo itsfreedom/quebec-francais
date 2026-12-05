@@ -45,9 +45,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ale](Media/aller-299d26.m4a)
-
-**aller** · *동사*
+**aller** [🔊](Media/aller-299d26.m4a) · *동사*
 
 ## 뜻
 1. 가다
@@ -56,12 +54,12 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| il va | [🔊 il va](Media/il-va-1b1316.m4a) | 그가 가다 |
-| nous allons | [🔊 nuzalɔ̃](Media/nous-allons-322b54.m4a) | 우리는 간다 / ~할 것이다 |
-| tu vas | [🔊 ty va](Media/tu-vas-9c5cbc.m4a) | 너는 간다 / (안부) 지낸다 |
-| vous allez | [🔊 vuzale](Media/vous-allez-baefeb.m4a) | 당신은 간다 / (안부) 지낸다 |
+| 형태 | 뜻 |
+| --- | --- |
+| il va [🔊](Media/il-va-1b1316.m4a) | 그가 가다 |
+| nous allons [🔊](Media/nous-allons-322b54.m4a) | 우리는 간다 / ~할 것이다 |
+| tu vas [🔊](Media/tu-vas-9c5cbc.m4a) | 너는 간다 / (안부) 지낸다 |
+| vous allez [🔊](Media/vous-allez-baefeb.m4a) | 당신은 간다 / (안부) 지낸다 |
 
 ## 예문
 - **Il va à l'école.** — 그는 학교에 가요.

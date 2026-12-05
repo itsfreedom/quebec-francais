@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 distɛ̃ɡe](Media/distinguer-66414e.m4a)
-
-**distinguer** · *동사*
+**distinguer** [🔊](Media/distinguer-66414e.m4a) · *동사*
 
 ## 뜻
 1. 구별하다
@@ -37,7 +35,7 @@ aliases: []
 **English** · to distinguish · ≈ *distinguish* (비슷한 영어 단어)
 
 ## 예문
-- **Je distingue le son [y] et le son [u].** — [y] 소리와 [u] 소리를 구별해요.
+- **Je distingue le son et le son.** — 소리와 소리를 구별해요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

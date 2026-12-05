@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 uvʁiʁ](Media/ouvrir-970254.m4a)
-
-**ouvrir** · *동사*
+**ouvrir** [🔊](Media/ouvrir-970254.m4a) · *동사*
 
 ## 뜻
 1. 열다

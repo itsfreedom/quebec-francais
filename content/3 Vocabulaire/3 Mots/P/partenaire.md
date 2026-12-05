@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le/la partenaire"]
 ---
-un partenaire [🔊 œ̃ paʁtənɛʁ](Media/un-partenaire-f4c7ab.m4a) · une partenaire [🔊 yn paʁtənɛʁ](Media/une-partenaire-51b8ef.m4a) · les partenaires [🔊 le paʁtənɛʁ](Media/les-partenaires-375909.m4a)
+un partenaire [🔊](Media/un-partenaire-f4c7ab.m4a) · une partenaire [🔊](Media/une-partenaire-51b8ef.m4a) · les partenaires [🔊](Media/les-partenaires-375909.m4a)
 
 **le/la partenaire** · *명사 · 남녀 공통*
 

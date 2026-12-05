@@ -45,7 +45,7 @@ aliases: [Consonnes, 자음]
 | **ph** | [f] | [[photo]] |
 | **qu** | [k] | [[que]], [[quatre]], [[quand]] |
 | **th** | [t] | [[thé]] |
-| 모음 사이 **s** | [z] | [[maison]] [mɛzɔ̃] |
+| 모음 사이 **s** | [z] | [[maison]] |
 | **ss** | [s] | [[passé]], [[poisson]] |
 
 관련: [[02 Lettres muettes|Lettres muettes]] (끝 자음 묵음) · [[05 Accent québécois|Accent québécois]] (t, d → 츠, 즈)

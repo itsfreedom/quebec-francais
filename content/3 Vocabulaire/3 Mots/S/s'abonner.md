@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["sabonner"]
 ---
-[🔊 sabɔne](Media/s-abonner-72e617.m4a)
-
-**s'abonner** · *동사*
+**s'abonner** [🔊](Media/s-abonner-72e617.m4a) · *동사*
 
 ## 뜻
 1. 회원 가입하다
@@ -43,9 +41,9 @@ aliases: ["sabonner"]
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| je m'abonne | [🔊 ʒə mabɔn](Media/je-m-abonne-c09aad.m4a) | 나는 가입한다 |
+| 형태 | 뜻 |
+| --- | --- |
+| je m'abonne [🔊](Media/je-m-abonne-c09aad.m4a) | 나는 가입한다 |
 
 ## 예문
 - **J'aimerais m'abonner au gym.** — 헬스장에 가입하고 싶어요.

@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 bɛlʒ](Media/belge-4315c9.m4a)
-
-**belge** · *형용사 · 남녀 공통*
+**belge** [🔊](Media/belge-4315c9.m4a) · *형용사 · 남녀 공통*
 
 ## 뜻
 1. 벨기에 사람

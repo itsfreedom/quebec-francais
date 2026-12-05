@@ -37,9 +37,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 vulwaʁ](Media/vouloir-b126ec.m4a)
-
-**vouloir** · *동사*
+**vouloir** [🔊](Media/vouloir-b126ec.m4a) · *동사*
 
 ## 뜻
 1. 원하다
@@ -48,10 +46,10 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| vous voulez | [🔊 vu vule](Media/vous-voulez-b0699e.m4a) | 당신은 원한다 |
-| ça veut dire | [🔊 sa vø diʁ](Media/ca-veut-dire-8add37.m4a) | 그건 ~라는 뜻이다 |
+| 형태 | 뜻 |
+| --- | --- |
+| vous voulez [🔊](Media/vous-voulez-b0699e.m4a) | 당신은 원한다 |
+| ça veut dire [🔊](Media/ca-veut-dire-8add37.m4a) | 그건 ~라는 뜻이다 |
 
 ## 예문
 - **Vous voulez un café ?** — 커피 드실래요?

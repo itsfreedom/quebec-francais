@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 nasjɔnal](Media/national-f82d71.m4a)
-
-**national** · *형용사 · 남성* · 여성형 **nationale**
+**national** [🔊](Media/national-f82d71.m4a) · *형용사 · 남성* · 여성형 **nationale**
 
 ## 뜻
 1. 나라의, 국가의 (la capitale nationale: 수도권)

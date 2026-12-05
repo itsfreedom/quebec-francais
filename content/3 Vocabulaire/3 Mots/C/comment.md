@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kɔmɑ̃](Media/comment-06d4cd.m4a)
-
-**comment** · *부사*
+**comment** [🔊](Media/comment-06d4cd.m4a) · *부사*
 
 ## 뜻
 1. 어떻게
@@ -46,7 +44,7 @@ aliases: []
 - **Comment ça s'écrit ?** — 그거 어떻게 써요?
 
 ## 발음 · 쓰임
-ent = [[02 Voyelles nasales|비모음]] [ɑ̃], 끝 t 묵음 ([[02 Lettres muettes|Lettres muettes]])
+ent = [[02 Voyelles nasales|비모음]], 끝 t 묵음 ([[02 Lettres muettes|Lettres muettes]])
 
 ---
 📂 주제: [[01 Salutations|Salutations]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

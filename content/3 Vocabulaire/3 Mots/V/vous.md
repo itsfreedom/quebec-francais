@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 vu](Media/vous-593ffa.m4a)
-
-**vous** · *대명사*
+**vous** [🔊](Media/vous-593ffa.m4a) · *대명사*
 
 ## 뜻
 1. 당신 (존댓말)
@@ -47,7 +45,7 @@ aliases: []
 - **Vous parlez français ?** — 프랑스어 하세요?
 
 ## 발음 · 쓰임
-모음 앞에서 [z] 리에종: vous‿avez ([[01 Liaison|Liaison]])
+모음 앞에서 리에종: vous‿avez ([[01 Liaison|Liaison]])
 
 ---
 📂 주제: [[02 Pronoms|Pronoms]] · 🔤 [[3 Vocabulaire/3 Mots/index#V|사전 V]]

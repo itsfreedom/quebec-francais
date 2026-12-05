@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le lundi"]
 ---
-[🔊 lə lœ̃di](Media/le-lundi-7499e0.m4a)
-
-**le lundi** · *명사 · 남성*
+**le lundi** [🔊](Media/le-lundi-7499e0.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 월요일

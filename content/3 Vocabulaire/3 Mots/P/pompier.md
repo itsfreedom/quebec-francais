@@ -31,7 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le pompier"]
 ---
-un pompier [🔊 œ̃ pɔ̃pje](Media/un-pompier-cf01a5.m4a) · les pompiers [🔊 le pɔ̃pje](Media/les-pompiers-ea0063.m4a)
+un pompier [🔊](Media/un-pompier-cf01a5.m4a) · les pompiers [🔊](Media/les-pompiers-ea0063.m4a)
 
 **le pompier** · *명사 · 남성* · 여성형 **pompière**
 
@@ -42,9 +42,9 @@ un pompier [🔊 œ̃ pɔ̃pje](Media/un-pompier-cf01a5.m4a) · les pompiers [�
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| pompière | [🔊 pɔ̃pjɛʁ](Media/pompiere-81cb50.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| pompière [🔊](Media/pompiere-81cb50.m4a) | 여성형 |
 
 ## 예문
 - **Il est pompier.** — 그는 소방관이에요.

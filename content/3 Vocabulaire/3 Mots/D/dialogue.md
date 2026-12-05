@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le dialogue"]
 ---
-un dialogue [🔊 œ̃ djalɔɡ](Media/un-dialogue-e8ebdb.m4a) · les dialogues [🔊 le djalɔɡ](Media/les-dialogues-b6f493.m4a)
+un dialogue [🔊](Media/un-dialogue-e8ebdb.m4a) · les dialogues [🔊](Media/les-dialogues-b6f493.m4a)
 
 **le dialogue** · *명사 · 남성*
 

@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'arobas"]
 ---
-l'arobas [🔊 laʁɔbas](Media/l-arobas-db2add.m4a) · un arobas [🔊 œ̃n‿aʁɔbas](Media/un-arobas-55a1fe.m4a) · les arobas [🔊 lez‿aʁɔbas](Media/les-arobas-e62119.m4a)
+l'arobas [🔊](Media/l-arobas-db2add.m4a) · un arobas [🔊](Media/un-arobas-55a1fe.m4a) · les arobas [🔊](Media/les-arobas-e62119.m4a)
 
 **l'arobas** · *명사 · 남성*
 

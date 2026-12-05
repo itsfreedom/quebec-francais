@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ki](Media/qui-9d2442.m4a)
-
-**qui** · *대명사*
+**qui** [🔊](Media/qui-9d2442.m4a) · *대명사*
 
 ## 뜻
 1. 누구

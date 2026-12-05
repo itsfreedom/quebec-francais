@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["un voisin"]
 ---
-un voisin [🔊 œ̃ vwazɛ̃](Media/un-voisin-735c52.m4a) · les voisins [🔊 le vwazɛ̃](Media/les-voisins-ef32be.m4a)
+un voisin [🔊](Media/un-voisin-735c52.m4a) · les voisins [🔊](Media/les-voisins-ef32be.m4a)
 
 **un voisin** · *명사 · 남성* · 여성형 **voisine**
 

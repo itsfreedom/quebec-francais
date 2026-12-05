@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɡʁamatikal](Media/grammatical-7579cb.m4a)
-
-**grammatical** · *형용사 · 남성* · 여성형 **grammaticale**
+**grammatical** [🔊](Media/grammatical-7579cb.m4a) · *형용사 · 남성* · 여성형 **grammaticale**
 
 ## 뜻
 1. 문법의

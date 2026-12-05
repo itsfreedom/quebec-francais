@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["apres-demain"]
 ---
-[🔊 apʁɛdəmɛ̃](Media/apres-demain-d12610.m4a)
-
-**après-demain** · *부사*
+**après-demain** [🔊](Media/apres-demain-d12610.m4a) · *부사*
 
 ## 뜻
 1. 모레

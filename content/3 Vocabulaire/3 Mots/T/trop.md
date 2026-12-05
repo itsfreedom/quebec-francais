@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 tʁo](Media/trop-8b2495.m4a)
-
-**trop** · *부사*
+**trop** [🔊](Media/trop-8b2495.m4a) · *부사*
 
 ## 뜻
 1. 너무

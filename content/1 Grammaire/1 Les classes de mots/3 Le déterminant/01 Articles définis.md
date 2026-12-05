@@ -15,6 +15,6 @@ aliases: [Articles definis, Articles définis, 정관사, le la les]
 | 모음 · h 앞 | **l'**ami, **l'**eau | **les** amis |
 
 - le / la → 모음 앞에서 **l'** → [[02 Élision|Élision]]
-- les + 모음 → [lez]로 이어 읽어요 → [[01 Liaison|Liaison]]
+- les + 모음로 이어 읽어요 → [[01 Liaison|Liaison]]
 
 관련: [[01 Genre des noms|Genre des noms]]

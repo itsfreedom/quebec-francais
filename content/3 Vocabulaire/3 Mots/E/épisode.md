@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["episode", "un épisode"]
 ---
-un épisode [🔊 œ̃n‿epizɔd](Media/un-episode-5f6e3c.m4a) · les épisodes [🔊 lez‿epizɔd](Media/les-episodes-639a4c.m4a)
+un épisode [🔊](Media/un-episode-5f6e3c.m4a) · les épisodes [🔊](Media/les-episodes-639a4c.m4a)
 
 **un épisode** · *명사 · 남성*
 

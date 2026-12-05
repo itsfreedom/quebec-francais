@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 maskylɛ̃](Media/masculin-2eb8b6.m4a)
-
-**masculin** · *형용사 · 남성* · 여성형 **masculine**
+**masculin** [🔊](Media/masculin-2eb8b6.m4a) · *형용사 · 남성* · 여성형 **masculine**
 
 ## 뜻
 1. 남성의

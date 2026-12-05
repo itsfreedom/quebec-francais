@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["residence", "une résidence"]
 ---
-une résidence [🔊 yn ʁezidɑ̃s](Media/une-residence-e58241.m4a) · les résidences [🔊 le ʁezidɑ̃s](Media/les-residences-bfdb85.m4a)
+une résidence [🔊](Media/une-residence-e58241.m4a) · les résidences [🔊](Media/les-residences-bfdb85.m4a)
 
 **une résidence** · *명사 · 여성*
 

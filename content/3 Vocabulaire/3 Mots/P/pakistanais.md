@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 pakistanɛ](Media/pakistanais-4f8130.m4a)
-
-**pakistanais** · *형용사 · 남성* · 여성형 **pakistanaise**
+**pakistanais** [🔊](Media/pakistanais-4f8130.m4a) · *형용사 · 남성* · 여성형 **pakistanaise**
 
 ## 뜻
 1. 파키스탄 사람
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| pakistanaise | [🔊 pakistanɛz](Media/pakistanaise-ff7a11.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| pakistanaise [🔊](Media/pakistanaise-ff7a11.m4a) | 여성형 |
 
 ## 예문
 - **Il est pakistanais.** — 그는 파키스탄 사람이에요.

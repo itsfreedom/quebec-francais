@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["l'automne"]
 ---
-l'automne [🔊 lotɔn](Media/l-automne-ac8aad.m4a) · un automne [🔊 œ̃n‿otɔn](Media/un-automne-dfca4d.m4a) · les automnes [🔊 lez‿otɔn](Media/les-automnes-b120a6.m4a)
+l'automne [🔊](Media/l-automne-ac8aad.m4a) · un automne [🔊](Media/un-automne-dfca4d.m4a) · les automnes [🔊](Media/les-automnes-b120a6.m4a)
 
 **l'automne** · *명사 · 남성*
 

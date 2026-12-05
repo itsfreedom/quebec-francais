@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["menage", "le ménage"]
 ---
-[🔊 lə menaʒ](Media/le-menage-f32813.m4a)
-
-**le ménage** · *명사 · 남성*
+**le ménage** [🔊](Media/le-menage-f32813.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 집안 청소 (faire le ménage: 청소하다)

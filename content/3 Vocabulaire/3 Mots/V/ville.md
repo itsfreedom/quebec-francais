@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la ville"]
 ---
-une ville [🔊 yn vil](Media/une-ville-5b2815.m4a) · les villes [🔊 le vil](Media/les-villes-9a572e.m4a)
+une ville [🔊](Media/une-ville-5b2815.m4a) · les villes [🔊](Media/les-villes-9a572e.m4a)
 
 **la ville** · *명사 · 여성*
 
@@ -43,7 +43,7 @@ une ville [🔊 yn vil](Media/une-ville-5b2815.m4a) · les villes [🔊 le vil](
 - **Montréal est une belle ville.** — 몬트리올은 아름다운 도시예요.
 
 ## 발음 · 쓰임
-ille 예외: [il] ([[03 Voyelles composées|Voyelles composées]])
+ille 예외 ([[03 Voyelles composées|Voyelles composées]])
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#V|사전 V]]

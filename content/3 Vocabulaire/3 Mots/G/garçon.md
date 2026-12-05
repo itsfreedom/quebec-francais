@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["garcon", "le garçon"]
 ---
-un garçon [🔊 œ̃ ɡaʁsɔ̃](Media/un-garcon-bcf8ae.m4a) · les garçons [🔊 le ɡaʁsɔ̃](Media/les-garcons-8107be.m4a)
+un garçon [🔊](Media/un-garcon-bcf8ae.m4a) · les garçons [🔊](Media/les-garcons-8107be.m4a)
 
 **le garçon** · *명사 · 남성*
 
@@ -44,7 +44,7 @@ un garçon [🔊 œ̃ ɡaʁsɔ̃](Media/un-garcon-bcf8ae.m4a) · les garçons [�
 - **J'ai un garçon et une fille.** — 아들 하나와 딸 하나가 있어요.
 
 ## 발음 · 쓰임
-ç = [s]
+ç
 
 ---
 📂 주제: [[08 État civil et famille|État civil et famille]] · 🔤 [[3 Vocabulaire/3 Mots/index#G|사전 G]]

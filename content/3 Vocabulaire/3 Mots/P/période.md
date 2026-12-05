@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["periode", "la période"]
 ---
-une période [🔊 yn peʁjɔd](Media/une-periode-00a950.m4a) · les périodes [🔊 le peʁjɔd](Media/les-periodes-9b6a15.m4a)
+une période [🔊](Media/une-periode-00a950.m4a) · les périodes [🔊](Media/les-periodes-9b6a15.m4a)
 
 **la période** · *명사 · 여성*
 

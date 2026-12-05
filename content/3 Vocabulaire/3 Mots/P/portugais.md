@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 pɔʁtyɡɛ](Media/portugais-02f5a4.m4a)
-
-**portugais** · *형용사 · 남성* · 여성형 **portugaise**
+**portugais** [🔊](Media/portugais-02f5a4.m4a) · *형용사 · 남성* · 여성형 **portugaise**
 
 ## 뜻
 1. 포르투갈 사람
@@ -43,9 +41,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| portugaise | [🔊 pɔʁtyɡɛz](Media/portugaise-2f3c4a.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| portugaise [🔊](Media/portugaise-2f3c4a.m4a) | 여성형 |
 
 ## 예문
 - **Il est portugais.** — 그는 포르투갈 사람이에요.

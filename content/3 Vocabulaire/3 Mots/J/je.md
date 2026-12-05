@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʒə](Media/je-79563e.m4a)
-
-**je** · *대명사*
+**je** [🔊](Media/je-79563e.m4a) · *대명사*
 
 ## 뜻
 1. 나는

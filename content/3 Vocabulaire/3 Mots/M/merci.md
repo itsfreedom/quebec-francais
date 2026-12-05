@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 mɛʁsi](Media/merci-8e105c.m4a)
-
-**merci** · *감탄사*
+**merci** [🔊](Media/merci-8e105c.m4a) · *감탄사*
 
 ## 뜻
 1. 고마워요

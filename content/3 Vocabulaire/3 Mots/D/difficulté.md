@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["difficulte", "une difficulté"]
 ---
-une difficulté [🔊 yn difikylte](Media/une-difficulte-8a1215.m4a) · les difficultés [🔊 le difikylte](Media/les-difficultes-a4d94f.m4a)
+une difficulté [🔊](Media/une-difficulte-8a1215.m4a) · les difficultés [🔊](Media/les-difficultes-a4d94f.m4a)
 
 **une difficulté** · *명사 · 여성*
 

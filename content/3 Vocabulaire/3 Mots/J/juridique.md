@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʒyʁidik](Media/juridique-fc44f7.m4a)
-
-**juridique** · *형용사*
+**juridique** [🔊](Media/juridique-fc44f7.m4a) · *형용사*
 
 ## 뜻
 1. 법적인, 법률의

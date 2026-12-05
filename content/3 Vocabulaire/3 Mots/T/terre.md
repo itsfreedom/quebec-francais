@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la terre"]
 ---
-une terre [🔊 yn tɛʁ](Media/une-terre-d90b67.m4a) · les terres [🔊 le tɛʁ](Media/les-terres-1b9f8a.m4a)
+une terre [🔊](Media/une-terre-d90b67.m4a) · les terres [🔊](Media/les-terres-1b9f8a.m4a)
 
 **la terre** · *명사 · 여성*
 

@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le bord"]
 ---
-un bord [🔊 œ̃ bɔʁ](Media/un-bord-bdeeb8.m4a) · les bords [🔊 le bɔʁ](Media/les-bords-1f4f2b.m4a)
+un bord [🔊](Media/un-bord-bdeeb8.m4a) · les bords [🔊](Media/les-bords-1f4f2b.m4a)
 
 **le bord** · *명사 · 남성*
 

@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["mexique", "le Mexique"]
 ---
-[🔊 lə mɛksik](Media/le-mexique-80704d.m4a)
-
-**le Mexique** · *명사 · 남성*
+**le Mexique** [🔊](Media/le-mexique-80704d.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 멕시코

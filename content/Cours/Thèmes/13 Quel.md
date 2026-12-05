@@ -7,9 +7,7 @@ quel · quelle · quels · quelles (무슨, 어느)
 
 ## 핵심 정리
 
-- 뒤 명사의 성 · 수에 맞춰요. 소리는 넷 다 [kɛl].
-
-📎 **수업 자료**: [[20261126_Pronom-interrogatif.pdf|📄 Pronom-interrogatif.pdf]] · [[20261203_Questions.pdf|📄 Questions.pdf]]
+- 뒤 명사의 성 · 수에 맞춰요. 소리는 넷 다.
 
 ## 연습
 
@@ -20,7 +18,7 @@ quel · quelle · quels · quelles (무슨, 어느)
 | Singulier 단수 | **quel** | **quelle** |
 | Pluriel 복수 | **quels** | **quelles** |
 
-> [!important] 뒤 명사의 성 · 수에 맞춰요. 소리는 넷 다 [kɛl]
+> [!important] 뒤 명사의 성 · 수에 맞춰요. 소리는 넷 다
 > le nom → **quel** · la nationalité → **quelle** · les langues (여성 복수) → **quelles**
 
 > **[Quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [ton](<3 Vocabulaire/3 Mots/T/ton.md#snd-ton-511942> "너의") [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") ? — [Mon](<3 Vocabulaire/3 Mots/M/mon.md#snd-mon-197639> "나의 (남성 명사 앞)") [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다")…** [🔊](Media/quel-est-ton-nom-mon-nom-est-423ce9.m4a)
@@ -37,26 +35,26 @@ quel · quelle · quels · quelles (무슨, 어느)
 ## 단어 (6)
 
 > [!example]- 직업 (1)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[profession\|une profession]] | [🔊 yn pʁɔfɛsjɔ̃](Media/une-profession-606863.m4a) | 직업 · *profession* |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[profession\|une profession]] [🔊](Media/une-profession-606863.m4a) | 직업 · *profession* |
 
 > [!example]- 명사 (3)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[nom\|un nom]] | [🔊 œ̃ nɔ̃](Media/un-nom-3fe218.m4a) | 이름 |
-> | [[nationalité\|une nationalité]] | [🔊 yn nasjɔnalite](Media/une-nationalite-6da5ef.m4a) | 국적 · *nationality* |
-> | [[langue\|une langue]] | [🔊 yn lɑ̃ɡ](Media/une-langue-882f02.m4a) | 언어 · *language* |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[nom\|un nom]] [🔊](Media/un-nom-3fe218.m4a) | 이름 |
+> | [[nationalité\|une nationalité]] [🔊](Media/une-nationalite-6da5ef.m4a) | 국적 · *nationality* |
+> | [[langue\|une langue]] [🔊](Media/une-langue-882f02.m4a) | 언어 · *language* |
 
 > [!example]- 동사 (1)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[parler]] | [🔊 paʁle](Media/parler-4cecc2.m4a) | 말하다 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[parler]] [🔊](Media/parler-4cecc2.m4a) | 말하다 |
 
 > [!example]- 그 밖 (부사 · 대명사 · 전치사 …) (1)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[quel\|quel(le)]] | [🔊 kɛl](Media/quel-4e1555.m4a) | 어느, 무슨 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[quel\|quel(le)]] [🔊](Media/quel-4e1555.m4a) | 어느, 무슨 |
 
 ## 문법
 

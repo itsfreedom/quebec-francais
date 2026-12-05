@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la-bas"]
 ---
-[🔊 laba](Media/la-bas-01f95f.m4a)
-
-**là-bas** · *부사*
+**là-bas** [🔊](Media/la-bas-01f95f.m4a) · *부사*
 
 ## 뜻
 1. 저기, 저쪽에

@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["quelque-chose"]
 ---
-[🔊 kɛlkə ʃoz](Media/quelque-chose-3b7b80.m4a)
-
-**quelque chose** · *대명사*
+**quelque chose** [🔊](Media/quelque-chose-3b7b80.m4a) · *대명사*
 
 ## 뜻
 1. 무언가, 어떤 것

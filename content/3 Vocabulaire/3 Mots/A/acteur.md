@@ -31,7 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'acteur"]
 ---
-l'acteur [🔊 laktœʁ](Media/l-acteur-5b10f3.m4a) · un acteur [🔊 œ̃n‿aktœʁ](Media/un-acteur-91dad0.m4a) · les acteurs [🔊 lez‿aktœʁ](Media/les-acteurs-666db3.m4a)
+l'acteur [🔊](Media/l-acteur-5b10f3.m4a) · un acteur [🔊](Media/un-acteur-91dad0.m4a) · les acteurs [🔊](Media/les-acteurs-666db3.m4a)
 
 **l'acteur** · *명사 · 남성* · 여성형 **actrice**
 
@@ -42,15 +42,15 @@ l'acteur [🔊 laktœʁ](Media/l-acteur-5b10f3.m4a) · un acteur [🔊 œ̃n‿a
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| actrice | [🔊 aktʁis](Media/actrice-0fe13c.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| actrice [🔊](Media/actrice-0fe13c.m4a) | 여성형 |
 
 ## 예문
 - **Mon frère est acteur et ma sœur est actrice.** — 내 남동생은 배우이고 여동생도 배우예요.
 
 ## 발음 · 쓰임
-남성 → 여성: -teur → **-trice** [tʁis]
+남성 → 여성: -teur → **-trice**
 
 ---
 📂 주제: [[19 Professions|Professions]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]

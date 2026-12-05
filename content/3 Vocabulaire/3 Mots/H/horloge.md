@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'horloge"]
 ---
-l'horloge [🔊 lɔʁlɔʒ](Media/l-horloge-908e01.m4a) · une horloge [🔊 ynɔʁlɔʒ](Media/une-horloge-a1125a.m4a) · les horloges [🔊 lez‿ɔʁlɔʒ](Media/les-horloges-883205.m4a)
+l'horloge [🔊](Media/l-horloge-908e01.m4a) · une horloge [🔊](Media/une-horloge-a1125a.m4a) · les horloges [🔊](Media/les-horloges-883205.m4a)
 
 **l'horloge** · *명사 · 여성*
 

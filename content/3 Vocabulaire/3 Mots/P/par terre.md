@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["par-terre"]
 ---
-[🔊 paʁ tɛʁ](Media/par-terre-df40d6.m4a)
-
-**par terre** · *부사*
+**par terre** [🔊](Media/par-terre-df40d6.m4a) · *부사*
 
 ## 뜻
 1. 바닥에

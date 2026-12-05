@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["presentation", "la présentation"]
 ---
-une présentation [🔊 yn pʁezɑ̃tasjɔ̃](Media/une-presentation-263c39.m4a) · les présentations [🔊 le pʁezɑ̃tasjɔ̃](Media/les-presentations-d5ced6.m4a)
+une présentation [🔊](Media/une-presentation-263c39.m4a) · les présentations [🔊](Media/les-presentations-d5ced6.m4a)
 
 **la présentation** · *명사 · 여성*
 

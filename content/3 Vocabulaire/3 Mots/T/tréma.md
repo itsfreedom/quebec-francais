@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["trema", "un tréma"]
 ---
-un tréma [🔊 œ̃ tʁema](Media/un-trema-5f52e2.m4a) · les trémas [🔊 le tʁema](Media/les-tremas-dd23dc.m4a)
+un tréma [🔊](Media/un-trema-5f52e2.m4a) · les trémas [🔊](Media/les-tremas-dd23dc.m4a)
 
 **un tréma** · *명사 · 남성*
 

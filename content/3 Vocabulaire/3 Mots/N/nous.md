@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 nu](Media/nous-23300e.m4a)
-
-**nous** · *대명사*
+**nous** [🔊](Media/nous-23300e.m4a) · *대명사*
 
 ## 뜻
 1. 우리는
@@ -43,7 +41,7 @@ aliases: []
 - **Nous habitons à Montréal.** — 우리는 몬트리올에 살아요.
 
 ## 발음 · 쓰임
-끝 s 묵음, 모음 앞에서 [z] ([[01 Liaison|Liaison]])
+끝 s 묵음, 모음 앞에서 ([[01 Liaison|Liaison]])
 
 ---
 📂 주제: [[02 Pronoms|Pronoms]] · 🔤 [[3 Vocabulaire/3 Mots/index#N|사전 N]]

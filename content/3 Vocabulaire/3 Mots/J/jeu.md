@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le jeu"]
 ---
-un jeu [🔊 œ̃ ʒø](Media/un-jeu-5def41.m4a) · les jeux [🔊 le ʒø](Media/les-jeux-159f11.m4a)
+un jeu [🔊](Media/un-jeu-5def41.m4a) · les jeux [🔊](Media/les-jeux-159f11.m4a)
 
 **le jeu** · *명사 · 남성*
 

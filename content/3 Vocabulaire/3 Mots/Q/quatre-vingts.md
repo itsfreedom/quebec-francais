@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 katʁə vɛ̃](Media/quatre-vingts-3f2199.m4a)
-
-**quatre-vingts** · *숫자*
+**quatre-vingts** [🔊](Media/quatre-vingts-3f2199.m4a) · *숫자*
 
 ## 뜻
 1. 80

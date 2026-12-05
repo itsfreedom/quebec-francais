@@ -31,7 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["realisateur", "le réalisateur"]
 ---
-un réalisateur [🔊 œ̃ ʁealizatœʁ](Media/un-realisateur-fe78e1.m4a) · les réalisateurs [🔊 le ʁealizatœʁ](Media/les-realisateurs-8c43a9.m4a)
+un réalisateur [🔊](Media/un-realisateur-fe78e1.m4a) · les réalisateurs [🔊](Media/les-realisateurs-8c43a9.m4a)
 
 **le réalisateur** · *명사 · 남성* · 여성형 **réalisatrice**
 
@@ -42,15 +42,15 @@ un réalisateur [🔊 œ̃ ʁealizatœʁ](Media/un-realisateur-fe78e1.m4a) · le
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| réalisatrice | [🔊 ʁealizatʁis](Media/realisatrice-fd8bcd.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| réalisatrice [🔊](Media/realisatrice-fd8bcd.m4a) | 여성형 |
 
 ## 예문
 - **Elle est réalisatrice.** — 그녀는 영화감독이에요.
 
 ## 발음 · 쓰임
-남성 → 여성: -teur → **-trice** [tʁis]
+남성 → 여성: -teur → **-trice**
 
 ---
 📂 주제: [[19 Professions|Professions]] · 🔤 [[3 Vocabulaire/3 Mots/index#R|사전 R]]

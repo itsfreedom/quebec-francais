@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["l'absence"]
 ---
-l'absence [🔊 lapsɑ̃s](Media/l-absence-0c3566.m4a) · une absence [🔊 ynapsɑ̃s](Media/une-absence-8b0332.m4a) · les absences [🔊 lez‿apsɑ̃s](Media/les-absences-0c9ea9.m4a)
+l'absence [🔊](Media/l-absence-0c3566.m4a) · une absence [🔊](Media/une-absence-8b0332.m4a) · les absences [🔊](Media/les-absences-0c9ea9.m4a)
 
 **l'absence** · *명사 · 여성*
 

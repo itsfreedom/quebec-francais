@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["bebe", "un bébé"]
 ---
-un bébé [🔊 œ̃ bebe](Media/un-bebe-51847e.m4a) · les bébés [🔊 le bebe](Media/les-bebes-f21360.m4a)
+un bébé [🔊](Media/un-bebe-51847e.m4a) · les bébés [🔊](Media/les-bebes-f21360.m4a)
 
 **un bébé** · *명사 · 남성*
 

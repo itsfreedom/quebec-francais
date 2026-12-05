@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 suvɑ̃](Media/souvent-b468a3.m4a)
-
-**souvent** · *부사*
+**souvent** [🔊](Media/souvent-b468a3.m4a) · *부사*
 
 ## 뜻
 1. 자주, 보통

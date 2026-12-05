@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 tɔ̃](Media/ton-511942.m4a)
-
-**ton** · *한정사 · 남성* · 여성형 **ta**
+**ton** [🔊](Media/ton-511942.m4a) · *한정사 · 남성* · 여성형 **ta**
 
 ## 뜻
 1. 너의

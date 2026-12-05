@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 madam](Media/madame-43ee1d.m4a)
-
-**madame** · *명사 · 여성*
+**madame** [🔊](Media/madame-43ee1d.m4a) · *명사 · 여성*
 
 ## 뜻
 1. ~씨, 부인 (여성 존칭)

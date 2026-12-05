@@ -31,7 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le chanteur"]
 ---
-un chanteur [🔊 œ̃ ʃɑ̃tœʁ](Media/un-chanteur-b6f39c.m4a) · les chanteurs [🔊 le ʃɑ̃tœʁ](Media/les-chanteurs-996cfd.m4a)
+un chanteur [🔊](Media/un-chanteur-b6f39c.m4a) · les chanteurs [🔊](Media/les-chanteurs-996cfd.m4a)
 
 **le chanteur** · *명사 · 남성* · 여성형 **chanteuse**
 
@@ -42,15 +42,15 @@ un chanteur [🔊 œ̃ ʃɑ̃tœʁ](Media/un-chanteur-b6f39c.m4a) · les chanteu
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| chanteuse | [🔊 ʃɑ̃tøz](Media/chanteuse-4fbe04.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| chanteuse [🔊](Media/chanteuse-4fbe04.m4a) | 여성형 |
 
 ## 예문
 - **Elle est chanteuse.** — 그녀는 가수예요.
 
 ## 발음 · 쓰임
-남성 → 여성: -eur [œʁ] → **-euse** [øz]
+남성 → 여성: -eur → **-euse**
 
 ---
 📂 주제: [[19 Professions|Professions]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

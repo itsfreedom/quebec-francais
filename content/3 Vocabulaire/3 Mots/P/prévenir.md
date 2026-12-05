@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["prevenir"]
 ---
-[🔊 pʁevniʁ](Media/prevenir-494708.m4a)
-
-**prévenir** · *동사*
+**prévenir** [🔊](Media/prevenir-494708.m4a) · *동사*
 
 ## 뜻
 1. 미리 알리다

@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kɔ̃poze](Media/composer-180b81.m4a)
-
-**composer** · *동사*
+**composer** [🔊](Media/composer-180b81.m4a) · *동사*
 
 ## 뜻
 1. 이루다, 만들다 (être composé de ~로 되어 있다)

@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 tʁuve](Media/trouver-2be91e.m4a)
-
-**trouver** · *동사*
+**trouver** [🔊](Media/trouver-2be91e.m4a) · *동사*
 
 ## 뜻
 1. 찾다, 발견하다

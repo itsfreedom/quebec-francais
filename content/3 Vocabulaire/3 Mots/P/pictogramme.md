@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["un pictogramme"]
 ---
-un pictogramme [🔊 œ̃ piktɔɡʁam](Media/un-pictogramme-682a9c.m4a) · les pictogrammes [🔊 le piktɔɡʁam](Media/les-pictogrammes-f81c3f.m4a)
+un pictogramme [🔊](Media/un-pictogramme-682a9c.m4a) · les pictogrammes [🔊](Media/les-pictogrammes-f81c3f.m4a)
 
 **un pictogramme** · *명사 · 남성*
 

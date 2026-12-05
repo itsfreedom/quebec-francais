@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 plyzjœʁ](Media/plusieurs-3788df.m4a)
-
-**plusieurs** · *한정사*
+**plusieurs** [🔊](Media/plusieurs-3788df.m4a) · *한정사*
 
 ## 뜻
 1. 여러

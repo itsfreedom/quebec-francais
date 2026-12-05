@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʒysk](Media/jusque-275141.m4a)
-
-**jusque** · *전치사*
+**jusque** [🔊](Media/jusque-275141.m4a) · *전치사*
 
 ## 뜻
 1. ~까지 (모음 앞 jusqu')

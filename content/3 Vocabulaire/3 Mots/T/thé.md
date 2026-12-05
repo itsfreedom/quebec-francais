@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["the", "le thé"]
 ---
-[🔊 lə te](Media/le-the-9a06bd.m4a)
-
-**le thé** · *명사 · 남성*
+**le thé** [🔊](Media/le-the-9a06bd.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 차 (마시는 차)
@@ -40,7 +38,7 @@ aliases: ["the", "le thé"]
 - **Je bois du thé.** — 차를 마셔요.
 
 ## 발음 · 쓰임
-th = [t] ([[01 Consonnes|Consonnes]])
+th ([[01 Consonnes|Consonnes]])
 
 ---
 📂 주제: [[16 Nourriture|Nourriture]] · 🔤 [[3 Vocabulaire/3 Mots/index#T|사전 T]]

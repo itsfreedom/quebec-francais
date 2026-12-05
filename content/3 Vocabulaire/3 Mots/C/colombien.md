@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kɔlɔ̃bjɛ̃](Media/colombien-bdf5b3.m4a)
-
-**colombien** · *형용사 · 남성* · 여성형 **colombienne**
+**colombien** [🔊](Media/colombien-bdf5b3.m4a) · *형용사 · 남성* · 여성형 **colombienne**
 
 ## 뜻
 1. 콜롬비아 사람
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| colombienne | [🔊 kɔlɔ̃bjɛn](Media/colombienne-48c299.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| colombienne [🔊](Media/colombienne-48c299.m4a) | 여성형 |
 
 ## 예문
 - **Elle est colombienne.** — 그녀는 콜롬비아 사람이에요.

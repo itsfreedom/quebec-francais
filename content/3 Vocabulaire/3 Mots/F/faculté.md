@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["faculte", "la faculté"]
 ---
-une faculté [🔊 yn fakylte](Media/une-faculte-a60dc0.m4a) · les facultés [🔊 le fakylte](Media/les-facultes-e43d21.m4a)
+une faculté [🔊](Media/une-faculte-a60dc0.m4a) · les facultés [🔊](Media/les-facultes-e43d21.m4a)
 
 **la faculté** · *명사 · 여성*
 

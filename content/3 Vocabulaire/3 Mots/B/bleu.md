@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 blø](Media/bleu-12bbd9.m4a)
-
-**bleu** · *형용사 · 남성* · 여성형 **bleue**
+**bleu** [🔊](Media/bleu-12bbd9.m4a) · *형용사 · 남성* · 여성형 **bleue**
 
 ## 뜻
 1. 파란

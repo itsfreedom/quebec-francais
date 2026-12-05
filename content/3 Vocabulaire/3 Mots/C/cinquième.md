@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["cinquieme"]
 ---
-[🔊 sɛ̃kjɛm](Media/cinquieme-69072f.m4a)
-
-**cinquième** · *형용사 · 남녀 공통*
+**cinquième** [🔊](Media/cinquieme-69072f.m4a) · *형용사 · 남녀 공통*
 
 ## 뜻
 1. 다섯 번째의

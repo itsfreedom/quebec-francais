@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɔ̃z](Media/onze-0a077f.m4a)
-
-**onze** · *숫자*
+**onze** [🔊](Media/onze-0a077f.m4a) · *숫자*
 
 ## 뜻
 1. 11

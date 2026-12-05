@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la chance"]
 ---
-une chance [🔊 yn ʃɑ̃s](Media/une-chance-d68258.m4a) · les chances [🔊 le ʃɑ̃s](Media/les-chances-727dc4.m4a)
+une chance [🔊](Media/une-chance-d68258.m4a) · les chances [🔊](Media/les-chances-727dc4.m4a)
 
 **la chance** · *명사 · 여성*
 

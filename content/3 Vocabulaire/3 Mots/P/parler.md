@@ -45,9 +45,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 paʁle](Media/parler-4cecc2.m4a)
-
-**parler** · *동사*
+**parler** [🔊](Media/parler-4cecc2.m4a) · *동사*
 
 ## 뜻
 1. 말하다
@@ -56,11 +54,11 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| vous parlez | [🔊 vu paʁle](Media/vous-parlez-b9aa94.m4a) | 당신이 말하다 / 말하세요 |
-| tu parles | [🔊 ty paʁl](Media/tu-parles-9588e8.m4a) | 너는 말한다 |
-| je parle | [🔊 ʒə paʁl](Media/je-parle-087b46.m4a) | 나는 말한다 |
+| 형태 | 뜻 |
+| --- | --- |
+| vous parlez [🔊](Media/vous-parlez-b9aa94.m4a) | 당신이 말하다 / 말하세요 |
+| tu parles [🔊](Media/tu-parles-9588e8.m4a) | 너는 말한다 |
+| je parle [🔊](Media/je-parle-087b46.m4a) | 나는 말한다 |
 
 ## 예문
 - **Je parle coréen.** — 나는 한국어를 해요.

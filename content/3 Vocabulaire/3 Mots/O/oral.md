@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɔʁal](Media/oral-251aa2.m4a)
-
-**oral** · *형용사 · 남성* · 여성형 **orale**
+**oral** [🔊](Media/oral-251aa2.m4a) · *형용사 · 남성* · 여성형 **orale**
 
 ## 뜻
 1. 말로 하는, 구두의 (à l'oral 말할 때)

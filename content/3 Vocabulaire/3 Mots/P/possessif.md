@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 pɔsesif](Media/possessif-7dd005.m4a)
-
-**possessif** · *형용사 · 남성* · 여성형 **possessive**
+**possessif** [🔊](Media/possessif-7dd005.m4a) · *형용사 · 남성* · 여성형 **possessive**
 
 ## 뜻
 1. 소유의 (소유 형용사)

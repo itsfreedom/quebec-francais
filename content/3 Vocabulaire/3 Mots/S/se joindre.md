@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["se-joindre"]
 ---
-[🔊 sə ʒwɛ̃dʁ](Media/se-joindre-854023.m4a)
-
-**se joindre** · *동사*
+**se joindre** [🔊](Media/se-joindre-854023.m4a) · *동사*
 
 ## 뜻
 1. 합류하다, 함께하다

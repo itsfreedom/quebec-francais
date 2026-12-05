@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["bibliotheque", "une bibliothèque"]
 ---
-une bibliothèque [🔊 yn biblijɔtɛk](Media/une-bibliotheque-e75318.m4a) · les bibliothèques [🔊 le biblijɔtɛk](Media/les-bibliotheques-893ac6.m4a)
+une bibliothèque [🔊](Media/une-bibliotheque-e75318.m4a) · les bibliothèques [🔊](Media/les-bibliotheques-893ac6.m4a)
 
 **une bibliothèque** · *명사 · 여성*
 

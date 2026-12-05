@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɛ̃pɔʁtɑ̃](Media/important-48818f.m4a)
-
-**important** · *형용사 · 남성* · 여성형 **importante**
+**important** [🔊](Media/important-48818f.m4a) · *형용사 · 남성* · 여성형 **importante**
 
 ## 뜻
 1. 중요한

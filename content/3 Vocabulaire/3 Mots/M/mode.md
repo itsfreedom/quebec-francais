@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la mode"]
 ---
-[🔊 la mɔd](Media/la-mode-5b933b.m4a)
-
-**la mode** · *명사 · 여성*
+**la mode** [🔊](Media/la-mode-5b933b.m4a) · *명사 · 여성*
 
 ## 뜻
 1. 패션

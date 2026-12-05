@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["sil-vous-plait"]
 ---
-[🔊 sil vu plɛ](Media/s-il-vous-plait-d3aa36.m4a)
-
-**s'il vous plaît** · *감탄사*
+**s'il vous plaît** [🔊](Media/s-il-vous-plait-d3aa36.m4a) · *감탄사*
 
 ## 뜻
 1. 부탁합니다

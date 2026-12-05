@@ -12,12 +12,12 @@ aliases: [Féminin des métiers, Feminin des metiers, 직업 여성형, Les prof
 
 | 끝 모양 | 남성 | 여성 | 소리 변화 |
 |---|---|---|---|
-| -er → **-ère** | [[cuisinier]], [[infirmier]] | [[cuisinier\|cuisinière]], [[infirmier\|infirmière]] | [e] → [ɛʁ] (r을 읽어요) |
+| -er → **-ère** | [[cuisinier]], [[infirmier]] | [[cuisinier\|cuisinière]], [[infirmier\|infirmière]] | (r을 읽어요) |
 | -e → **그대로** | [[dentiste]], [[secrétaire]] | [[dentiste]], [[secrétaire]] | 같아요 (관사만 바뀌어요) |
 | + **-e** | [[avocat]], [[écrivain]] | [[avocat\|avocate]], [[écrivain\|écrivaine]] | 끝 자음을 읽어요 · 비모음이 사라져요 |
-| -eur → **-euse** | [[coiffeur]], [[chanteur]] | [[coiffeur\|coiffeuse]], [[chanteur\|chanteuse]] | [œʁ] → [øz] |
-| -teur → **-trice** | [[directeur]], [[acteur]] | [[directeur\|directrice]], [[acteur\|actrice]] | [tœʁ] → [tʁis] |
-| -ien → **-ienne** | [[informaticien]], [[mécanicien]] | [[informaticien\|informaticienne]], [[mécanicien\|mécanicienne]] | [jɛ̃] → [jɛn] (국적과 같아요) |
+| -eur → **-euse** | [[coiffeur]], [[chanteur]] | [[coiffeur\|coiffeuse]], [[chanteur\|chanteuse]] | |
+| -teur → **-trice** | [[directeur]], [[acteur]] | [[directeur\|directrice]], [[acteur\|actrice]] | |
+| -ien → **-ienne** | [[informaticien]], [[mécanicien]] | [[informaticien\|informaticienne]], [[mécanicien\|mécanicienne]] | (국적과 같아요) |
 
 > [!tip] -eur인데 -euse일까 -trice일까?
 > 같은 모양의 동사가 있으면 보통 **-euse**: [[chanter]] → [[chanteur]] → **[[chanteur|chanteuse]]** · [[vendre]] → [[vendeur]] → **[[vendeur|vendeuse]]**

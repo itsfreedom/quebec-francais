@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["une liste"]
 ---
-une liste [🔊 yn list](Media/une-liste-6d39f1.m4a) · les listes [🔊 le list](Media/les-listes-f9c62b.m4a)
+une liste [🔊](Media/une-liste-6d39f1.m4a) · les listes [🔊](Media/les-listes-f9c62b.m4a)
 
 **une liste** · *명사 · 여성*
 

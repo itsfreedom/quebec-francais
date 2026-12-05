@@ -33,9 +33,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 syʁliɲe](Media/surligner-926a31.m4a)
-
-**surligner** · *동사*
+**surligner** [🔊](Media/surligner-926a31.m4a) · *동사*
 
 ## 뜻
 1. 형광펜으로 칠하다
@@ -44,16 +42,16 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| surlignez | [🔊 syʁliɲe](Media/surlignez-937232.m4a) | 칠하세요 |
+| 형태 | 뜻 |
+| --- | --- |
+| surlignez [🔊](Media/surlignez-937232.m4a) | 칠하세요 |
 
 ## 예문
 - **Surlignez les mots importants.** — 중요한 단어를 형광펜으로 칠하세요.
 - **Surlignez les verbes en jaune.** — 동사를 노란색으로 칠하세요.
 
 ## 발음 · 쓰임
-gn = [ɲ]
+gn
 
 ---
 📂 주제: [[18 Consignes|Consignes]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

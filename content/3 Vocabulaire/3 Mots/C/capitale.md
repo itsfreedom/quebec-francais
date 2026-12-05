@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la capitale"]
 ---
-une capitale [🔊 yn kapital](Media/une-capitale-369977.m4a) · les capitales [🔊 le kapital](Media/les-capitales-fc6fad.m4a)
+une capitale [🔊](Media/une-capitale-369977.m4a) · les capitales [🔊](Media/les-capitales-fc6fad.m4a)
 
 **la capitale** · *명사 · 여성*
 

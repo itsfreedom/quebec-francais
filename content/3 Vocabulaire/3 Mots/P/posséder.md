@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["posseder"]
 ---
-[🔊 pɔsede](Media/posseder-1e87fa.m4a)
-
-**posséder** · *동사*
+**posséder** [🔊](Media/posseder-1e87fa.m4a) · *동사*
 
 ## 뜻
 1. 가지다, 소유하다

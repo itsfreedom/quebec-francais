@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["l'autobus"]
 ---
-l'autobus [🔊 lotobys](Media/l-autobus-639a69.m4a) · un autobus [🔊 œ̃n‿otobys](Media/un-autobus-4cc662.m4a) · les autobus [🔊 lez‿otobys](Media/les-autobus-9bd419.m4a)
+l'autobus [🔊](Media/l-autobus-639a69.m4a) · un autobus [🔊](Media/un-autobus-4cc662.m4a) · les autobus [🔊](Media/les-autobus-9bd419.m4a)
 
 **l'autobus** · *명사 · 남성*
 

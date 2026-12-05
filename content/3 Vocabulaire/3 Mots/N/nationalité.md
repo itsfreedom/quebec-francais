@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["nationalite", "la nationalité"]
 ---
-une nationalité [🔊 yn nasjɔnalite](Media/une-nationalite-6da5ef.m4a) · les nationalités [🔊 le nasjɔnalite](Media/les-nationalites-7d4aff.m4a)
+une nationalité [🔊](Media/une-nationalite-6da5ef.m4a) · les nationalités [🔊](Media/les-nationalites-7d4aff.m4a)
 
 **la nationalité** · *명사 · 여성*
 
@@ -43,7 +43,7 @@ une nationalité [🔊 yn nasjɔnalite](Media/une-nationalite-6da5ef.m4a) · les
 - **Quelle est votre nationalité ? Je suis coréenne.** — 국적이 뭐예요? 한국 사람이에요.
 
 ## 발음 · 쓰임
--tion·-tio의 t = [s] → [[01 Nationalités|Nationalités]]
+-tion·-tio의 t → [[01 Nationalités|Nationalités]]
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#N|사전 N]]

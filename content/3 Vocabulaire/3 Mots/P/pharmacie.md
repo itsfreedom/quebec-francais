@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la pharmacie"]
 ---
-une pharmacie [🔊 yn faʁmasi](Media/une-pharmacie-5fddf1.m4a) · les pharmacies [🔊 le faʁmasi](Media/les-pharmacies-008d90.m4a)
+une pharmacie [🔊](Media/une-pharmacie-5fddf1.m4a) · les pharmacies [🔊](Media/les-pharmacies-008d90.m4a)
 
 **la pharmacie** · *명사 · 여성*
 

@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["le sang"]
 ---
-[🔊 lə sɑ̃](Media/le-sang-c25f09.m4a)
-
-**le sang** · *명사 · 남성*
+**le sang** [🔊](Media/le-sang-c25f09.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 피, 혈통

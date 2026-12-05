@@ -31,7 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["hote-de-lair", "l'hôte de l'air"]
 ---
-l'hôte de l'air [🔊 lot də lɛʁ](Media/l-hote-de-l-air-601baa.m4a) · un hôte de l'air [🔊 œ̃n‿ot də lɛʁ](Media/un-hote-de-l-air-da9007.m4a) · les hôte de l'airs [🔊 lez‿ot də lɛʁ](Media/les-hote-de-l-airs-f1a401.m4a)
+l'hôte de l'air [🔊](Media/l-hote-de-l-air-601baa.m4a) · un hôte de l'air [🔊](Media/un-hote-de-l-air-da9007.m4a) · les hôte de l'airs [🔊](Media/les-hote-de-l-airs-f1a401.m4a)
 
 **l'hôte de l'air** · *명사 · 남성* · 여성형 **hôtesse de l'air**
 
@@ -42,9 +42,9 @@ l'hôte de l'air [🔊 lot də lɛʁ](Media/l-hote-de-l-air-601baa.m4a) · un h�
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| hôtesse de l'air | [🔊 otɛs də lɛʁ](Media/hotesse-de-l-air-66b1ad.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| hôtesse de l'air [🔊](Media/hotesse-de-l-air-66b1ad.m4a) | 여성형 |
 
 ## 예문
 - **Elle est hôtesse de l'air.** — 그녀는 승무원이에요.

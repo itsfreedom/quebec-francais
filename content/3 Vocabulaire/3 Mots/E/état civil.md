@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["etat-civil", "l'état civil"]
 ---
-[🔊 leta sivil](Media/l-etat-civil-a2c0f9.m4a)
-
-**l'état civil** · *명사 · 남성*
+**l'état civil** [🔊](Media/l-etat-civil-a2c0f9.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 혼인 상태 (결혼 여부)

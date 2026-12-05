@@ -31,7 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le directeur"]
 ---
-un directeur [🔊 œ̃ diʁɛktœʁ](Media/un-directeur-75446e.m4a) · les directeurs [🔊 le diʁɛktœʁ](Media/les-directeurs-20a47f.m4a)
+un directeur [🔊](Media/un-directeur-75446e.m4a) · les directeurs [🔊](Media/les-directeurs-20a47f.m4a)
 
 **le directeur** · *명사 · 남성* · 여성형 **directrice**
 
@@ -42,15 +42,15 @@ un directeur [🔊 œ̃ diʁɛktœʁ](Media/un-directeur-75446e.m4a) · les dire
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| directrice | [🔊 diʁɛktʁis](Media/directrice-e9f25b.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| directrice [🔊](Media/directrice-e9f25b.m4a) | 여성형 |
 
 ## 예문
 - **Elle est directrice d'école.** — 그녀는 교장이에요.
 
 ## 발음 · 쓰임
-남성 → 여성: -teur → **-trice** [tʁis]
+남성 → 여성: -teur → **-trice**
 
 ---
 📂 주제: [[19 Professions|Professions]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

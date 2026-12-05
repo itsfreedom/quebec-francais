@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 sɥivɑ̃](Media/suivant-dc3beb.m4a)
-
-**suivant** · *형용사 · 남성* · 여성형 **suivante**
+**suivant** [🔊](Media/suivant-dc3beb.m4a) · *형용사 · 남성* · 여성형 **suivante**
 
 ## 뜻
 1. 다음의

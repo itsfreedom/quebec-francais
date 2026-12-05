@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["abreviation", "une abréviation"]
 ---
-une abréviation [🔊 ynabʁevjasjɔ̃](Media/une-abreviation-75c9ba.m4a) · les abréviations [🔊 lez‿abʁevjasjɔ̃](Media/les-abreviations-b2693e.m4a)
+une abréviation [🔊](Media/une-abreviation-75c9ba.m4a) · les abréviations [🔊](Media/les-abreviations-b2693e.m4a)
 
 **une abréviation** · *명사 · 여성*
 

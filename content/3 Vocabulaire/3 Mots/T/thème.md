@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["theme", "un thème"]
 ---
-un thème [🔊 œ̃ tɛm](Media/un-theme-036454.m4a) · les thèmes [🔊 le tɛm](Media/les-themes-ca0420.m4a)
+un thème [🔊](Media/un-theme-036454.m4a) · les thèmes [🔊](Media/les-themes-ca0420.m4a)
 
 **un thème** · *명사 · 남성*
 

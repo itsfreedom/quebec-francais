@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 dø](Media/deux-f83815.m4a)
-
-**deux** · *숫자*
+**deux** [🔊](Media/deux-f83815.m4a) · *숫자*
 
 ## 뜻
 1. 2

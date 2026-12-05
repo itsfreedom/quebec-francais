@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la pile"]
 ---
-une pile [🔊 yn pil](Media/une-pile-0b9ed0.m4a) · les piles [🔊 le pil](Media/les-piles-af5071.m4a)
+une pile [🔊](Media/une-pile-0b9ed0.m4a) · les piles [🔊](Media/les-piles-af5071.m4a)
 
 **la pile** · *명사 · 여성*
 

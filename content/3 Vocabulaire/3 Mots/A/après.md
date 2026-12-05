@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["apres"]
 ---
-[🔊 apʁɛ](Media/apres-1b4815.m4a)
-
-**après** · *전치사*
+**après** [🔊](Media/apres-1b4815.m4a) · *전치사*
 
 ## 뜻
 1. ~ 뒤에, ~ 후에

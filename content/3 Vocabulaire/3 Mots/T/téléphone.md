@@ -31,7 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["telephone", "le téléphone"]
 ---
-un téléphone [🔊 œ̃ telefɔn](Media/un-telephone-bdd741.m4a) · les téléphones [🔊 le telefɔn](Media/les-telephones-af3a10.m4a)
+un téléphone [🔊](Media/un-telephone-bdd741.m4a) · les téléphones [🔊](Media/les-telephones-af3a10.m4a)
 
 **le téléphone** · *명사 · 남성*
 
@@ -46,7 +46,7 @@ un téléphone [🔊 œ̃ telefɔn](Media/un-telephone-bdd741.m4a) · les télé
 - **On lit le numéro de téléphone chiffre par chiffre.** — 전화번호는 숫자 하나씩 읽어요.
 
 ## 발음 · 쓰임
-ph = [f]
+ph
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#T|사전 T]]

@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["noel"]
 ---
-[🔊 nɔɛl](Media/noel-6b025d.m4a)
-
-**Noël** · *명사 · 남성*
+**Noël** [🔊](Media/noel-6b025d.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 크리스마스

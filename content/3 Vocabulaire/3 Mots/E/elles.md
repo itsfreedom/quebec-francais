@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɛl](Media/elles-610795.m4a)
-
-**elles** · *대명사*
+**elles** [🔊](Media/elles-610795.m4a) · *대명사*
 
 ## 뜻
 1. 그녀들은, 그것들은 (여성 복수)

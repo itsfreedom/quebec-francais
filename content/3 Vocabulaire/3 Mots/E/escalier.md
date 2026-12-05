@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["l'escalier"]
 ---
-l'escalier [🔊 lɛskalje](Media/l-escalier-7dc879.m4a) · un escalier [🔊 œ̃n‿ɛskalje](Media/un-escalier-b0245a.m4a) · les escaliers [🔊 lez‿ɛskalje](Media/les-escaliers-417bee.m4a)
+l'escalier [🔊](Media/l-escalier-7dc879.m4a) · un escalier [🔊](Media/un-escalier-b0245a.m4a) · les escaliers [🔊](Media/les-escaliers-417bee.m4a)
 
 **l'escalier** · *명사 · 남성*
 

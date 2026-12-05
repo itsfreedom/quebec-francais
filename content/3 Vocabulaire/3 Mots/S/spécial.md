@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["special"]
 ---
-[🔊 spesjal](Media/special-c83106.m4a)
-
-**spécial** · *형용사 · 남성* · 여성형 **spéciale**
+**spécial** [🔊](Media/special-c83106.m4a) · *형용사 · 남성* · 여성형 **spéciale**
 
 ## 뜻
 1. 특별한

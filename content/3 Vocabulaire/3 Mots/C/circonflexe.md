@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 siʁkɔ̃flɛks](Media/circonflexe-0a16d0.m4a)
-
-**circonflexe** · *형용사*
+**circonflexe** [🔊](Media/circonflexe-0a16d0.m4a) · *형용사*
 
 ## 뜻
 1. (악센트) 시르콩플렉스 ê

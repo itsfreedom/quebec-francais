@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le matin"]
 ---
-[🔊 lə matɛ̃](Media/le-matin-0c59cb.m4a)
-
-**le matin** · *명사 · 남성*
+**le matin** [🔊](Media/le-matin-0c59cb.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 아침

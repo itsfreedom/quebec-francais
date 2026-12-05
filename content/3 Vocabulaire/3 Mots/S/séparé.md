@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["separe"]
 ---
-[🔊 sepaʁe](Media/separe-faa761.m4a)
-
-**séparé** · *형용사 · 남성* · 여성형 **séparée**
+**séparé** [🔊](Media/separe-faa761.m4a) · *형용사 · 남성* · 여성형 **séparée**
 
 ## 뜻
 1. 별거 중인

@@ -47,9 +47,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 vəniʁ](Media/venir-2108a7.m4a)
-
-**venir** · *동사*
+**venir** [🔊](Media/venir-2108a7.m4a) · *동사*
 
 ## 뜻
 1. 오다
@@ -58,12 +56,12 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| je viens | [🔊 ʒə vjɛ̃](Media/je-viens-2c61d6.m4a) | 나는 온다 |
-| tu viens | [🔊 ty vjɛ̃](Media/tu-viens-5ae7dd.m4a) | 너는 온다 |
-| viens-tu ? | [🔊 vjɛ̃ ty](Media/viens-tu-9ec33a.m4a) | 너는 오니? |
-| venez-vous ? | [🔊 vəne vu](Media/venez-vous-340fc6.m4a) | 당신은 오나요? |
+| 형태 | 뜻 |
+| --- | --- |
+| je viens [🔊](Media/je-viens-2c61d6.m4a) | 나는 온다 |
+| tu viens [🔊](Media/tu-viens-5ae7dd.m4a) | 너는 온다 |
+| viens-tu ? [🔊](Media/viens-tu-9ec33a.m4a) | 너는 오니? |
+| venez-vous ? [🔊](Media/venez-vous-340fc6.m4a) | 당신은 오나요? |
 
 ## 예문
 - **Je viens de Corée.** — 나는 한국에서 왔어요.

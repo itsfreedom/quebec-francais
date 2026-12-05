@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la dent"]
 ---
-une dent [🔊 yn dɑ̃](Media/une-dent-fcf8c6.m4a) · les dents [🔊 le dɑ̃](Media/les-dents-eae9ed.m4a)
+une dent [🔊](Media/une-dent-fcf8c6.m4a) · les dents [🔊](Media/les-dents-eae9ed.m4a)
 
 **la dent** · *명사 · 여성*
 

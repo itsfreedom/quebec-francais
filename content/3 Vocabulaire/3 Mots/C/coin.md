@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["le coin"]
 ---
-un coin [🔊 œ̃ kwɛ̃](Media/un-coin-541fe4.m4a) · les coins [🔊 le kwɛ̃](Media/les-coins-52494e.m4a)
+un coin [🔊](Media/un-coin-541fe4.m4a) · les coins [🔊](Media/les-coins-52494e.m4a)
 
 **le coin** · *명사 · 남성*
 

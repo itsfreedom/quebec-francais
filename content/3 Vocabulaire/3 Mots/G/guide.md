@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["un guide"]
 ---
-un guide [🔊 œ̃ ɡid](Media/un-guide-7c5961.m4a) · les guides [🔊 le ɡid](Media/les-guides-aa8ae8.m4a)
+un guide [🔊](Media/un-guide-7c5961.m4a) · les guides [🔊](Media/les-guides-aa8ae8.m4a)
 
 **un guide** · *명사 · 남성*
 

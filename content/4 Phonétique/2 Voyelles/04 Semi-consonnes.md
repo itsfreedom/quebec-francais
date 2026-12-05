@@ -14,4 +14,4 @@ aliases: [Semi-consonnes, 반자음, Semi-voyelles, 반모음]
 | [w] | oi, [[ou]] + 모음 | [[bonsoir]], [[moi]], [[coiffure]], [[voilà\|voilà]] |
 | [j] | i + 모음, ill, [[y]] | [[fille]], [[bien]], [[maquilleur]], [[voir\|voyez]], [[rien]] |
 
-관련: [[03 Voyelles composées|Voyelles composées]] (oi = [wa], ui = [ɥi], ille = [ij])
+관련: [[03 Voyelles composées|Voyelles composées]] (oi = [wa], ui, ille = [ij])

@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["etage", "l'étage"]
 ---
-l'étage [🔊 letaʒ](Media/l-etage-de3b0e.m4a) · un étage [🔊 œ̃n‿etaʒ](Media/un-etage-af67cf.m4a) · les étages [🔊 lez‿etaʒ](Media/les-etages-abb4bf.m4a)
+l'étage [🔊](Media/l-etage-de3b0e.m4a) · un étage [🔊](Media/un-etage-af67cf.m4a) · les étages [🔊](Media/les-etages-abb4bf.m4a)
 
 **l'étage** · *명사 · 남성*
 

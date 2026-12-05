@@ -31,7 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le chercheur"]
 ---
-un chercheur [🔊 œ̃ ʃɛʁʃœʁ](Media/un-chercheur-378a51.m4a) · les chercheurs [🔊 le ʃɛʁʃœʁ](Media/les-chercheurs-8fe6fb.m4a)
+un chercheur [🔊](Media/un-chercheur-378a51.m4a) · les chercheurs [🔊](Media/les-chercheurs-8fe6fb.m4a)
 
 **le chercheur** · *명사 · 남성* · 여성형 **chercheuse**
 
@@ -42,15 +42,15 @@ un chercheur [🔊 œ̃ ʃɛʁʃœʁ](Media/un-chercheur-378a51.m4a) · les cher
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| chercheuse | [🔊 ʃɛʁʃøz](Media/chercheuse-e5d990.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| chercheuse [🔊](Media/chercheuse-e5d990.m4a) | 여성형 |
 
 ## 예문
 - **Elle est chercheuse.** — 그녀는 연구원이에요.
 
 ## 발음 · 쓰임
-남성 → 여성: -eur [œʁ] → **-euse** [øz]
+남성 → 여성: -eur → **-euse**
 
 ---
 📂 주제: [[19 Professions|Professions]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

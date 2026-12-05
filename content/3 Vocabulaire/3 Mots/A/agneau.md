@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'agneau"]
 ---
-[🔊 laɲo](Media/l-agneau-43c65d.m4a)
-
-**l'agneau** · *명사 · 남성*
+**l'agneau** [🔊](Media/l-agneau-43c65d.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 어린 양

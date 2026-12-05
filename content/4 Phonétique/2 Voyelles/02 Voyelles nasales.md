@@ -26,8 +26,8 @@ aliases: [Voyelles nasales, 비모음, nasales]
 
 | 비모음 ⭕ | 비모음 ❌ |
 |---|---|
-| [[un]] [œ̃] | [[un\|une]] [yn] |
-| [[bon]] [bɔ̃] | [[bon\|bonne]] [bɔn] |
-| [[italien]] [italjɛ̃] | [[italien\|italienne]] [italjɛn] |
+| [[un]] [œ̃] | [[un\|une]] |
+| [[bon]] | [[bon\|bonne]] |
+| [[italien]] | [[italien\|italienne]] |
 
 관련: [[01 Voyelles orales|Voyelles orales]] · [[01 Liaison|Liaison]] ([[un]]‿[[ami]])

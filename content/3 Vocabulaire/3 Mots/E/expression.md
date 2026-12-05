@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["une expression"]
 ---
-une expression [🔊 ynɛkspʁesjɔ̃](Media/une-expression-f21304.m4a) · les expressions [🔊 lez‿ɛkspʁesjɔ̃](Media/les-expressions-520351.m4a)
+une expression [🔊](Media/une-expression-f21304.m4a) · les expressions [🔊](Media/les-expressions-520351.m4a)
 
 **une expression** · *명사 · 여성*
 

@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 mɔ̃](Media/mon-197639.m4a)
-
-**mon** · *한정사 · 남성* · 여성형 **ma**
+**mon** [🔊](Media/mon-197639.m4a) · *한정사 · 남성* · 여성형 **ma**
 
 ## 뜻
 1. 나의 (남성 명사 앞)

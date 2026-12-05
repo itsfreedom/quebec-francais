@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 dəmɑ̃de](Media/demander-cb1dbc.m4a)
-
-**demander** · *동사*
+**demander** [🔊](Media/demander-cb1dbc.m4a) · *동사*
 
 ## 뜻
 1. 묻다, 부탁하다

@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["etudiant", "l'étudiant"]
 ---
-l'étudiant [🔊 letydjɑ̃](Media/l-etudiant-c2d9e8.m4a) · un étudiant [🔊 œ̃n‿etydjɑ̃](Media/un-etudiant-7f9c81.m4a) · les étudiants [🔊 lez‿etydjɑ̃](Media/les-etudiants-9e72b8.m4a)
+l'étudiant [🔊](Media/l-etudiant-c2d9e8.m4a) · un étudiant [🔊](Media/un-etudiant-7f9c81.m4a) · les étudiants [🔊](Media/les-etudiants-9e72b8.m4a)
 
 **l'étudiant** · *명사 · 남성* · 여성형 **étudiante**
 
@@ -40,7 +40,7 @@ l'étudiant [🔊 letydjɑ̃](Media/l-etudiant-c2d9e8.m4a) · un étudiant [🔊
 - **Je suis étudiant à l'université.** — 나는 대학생이에요.
 
 ## 발음 · 쓰임
-여성형 étudiante [etydjɑ̃t]
+여성형 étudiante
 
 ---
 📂 주제: [[08 État civil et famille|État civil et famille]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

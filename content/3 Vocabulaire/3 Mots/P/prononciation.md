@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la prononciation"]
 ---
-[🔊 la pʁɔnɔ̃sjasjɔ̃](Media/la-prononciation-86e549.m4a)
-
-**la prononciation** · *명사 · 여성*
+**la prononciation** [🔊](Media/la-prononciation-86e549.m4a) · *명사 · 여성*
 
 ## 뜻
 1. 발음
@@ -40,7 +38,7 @@ aliases: ["la prononciation"]
 - **La prononciation est difficile.** — 발음이 어려워요.
 
 ## 발음 · 쓰임
--tion = [sjɔ̃]
+-tion
 
 ---
 📂 주제: [[18 Consignes|Consignes]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

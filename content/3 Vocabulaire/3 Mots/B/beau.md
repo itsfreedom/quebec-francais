@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 bo](Media/beau-08880d.m4a)
-
-**beau** · *형용사 · 남성* · 여성형 **belle**
+**beau** [🔊](Media/beau-08880d.m4a) · *형용사 · 남성* · 여성형 **belle**
 
 ## 뜻
 1. 아름다운
@@ -41,7 +39,7 @@ aliases: []
 - **C'est une belle maison.** — 예쁜 집이에요.
 
 ## 발음 · 쓰임
-여성형 belle [bɛl]
+여성형 belle
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#B|사전 B]]

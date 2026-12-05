@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["un sujet"]
 ---
-un sujet [🔊 œ̃ syʒɛ](Media/un-sujet-8a2bee.m4a) · les sujets [🔊 le syʒɛ](Media/les-sujets-f813ae.m4a)
+un sujet [🔊](Media/un-sujet-8a2bee.m4a) · les sujets [🔊](Media/les-sujets-f813ae.m4a)
 
 **un sujet** · *명사 · 남성*
 

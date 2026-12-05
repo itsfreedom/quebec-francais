@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le chocolat"]
 ---
-[🔊 lə ʃɔkɔla](Media/le-chocolat-12b976.m4a)
-
-**le chocolat** · *명사 · 남성*
+**le chocolat** [🔊](Media/le-chocolat-12b976.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 초콜릿

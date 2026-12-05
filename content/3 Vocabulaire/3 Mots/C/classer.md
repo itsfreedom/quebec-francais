@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 klase](Media/classer-63745a.m4a)
-
-**classer** · *동사*
+**classer** [🔊](Media/classer-63745a.m4a) · *동사*
 
 ## 뜻
 1. 분류하다
@@ -43,9 +41,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| classez | [🔊 klase](Media/classez-71cafc.m4a) | 분류하세요 (명령) |
+| 형태 | 뜻 |
+| --- | --- |
+| classez [🔊](Media/classez-71cafc.m4a) | 분류하세요 (명령) |
 
 ## 예문
 - **Classez les mots dans le tableau.** — 단어를 표에 분류하세요.

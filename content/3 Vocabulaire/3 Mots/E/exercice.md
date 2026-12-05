@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["un exercice"]
 ---
-un exercice [🔊 œ̃n‿ɛɡzɛʁsis](Media/un-exercice-e388a8.m4a) · les exercices [🔊 lez‿ɛɡzɛʁsis](Media/les-exercices-f1746d.m4a)
+un exercice [🔊](Media/un-exercice-e388a8.m4a) · les exercices [🔊](Media/les-exercices-f1746d.m4a)
 
 **un exercice** · *명사 · 남성*
 

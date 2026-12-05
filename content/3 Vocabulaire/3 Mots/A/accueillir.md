@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 akœjiʁ](Media/accueillir-43d7a6.m4a)
-
-**accueillir** · *동사*
+**accueillir** [🔊](Media/accueillir-43d7a6.m4a) · *동사*
 
 ## 뜻
 1. 맞이하다, 맞아들이다
@@ -40,7 +38,7 @@ aliases: []
 - **L'hôte accueille les invités à la porte.** — 주인이 문에서 손님들을 맞이해요.
 
 ## 발음 · 쓰임
-cc = [k], -ueill- = [œj]
+cc, -ueill-
 
 ---
 📂 주제: [[01 Salutations|Salutations]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]

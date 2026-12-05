@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["repetition", "la répétition"]
 ---
-une répétition [🔊 yn ʁepetisjɔ̃](Media/une-repetition-4197c2.m4a) · les répétitions [🔊 le ʁepetisjɔ̃](Media/les-repetitions-4e47b0.m4a)
+une répétition [🔊](Media/une-repetition-4197c2.m4a) · les répétitions [🔊](Media/les-repetitions-4e47b0.m4a)
 
 **la répétition** · *명사 · 여성*
 

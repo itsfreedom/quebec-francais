@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["memoire", "la mémoire"]
 ---
-une mémoire [🔊 yn memwaʁ](Media/une-memoire-585855.m4a) · les mémoires [🔊 le memwaʁ](Media/les-memoires-571e15.m4a)
+une mémoire [🔊](Media/une-memoire-585855.m4a) · les mémoires [🔊](Media/les-memoires-571e15.m4a)
 
 **la mémoire** · *명사 · 여성*
 

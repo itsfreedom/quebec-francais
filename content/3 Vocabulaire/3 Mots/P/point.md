@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["le point"]
 ---
-un point [🔊 œ̃ pwɛ̃](Media/un-point-d18fde.m4a) · les points [🔊 le pwɛ̃](Media/les-points-82aba2.m4a)
+un point [🔊](Media/un-point-d18fde.m4a) · les points [🔊](Media/les-points-82aba2.m4a)
 
 **le point** · *명사 · 남성*
 

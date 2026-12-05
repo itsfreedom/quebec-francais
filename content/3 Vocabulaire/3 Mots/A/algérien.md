@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["algerien"]
 ---
-[🔊 alʒeʁjɛ̃](Media/algerien-293978.m4a)
-
-**algérien** · *형용사 · 남성* · 여성형 **algérienne**
+**algérien** [🔊](Media/algerien-293978.m4a) · *형용사 · 남성* · 여성형 **algérienne**
 
 ## 뜻
 1. 알제리 사람
@@ -42,9 +40,9 @@ aliases: ["algerien"]
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| algérienne | [🔊 alʒeʁjɛn](Media/algerienne-7e51d0.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| algérienne [🔊](Media/algerienne-7e51d0.m4a) | 여성형 |
 
 ## 예문
 - **Il est algérien et sa femme est algérienne.** — 그는 알제리 사람이고 그의 아내도 알제리 사람이에요.

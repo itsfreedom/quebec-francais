@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la dame"]
 ---
-une dame [🔊 yn dam](Media/une-dame-807bfc.m4a) · les dames [🔊 le dam](Media/les-dames-f94dce.m4a)
+une dame [🔊](Media/une-dame-807bfc.m4a) · les dames [🔊](Media/les-dames-f94dce.m4a)
 
 **la dame** · *명사 · 여성*
 

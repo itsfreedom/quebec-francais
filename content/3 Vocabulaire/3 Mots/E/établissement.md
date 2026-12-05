@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["etablissement", "un établissement"]
 ---
-un établissement [🔊 œ̃n‿etablismɑ̃](Media/un-etablissement-fe3456.m4a) · les établissements [🔊 lez‿etablismɑ̃](Media/les-etablissements-ec1f9b.m4a)
+un établissement [🔊](Media/un-etablissement-fe3456.m4a) · les établissements [🔊](Media/les-etablissements-ec1f9b.m4a)
 
 **un établissement** · *명사 · 남성*
 

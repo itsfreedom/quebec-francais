@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'avenue"]
 ---
-l'avenue [🔊 lavny](Media/l-avenue-2e4cb4.m4a) · une avenue [🔊 ynavny](Media/une-avenue-6dc1b6.m4a) · les avenues [🔊 lez‿avny](Media/les-avenues-c3d867.m4a)
+l'avenue [🔊](Media/l-avenue-2e4cb4.m4a) · une avenue [🔊](Media/une-avenue-6dc1b6.m4a) · les avenues [🔊](Media/les-avenues-c3d867.m4a)
 
 **l'avenue** · *명사 · 여성*
 

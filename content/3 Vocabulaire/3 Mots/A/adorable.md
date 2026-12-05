@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 adɔʁabl](Media/adorable-08b38d.m4a)
-
-**adorable** · *형용사 · 남녀 공통*
+**adorable** [🔊](Media/adorable-08b38d.m4a) · *형용사 · 남녀 공통*
 
 ## 뜻
 1. 사랑스러운, 귀여운

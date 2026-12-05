@@ -31,7 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le vendeur"]
 ---
-un vendeur [🔊 œ̃ vɑ̃dœʁ](Media/un-vendeur-c25849.m4a) · les vendeurs [🔊 le vɑ̃dœʁ](Media/les-vendeurs-5548e0.m4a)
+un vendeur [🔊](Media/un-vendeur-c25849.m4a) · les vendeurs [🔊](Media/les-vendeurs-5548e0.m4a)
 
 **le vendeur** · *명사 · 남성* · 여성형 **vendeuse**
 
@@ -42,15 +42,15 @@ un vendeur [🔊 œ̃ vɑ̃dœʁ](Media/un-vendeur-c25849.m4a) · les vendeurs [
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| vendeuse | [🔊 vɑ̃døz](Media/vendeuse-59b07e.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| vendeuse [🔊](Media/vendeuse-59b07e.m4a) | 여성형 |
 
 ## 예문
 - **Elle est vendeuse.** — 그녀는 판매원이에요.
 
 ## 발음 · 쓰임
-남성 → 여성: -eur [œʁ] → **-euse** [øz]
+남성 → 여성: -eur → **-euse**
 
 ---
 📂 주제: [[19 Professions|Professions]] · 🔤 [[3 Vocabulaire/3 Mots/index#V|사전 V]]
