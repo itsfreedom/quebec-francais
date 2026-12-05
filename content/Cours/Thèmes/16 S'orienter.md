@@ -7,12 +7,17 @@ tags: [francisation, cours]
 
 ## 핵심 정리
 
-- 장소 묻기: **Où est** + 단수 (Où est l'escalier ?) · **Où sont** + 복수 (Où sont les toilettes ?)
-- 위치: dans · sur · sous · devant · derrière · entre · à gauche (de) · à droite (de) · à côté (de) · en face (de) · au fond (de) · au bout (de)
+- 장소 묻기
+    - **Où est** + 단수 (Où est l'escalier ?) · **Où sont** + 복수 (Où sont les toilettes ?)
+- 위치
+    - dans · sur · sous · devant · derrière · entre · à gauche (de) · à droite (de) · à côté (de) · en face (de) · au fond (de) · au bout (de)
 - de + le = **du**, de + les = **des**: à côté du gymnase · en face des toilettes
-- 순서: 숫자 + **-ième** (deuxième, troisième …). 1은 **première**, 맨 끝은 **dernière**: la dernière porte à gauche
-- 길 안내 (vous 명령): Tournez à gauche · Continuez · Allez au bout · Montez · Descendez
-- 층: le rez-de-chaussée (RC) · le sous-sol (SS) · le 1er, le 2e étage
+- 순서
+    - 숫자 + **-ième** (deuxième, troisième …). 1은 **première**, 맨 끝은 **dernière**: la dernière porte à gauche
+- 길 안내 (vous 명령)
+    - Tournez à gauche · Continuez · Allez au bout · Montez · Descendez
+- 층
+    - le rez-de-chaussée (RC) · le sous-sol (SS) · le 1er, le 2e étage
 
 ## 연습
 

@@ -9,7 +9,8 @@ tags: [francisation, cours]
 
 - **ÊTRE** = 무엇인지 · 어떤지 · 어디 있는지 (정체 · 묘사 · 상태 · 장소) → *Qui suis-je ? Comment suis-je ? Où suis-je ?*
 - **AVOIR** = 무엇을 가졌는지 (소유 · 나이 · 필요 · 느낌) → *Qu'est-ce que j'ai ?*
-- 영어 to be와 달리 배고픔 · 목마름 · 추위 · 나이는 **avoir**: J'ai faim. Elle a 30 ans.
+- 영어 to be와 달리 배고픔 · 목마름 · 추위 · 나이는 **avoir**
+    - J'ai faim. Elle a 30 ans.
 - être 뒤에는 형용사 · 직업 · 국적 (Il est avocat.), avoir 뒤에는 명사 (J'ai une idée.)
 - *ÊTRE = ce que l'on est. AVOIR = ce que l'on a.* (이다 = 나인 것, 가지다 = 내가 가진 것)
 

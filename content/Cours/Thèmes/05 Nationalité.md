@@ -7,8 +7,10 @@ tags: [francisation, cours]
 
 ## 핵심 정리
 
-- 국적은 남성 · 여성 모양이 달라요: coréen → coréenne.
-- 출신: Je viens du Canada / de la Corée / d'Haïti / des États-Unis.
+- 국적은 남성 · 여성 모양이 달라요
+    - coréen → coréenne.
+- 출신
+    - Je viens du Canada / de la Corée / d'Haïti / des États-Unis.
 
 ## 연습
 

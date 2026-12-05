@@ -8,7 +8,8 @@ tags: [francisation, cours]
 ## 핵심 정리
 
 - Je m'appelle … · Je viens de … · Je suis … · J'habite à …
-- 남을 소개할 때: Voici … / Je vous présente …
+- 남을 소개할 때
+    - Voici … / Je vous présente …
 
 ## 연습
 

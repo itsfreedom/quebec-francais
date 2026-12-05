@@ -9,7 +9,8 @@ tags: [francisation, cours, explication]
 
 ## 핵심 정리
 
-- 날짜 순서: **[le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") + 요일 + 날 + 달 + 해**: [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [vendredi](<3 Vocabulaire/3 Mots/V/vendredi.md#snd-vendredi-c74495> "금요일") 27 [novembre](<3 Vocabulaire/3 Mots/N/novembre.md#snd-novembre-732cad> "11월") 2026 [🔊](Media/le-vendredi-vingt-sept-novembre-deux-mil-1528c1.m4a)
+- 날짜 순서
+    - **[le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") + 요일 + 날 + 달 + 해**: [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [vendredi](<3 Vocabulaire/3 Mots/V/vendredi.md#snd-vendredi-c74495> "금요일") 27 [novembre](<3 Vocabulaire/3 Mots/N/novembre.md#snd-novembre-732cad> "11월") 2026 [🔊](Media/le-vendredi-vingt-sept-novembre-deux-mil-1528c1.m4a)
 - 1일만 **[le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [premier](<3 Vocabulaire/3 Mots/P/premier.md#snd-premier-7168f8> "첫 번째의")** [🔊](Media/le-premier-b45d9e.m4a), 나머지는 [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [deux](<3 Vocabulaire/3 Mots/D/deux.md#snd-deux-f83815> "2"), [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [trois](<3 Vocabulaire/3 Mots/T/trois.md#snd-trois-df8091> "3")… [🔊](Media/le-deux-le-trois-57f492.m4a)
 - 요일 · 달은 소문자 · **[le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [lundi](<3 Vocabulaire/3 Mots/L/lundi.md#snd-lundi-84191b> "월요일")** = 매주 월요일, **[lundi](<3 Vocabulaire/3 Mots/L/lundi.md#snd-lundi-84191b> "월요일")** = 이번 월요일
 

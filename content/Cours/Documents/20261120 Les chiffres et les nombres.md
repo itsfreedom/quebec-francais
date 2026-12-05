@@ -9,9 +9,13 @@ tags: [francisation, cours, explication]
 
 ## 핵심 정리
 
-- **[chiffre](<3 Vocabulaire/3 Mots/C/chiffre.md#snd-un-chiffre-982cbb> "숫자 (0~9 한 자리)")** = 0~9 한 자리 · **[nombre](<3 Vocabulaire/3 Mots/N/nombre.md#snd-nombre-7a6758> "수")** = 숫자로 만든 수: 152 = 1, 5, 2 [🔊](Media/le-nombre-cent-cinquante-deux-est-compos-885cfa.m4a)
-- 70 = 60 + 10 **[soixante-dix](<3 Vocabulaire/3 Mots/S/soixante-dix.md#snd-soixante-dix-bd3259> "70")** [🔊](Media/soixante-dix-bd3259.m4a) · 80 = 4 × 20 **[quatre-vingts](<3 Vocabulaire/3 Mots/Q/quatre-vingts.md#snd-quatre-vingts-3f2199> "80")** [🔊](Media/quatre-vingts-3f2199.m4a) · 90 = 4 × 20 + 10 **[quatre-vingt-dix](<3 Vocabulaire/3 Mots/Q/quatre-vingt-dix.md#snd-quatre-vingt-dix-4e532d> "90")** [🔊](Media/quatre-vingt-dix-4e532d.m4a)
-- 전화번호는 3 · 3 · 4자리: **418 657-2600** [🔊](Media/quatre-un-huit-six-cinq-sept-vingt-six-z-730147.m4a)
+- **[chiffre](<3 Vocabulaire/3 Mots/C/chiffre.md#snd-un-chiffre-982cbb> "숫자 (0~9 한 자리)")** = 0~9 한 자리 · **[nombre](<3 Vocabulaire/3 Mots/N/nombre.md#snd-nombre-7a6758> "수")** = 숫자로 만든 수
+    - 152 = 1, 5, 2 [🔊](Media/le-nombre-cent-cinquante-deux-est-compos-885cfa.m4a)
+- 70 = 60 + 10 **[soixante-dix](<3 Vocabulaire/3 Mots/S/soixante-dix.md#snd-soixante-dix-bd3259> "70")** [🔊](Media/soixante-dix-bd3259.m4a)
+- 80 = 4 × 20 **[quatre-vingts](<3 Vocabulaire/3 Mots/Q/quatre-vingts.md#snd-quatre-vingts-3f2199> "80")** [🔊](Media/quatre-vingts-3f2199.m4a)
+- 90 = 4 × 20 + 10 **[quatre-vingt-dix](<3 Vocabulaire/3 Mots/Q/quatre-vingt-dix.md#snd-quatre-vingt-dix-4e532d> "90")** [🔊](Media/quatre-vingt-dix-4e532d.m4a)
+- 전화번호는 3 · 3 · 4자리
+    - **418 657-2600** [🔊](Media/quatre-un-huit-six-cinq-sept-vingt-six-z-730147.m4a)
 
 ## Le défi
 

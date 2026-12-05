@@ -10,8 +10,10 @@ tags: [francisation, cours, explication]
 ## 핵심 정리
 
 - 프랑스어 소리 = **16 [voyelles](<3 Vocabulaire/3 Mots/V/voyelle.md#snd-une-voyelle-02bdef> "une voyelle · 모음")** + **17 [consonnes](<3 Vocabulaire/3 Mots/C/consonne.md#snd-consonnes-2b9061> "une consonne · 자음")** + **3 [semi-consonnes](<3 Vocabulaire/3 Mots/S/semi-consonne.md#snd-une-semi-consonne-f49e7b> "une semi-consonne · 반자음 (반모음)")**
-- 콧소리 모음([voyelles](<3 Vocabulaire/3 Mots/V/voyelle.md#snd-une-voyelle-02bdef> "une voyelle · 모음") [nasales](<3 Vocabulaire/3 Mots/N/nasal.md#snd-nasal-9f8bf5> "nasal(e) · 콧소리의"))은 4가지: **[bien](<3 Vocabulaire/3 Mots/B/bien.md#snd-bien-67d6c2> "잘, 좋게")** · **[un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)")** · **[comment](<3 Vocabulaire/3 Mots/C/comment.md#snd-comment-06d4cd> "어떻게")** · **[bon](<3 Vocabulaire/3 Mots/B/bon.md#snd-bon-c7f86e> "좋은, 맛있는")**
-- 글자 위 기호는 글자 이름 뒤에 붙여 읽어요: é = **E [accent](<3 Vocabulaire/3 Mots/A/accent.md#snd-accent-727b79> "(글자 위) 악센트 표시 (é è ê), 말투, 억양 (accent québécois)") [aigu](<3 Vocabulaire/3 Mots/A/aigu.md#snd-aigu-2ee509> "(악센트) 테귀 é")** [🔊](Media/e-accent-aigu-3b5d71.m4a)
+- 콧소리 모음([voyelles](<3 Vocabulaire/3 Mots/V/voyelle.md#snd-une-voyelle-02bdef> "une voyelle · 모음") [nasales](<3 Vocabulaire/3 Mots/N/nasal.md#snd-nasal-9f8bf5> "nasal(e) · 콧소리의"))은 4가지
+    - **[bien](<3 Vocabulaire/3 Mots/B/bien.md#snd-bien-67d6c2> "잘, 좋게")** · **[un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)")** · **[comment](<3 Vocabulaire/3 Mots/C/comment.md#snd-comment-06d4cd> "어떻게")** · **[bon](<3 Vocabulaire/3 Mots/B/bon.md#snd-bon-c7f86e> "좋은, 맛있는")**
+- 글자 위 기호는 글자 이름 뒤에 붙여 읽어요
+    - é = **E [accent](<3 Vocabulaire/3 Mots/A/accent.md#snd-accent-727b79> "(글자 위) 악센트 표시 (é è ê), 말투, 억양 (accent québécois)") [aigu](<3 Vocabulaire/3 Mots/A/aigu.md#snd-aigu-2ee509> "(악센트) 테귀 é")** [🔊](Media/e-accent-aigu-3b5d71.m4a)
 
 ## En français, il y a… (p. 3-4)
 

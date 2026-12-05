@@ -9,8 +9,10 @@ tags: [francisation, cours, explication]
 
 ## 핵심 정리
 
-- 26글자 = 자음 20개 + 모음 6개 ([a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다"), e, i, o, u, [y](<3 Vocabulaire/3 Mots/Y/y.md#snd-y-415290> "거기에, 그것에 (Allons-y ! 가자!)")) · 모양은 세 가지: **[majuscule](<3 Vocabulaire/3 Mots/M/majuscule.md#snd-une-majuscule-d805e9> "대문자")** ([A](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다")) · **[minuscule](<3 Vocabulaire/3 Mots/M/minuscule.md#snd-une-minuscule-783ab5> "소문자")** ([a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다")) · **[attachée](<3 Vocabulaire/3 Mots/A/attachée.md#snd-attachee-88bddf> "필기체 (글자를 이어 쓴)")** (*[a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다")*)
-- 글자 이름 안에 모음 소리가 하나씩 들어 있어요. 예: **K** [🔊](Media/k-a5f3c6.m4a)
+- 26글자 = 자음 20개 + 모음 6개 ([a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다"), e, i, o, u, [y](<3 Vocabulaire/3 Mots/Y/y.md#snd-y-415290> "거기에, 그것에 (Allons-y ! 가자!)")) · 모양은 세 가지
+    - **[majuscule](<3 Vocabulaire/3 Mots/M/majuscule.md#snd-une-majuscule-d805e9> "대문자")** ([A](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다")) · **[minuscule](<3 Vocabulaire/3 Mots/M/minuscule.md#snd-une-minuscule-783ab5> "소문자")** ([a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다")) · **[attachée](<3 Vocabulaire/3 Mots/A/attachée.md#snd-attachee-88bddf> "필기체 (글자를 이어 쓴)")** (*[a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다")*)
+- 글자 이름 안에 모음 소리가 하나씩 들어 있어요. 예
+    - **K** [🔊](Media/k-a5f3c6.m4a)
 
 ## Les lettres de l'alphabet (p. 8)
 [a](<3 Vocabulaire/3 Mots/A/avoir.md#snd-a-0cc175> "avoir · 가지다, 있다")

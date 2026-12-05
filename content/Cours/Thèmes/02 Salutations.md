@@ -7,8 +7,10 @@ tags: [francisation, cours]
 
 ## 핵심 정리
 
-- 존댓말(vous) 인사와 반말(tu) 인사를 나눠서 써요.
-- 헤어질 때: Au revoir · À bientôt · Bonne journée …
+- 존댓말(vous)
+    - 인사와 반말(tu) 인사를 나눠서 써요.
+- 헤어질 때
+    - Au revoir · À bientôt · Bonne journée …
 - 🍁 퀘벡에서는 Allo, Bye도 자주 써요.
 
 ## 연습

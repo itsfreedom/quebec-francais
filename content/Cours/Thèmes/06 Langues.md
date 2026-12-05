@@ -7,8 +7,10 @@ tags: [francisation, cours]
 
 ## 핵심 정리
 
-- Je parle français. · Je parle un peu anglais.
-- 수준: couramment > bien > un peu > pas du tout
+- Je parle français.
+- Je parle un peu anglais.
+- 수준
+    - couramment > bien > un peu > pas du tout
 
 ## 연습
 
