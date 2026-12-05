@@ -337,7 +337,7 @@ LANGUE · NOM · SEXE · ÂGE · PAYS
 > [!abstract]- 번역
 > 같은 단어끼리 화살표로 이으세요.
 
-| MAJUSCULES | minuscules | *cursive* |
+| MAJUSCULES | minuscules | *attachée* |
 |---|---|---|
 | NOM | rue | *sexe* |
 | SEXE | adresse | *nom* |
@@ -777,11 +777,3 @@ Abréviations : Chemin (**ch.**), Boulevard (**boul.**), Rue — 주소 줄임�
 > | [[combien]] [🔊](Media/combien-71d769.m4a) | 얼마, 몇 |
 > | [[par]] [🔊](Media/par-d01826.m4a) | ~마다, ~으로 |
 > | [[exactement]] [🔊](Media/exactement-38e584.m4a) | 정확히, 맞아요 · *exactly* |
-
-## 문법
-
-> [!info]- tu와 vous
-> ![[02 Tu et vous]]
-
-> [!info]- quel · quelle
-> ![[03 Quel et quelle]]

@@ -210,6 +210,3 @@ elle · on은 il과 같은 모양, elles는 ils와 같은 모양이에요.
 
 > [!info]- être
 > ![[01 Verbe être]]
-
-> [!info]- avoir
-> ![[02 Verbe avoir]]

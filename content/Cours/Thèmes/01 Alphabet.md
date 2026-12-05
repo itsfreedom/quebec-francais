@@ -98,12 +98,6 @@ tags: [francisation, cours]
 
 ## 문법
 
-> [!info]- 알파벳
-> ![[4 Phonétique/1 Lettres et accents/01 Alphabet]]
-
-> [!info]- 악센트 기호
-> ![[02 Accents]]
-
 > [!info]- 입 모음 (Voyelles orales)
 > ![[01 Voyelles orales]]
 
