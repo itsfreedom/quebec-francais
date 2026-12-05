@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'auto"]
 ---
-l'auto [🔊 loto](Media/l-auto-e473b1.m4a) · une auto [🔊 ynoto](Media/une-auto-4e897b.m4a) · les autos [🔊 lez‿oto](Media/les-autos-9b79fe.m4a)
+l'auto [🔊](Media/l-auto-e473b1.m4a) · une auto [🔊](Media/une-auto-4e897b.m4a) · les autos [🔊](Media/les-autos-9b79fe.m4a)
 
 **l'auto** · *명사 · 여성*
 

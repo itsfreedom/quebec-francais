@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 vivʁ](Media/vivre-e037b0.m4a)
-
-**vivre** · *동사*
+**vivre** [🔊](Media/vivre-e037b0.m4a) · *동사*
 
 ## 뜻
 1. 살다

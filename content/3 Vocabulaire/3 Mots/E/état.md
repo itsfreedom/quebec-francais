@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["etat", "un état"]
 ---
-un état [🔊 œ̃n‿eta](Media/un-etat-e78cb1.m4a) · les états [🔊 lez‿eta](Media/les-etats-07cb7c.m4a)
+un état [🔊](Media/un-etat-e78cb1.m4a) · les états [🔊](Media/les-etats-07cb7c.m4a)
 
 **un état** · *명사 · 남성*
 

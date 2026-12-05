@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le conjoint"]
 ---
-un conjoint [🔊 œ̃ kɔ̃ʒwɛ̃](Media/un-conjoint-bb7722.m4a) · les conjoints [🔊 le kɔ̃ʒwɛ̃](Media/les-conjoints-825185.m4a)
+un conjoint [🔊](Media/un-conjoint-bb7722.m4a) · les conjoints [🔊](Media/les-conjoints-825185.m4a)
 
 **le conjoint** · *명사 · 남성* · 여성형 **conjointe**
 

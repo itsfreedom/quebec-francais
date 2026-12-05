@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 sɛptɑ̃bʁ](Media/septembre-b18a3a.m4a)
-
-**septembre** · *명사 · 남성*
+**septembre** [🔊](Media/septembre-b18a3a.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 9월

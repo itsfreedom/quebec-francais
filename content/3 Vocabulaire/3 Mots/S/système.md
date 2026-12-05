@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["systeme", "un système"]
 ---
-un système [🔊 œ̃ sistɛm](Media/un-systeme-5df84a.m4a) · les systèmes [🔊 le sistɛm](Media/les-systemes-d5bced.m4a)
+un système [🔊](Media/un-systeme-5df84a.m4a) · les systèmes [🔊](Media/les-systemes-d5bced.m4a)
 
 **un système** · *명사 · 남성*
 

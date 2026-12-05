@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la conversation"]
 ---
-une conversation [🔊 yn kɔ̃vɛʁsasjɔ̃](Media/une-conversation-b9906f.m4a) · les conversations [🔊 le kɔ̃vɛʁsasjɔ̃](Media/les-conversations-065021.m4a)
+une conversation [🔊](Media/une-conversation-b9906f.m4a) · les conversations [🔊](Media/les-conversations-065021.m4a)
 
 **la conversation** · *명사 · 여성*
 

@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["en-face"]
 ---
-[🔊 ɑ̃ fas](Media/en-face-0bd56a.m4a)
-
-**en face** · *부사*
+**en face** [🔊](Media/en-face-0bd56a.m4a) · *부사*
 
 ## 뜻
 1. 맞은편에 (en face de: ~ 맞은편에)

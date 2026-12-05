@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɛksplɔʁe](Media/explorer-09e592.m4a)
-
-**explorer** · *동사*
+**explorer** [🔊](Media/explorer-09e592.m4a) · *동사*
 
 ## 뜻
 1. 둘러보다, 탐험하다

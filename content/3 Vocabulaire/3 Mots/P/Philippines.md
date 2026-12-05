@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["philippines", "les Philippines"]
 ---
-[🔊 le filipin](Media/les-philippines-b91ff0.m4a)
-
-**les Philippines** · *명사 · 여성*
+**les Philippines** [🔊](Media/les-philippines-b91ff0.m4a) · *명사 · 여성*
 
 ## 뜻
 1. 필리핀

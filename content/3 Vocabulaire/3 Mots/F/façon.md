@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["facon", "une façon"]
 ---
-une façon [🔊 yn fasɔ̃](Media/une-facon-9d4880.m4a) · les façons [🔊 le fasɔ̃](Media/les-facons-7d1c18.m4a)
+une façon [🔊](Media/une-facon-9d4880.m4a) · les façons [🔊](Media/les-facons-7d1c18.m4a)
 
 **une façon** · *명사 · 여성*
 

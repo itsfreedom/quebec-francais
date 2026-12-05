@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 paʁfɛ](Media/parfait-d35568.m4a)
-
-**parfait** · *형용사 · 남성* · 여성형 **parfaite**
+**parfait** [🔊](Media/parfait-d35568.m4a) · *형용사 · 남성* · 여성형 **parfaite**
 
 ## 뜻
 1. 완벽한

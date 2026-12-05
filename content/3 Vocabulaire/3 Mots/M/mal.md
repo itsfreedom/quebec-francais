@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["le mal"]
 ---
-un mal [🔊 œ̃ mal](Media/un-mal-26aa21.m4a) · les mals [🔊 le mal](Media/les-mals-307406.m4a)
+un mal [🔊](Media/un-mal-26aa21.m4a) · les mals [🔊](Media/les-mals-307406.m4a)
 
 **le mal** · *명사 · 남성*
 

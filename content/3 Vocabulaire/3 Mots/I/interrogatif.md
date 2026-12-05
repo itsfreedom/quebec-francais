@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɛ̃teʁɔɡatif](Media/interrogatif-7eafce.m4a)
-
-**interrogatif** · *형용사 · 남성* · 여성형 **interrogative**
+**interrogatif** [🔊](Media/interrogatif-7eafce.m4a) · *형용사 · 남성* · 여성형 **interrogative**
 
 ## 뜻
 1. 의문의

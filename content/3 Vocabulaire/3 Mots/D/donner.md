@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 dɔne](Media/donner-e04c7a.m4a)
-
-**donner** · *동사*
+**donner** [🔊](Media/donner-e04c7a.m4a) · *동사*
 
 ## 뜻
 1. 주다

@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 vizɥɛl](Media/visuel-226520.m4a)
-
-**visuel** · *형용사 · 남성* · 여성형 **visuelle**
+**visuel** [🔊](Media/visuel-226520.m4a) · *형용사 · 남성* · 여성형 **visuelle**
 
 ## 뜻
 1. 눈으로 보는, 시각의

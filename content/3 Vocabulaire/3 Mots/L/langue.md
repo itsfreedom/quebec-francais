@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la langue"]
 ---
-une langue [🔊 yn lɑ̃ɡ](Media/une-langue-882f02.m4a) · les langues [🔊 le lɑ̃ɡ](Media/les-langues-1e4c89.m4a)
+une langue [🔊](Media/une-langue-882f02.m4a) · les langues [🔊](Media/les-langues-1e4c89.m4a)
 
 **la langue** · *명사 · 여성*
 
@@ -43,7 +43,7 @@ une langue [🔊 yn lɑ̃ɡ](Media/une-langue-882f02.m4a) · les langues [🔊 l
 - **Le français est une belle langue.** — 프랑스어는 아름다운 언어예요.
 
 ## 발음 · 쓰임
-an = [ɑ̃], gue = [ɡ]
+an, gue
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#L|사전 L]]

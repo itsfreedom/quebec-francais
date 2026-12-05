@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["reconnaitre"]
 ---
-[🔊 ʁəkɔnɛtʁ](Media/reconnaitre-87fc75.m4a)
-
-**reconnaître** · *동사*
+**reconnaître** [🔊](Media/reconnaitre-87fc75.m4a) · *동사*
 
 ## 뜻
 1. 알아보다, 알아듣다

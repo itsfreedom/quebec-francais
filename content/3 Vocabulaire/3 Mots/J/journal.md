@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["le journal"]
 ---
-un journal [🔊 œ̃ ʒuʁnal](Media/un-journal-ea1362.m4a) · les journaux [🔊 le ʒuʁno](Media/les-journaux-6b03d7.m4a)
+un journal [🔊](Media/un-journal-ea1362.m4a) · les journaux [🔊](Media/les-journaux-6b03d7.m4a)
 
 **le journal** · *명사 · 남성*
 

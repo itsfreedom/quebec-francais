@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 məsjø](Media/monsieur-d8187c.m4a)
-
-**monsieur** · *명사 · 남성*
+**monsieur** [🔊](Media/monsieur-d8187c.m4a) · *명사 · 남성*
 
 ## 뜻
 1. ~씨, 선생님 (남성 존칭)

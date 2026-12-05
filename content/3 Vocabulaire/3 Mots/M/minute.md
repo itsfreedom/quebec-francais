@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la minute"]
 ---
-une minute [🔊 yn minyt](Media/une-minute-105931.m4a) · les minutes [🔊 le minyt](Media/les-minutes-15bd8e.m4a)
+une minute [🔊](Media/une-minute-105931.m4a) · les minutes [🔊](Media/les-minutes-15bd8e.m4a)
 
 **la minute** · *명사 · 여성*
 

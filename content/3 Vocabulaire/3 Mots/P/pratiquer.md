@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 pʁatike](Media/pratiquer-dece4b.m4a)
-
-**pratiquer** · *동사*
+**pratiquer** [🔊](Media/pratiquer-dece4b.m4a) · *동사*
 
 ## 뜻
 1. 연습하다
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| pratiquez | [🔊 pʁatike](Media/pratiquez-f94779.m4a) | 연습하세요 |
+| 형태 | 뜻 |
+| --- | --- |
+| pratiquez [🔊](Media/pratiquez-f94779.m4a) | 연습하세요 |
 
 ## 예문
 - **Pratiquez avec votre partenaire.** — 짝과 함께 연습하세요.

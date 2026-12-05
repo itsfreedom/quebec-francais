@@ -64,54 +64,54 @@ tags: [agir]
 **📚 단어 (30)**
 
 > [!example]- 인사 (2)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[s'il te plaît]] | [🔊 sil tə plɛ](Media/s-il-te-plait-e7699a.m4a) | 부탁해 (tu에게) |
-> | [[merci]] | [🔊 mɛʁsi](Media/merci-8e105c.m4a) | 고마워요 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[s'il te plaît]] [🔊](Media/s-il-te-plait-e7699a.m4a) | 부탁해 (tu에게) |
+> | [[merci]] [🔊](Media/merci-8e105c.m4a) | 고마워요 |
 
 > [!example]- 명사 (8)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[heure\|une heure]] | [🔊 ynœʁ](Media/une-heure-865805.m4a) | 시간, ~시 |
-> | [[portefeuille\|un portefeuille]] | [🔊 œ̃ pɔʁtəfœj](Media/un-portefeuille-0d4d93.m4a) | 지갑 |
-> | [[retard\|le retard]] | [🔊 lə ʁətaʁ](Media/le-retard-7b6551.m4a) | 늦음 (en retard: 늦은) |
-> | [[table\|une table]] | [🔊 yn tabl](Media/une-table-2d17f6.m4a) | 탁자, 테이블 · *table* |
-> | [[côté\|un côté]] | [🔊 œ̃ kote](Media/un-cote-989ab7.m4a) | 옆, 쪽 (à côté de: ~ 옆에) |
-> | [[lampe\|une lampe]] | [🔊 yn lɑ̃p](Media/une-lampe-21d732.m4a) | 전등, 램프 · *lamp* |
-> | [[journal\|un journal]] | [🔊 œ̃ ʒuʁnal](Media/un-journal-ea1362.m4a) | 신문 (복수 journaux) |
-> | [[ménage\|le ménage]] | [🔊 lə menaʒ](Media/le-menage-f32813.m4a) | 집안 청소 (faire le ménage: 청소하다) |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[heure\|une heure]] [🔊](Media/une-heure-865805.m4a) | 시간, ~시 |
+> | [[portefeuille\|un portefeuille]] [🔊](Media/un-portefeuille-0d4d93.m4a) | 지갑 |
+> | [[retard\|le retard]] [🔊](Media/le-retard-7b6551.m4a) | 늦음 (en retard: 늦은) |
+> | [[table\|une table]] [🔊](Media/une-table-2d17f6.m4a) | 탁자, 테이블 · *table* |
+> | [[côté\|un côté]] [🔊](Media/un-cote-989ab7.m4a) | 옆, 쪽 (à côté de: ~ 옆에) |
+> | [[lampe\|une lampe]] [🔊](Media/une-lampe-21d732.m4a) | 전등, 램프 · *lamp* |
+> | [[journal\|un journal]] [🔊](Media/un-journal-ea1362.m4a) | 신문 (복수 journaux) |
+> | [[ménage\|le ménage]] [🔊](Media/le-menage-f32813.m4a) | 집안 청소 (faire le ménage: 청소하다) |
 
 > [!example]- 동사 (10)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[aller]] | [🔊 ale](Media/aller-299d26.m4a) | 가다 |
-> | [[attendre]] | [🔊 atɑ̃dʁ](Media/attendre-c5ce85.m4a) | 기다리다 |
-> | [[voir]] | [🔊 vwaʁ](Media/voir-c2679c.m4a) | 보다 |
-> | [[mettre]] | [🔊 mɛtʁ](Media/mettre-570b70.m4a) | 놓다, 두다 |
-> | [[pouvoir]] | [🔊 puvwaʁ](Media/pouvoir-a7675d.m4a) | ~할 수 있다 |
-> | [[aider]] | [🔊 ede](Media/aider-ee692d.m4a) | 돕다 |
-> | [[chercher]] | [🔊 ʃɛʁʃe](Media/chercher-afbe97.m4a) | 찾다 |
-> | [[regarder]] | [🔊 ʁəɡaʁde](Media/regarder-d9ea0d.m4a) | 보다 |
-> | [[falloir]] | [🔊 falwaʁ](Media/falloir-9fdd50.m4a) | ~해야 한다 (il faut) |
-> | [[faire]] | [🔊 fɛʁ](Media/faire-85be86.m4a) | 하다, 만들다 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[aller]] [🔊](Media/aller-299d26.m4a) | 가다 |
+> | [[attendre]] [🔊](Media/attendre-c5ce85.m4a) | 기다리다 |
+> | [[voir]] [🔊](Media/voir-c2679c.m4a) | 보다 |
+> | [[mettre]] [🔊](Media/mettre-570b70.m4a) | 놓다, 두다 |
+> | [[pouvoir]] [🔊](Media/pouvoir-a7675d.m4a) | ~할 수 있다 |
+> | [[aider]] [🔊](Media/aider-ee692d.m4a) | 돕다 |
+> | [[chercher]] [🔊](Media/chercher-afbe97.m4a) | 찾다 |
+> | [[regarder]] [🔊](Media/regarder-d9ea0d.m4a) | 보다 |
+> | [[falloir]] [🔊](Media/falloir-9fdd50.m4a) | ~해야 한다 (il faut) |
+> | [[faire]] [🔊](Media/faire-85be86.m4a) | 하다, 만들다 |
 
 > [!example]- 형용사 (1)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[chéri\|chéri(e)]] | [🔊 ʃeʁi](Media/cheri-2886ef.m4a) | 사랑하는 (Chérie ! 자기야!) |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[chéri\|chéri(e)]] [🔊](Media/cheri-2886ef.m4a) | 사랑하는 (Chérie ! 자기야!) |
 
 > [!example]- 그 밖 (부사 · 대명사 · 전치사 …) (9)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[quelque part]] | [🔊 kɛlkə paʁ](Media/quelque-part-b7c8eb.m4a) | 어딘가에 |
-> | [[vite]] | [🔊 vit](Media/vite-4da066.m4a) | 빨리 |
-> | [[comme]] | [🔊 kɔm](Media/comme-791f59.m4a) | ~처럼, ~듯이 |
-> | [[peu]] | [🔊 pø](Media/peu-a9539d.m4a) | 조금, 별로 |
-> | [[là-bas]] | [🔊 laba](Media/la-bas-01f95f.m4a) | 저기, 저쪽에 |
-> | [[juste]] | [🔊 ʒyst](Media/juste-709dab.m4a) | 그냥, 딱, 바로 · *just* |
-> | [[sur]] | [🔊 syʁ](Media/sur-a587b1.m4a) | ~위에, ~에 대해 |
-> | [[quoi]] | [🔊 kwa](Media/quoi-6f6b9c.m4a) | 무엇 |
-> | [[ici]] | [🔊 isi](Media/ici-9ee592.m4a) | 여기 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[quelque part]] [🔊](Media/quelque-part-b7c8eb.m4a) | 어딘가에 |
+> | [[vite]] [🔊](Media/vite-4da066.m4a) | 빨리 |
+> | [[comme]] [🔊](Media/comme-791f59.m4a) | ~처럼, ~듯이 |
+> | [[peu]] [🔊](Media/peu-a9539d.m4a) | 조금, 별로 |
+> | [[là-bas]] [🔊](Media/la-bas-01f95f.m4a) | 저기, 저쪽에 |
+> | [[juste]] [🔊](Media/juste-709dab.m4a) | 그냥, 딱, 바로 · *just* |
+> | [[sur]] [🔊](Media/sur-a587b1.m4a) | ~위에, ~에 대해 |
+> | [[quoi]] [🔊](Media/quoi-6f6b9c.m4a) | 무엇 |
+> | [[ici]] [🔊](Media/ici-9ee592.m4a) | 여기 |
 
 ## 복습
 1. 친구에게 "지우개 좀 빌려줄래?"를 프랑스어로?

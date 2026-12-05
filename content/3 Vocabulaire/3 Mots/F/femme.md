@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la femme"]
 ---
-une femme [🔊 yn fam](Media/une-femme-be4ffc.m4a) · les femmes [🔊 le fam](Media/les-femmes-900e4f.m4a)
+une femme [🔊](Media/une-femme-be4ffc.m4a) · les femmes [🔊](Media/les-femmes-900e4f.m4a)
 
 **la femme** · *명사 · 여성*
 
@@ -41,7 +41,7 @@ une femme [🔊 yn fam](Media/une-femme-be4ffc.m4a) · les femmes [🔊 le fam](
 - **Ma femme est ingénieure.** — 내 아내는 엔지니어예요.
 
 ## 발음 · 쓰임
-emme = [am] (예외)
+emme (예외)
 
 ---
 📂 주제: [[08 État civil et famille|État civil et famille]] · 🔤 [[3 Vocabulaire/3 Mots/index#F|사전 F]]

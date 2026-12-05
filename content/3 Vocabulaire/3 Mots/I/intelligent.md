@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɛ̃teliʒɑ̃](Media/intelligent-598981.m4a)
-
-**intelligent** · *형용사 · 남성* · 여성형 **intelligente**
+**intelligent** [🔊](Media/intelligent-598981.m4a) · *형용사 · 남성* · 여성형 **intelligente**
 
 ## 뜻
 1. 똑똑한

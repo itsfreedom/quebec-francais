@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["les toilettes"]
 ---
-les toilettes [🔊 le twalɛt](Media/les-toilettes-f86dcb.m4a) · des toilettes [🔊 de twalɛt](Media/des-toilettes-51ac36.m4a)
+les toilettes [🔊](Media/les-toilettes-f86dcb.m4a) · des toilettes [🔊](Media/des-toilettes-51ac36.m4a)
 
 **les toilettes** · *명사 · 여성*
 

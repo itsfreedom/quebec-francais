@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["reception", "la réception"]
 ---
-une réception [🔊 yn ʁesɛpsjɔ̃](Media/une-reception-987761.m4a) · les réceptions [🔊 le ʁesɛpsjɔ̃](Media/les-receptions-c8237c.m4a)
+une réception [🔊](Media/une-reception-987761.m4a) · les réceptions [🔊](Media/les-receptions-c8237c.m4a)
 
 **la réception** · *명사 · 여성*
 

@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 siʁjɛ̃](Media/syrien-32212f.m4a)
-
-**syrien** · *형용사 · 남성* · 여성형 **syrienne**
+**syrien** [🔊](Media/syrien-32212f.m4a) · *형용사 · 남성* · 여성형 **syrienne**
 
 ## 뜻
 1. 시리아 사람
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| syrienne | [🔊 siʁjɛn](Media/syrienne-13ee41.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| syrienne [🔊](Media/syrienne-13ee41.m4a) | 여성형 |
 
 ## 예문
 - **Elle est syrienne.** — 그녀는 시리아 사람이에요.

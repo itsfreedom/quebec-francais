@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la raison"]
 ---
-une raison [🔊 yn ʁɛzɔ̃](Media/une-raison-260947.m4a) · les raisons [🔊 le ʁɛzɔ̃](Media/les-raisons-cce553.m4a)
+une raison [🔊](Media/une-raison-260947.m4a) · les raisons [🔊](Media/les-raisons-cce553.m4a)
 
 **la raison** · *명사 · 여성*
 

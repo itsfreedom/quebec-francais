@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["une saison"]
 ---
-une saison [🔊 yn sɛzɔ̃](Media/une-saison-f47038.m4a) · les saisons [🔊 le sɛzɔ̃](Media/les-saisons-16b67a.m4a)
+une saison [🔊](Media/une-saison-f47038.m4a) · les saisons [🔊](Media/les-saisons-16b67a.m4a)
 
 **une saison** · *명사 · 여성*
 

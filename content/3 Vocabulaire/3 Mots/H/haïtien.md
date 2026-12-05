@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["haitien"]
 ---
-[🔊 aisjɛ̃](Media/haitien-6f8aa0.m4a)
-
-**haïtien** · *형용사 · 남성* · 여성형 **haïtienne**
+**haïtien** [🔊](Media/haitien-6f8aa0.m4a) · *형용사 · 남성* · 여성형 **haïtienne**
 
 ## 뜻
 1. 아이티 사람
@@ -42,9 +40,9 @@ aliases: ["haitien"]
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| haïtienne | [🔊 aisjɛn](Media/haitienne-3b81b7.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| haïtienne [🔊](Media/haitienne-3b81b7.m4a) | 여성형 |
 
 ## 예문
 - **Il est haïtien.** — 그는 아이티 사람이에요.

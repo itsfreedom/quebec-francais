@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["erythreen"]
 ---
-[🔊 eʁitʁeɛ̃](Media/erythreen-0b68e5.m4a)
-
-**érythréen** · *형용사 · 남성* · 여성형 **érythréenne**
+**érythréen** [🔊](Media/erythreen-0b68e5.m4a) · *형용사 · 남성* · 여성형 **érythréenne**
 
 ## 뜻
 1. 에리트레아 사람

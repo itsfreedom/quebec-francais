@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 fɔʁmɛl](Media/formel-c2cfe0.m4a)
-
-**formel** · *형용사 · 남성* · 여성형 **formelle**
+**formel** [🔊](Media/formel-c2cfe0.m4a) · *형용사 · 남성* · 여성형 **formelle**
 
 ## 뜻
 1. 격식 있는 (존댓말)

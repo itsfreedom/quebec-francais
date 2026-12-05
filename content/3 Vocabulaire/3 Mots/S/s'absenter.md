@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["s-absenter"]
 ---
-[🔊 sapsɑ̃te](Media/s-absenter-b502c6.m4a)
-
-**s'absenter** · *동사*
+**s'absenter** [🔊](Media/s-absenter-b502c6.m4a) · *동사*
 
 ## 뜻
 1. 자리를 비우다, 결석하다

@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kalm](Media/calme-cb2a43.m4a)
-
-**calme** · *형용사 · 남녀 공통*
+**calme** [🔊](Media/calme-cb2a43.m4a) · *형용사 · 남녀 공통*
 
 ## 뜻
 1. 차분한

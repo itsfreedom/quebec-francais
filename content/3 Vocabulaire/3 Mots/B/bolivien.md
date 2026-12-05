@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 bɔlivjɛ̃](Media/bolivien-0779ee.m4a)
-
-**bolivien** · *형용사 · 남성* · 여성형 **bolivienne**
+**bolivien** [🔊](Media/bolivien-0779ee.m4a) · *형용사 · 남성* · 여성형 **bolivienne**
 
 ## 뜻
 1. 볼리비아 사람
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| bolivienne | [🔊 bɔlivjɛn](Media/bolivienne-4463eb.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| bolivienne [🔊](Media/bolivienne-4463eb.m4a) | 여성형 |
 
 ## 예문
 - **Elle est bolivienne.** — 그녀는 볼리비아 사람이에요.

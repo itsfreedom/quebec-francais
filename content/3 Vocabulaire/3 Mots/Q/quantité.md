@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["quantite", "une quantité"]
 ---
-une quantité [🔊 yn kɑ̃tite](Media/une-quantite-d625f1.m4a) · les quantités [🔊 le kɑ̃tite](Media/les-quantites-17af01.m4a)
+une quantité [🔊](Media/une-quantite-d625f1.m4a) · les quantités [🔊](Media/les-quantites-17af01.m4a)
 
 **une quantité** · *명사 · 여성*
 

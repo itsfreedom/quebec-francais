@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la lampe"]
 ---
-une lampe [🔊 yn lɑ̃p](Media/une-lampe-21d732.m4a) · les lampes [🔊 le lɑ̃p](Media/les-lampes-87d8fc.m4a)
+une lampe [🔊](Media/une-lampe-21d732.m4a) · les lampes [🔊](Media/les-lampes-87d8fc.m4a)
 
 **la lampe** · *명사 · 여성*
 

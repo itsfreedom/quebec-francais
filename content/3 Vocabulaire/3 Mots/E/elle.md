@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɛl](Media/elle-1aec34.m4a)
-
-**elle** · *대명사*
+**elle** [🔊](Media/elle-1aec34.m4a) · *대명사*
 
 ## 뜻
 1. 그녀는

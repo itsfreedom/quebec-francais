@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["edifice", "l'édifice"]
 ---
-l'édifice [🔊 ledifis](Media/l-edifice-c2388c.m4a) · un édifice [🔊 œ̃n‿edifis](Media/un-edifice-84f2fe.m4a) · les édifices [🔊 lez‿edifis](Media/les-edifices-109386.m4a)
+l'édifice [🔊](Media/l-edifice-c2388c.m4a) · un édifice [🔊](Media/un-edifice-84f2fe.m4a) · les édifices [🔊](Media/les-edifices-109386.m4a)
 
 **l'édifice** · *명사 · 남성*
 

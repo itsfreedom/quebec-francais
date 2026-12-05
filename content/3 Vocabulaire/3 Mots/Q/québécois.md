@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["quebecois"]
 ---
-[🔊 kebekwa](Media/quebecois-262dba.m4a)
-
-**québécois** · *형용사 · 남성* · 여성형 **québécoise**
+**québécois** [🔊](Media/quebecois-262dba.m4a) · *형용사 · 남성* · 여성형 **québécoise**
 
 ## 뜻
 1. 퀘벡 사람
@@ -43,9 +41,9 @@ aliases: ["quebecois"]
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| québécoise | [🔊 kebekwaz](Media/quebecoise-c9ee24.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| québécoise [🔊](Media/quebecoise-c9ee24.m4a) | 여성형 |
 
 ## 예문
 - **Elle est québécoise.** — 그녀는 퀘벡 사람이에요.

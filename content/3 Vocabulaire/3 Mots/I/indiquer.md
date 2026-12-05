@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɛ̃dike](Media/indiquer-841bdd.m4a)
-
-**indiquer** · *동사*
+**indiquer** [🔊](Media/indiquer-841bdd.m4a) · *동사*
 
 ## 뜻
 1. 표시하다, 알려 주다

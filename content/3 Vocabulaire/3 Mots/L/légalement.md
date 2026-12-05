@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["legalement"]
 ---
-[🔊 leɡalmɑ̃](Media/legalement-ae38e5.m4a)
-
-**légalement** · *부사*
+**légalement** [🔊](Media/legalement-ae38e5.m4a) · *부사*
 
 ## 뜻
 1. 법적으로

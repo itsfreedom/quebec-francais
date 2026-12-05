@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["annee", "l'année"]
 ---
-l'année [🔊 lane](Media/l-annee-12e824.m4a) · une année [🔊 ynane](Media/une-annee-71d4e9.m4a) · les années [🔊 lez‿ane](Media/les-annees-6d1328.m4a)
+l'année [🔊](Media/l-annee-12e824.m4a) · une année [🔊](Media/une-annee-71d4e9.m4a) · les années [🔊](Media/les-annees-6d1328.m4a)
 
 **l'année** · *명사 · 여성*
 

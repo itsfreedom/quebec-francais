@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["le travail"]
 ---
-un travail [🔊 œ̃ tʁavaj](Media/un-travail-594ccb.m4a) · les travails [🔊 le tʁavaj](Media/les-travails-d5d154.m4a)
+un travail [🔊](Media/un-travail-594ccb.m4a) · les travails [🔊](Media/les-travails-d5d154.m4a)
 
 **le travail** · *명사 · 남성*
 

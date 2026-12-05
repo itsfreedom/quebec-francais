@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 nə](Media/ne-d4f917.m4a)
-
-**ne** · *부사*
+**ne** [🔊](Media/ne-d4f917.m4a) · *부사*
 
 ## 뜻
 1. (ne … pas) ~아니다

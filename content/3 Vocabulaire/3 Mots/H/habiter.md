@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 abite](Media/habiter-ed9477.m4a)
-
-**habiter** · *동사*
+**habiter** [🔊](Media/habiter-ed9477.m4a) · *동사*
 
 ## 뜻
 1. 살다, 거주하다
@@ -43,7 +41,7 @@ aliases: []
 - **Vous habitez où ?** — 어디 살아요?
 
 ## 발음 · 쓰임
-h는 읽지 않아요 → j'habite, nous‿habitons [nuzabitɔ̃]
+h는 읽지 않아요 → j'habite, nous‿habitons
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#H|사전 H]]

@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["naitre"]
 ---
-[🔊 nɛtʁ](Media/naitre-34e8d8.m4a)
-
-**naître** · *동사*
+**naître** [🔊](Media/naitre-34e8d8.m4a) · *동사*
 
 ## 뜻
 1. 태어나다

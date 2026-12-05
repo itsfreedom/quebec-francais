@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 katɔʁz](Media/quatorze-6cf540.m4a)
-
-**quatorze** · *숫자*
+**quatorze** [🔊](Media/quatorze-6cf540.m4a) · *숫자*
 
 ## 뜻
 1. 14

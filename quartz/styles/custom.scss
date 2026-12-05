@@ -62,19 +62,19 @@ a.internal {
   background-color: transparent !important;
   padding: 0 !important;
 }
-// 내부 링크(단어 · 노트 링크)는 보통 글자색 + 밑줄 (2026-12-03: 색이 너무 많아서). 소리 링크(.m4a)는 그대로
+// 내부 링크(단어 · 노트 링크): 보통 글자색 + 아주 연한 회색 실선 밑줄 한 줄 (2026-12-05: 점선 + 밑줄 두 줄이던 것)
 article a.internal:not([href$=".m4a"]):not(.tag-link),
 .popover a.internal:not([href$=".m4a"]):not(.tag-link) {
-  color: var(--darkgray);
+  color: var(--darkgray) !important;
   font-weight: inherit;
+  border-bottom: 0 !important;
   text-decoration: underline;
+  text-decoration-style: solid;
   text-decoration-thickness: 1px;
-  text-underline-offset: 0.18em;
-  text-decoration-color: color-mix(in srgb, var(--darkgray) 55%, transparent);
+  text-underline-offset: 0.2em;
+  text-decoration-color: #dcdcdc;
   &:hover {
-    color: var(--darkgray);
-    text-decoration-thickness: 2px;
-    text-decoration-color: var(--darkgray);
+    text-decoration-color: var(--gray);
   }
 }
 .center > hr:last-of-type,
@@ -392,4 +392,25 @@ article:has(.ko-toggle input:checked) .callout[data-callout="dialogue"] .dl-ko {
     outline: 2px solid var(--dark);
     outline-offset: 2px;
   }
+}
+
+// 핵심 정리: 둥근 네모 상자 (2026-12-05)
+article h2[id^="핵심-정리"] + ul,
+article h2[id^="핵심-정리"] + ol {
+  background: var(--block);
+  border: 1px solid #ececec;
+  border-radius: 12px;
+  padding: 0.9rem 1.2rem 0.9rem 2.4rem;
+  margin-top: 0.6rem;
+}
+
+// 펼친(끼워 넣은) 노트 아래 '원본 링크' 숨김 (2026-12-05)
+.transclude-src,
+a.transclude-src {
+  display: none !important;
+}
+
+// 단어 · 문장 바로 뒤 소리 아이콘: 글자와 살짝 띄우기
+article a.internal[href$=".m4a"] .snd {
+  margin: 0 0 0 0.1em;
 }

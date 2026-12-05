@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 vɑ̃dʁ](Media/vendre-1e8253.m4a)
-
-**vendre** · *동사*
+**vendre** [🔊](Media/vendre-1e8253.m4a) · *동사*
 
 ## 뜻
 1. 팔다

@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 sœl](Media/seul-f51446.m4a)
-
-**seul** · *형용사 · 남성* · 여성형 **seule**
+**seul** [🔊](Media/seul-f51446.m4a) · *형용사 · 남성* · 여성형 **seule**
 
 ## 뜻
 1. 유일한, 혼자의 (seul un divorce 이혼만이)

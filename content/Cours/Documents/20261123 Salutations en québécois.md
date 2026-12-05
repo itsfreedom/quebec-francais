@@ -15,8 +15,6 @@ tags: [francisation, cours, explication]
 - 안부: **[Ça](<3 Vocabulaire/3 Mots/C/ça.md#snd-ca-25596d> "그것, 이것") [va](<3 Vocabulaire/3 Mots/A/aller.md#snd-va-43b1cc> "aller · 가다") ?** [🔊](Media/ca-va-a0b5e6.m4a) → **[Ça](<3 Vocabulaire/3 Mots/C/ça.md#snd-ca-25596d> "그것, 이것") [va](<3 Vocabulaire/3 Mots/A/aller.md#snd-va-43b1cc> "aller · 가다") [bien](<3 Vocabulaire/3 Mots/B/bien.md#snd-bien-67d6c2> "잘, 좋게").** [🔊](Media/ca-va-bien-2a0a34.m4a) · 건배: **[Santé](<3 Vocabulaire/3 Mots/S/santé.md#snd-sante-5eef57> "건강, 건배! (Santé !)") !** [🔊](Media/sante-acaedd.m4a)
 - 🍁 **[Allo](<3 Vocabulaire/3 Mots/A/allo.md#snd-allo-ce92c2> "여보세요, 안녕 (퀘벡 일상 인사)")**는 퀘벡에서 전화뿐 아니라 만날 때 인사로도 써요 (반말).
 
-📎 **수업 자료**: [[20261123_Salutations.pdf|📄 Salutations en québécois]] · 테마: [[Cours/Thèmes/02 Salutations|02 · Salutations]] · [[Cours/Thèmes/03 Se présenter|03 · Se présenter]]
-
 ![Salutations en québécois](https://www.youtube.com/watch?v=84XStyY04uY)
 
 ## 대화
@@ -144,55 +142,55 @@ tags: [francisation, cours, explication]
 ## 단어
 
 > [!example]- 사람 · 장소
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[hôte\|un hôte / une hôtesse]] | [🔊 œ̃n‿ot](Media/un-hote-682d2d.m4a) | (손님을 맞는) 주인 · *host* |
-> | [[invité\|un(e) invité(e)]] | [🔊 œ̃n‿ɛ̃vite](Media/un-invite-6ae7c8.m4a) | 손님, 초대받은 사람 |
-> | [[tout le monde]] | [🔊 tu lə mɔ̃d](Media/tout-le-monde-74288c.m4a) | 모두, 모든 사람 |
-> | [[party\|un party]] | [🔊 œ̃ paʁti](Media/un-party-442e37.m4a) | 파티 🍁 (퀘벡은 남성 *[un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)")* [party](<3 Vocabulaire/3 Mots/P/party.md#snd-un-party-442e37> "파티")) |
-> | [[porte\|une porte]] | [🔊 yn pɔʁt](Media/une-porte-c9f5ae.m4a) | 문 |
-> | [[terrasse\|une terrasse]] | [🔊 yn tɛʁas](Media/une-terrasse-e1040c.m4a) | 테라스 |
-> | [[lieu\|un lieu]] | [🔊 œ̃ ljø](Media/un-lieu-9b0c47.m4a) | 장소 (복수 [des](<3 Vocabulaire/3 Mots/D/de.md#snd-des-0ecee7> "de · ~에서 (출신), ~의") [lieux](<3 Vocabulaire/3 Mots/L/lieu.md#snd-un-lieu-9b0c47> "un lieu · 장소")) |
-> | [[rôle\|un rôle]] | [🔊 œ̃ ʁol](Media/un-role-48b228.m4a) | 역할 |
-> | [[jeu\|un jeu]] | [🔊 œ̃ ʒø](Media/un-jeu-5def41.m4a) | 놀이, 게임 ([jeu](<3 Vocabulaire/3 Mots/J/jeu.md#snd-un-jeu-5def41> "놀이, 게임") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [rôles](<3 Vocabulaire/3 Mots/R/rôle.md#snd-un-role-48b228> "un rôle · 역할") 역할극) |
-> | [[verre\|un verre]] | [🔊 œ̃ vɛʁ](Media/un-verre-65298f.m4a) | 잔, 유리컵 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[hôte\|un hôte / une hôtesse]] [🔊](Media/un-hote-682d2d.m4a) | (손님을 맞는) 주인 · *host* |
+> | [[invité\|un(e) invité(e)]] [🔊](Media/un-invite-6ae7c8.m4a) | 손님, 초대받은 사람 |
+> | [[tout le monde]] [🔊](Media/tout-le-monde-74288c.m4a) | 모두, 모든 사람 |
+> | [[party\|un party]] [🔊](Media/un-party-442e37.m4a) | 파티 🍁 (퀘벡은 남성 *[un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)")* [party](<3 Vocabulaire/3 Mots/P/party.md#snd-un-party-442e37> "파티")) |
+> | [[porte\|une porte]] [🔊](Media/une-porte-c9f5ae.m4a) | 문 |
+> | [[terrasse\|une terrasse]] [🔊](Media/une-terrasse-e1040c.m4a) | 테라스 |
+> | [[lieu\|un lieu]] [🔊](Media/un-lieu-9b0c47.m4a) | 장소 (복수 [des](<3 Vocabulaire/3 Mots/D/de.md#snd-des-0ecee7> "de · ~에서 (출신), ~의") [lieux](<3 Vocabulaire/3 Mots/L/lieu.md#snd-un-lieu-9b0c47> "un lieu · 장소")) |
+> | [[rôle\|un rôle]] [🔊](Media/un-role-48b228.m4a) | 역할 |
+> | [[jeu\|un jeu]] [🔊](Media/un-jeu-5def41.m4a) | 놀이, 게임 ([jeu](<3 Vocabulaire/3 Mots/J/jeu.md#snd-un-jeu-5def41> "놀이, 게임") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [rôles](<3 Vocabulaire/3 Mots/R/rôle.md#snd-un-role-48b228> "un rôle · 역할") 역할극) |
+> | [[verre\|un verre]] [🔊](Media/un-verre-65298f.m4a) | 잔, 유리컵 |
 
 > [!example]- 인사 · 표현
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[bonjour]] | [🔊 bɔ̃ʒuʁ](Media/bonjour-f02368.m4a) | 안녕하세요 |
-> | [[salut]] | [🔊 saly](Media/salut-3ed7dc.m4a) | 안녕 (반말) |
-> | [[allo]] | [🔊 alo](Media/allo-ce92c2.m4a) | 안녕 · 여보세요 🍁 |
-> | [[enchanté\|enchanté(e)]] | [🔊 ɑ̃ʃɑ̃te](Media/enchante-fd4027.m4a) | 만나서 반가워요 |
-> | [[voici]] | [🔊 vwasi](Media/voici-a08a11.m4a) | 여기 ~이 있어요, 이분이 ~예요 |
-> | [[santé\|Santé !]] | [🔊 sɑ̃te](Media/une-sante-340a8e.m4a) | 건배! (원래 뜻: 건강) |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[bonjour]] [🔊](Media/bonjour-f02368.m4a) | 안녕하세요 |
+> | [[salut]] [🔊](Media/salut-3ed7dc.m4a) | 안녕 (반말) |
+> | [[allo]] [🔊](Media/allo-ce92c2.m4a) | 안녕 · 여보세요 🍁 |
+> | [[enchanté\|enchanté(e)]] [🔊](Media/enchante-fd4027.m4a) | 만나서 반가워요 |
+> | [[voici]] [🔊](Media/voici-a08a11.m4a) | 여기 ~이 있어요, 이분이 ~예요 |
+> | [[santé\|Santé !]] [🔊](Media/une-sante-340a8e.m4a) | 건배! (원래 뜻: 건강) |
 
 > [!example]- 순서 (-ième)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[premier\|premier / première]] | [🔊 pʁəmje](Media/premier-7168f8.m4a) | 첫 번째의 |
-> | [[deuxième]] | [🔊 døzjɛm](Media/deuxieme-0d69c6.m4a) | 두 번째의 |
-> | [[troisième]] | [🔊 tʁwazjɛm](Media/troisieme-659349.m4a) | 세 번째의 |
-> | [[quatrième]] | [🔊 katʁijɛm](Media/quatrieme-4519c5.m4a) | 네 번째의 |
-> | [[dernier\|dernier / dernière]] | [🔊 dɛʁnje](Media/dernier-048c5f.m4a) | 마지막의 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[premier\|premier / première]] [🔊](Media/premier-7168f8.m4a) | 첫 번째의 |
+> | [[deuxième]] [🔊](Media/deuxieme-0d69c6.m4a) | 두 번째의 |
+> | [[troisième]] [🔊](Media/troisieme-659349.m4a) | 세 번째의 |
+> | [[quatrième]] [🔊](Media/quatrieme-4519c5.m4a) | 네 번째의 |
+> | [[dernier\|dernier / dernière]] [🔊](Media/dernier-048c5f.m4a) | 마지막의 |
 
 > [!example]- 동사
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[accueillir]] | [🔊 akœjiʁ](Media/accueillir-43d7a6.m4a) | 맞이하다 |
-> | [[saluer]] | [🔊 salɥe](Media/saluer-da91e7.m4a) | 인사하다 |
-> | [[présenter]] | [🔊 pʁezɑ̃te](Media/presenter-cefbcf.m4a) | 소개하다 |
-> | [[répondre]] | [🔊 ʁepɔ̃dʁ](Media/repondre-e3a81f.m4a) | 대답하다 |
-> | [[se joindre]] | [🔊 sə ʒwɛ̃dʁ](Media/se-joindre-854023.m4a) | 합류하다 |
-> | [[sonner]] | [🔊 sɔne](Media/sonner-1f1efe.m4a) | (초인종을) 누르다, 울리다 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[accueillir]] [🔊](Media/accueillir-43d7a6.m4a) | 맞이하다 |
+> | [[saluer]] [🔊](Media/saluer-da91e7.m4a) | 인사하다 |
+> | [[présenter]] [🔊](Media/presenter-cefbcf.m4a) | 소개하다 |
+> | [[répondre]] [🔊](Media/repondre-e3a81f.m4a) | 대답하다 |
+> | [[se joindre]] [🔊](Media/se-joindre-854023.m4a) | 합류하다 |
+> | [[sonner]] [🔊](Media/sonner-1f1efe.m4a) | (초인종을) 누르다, 울리다 |
 
 > [!example]- 그 밖
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[vers]] | [🔊 vɛʁ](Media/vers-3bae61.m4a) | ~ 쪽으로 |
-> | [[autre]] | [🔊 otʁ](Media/autre-c8f538.m4a) | 다른 |
-> | [[finalement]] | [🔊 finalmɑ̃](Media/finalement-c61bad.m4a) | 마침내, 결국 |
-> | [[tour\|un tour]] | [🔊 œ̃ tuʁ](Media/un-tour-05953c.m4a) | 차례 ([à](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [son](<3 Vocabulaire/3 Mots/S/son.md#snd-son-498d3c> "그의, 그녀의 (남성 명사 앞)") [tour](<3 Vocabulaire/3 Mots/T/tour.md#snd-tour-f0a402> "차례, 순서") 자기 차례에) |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[vers]] [🔊](Media/vers-3bae61.m4a) | ~ 쪽으로 |
+> | [[autre]] [🔊](Media/autre-c8f538.m4a) | 다른 |
+> | [[finalement]] [🔊](Media/finalement-c61bad.m4a) | 마침내, 결국 |
+> | [[tour\|un tour]] [🔊](Media/un-tour-05953c.m4a) | 차례 ([à](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [son](<3 Vocabulaire/3 Mots/S/son.md#snd-son-498d3c> "그의, 그녀의 (남성 명사 앞)") [tour](<3 Vocabulaire/3 Mots/T/tour.md#snd-tour-f0a402> "차례, 순서") 자기 차례에) |
 
 ## 문법
 

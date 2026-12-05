@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 libʁ](Media/libre-acfcbe.m4a)
-
-**libre** · *형용사*
+**libre** [🔊](Media/libre-acfcbe.m4a) · *형용사*
 
 ## 뜻
 1. 자유로운 (union libre 사실혼)

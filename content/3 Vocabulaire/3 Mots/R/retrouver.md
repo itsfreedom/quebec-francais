@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʁətʁuve](Media/retrouver-72647f.m4a)
-
-**retrouver** · *동사*
+**retrouver** [🔊](Media/retrouver-72647f.m4a) · *동사*
 
 ## 뜻
 1. 다시 찾다, 찾아내다

@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["une garderie"]
 ---
-une garderie [🔊 yn ɡaʁdəʁi](Media/une-garderie-3efcea.m4a) · les garderies [🔊 le ɡaʁdəʁi](Media/les-garderies-6cac2a.m4a)
+une garderie [🔊](Media/une-garderie-3efcea.m4a) · les garderies [🔊](Media/les-garderies-6cac2a.m4a)
 
 **une garderie** · *명사 · 여성*
 

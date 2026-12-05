@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 uvɛʁ](Media/ouvert-03de54.m4a)
-
-**ouvert** · *형용사 · 남성* · 여성형 **ouverte**
+**ouvert** [🔊](Media/ouvert-03de54.m4a) · *형용사 · 남성* · 여성형 **ouverte**
 
 ## 뜻
 1. 열린, 문을 연

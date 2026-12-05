@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 pəti](Media/petit-e3ab6d.m4a)
-
-**petit** · *형용사 · 남성* · 여성형 **petite**
+**petit** [🔊](Media/petit-e3ab6d.m4a) · *형용사 · 남성* · 여성형 **petite**
 
 ## 뜻
 1. 작은
@@ -40,7 +38,7 @@ aliases: []
 - **J'ai un petit chien.** — 나는 작은 개가 있어요.
 
 ## 발음 · 쓰임
-끝 t는 읽지 않아요. 여성형 petite [pətit]은 t를 읽어요 ([[02 Lettres muettes|Lettres muettes]])
+끝 t는 읽지 않아요. 여성형 petite은 t를 읽어요 ([[02 Lettres muettes|Lettres muettes]])
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

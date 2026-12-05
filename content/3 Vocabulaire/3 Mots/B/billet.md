@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["le billet"]
 ---
-un billet [🔊 œ̃ bijɛ](Media/un-billet-da4507.m4a) · les billets [🔊 le bijɛ](Media/les-billets-926c5e.m4a)
+un billet [🔊](Media/un-billet-da4507.m4a) · les billets [🔊](Media/les-billets-926c5e.m4a)
 
 **le billet** · *명사 · 남성*
 

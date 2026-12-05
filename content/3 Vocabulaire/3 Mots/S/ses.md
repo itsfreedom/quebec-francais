@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 se](Media/ses-f2b32b.m4a)
-
-**ses** · *한정사*
+**ses** [🔊](Media/ses-f2b32b.m4a) · *한정사*
 
 ## 뜻
 1. 그의, 그녀의 (복수 명사 앞)

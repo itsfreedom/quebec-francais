@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["emotion", "une émotion"]
 ---
-une émotion [🔊 ynemosjɔ̃](Media/une-emotion-f5e2ae.m4a) · les émotions [🔊 lez‿emosjɔ̃](Media/les-emotions-4390d3.m4a)
+une émotion [🔊](Media/une-emotion-f5e2ae.m4a) · les émotions [🔊](Media/les-emotions-4390d3.m4a)
 
 **une émotion** · *명사 · 여성*
 

@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kaʁɑ̃t](Media/quarante-3b3131.m4a)
-
-**quarante** · *숫자*
+**quarante** [🔊](Media/quarante-3b3131.m4a) · *숫자*
 
 ## 뜻
 1. 40

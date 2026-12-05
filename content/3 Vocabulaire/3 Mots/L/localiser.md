@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 lɔkalize](Media/localiser-8cc5da.m4a)
-
-**localiser** · *동사*
+**localiser** [🔊](Media/localiser-8cc5da.m4a) · *동사*
 
 ## 뜻
 1. 위치를 찾다, 위치를 말하다

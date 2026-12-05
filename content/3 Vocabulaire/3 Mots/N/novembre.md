@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 nɔvɑ̃bʁ](Media/novembre-732cad.m4a)
-
-**novembre** · *명사 · 남성*
+**novembre** [🔊](Media/novembre-732cad.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 11월

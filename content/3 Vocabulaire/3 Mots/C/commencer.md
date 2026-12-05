@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kɔmɑ̃se](Media/commencer-a5895a.m4a)
-
-**commencer** · *동사*
+**commencer** [🔊](Media/commencer-a5895a.m4a) · *동사*
 
 ## 뜻
 1. 시작하다

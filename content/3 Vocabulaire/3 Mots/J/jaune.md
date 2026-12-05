@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʒon](Media/jaune-892b2d.m4a)
-
-**jaune** · *형용사 · 남녀 공통*
+**jaune** [🔊](Media/jaune-892b2d.m4a) · *형용사 · 남녀 공통*
 
 ## 뜻
 1. 노란

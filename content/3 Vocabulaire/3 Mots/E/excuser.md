@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɛkskyze](Media/excuser-123c89.m4a)
-
-**excuser** · *동사*
+**excuser** [🔊](Media/excuser-123c89.m4a) · *동사*
 
 ## 뜻
 1. 용서하다 (Excusez-moi: 실례합니다)

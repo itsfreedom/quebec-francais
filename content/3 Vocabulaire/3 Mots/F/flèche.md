@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["fleche", "la flèche"]
 ---
-une flèche [🔊 yn flɛʃ](Media/une-fleche-d866e0.m4a) · les flèches [🔊 le flɛʃ](Media/les-fleches-b951b9.m4a)
+une flèche [🔊](Media/une-fleche-d866e0.m4a) · les flèches [🔊](Media/les-fleches-b951b9.m4a)
 
 **la flèche** · *명사 · 여성*
 
@@ -40,7 +40,7 @@ une flèche [🔊 yn flɛʃ](Media/une-fleche-d866e0.m4a) · les flèches [🔊 
 - **Suivez la flèche.** — 화살표를 따라가세요.
 
 ## 발음 · 쓰임
-è = [ɛ] ([[02 Accents|Accents]]), ch = [ʃ]
+è ([[02 Accents|Accents]]), ch
 
 ---
 📂 주제: [[18 Consignes|Consignes]] · 🔤 [[3 Vocabulaire/3 Mots/index#F|사전 F]]

@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["egypte", "l'Égypte"]
 ---
-[🔊 leʒipt](Media/l-egypte-74a825.m4a)
-
-**l'Égypte** · *명사 · 여성*
+**l'Égypte** [🔊](Media/l-egypte-74a825.m4a) · *명사 · 여성*
 
 ## 뜻
 1. 이집트

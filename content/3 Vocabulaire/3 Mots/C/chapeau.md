@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["un chapeau"]
 ---
-un chapeau [🔊 œ̃ ʃapo](Media/un-chapeau-5f07dc.m4a) · les chapeaux [🔊 le ʃapo](Media/les-chapeaux-7755be.m4a)
+un chapeau [🔊](Media/un-chapeau-5f07dc.m4a) · les chapeaux [🔊](Media/les-chapeaux-7755be.m4a)
 
 **un chapeau** · *명사 · 남성*
 

@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["une image"]
 ---
-une image [🔊 ynimaʒ](Media/une-image-a2b705.m4a) · les images [🔊 lez‿imaʒ](Media/les-images-2804ba.m4a)
+une image [🔊](Media/une-image-a2b705.m4a) · les images [🔊](Media/les-images-2804ba.m4a)
 
 **une image** · *명사 · 여성*
 

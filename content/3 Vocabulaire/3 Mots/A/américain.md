@@ -33,9 +33,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["americain"]
 ---
-[🔊 ameʁikɛ̃](Media/americain-7540fa.m4a)
-
-**américain** · *형용사 · 남성* · 여성형 **américaine**
+**américain** [🔊](Media/americain-7540fa.m4a) · *형용사 · 남성* · 여성형 **américaine**
 
 ## 뜻
 1. 미국 사람
@@ -44,9 +42,9 @@ aliases: ["americain"]
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| américaine | [🔊 ameʁikɛn](Media/americaine-c107cb.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| américaine [🔊](Media/americaine-c107cb.m4a) | 여성형 |
 
 ## 예문
 - **Elle est américaine.** — 그녀는 미국 사람이에요.

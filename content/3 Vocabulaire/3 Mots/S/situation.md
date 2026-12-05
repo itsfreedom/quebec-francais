@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["une situation"]
 ---
-une situation [🔊 yn sitɥasjɔ̃](Media/une-situation-68337d.m4a) · les situations [🔊 le sitɥasjɔ̃](Media/les-situations-99c927.m4a)
+une situation [🔊](Media/une-situation-68337d.m4a) · les situations [🔊](Media/les-situations-99c927.m4a)
 
 **une situation** · *명사 · 여성*
 

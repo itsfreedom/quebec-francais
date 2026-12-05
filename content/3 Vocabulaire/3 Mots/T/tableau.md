@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["un tableau"]
 ---
-un tableau [🔊 œ̃ tablo](Media/un-tableau-031f83.m4a) · les tableaux [🔊 le tablo](Media/les-tableaux-6d2ffc.m4a)
+un tableau [🔊](Media/un-tableau-031f83.m4a) · les tableaux [🔊](Media/les-tableaux-6d2ffc.m4a)
 
 **un tableau** · *명사 · 남성*
 

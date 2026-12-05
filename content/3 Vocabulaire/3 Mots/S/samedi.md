@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le samedi"]
 ---
-[🔊 lə samdi](Media/le-samedi-d88e59.m4a)
-
-**le samedi** · *명사 · 남성*
+**le samedi** [🔊](Media/le-samedi-d88e59.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 토요일

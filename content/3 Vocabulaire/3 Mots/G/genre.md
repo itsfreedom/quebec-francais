@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le genre"]
 ---
-un genre [🔊 œ̃ ʒɑ̃ʁ](Media/un-genre-f6de35.m4a) · les genres [🔊 le ʒɑ̃ʁ](Media/les-genres-59b2cd.m4a)
+un genre [🔊](Media/un-genre-f6de35.m4a) · les genres [🔊](Media/les-genres-59b2cd.m4a)
 
 **le genre** · *명사 · 남성*
 

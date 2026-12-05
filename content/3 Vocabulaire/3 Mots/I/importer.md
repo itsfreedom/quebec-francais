@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɛ̃pɔʁte](Media/importer-1bc49d.m4a)
-
-**importer** · *동사*
+**importer** [🔊](Media/importer-1bc49d.m4a) · *동사*
 
 ## 뜻
 1. 중요하다 (peu importe ~ 상관없이)

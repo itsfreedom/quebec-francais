@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["derriere"]
 ---
-[🔊 dɛʁjɛʁ](Media/derriere-58baef.m4a)
-
-**derrière** · *전치사*
+**derrière** [🔊](Media/derriere-58baef.m4a) · *전치사*
 
 ## 뜻
 1. ~ 뒤에

@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɡʁafik](Media/graphique-355600.m4a)
-
-**graphique** · *형용사*
+**graphique** [🔊](Media/graphique-355600.m4a) · *형용사*
 
 ## 뜻
 1. 글자의, 표기의

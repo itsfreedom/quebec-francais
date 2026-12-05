@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["arrivee", "une arrivée"]
 ---
-une arrivée [🔊 ynaʁive](Media/une-arrivee-8160b1.m4a) · les arrivées [🔊 lez‿aʁive](Media/les-arrivees-093649.m4a)
+une arrivée [🔊](Media/une-arrivee-8160b1.m4a) · les arrivées [🔊](Media/les-arrivees-093649.m4a)
 
 **une arrivée** · *명사 · 여성*
 

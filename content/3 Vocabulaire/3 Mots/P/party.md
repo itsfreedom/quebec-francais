@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le party"]
 ---
-un party [🔊 œ̃ paʁti](Media/un-party-442e37.m4a) · les partys [🔊 le paʁti](Media/les-partys-6499e5.m4a)
+un party [🔊](Media/un-party-442e37.m4a) · les partys [🔊](Media/les-partys-6499e5.m4a)
 
 **le party** · *명사 · 남성*
 

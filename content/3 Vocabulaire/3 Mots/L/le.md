@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 lə](Media/le-d91805.m4a)
-
-**le** · *관사* · 여성형 **la**
+**le** [🔊](Media/le-d91805.m4a) · *관사* · 여성형 **la**
 
 ## 뜻
 1. 그 (남성 정관사)

@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 sə](Media/se-efad7a.m4a)
-
-**se** · *대명사*
+**se** [🔊](Media/se-efad7a.m4a) · *대명사*
 
 ## 뜻
 1. 자기를, 자기에게 (모음 앞 s')

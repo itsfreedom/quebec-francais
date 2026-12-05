@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["le bonbon"]
 ---
-un bonbon [🔊 œ̃ bɔ̃bɔ̃](Media/un-bonbon-3201bf.m4a) · les bonbons [🔊 le bɔ̃bɔ̃](Media/les-bonbons-89b642.m4a)
+un bonbon [🔊](Media/un-bonbon-3201bf.m4a) · les bonbons [🔊](Media/les-bonbons-89b642.m4a)
 
 **le bonbon** · *명사 · 남성*
 

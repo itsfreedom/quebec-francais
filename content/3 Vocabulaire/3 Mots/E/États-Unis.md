@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["etats-unis", "les États-Unis"]
 ---
-[🔊 lez‿etazyni](Media/les-etats-unis-d507fe.m4a)
-
-**les États-Unis** · *명사 · 남성*
+**les États-Unis** [🔊](Media/les-etats-unis-d507fe.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 미국

@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["sante", "la santé"]
 ---
-une santé [🔊 yn sɑ̃te](Media/une-sante-340a8e.m4a) · les santés [🔊 le sɑ̃te](Media/les-santes-421a84.m4a)
+une santé [🔊](Media/une-sante-340a8e.m4a) · les santés [🔊](Media/les-santes-421a84.m4a)
 
 **la santé** · *명사 · 여성*
 

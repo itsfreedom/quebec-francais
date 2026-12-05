@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["le concours"]
 ---
-un concours [🔊 œ̃ kɔ̃kuʁ](Media/un-concours-905fe7.m4a) · les concours [🔊 le kɔ̃kuʁ](Media/les-concours-d4bb4f.m4a)
+un concours [🔊](Media/un-concours-905fe7.m4a) · les concours [🔊](Media/les-concours-d4bb4f.m4a)
 
 **le concours** · *명사 · 남성*
 

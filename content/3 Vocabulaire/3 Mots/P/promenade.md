@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la promenade"]
 ---
-une promenade [🔊 yn pʁɔmnad](Media/une-promenade-699377.m4a) · les promenades [🔊 le pʁɔmnad](Media/les-promenades-8a8959.m4a)
+une promenade [🔊](Media/une-promenade-699377.m4a) · les promenades [🔊](Media/les-promenades-8a8959.m4a)
 
 **la promenade** · *명사 · 여성*
 

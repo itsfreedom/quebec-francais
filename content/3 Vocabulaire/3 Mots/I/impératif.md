@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["imperatif", "un impératif"]
 ---
-un impératif [🔊 œ̃n‿ɛ̃peʁatif](Media/un-imperatif-9ee427.m4a) · les impératifs [🔊 lez‿ɛ̃peʁatif](Media/les-imperatifs-17e727.m4a)
+un impératif [🔊](Media/un-imperatif-9ee427.m4a) · les impératifs [🔊](Media/les-imperatifs-17e727.m4a)
 
 **un impératif** · *명사 · 남성*
 

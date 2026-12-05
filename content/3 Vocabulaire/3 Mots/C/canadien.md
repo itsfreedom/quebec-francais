@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kanadjɛ̃](Media/canadien-0e2c27.m4a)
-
-**canadien** · *형용사 · 남성* · 여성형 **canadienne**
+**canadien** [🔊](Media/canadien-0e2c27.m4a) · *형용사 · 남성* · 여성형 **canadienne**
 
 ## 뜻
 1. 캐나다 사람
@@ -43,9 +41,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| canadienne | [🔊 kanadjɛn](Media/canadienne-60d8c8.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| canadienne [🔊](Media/canadienne-60d8c8.m4a) | 여성형 |
 
 ## 예문
 - **Elle est canadienne.** — 그녀는 캐나다 사람이에요.

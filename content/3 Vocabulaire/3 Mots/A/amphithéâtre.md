@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["amphitheatre", "un amphithéâtre"]
 ---
-un amphithéâtre [🔊 œ̃n‿ɑ̃fiteɑtʁ](Media/un-amphitheatre-c9b96c.m4a) · les amphithéâtres [🔊 lez‿ɑ̃fiteɑtʁ](Media/les-amphitheatres-b3e5b5.m4a)
+un amphithéâtre [🔊](Media/un-amphitheatre-c9b96c.m4a) · les amphithéâtres [🔊](Media/les-amphitheatres-b3e5b5.m4a)
 
 **un amphithéâtre** · *명사 · 남성*
 

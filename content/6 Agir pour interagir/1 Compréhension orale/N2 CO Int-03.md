@@ -61,74 +61,74 @@ tags: [agir]
 **📚 단어 (42)**
 
 > [!example]- 인사 (4)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[bonjour]] | [🔊 bɔ̃ʒuʁ](Media/bonjour-f02368.m4a) | 안녕하세요 (낮 인사) |
-> | [[tout le monde]] | [🔊 tu lə mɔ̃d](Media/tout-le-monde-74288c.m4a) | 모두, 모든 사람 |
-> | [[autre]] | [🔊 otʁ](Media/autre-c8f538.m4a) | 다른 |
-> | [[madame]] | [🔊 madam](Media/madame-43ee1d.m4a) | ~씨, 부인 (여성 존칭) · *madam* |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[bonjour]] [🔊](Media/bonjour-f02368.m4a) | 안녕하세요 (낮 인사) |
+> | [[tout le monde]] [🔊](Media/tout-le-monde-74288c.m4a) | 모두, 모든 사람 |
+> | [[autre]] [🔊](Media/autre-c8f538.m4a) | 다른 |
+> | [[madame]] [🔊](Media/madame-43ee1d.m4a) | ~씨, 부인 (여성 존칭) · *madam* |
 
 > [!example]- 요일 (2)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[lundi\|le lundi]] | [🔊 lə lœ̃di](Media/le-lundi-7499e0.m4a) | 월요일 |
-> | [[vendredi\|le vendredi]] | [🔊 lə vɑ̃dʁədi](Media/le-vendredi-a8ed86.m4a) | 금요일 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[lundi\|le lundi]] [🔊](Media/le-lundi-7499e0.m4a) | 월요일 |
+> | [[vendredi\|le vendredi]] [🔊](Media/le-vendredi-a8ed86.m4a) | 금요일 |
 
 > [!example]- 직업 (2)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[médecin\|un médecin]] | [🔊 œ̃ mɛdsɛ̃](Media/un-medecin-15034d.m4a) | 의사 |
-> | [[spécialiste\|un/une spécialiste]] | [🔊 œ̃ spesjalist](Media/un-specialiste-9a99e8.m4a) | 전문의, 전문가 · *specialist* |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[médecin\|un médecin]] [🔊](Media/un-medecin-15034d.m4a) | 의사 |
+> | [[spécialiste\|un/une spécialiste]] [🔊](Media/un-specialiste-9a99e8.m4a) | 전문의, 전문가 · *specialist* |
 
 > [!example]- 명사 (17)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[matin\|le matin]] | [🔊 lə matɛ̃](Media/le-matin-0c59cb.m4a) | 아침 |
-> | [[fonctionnement\|le fonctionnement]] | [🔊 lə fɔ̃ksjɔnmɑ̃](Media/le-fonctionnement-086fa3.m4a) | 운영 방식, 돌아가는 방식 |
-> | [[classe\|une classe]] | [🔊 yn klas](Media/une-classe-89da80.m4a) | 반, 교실, 수업 · *class* |
-> | [[cours\|un cours]] | [🔊 œ̃ kuʁ](Media/un-cours-031b13.m4a) | 수업, 강의 |
-> | [[heure\|une heure]] | [🔊 ynœʁ](Media/une-heure-865805.m4a) | 시간, ~시 |
-> | [[midi\|le midi]] | [🔊 lə midi](Media/le-midi-5b882a.m4a) | 정오, 낮 12시 |
-> | [[pause\|une pause]] | [🔊 yn poz](Media/une-pause-82cb23.m4a) | 쉬는 시간 |
-> | [[après-midi\|un après-midi]] | [🔊 œ̃n‿apʁɛmidi](Media/un-apres-midi-d031bb.m4a) | 오후 |
-> | [[chose\|une chose]] | [🔊 yn ʃoz](Media/une-chose-a426ae.m4a) | 것, 일 |
-> | [[cellulaire\|un cellulaire]] | [🔊 œ̃ selylɛʁ](Media/un-cellulaire-cbbe76.m4a) | 휴대전화 |
-> | [[question\|une question]] | [🔊 yn kɛstjɔ̃](Media/une-question-672704.m4a) | 질문 · *question* |
-> | [[respect\|le respect]] | [🔊 lə ʁɛspɛ](Media/le-respect-b81f64.m4a) | 존중, 예의 · *respect* |
-> | [[étudiant\|un(e) étudiant(e)]] | [🔊 œ̃n‿etydjɑ̃](Media/un-etudiant-7f9c81.m4a) | 학생 (대학생) · *student* |
-> | [[point\|un point]] | [🔊 œ̃ pwɛ̃](Media/un-point-d18fde.m4a) | 점, 요점 |
-> | [[secrétariat\|le secrétariat]] | [🔊 lə səkʁetaʁja](Media/le-secretariat-186062.m4a) | 사무실 (학교 · 기관), 교무실 · *secretariat* |
-> | [[absence\|une absence]] | [🔊 ynapsɑ̃s](Media/une-absence-8b0332.m4a) | 결석, 자리에 없음 · *absence* |
-> | [[billet\|un billet]] | [🔊 œ̃ bijɛ](Media/un-billet-da4507.m4a) | 표, 쪽지 (un billet du médecin: 진단서) |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[matin\|le matin]] [🔊](Media/le-matin-0c59cb.m4a) | 아침 |
+> | [[fonctionnement\|le fonctionnement]] [🔊](Media/le-fonctionnement-086fa3.m4a) | 운영 방식, 돌아가는 방식 |
+> | [[classe\|une classe]] [🔊](Media/une-classe-89da80.m4a) | 반, 교실, 수업 · *class* |
+> | [[cours\|un cours]] [🔊](Media/un-cours-031b13.m4a) | 수업, 강의 |
+> | [[heure\|une heure]] [🔊](Media/une-heure-865805.m4a) | 시간, ~시 |
+> | [[midi\|le midi]] [🔊](Media/le-midi-5b882a.m4a) | 정오, 낮 12시 |
+> | [[pause\|une pause]] [🔊](Media/une-pause-82cb23.m4a) | 쉬는 시간 |
+> | [[après-midi\|un après-midi]] [🔊](Media/un-apres-midi-d031bb.m4a) | 오후 |
+> | [[chose\|une chose]] [🔊](Media/une-chose-a426ae.m4a) | 것, 일 |
+> | [[cellulaire\|un cellulaire]] [🔊](Media/un-cellulaire-cbbe76.m4a) | 휴대전화 |
+> | [[question\|une question]] [🔊](Media/une-question-672704.m4a) | 질문 · *question* |
+> | [[respect\|le respect]] [🔊](Media/le-respect-b81f64.m4a) | 존중, 예의 · *respect* |
+> | [[étudiant\|un(e) étudiant(e)]] [🔊](Media/un-etudiant-7f9c81.m4a) | 학생 (대학생) · *student* |
+> | [[point\|un point]] [🔊](Media/un-point-d18fde.m4a) | 점, 요점 |
+> | [[secrétariat\|le secrétariat]] [🔊](Media/le-secretariat-186062.m4a) | 사무실 (학교 · 기관), 교무실 · *secretariat* |
+> | [[absence\|une absence]] [🔊](Media/une-absence-8b0332.m4a) | 결석, 자리에 없음 · *absence* |
+> | [[billet\|un billet]] [🔊](Media/un-billet-da4507.m4a) | 표, 쪽지 (un billet du médecin: 진단서) |
 
 > [!example]- 동사 (10)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[aller]] | [🔊 ale](Media/aller-299d26.m4a) | 가다 |
-> | [[parler]] | [🔊 paʁle](Media/parler-4cecc2.m4a) | 말하다 |
-> | [[savoir]] | [🔊 savwaʁ](Media/savoir-68cdd2.m4a) | 알다 |
-> | [[arriver]] | [🔊 aʁive](Media/arriver-024b88.m4a) | 도착하다, 오다 · *arrive* |
-> | [[devoir]] | [🔊 dəvwaʁ](Media/devoir-4d4bcb.m4a) | ~해야 한다 |
-> | [[fermer]] | [🔊 fɛʁme](Media/fermer-e3aeff.m4a) | 닫다, (휴대폰을) 끄다 |
-> | [[s'absenter]] | [🔊 sapsɑ̃te](Media/s-absenter-b502c6.m4a) | 자리를 비우다, 결석하다 |
-> | [[téléphoner]] | [🔊 telefɔne](Media/telephoner-079b87.m4a) | 전화하다 |
-> | [[prévenir]] | [🔊 pʁevniʁ](Media/prevenir-494708.m4a) | 미리 알리다 |
-> | [[apporter]] | [🔊 apɔʁte](Media/apporter-6d7e90.m4a) | 가져오다 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[aller]] [🔊](Media/aller-299d26.m4a) | 가다 |
+> | [[parler]] [🔊](Media/parler-4cecc2.m4a) | 말하다 |
+> | [[savoir]] [🔊](Media/savoir-68cdd2.m4a) | 알다 |
+> | [[arriver]] [🔊](Media/arriver-024b88.m4a) | 도착하다, 오다 · *arrive* |
+> | [[devoir]] [🔊](Media/devoir-4d4bcb.m4a) | ~해야 한다 |
+> | [[fermer]] [🔊](Media/fermer-e3aeff.m4a) | 닫다, (휴대폰을) 끄다 |
+> | [[s'absenter]] [🔊](Media/s-absenter-b502c6.m4a) | 자리를 비우다, 결석하다 |
+> | [[téléphoner]] [🔊](Media/telephoner-079b87.m4a) | 전화하다 |
+> | [[prévenir]] [🔊](Media/prevenir-494708.m4a) | 미리 알리다 |
+> | [[apporter]] [🔊](Media/apporter-6d7e90.m4a) | 가져오다 |
 
 > [!example]- 형용사 (2)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[important\|important(e)]] | [🔊 ɛ̃pɔʁtɑ̃](Media/important-48818f.m4a) | 중요한 · *important* |
-> | [[obligatoire]] | [🔊 ɔbliɡatwaʁ](Media/obligatoire-1c3413.m4a) | 꼭 해야 하는, 의무인 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[important\|important(e)]] [🔊](Media/important-48818f.m4a) | 중요한 · *important* |
+> | [[obligatoire]] [🔊](Media/obligatoire-1c3413.m4a) | 꼭 해야 하는, 의무인 |
 
 > [!example]- 그 밖 (부사 · 대명사 · 전치사 …) (5)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[quelque chose]] | [🔊 kɛlkə ʃoz](Media/quelque-chose-3b7b80.m4a) | 무언가, 어떤 것 |
-> | [[déjà]] | [🔊 deʒa](Media/deja-eb49cf.m4a) | 이미, 벌써 (… déjà? 뭐였더라?) |
-> | [[alors]] | [🔊 alɔʁ](Media/alors-8af32f.m4a) | 그럼, 자 |
-> | [[si]] | [🔊 si](Media/si-ac5585.m4a) | 만약 ~면 |
-> | [[aussi]] | [🔊 osi](Media/aussi-baadce.m4a) | ~도, 또한 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[quelque chose]] [🔊](Media/quelque-chose-3b7b80.m4a) | 무언가, 어떤 것 |
+> | [[déjà]] [🔊](Media/deja-eb49cf.m4a) | 이미, 벌써 (… déjà? 뭐였더라?) |
+> | [[alors]] [🔊](Media/alors-8af32f.m4a) | 그럼, 자 |
+> | [[si]] [🔊](Media/si-ac5585.m4a) | 만약 ~면 |
+> | [[aussi]] [🔊](Media/aussi-baadce.m4a) | ~도, 또한 |
 
 ## 복습
 1. "수업 중에 먹는 것은 금지예요"를 프랑스어로?

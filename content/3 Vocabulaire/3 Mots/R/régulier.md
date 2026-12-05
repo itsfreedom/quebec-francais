@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["regulier"]
 ---
-[🔊 ʁeɡylje](Media/regulier-8f9905.m4a)
-
-**régulier** · *형용사 · 남성* · 여성형 **régulière**
+**régulier** [🔊](Media/regulier-8f9905.m4a) · *형용사 · 남성* · 여성형 **régulière**
 
 ## 뜻
 1. 규칙적인

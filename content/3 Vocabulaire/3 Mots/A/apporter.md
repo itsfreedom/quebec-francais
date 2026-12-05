@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 apɔʁte](Media/apporter-6d7e90.m4a)
-
-**apporter** · *동사*
+**apporter** [🔊](Media/apporter-6d7e90.m4a) · *동사*
 
 ## 뜻
 1. 가져오다

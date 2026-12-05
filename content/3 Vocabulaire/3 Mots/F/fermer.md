@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 fɛʁme](Media/fermer-e3aeff.m4a)
-
-**fermer** · *동사*
+**fermer** [🔊](Media/fermer-e3aeff.m4a) · *동사*
 
 ## 뜻
 1. 닫다, (휴대폰을) 끄다

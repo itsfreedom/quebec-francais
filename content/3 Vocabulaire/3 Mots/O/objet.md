@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["un objet"]
 ---
-un objet [🔊 œ̃n‿ɔbʒɛ](Media/un-objet-8bc6b8.m4a) · les objets [🔊 lez‿ɔbʒɛ](Media/les-objets-af129e.m4a)
+un objet [🔊](Media/un-objet-8bc6b8.m4a) · les objets [🔊](Media/les-objets-af129e.m4a)
 
 **un objet** · *명사 · 남성*
 

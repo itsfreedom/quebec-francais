@@ -29,9 +29,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 il](Media/il-4605f6.m4a)
-
-**il** · *대명사*
+**il** [🔊](Media/il-4605f6.m4a) · *대명사*
 
 ## 뜻
 1. 그는

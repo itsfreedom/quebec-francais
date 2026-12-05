@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["ontario", "l'Ontario"]
 ---
-[🔊 lɔ̃taʁjo](Media/l-ontario-23ffcc.m4a)
-
-**l'Ontario** · *명사 · 남성*
+**l'Ontario** [🔊](Media/l-ontario-23ffcc.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 온타리오 (주)

@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kɔmynotɛʁ](Media/communautaire-62ae8a.m4a)
-
-**communautaire** · *형용사 · 남녀 공통*
+**communautaire** [🔊](Media/communautaire-62ae8a.m4a) · *형용사 · 남녀 공통*
 
 ## 뜻
 1. 지역 사회의 (centre communautaire 주민 센터)

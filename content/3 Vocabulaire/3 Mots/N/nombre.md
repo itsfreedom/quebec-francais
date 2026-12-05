@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le nombre"]
 ---
-un nombre [🔊 œ̃ nɔ̃bʁ](Media/un-nombre-cb0865.m4a) · les nombres [🔊 le nɔ̃bʁ](Media/les-nombres-d1356c.m4a)
+un nombre [🔊](Media/un-nombre-cb0865.m4a) · les nombres [🔊](Media/les-nombres-d1356c.m4a)
 
 **le nombre** · *명사 · 남성*
 

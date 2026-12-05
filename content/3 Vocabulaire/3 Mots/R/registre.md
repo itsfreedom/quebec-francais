@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["un registre"]
 ---
-un registre [🔊 œ̃ ʁəʒistʁ](Media/un-registre-78a3b4.m4a) · les registres [🔊 le ʁəʒistʁ](Media/les-registres-48de8e.m4a)
+un registre [🔊](Media/un-registre-78a3b4.m4a) · les registres [🔊](Media/les-registres-48de8e.m4a)
 
 **un registre** · *명사 · 남성*
 

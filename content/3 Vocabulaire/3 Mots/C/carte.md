@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["une carte"]
 ---
-une carte [🔊 yn kaʁt](Media/une-carte-17d0ea.m4a) · les cartes [🔊 le kaʁt](Media/les-cartes-cb8abf.m4a)
+une carte [🔊](Media/une-carte-17d0ea.m4a) · les cartes [🔊](Media/les-cartes-cb8abf.m4a)
 
 **une carte** · *명사 · 여성*
 

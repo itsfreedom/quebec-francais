@@ -31,7 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le caissier"]
 ---
-un caissier [🔊 œ̃ kesje](Media/un-caissier-73dbf8.m4a) · les caissiers [🔊 le kesje](Media/les-caissiers-a4a0ef.m4a)
+un caissier [🔊](Media/un-caissier-73dbf8.m4a) · les caissiers [🔊](Media/les-caissiers-a4a0ef.m4a)
 
 **le caissier** · *명사 · 남성* · 여성형 **caissière**
 
@@ -42,15 +42,15 @@ un caissier [🔊 œ̃ kesje](Media/un-caissier-73dbf8.m4a) · les caissiers [�
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| caissière | [🔊 kesjɛʁ](Media/caissiere-50ed9f.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| caissière [🔊](Media/caissiere-50ed9f.m4a) | 여성형 |
 
 ## 예문
 - **Elle est caissière au supermarché.** — 그녀는 슈퍼마켓 계산원이에요.
 
 ## 발음 · 쓰임
-남성 → 여성: -er → **-ère** [e] → [ɛʁ]
+남성 → 여성: -er → **-ère**
 
 ---
 📂 주제: [[19 Professions|Professions]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

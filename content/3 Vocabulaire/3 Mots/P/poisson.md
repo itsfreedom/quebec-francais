@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["le poisson"]
 ---
-un poisson [🔊 œ̃ pwasɔ̃](Media/un-poisson-9bfa5c.m4a) · les poissons [🔊 le pwasɔ̃](Media/les-poissons-91f151.m4a)
+un poisson [🔊](Media/un-poisson-9bfa5c.m4a) · les poissons [🔊](Media/les-poissons-91f151.m4a)
 
 **le poisson** · *명사 · 남성*
 
@@ -40,7 +40,7 @@ un poisson [🔊 œ̃ pwasɔ̃](Media/un-poisson-9bfa5c.m4a) · les poissons [�
 - **J'aime le poisson.** — 나는 생선을 좋아해요.
 
 ## 발음 · 쓰임
-ss = [s] · 모음 사이 s 하나는 [z] (poison [pwazɔ̃] 독)
+ss · 모음 사이 s 하나는 (poison 독)
 
 ---
 📂 주제: [[16 Nourriture|Nourriture]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

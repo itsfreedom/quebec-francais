@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["l'air"]
 ---
-l'air [🔊 lɛʁ](Media/l-air-f91ea7.m4a) · un air [🔊 œ̃n‿ɛʁ](Media/un-air-34db93.m4a) · les airs [🔊 lez‿ɛʁ](Media/les-airs-fd485d.m4a)
+l'air [🔊](Media/l-air-f91ea7.m4a) · un air [🔊](Media/un-air-34db93.m4a) · les airs [🔊](Media/les-airs-fd485d.m4a)
 
 **l'air** · *명사 · 남성*
 

@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["region", "la région"]
 ---
-une région [🔊 yn ʁeʒjɔ̃](Media/une-region-8084ab.m4a) · les régions [🔊 le ʁeʒjɔ̃](Media/les-regions-e7eb24.m4a)
+une région [🔊](Media/une-region-8084ab.m4a) · les régions [🔊](Media/les-regions-e7eb24.m4a)
 
 **la région** · *명사 · 여성*
 

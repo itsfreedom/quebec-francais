@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["le midi"]
 ---
-[🔊 lə midi](Media/le-midi-5b882a.m4a)
-
-**le midi** · *명사 · 남성*
+**le midi** [🔊](Media/le-midi-5b882a.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 정오, 낮 12시

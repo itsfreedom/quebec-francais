@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʒɑ̃ti](Media/gentil-c4b250.m4a)
-
-**gentil** · *형용사 · 남성* · 여성형 **gentille**
+**gentil** [🔊](Media/gentil-c4b250.m4a) · *형용사 · 남성* · 여성형 **gentille**
 
 ## 뜻
 1. 친절한, 착한

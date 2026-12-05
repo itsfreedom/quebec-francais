@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["australie", "l'Australie"]
 ---
-[🔊 lostʁali](Media/l-australie-dbe61b.m4a)
-
-**l'Australie** · *명사 · 여성*
+**l'Australie** [🔊](Media/l-australie-dbe61b.m4a) · *명사 · 여성*
 
 ## 뜻
 1. 호주

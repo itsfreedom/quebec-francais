@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["maroc", "le Maroc"]
 ---
-[🔊 lə maʁɔk](Media/le-maroc-7f9802.m4a)
-
-**le Maroc** · *명사 · 남성*
+**le Maroc** [🔊](Media/le-maroc-7f9802.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 모로코

@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 nɔme](Media/nommer-45420e.m4a)
-
-**nommer** · *동사*
+**nommer** [🔊](Media/nommer-45420e.m4a) · *동사*
 
 ## 뜻
 1. 이름을 대다, 부르다

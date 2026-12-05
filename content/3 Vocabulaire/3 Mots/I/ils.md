@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 il](Media/ils-f86d49.m4a)
-
-**ils** · *대명사*
+**ils** [🔊](Media/ils-f86d49.m4a) · *대명사*
 
 ## 뜻
 1. 그들은

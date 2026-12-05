@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["un synonyme"]
 ---
-un synonyme [🔊 œ̃ sinɔnim](Media/un-synonyme-318c3f.m4a) · les synonymes [🔊 le sinɔnim](Media/les-synonymes-04d08d.m4a)
+un synonyme [🔊](Media/un-synonyme-318c3f.m4a) · les synonymes [🔊](Media/les-synonymes-04d08d.m4a)
 
 **un synonyme** · *명사 · 남성*
 

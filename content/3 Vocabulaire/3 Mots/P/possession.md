@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la possession"]
 ---
-une possession [🔊 yn pɔsesjɔ̃](Media/une-possession-2b5656.m4a) · les possessions [🔊 le pɔsesjɔ̃](Media/les-possessions-f5a20e.m4a)
+une possession [🔊](Media/une-possession-2b5656.m4a) · les possessions [🔊](Media/les-possessions-f5a20e.m4a)
 
 **la possession** · *명사 · 여성*
 

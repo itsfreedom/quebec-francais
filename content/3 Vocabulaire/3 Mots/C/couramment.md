@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kuʁamɑ̃](Media/couramment-d5ccd5.m4a)
-
-**couramment** · *부사*
+**couramment** [🔊](Media/couramment-d5ccd5.m4a) · *부사*
 
 ## 뜻
 1. 유창하게
@@ -40,7 +38,7 @@ aliases: []
 - **Je parle couramment anglais.** — 영어를 유창하게 해요.
 
 ## 발음 · 쓰임
--amment = [amɑ̃]
+-amment
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

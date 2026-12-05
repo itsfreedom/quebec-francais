@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le plaisir"]
 ---
-[🔊 lə plɛziʁ](Media/le-plaisir-a31afe.m4a)
-
-**le plaisir** · *명사 · 남성*
+**le plaisir** [🔊](Media/le-plaisir-a31afe.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 기쁨

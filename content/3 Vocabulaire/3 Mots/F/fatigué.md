@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["fatigue"]
 ---
-[🔊 fatiɡe](Media/fatigue-4297e1.m4a)
-
-**fatigué** · *형용사 · 남성* · 여성형 **fatiguée**
+**fatigué** [🔊](Media/fatigue-4297e1.m4a) · *형용사 · 남성* · 여성형 **fatiguée**
 
 ## 뜻
 1. 피곤한

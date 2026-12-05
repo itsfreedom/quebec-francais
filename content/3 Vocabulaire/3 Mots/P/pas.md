@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 pɑ](Media/pas-cd0acf.m4a)
-
-**pas** · *부사*
+**pas** [🔊](Media/pas-cd0acf.m4a) · *부사*
 
 ## 뜻
 1. ~아니다 (부정)

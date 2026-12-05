@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 apsɔlymɑ̃](Media/absolument-e1d87f.m4a)
-
-**absolument** · *부사*
+**absolument** [🔊](Media/absolument-e1d87f.m4a) · *부사*
 
 ## 뜻
 1. 물론이죠, 완전히

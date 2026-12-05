@@ -39,9 +39,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["se-presenter"]
 ---
-[🔊 sə pʁezɑ̃te](Media/se-presenter-a3ef82.m4a)
-
-**se présenter** · *동사*
+**se présenter** [🔊](Media/se-presenter-a3ef82.m4a) · *동사*
 
 ## 뜻
 1. 자기소개하다
@@ -50,17 +48,17 @@ aliases: ["se-presenter"]
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| je me présente | [🔊 ʒə mə pʁezɑ̃t](Media/je-me-presente-6c8d9e.m4a) | 나를 소개할게요 |
-| tu te présentes | [🔊 ty tə pʁezɑ̃t](Media/tu-te-presentes-ad1288.m4a) | 너는 자기소개를 해 |
-| vous vous présentez | [🔊 vu vu pʁezɑ̃te](Media/vous-vous-presentez-0b09f2.m4a) | 당신은 자기소개를 해요 |
+| 형태 | 뜻 |
+| --- | --- |
+| je me présente [🔊](Media/je-me-presente-6c8d9e.m4a) | 나를 소개할게요 |
+| tu te présentes [🔊](Media/tu-te-presentes-ad1288.m4a) | 너는 자기소개를 해 |
+| vous vous présentez [🔊](Media/vous-vous-presentez-0b09f2.m4a) | 당신은 자기소개를 해요 |
 
 ## 예문
 - **Je me présente : je m'appelle Paul.** — 제 소개를 할게요. 제 이름은 폴이에요.
 
 ## 발음 · 쓰임
-s 하나는 모음 사이에서 [z]: présenter [pʁezɑ̃te]
+s 하나는 모음 사이에서: présenter
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

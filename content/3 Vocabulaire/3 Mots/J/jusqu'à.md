@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["jusqua"]
 ---
-[🔊 ʒyska](Media/jusqu-a-b32ac6.m4a)
-
-**jusqu'à** · *전치사*
+**jusqu'à** [🔊](Media/jusqu-a-b32ac6.m4a) · *전치사*
 
 ## 뜻
 1. ~까지

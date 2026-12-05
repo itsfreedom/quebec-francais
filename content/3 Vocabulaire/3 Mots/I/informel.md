@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɛ̃fɔʁmɛl](Media/informel-f116ba.m4a)
-
-**informel** · *형용사 · 남성* · 여성형 **informelle**
+**informel** [🔊](Media/informel-f116ba.m4a) · *형용사 · 남성* · 여성형 **informelle**
 
 ## 뜻
 1. 편한 (반말)

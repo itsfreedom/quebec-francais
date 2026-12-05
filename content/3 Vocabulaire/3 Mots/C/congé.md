@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["conge", "un congé"]
 ---
-un congé [🔊 œ̃ kɔ̃ʒe](Media/un-conge-aadd23.m4a) · les congés [🔊 le kɔ̃ʒe](Media/les-conges-fd5fc0.m4a)
+un congé [🔊](Media/un-conge-aadd23.m4a) · les congés [🔊](Media/les-conges-fd5fc0.m4a)
 
 **un congé** · *명사 · 남성*
 

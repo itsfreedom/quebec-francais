@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["idee", "une idée"]
 ---
-une idée [🔊 ynide](Media/une-idee-930bbc.m4a) · les idées [🔊 lez‿ide](Media/les-idees-033dbd.m4a)
+une idée [🔊](Media/une-idee-930bbc.m4a) · les idées [🔊](Media/les-idees-033dbd.m4a)
 
 **une idée** · *명사 · 여성*
 

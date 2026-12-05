@@ -31,7 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["epicier", "l'épicier"]
 ---
-l'épicier [🔊 lepisje](Media/l-epicier-4bfe57.m4a) · un épicier [🔊 œ̃n‿episje](Media/un-epicier-159234.m4a) · les épiciers [🔊 lez‿episje](Media/les-epiciers-ef8d43.m4a)
+l'épicier [🔊](Media/l-epicier-4bfe57.m4a) · un épicier [🔊](Media/un-epicier-159234.m4a) · les épiciers [🔊](Media/les-epiciers-ef8d43.m4a)
 
 **l'épicier** · *명사 · 남성* · 여성형 **épicière**
 
@@ -42,15 +42,15 @@ l'épicier [🔊 lepisje](Media/l-epicier-4bfe57.m4a) · un épicier [🔊 œ̃n
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| épicière | [🔊 episjɛʁ](Media/epiciere-437c98.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| épicière [🔊](Media/epiciere-437c98.m4a) | 여성형 |
 
 ## 예문
 - **Mon oncle est épicier.** — 우리 삼촌은 식료품 가게 주인이에요.
 
 ## 발음 · 쓰임
-남성 → 여성: -er → **-ère** [e] → [ɛʁ]
+남성 → 여성: -er → **-ère**
 
 ---
 📂 주제: [[19 Professions|Professions]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

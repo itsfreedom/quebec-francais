@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le tagalog"]
 ---
-[🔊 lə taɡalɔɡ](Media/le-tagalog-ea3014.m4a)
-
-**le tagalog** · *명사 · 남성*
+**le tagalog** [🔊](Media/le-tagalog-ea3014.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 타갈로그어 (필리핀)

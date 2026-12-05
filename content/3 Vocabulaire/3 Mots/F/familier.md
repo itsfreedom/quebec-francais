@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 familje](Media/familier-4b8197.m4a)
-
-**familier** · *형용사 · 남성* · 여성형 **familière**
+**familier** [🔊](Media/familier-4b8197.m4a) · *형용사 · 남성* · 여성형 **familière**
 
 ## 뜻
 1. 친숙한, 격식 없는 (말투)

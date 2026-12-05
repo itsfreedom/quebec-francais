@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 anɥɛl](Media/annuel-0f9e41.m4a)
-
-**annuel** · *형용사 · 남성* · 여성형 **annuelle**
+**annuel** [🔊](Media/annuel-0f9e41.m4a) · *형용사 · 남성* · 여성형 **annuelle**
 
 ## 뜻
 1. 매년의

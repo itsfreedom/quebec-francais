@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["physiotherapeute", "le/la physiothérapeute"]
 ---
-un physiothérapeute [🔊 œ̃ fizjoteʁapøt](Media/un-physiotherapeute-9d9cc8.m4a) · une physiothérapeute [🔊 yn fizjoteʁapøt](Media/une-physiotherapeute-b86378.m4a) · les physiothérapeutes [🔊 le fizjoteʁapøt](Media/les-physiotherapeutes-5edf92.m4a)
+un physiothérapeute [🔊](Media/un-physiotherapeute-9d9cc8.m4a) · une physiothérapeute [🔊](Media/une-physiotherapeute-b86378.m4a) · les physiothérapeutes [🔊](Media/les-physiotherapeutes-5edf92.m4a)
 
 **le/la physiothérapeute** · *명사 · 남녀 공통*
 

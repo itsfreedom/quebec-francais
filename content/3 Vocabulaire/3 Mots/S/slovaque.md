@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 slɔvak](Media/slovaque-07eb26.m4a)
-
-**slovaque** · *형용사 · 남녀 공통*
+**slovaque** [🔊](Media/slovaque-07eb26.m4a) · *형용사 · 남녀 공통*
 
 ## 뜻
 1. 슬로바키아 사람

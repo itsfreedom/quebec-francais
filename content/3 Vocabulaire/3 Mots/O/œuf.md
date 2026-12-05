@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["oeuf", "l'œuf"]
 ---
-l'œuf [🔊 lœf](Media/l-uf-ece0fa.m4a) · un œuf [🔊 œ̃n‿œf](Media/un-uf-f9419a.m4a) · les œufs [🔊 lez‿ø](Media/les-ufs-93179c.m4a)
+l'œuf [🔊](Media/l-uf-ece0fa.m4a) · un œuf [🔊](Media/un-uf-f9419a.m4a) · les œufs [🔊](Media/les-ufs-93179c.m4a)
 
 **l'œuf** · *명사 · 남성*
 

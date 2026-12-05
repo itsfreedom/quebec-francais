@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la soif"]
 ---
-[🔊 la swaf](Media/la-soif-379d1d.m4a)
-
-**la soif** · *명사 · 여성*
+**la soif** [🔊](Media/la-soif-379d1d.m4a) · *명사 · 여성*
 
 ## 뜻
 1. 목마름

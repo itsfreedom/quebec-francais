@@ -37,9 +37,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["sasseoir"]
 ---
-[🔊 saswaʁ](Media/s-asseoir-01e58a.m4a)
-
-**s'asseoir** · *동사*
+**s'asseoir** [🔊](Media/s-asseoir-01e58a.m4a) · *동사*
 
 ## 뜻
 1. 앉다
@@ -48,10 +46,10 @@ aliases: ["sasseoir"]
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| assieds-toi | [🔊 asje twa](Media/assieds-toi-ea89b1.m4a) | 명령 (tu) |
-| assois-toi | [🔊 aswa twa](Media/assois-toi-9c6e64.m4a) | 명령 (tu) |
+| 형태 | 뜻 |
+| --- | --- |
+| assieds-toi [🔊](Media/assieds-toi-ea89b1.m4a) | 명령 (tu) |
+| assois-toi [🔊](Media/assois-toi-9c6e64.m4a) | 명령 (tu) |
 
 ## 예문
 - **Assieds-toi !** — 앉아!

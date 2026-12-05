@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 libanɛ](Media/libanais-d5c054.m4a)
-
-**libanais** · *형용사 · 남성* · 여성형 **libanaise**
+**libanais** [🔊](Media/libanais-d5c054.m4a) · *형용사 · 남성* · 여성형 **libanaise**
 
 ## 뜻
 1. 레바논 사람
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| libanaise | [🔊 libanɛz](Media/libanaise-bfaf4e.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| libanaise [🔊](Media/libanaise-bfaf4e.m4a) | 여성형 |
 
 ## 예문
 - **Elle est libanaise.** — 그녀는 레바논 사람이에요.

@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["un corridor"]
 ---
-un corridor [🔊 œ̃ kɔʁidɔʁ](Media/un-corridor-2f15a5.m4a) · les corridors [🔊 le kɔʁidɔʁ](Media/les-corridors-eeb2d8.m4a)
+un corridor [🔊](Media/un-corridor-2f15a5.m4a) · les corridors [🔊](Media/les-corridors-eeb2d8.m4a)
 
 **un corridor** · *명사 · 남성*
 

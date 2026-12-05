@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le singulier"]
 ---
-un singulier [🔊 œ̃ sɛ̃ɡylje](Media/un-singulier-ed47a5.m4a) · les singuliers [🔊 le sɛ̃ɡylje](Media/les-singuliers-0c7040.m4a)
+un singulier [🔊](Media/un-singulier-ed47a5.m4a) · les singuliers [🔊](Media/les-singuliers-0c7040.m4a)
 
 **le singulier** · *명사 · 남성*
 

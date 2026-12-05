@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le hindi"]
 ---
-[🔊 lə indi](Media/le-hindi-d5e085.m4a)
-
-**le hindi** · *명사 · 남성*
+**le hindi** [🔊](Media/le-hindi-d5e085.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 힌디어

@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["marie"]
 ---
-[🔊 maʁje](Media/marie-e49c65.m4a)
-
-**marié** · *형용사 · 남성* · 여성형 **mariée**
+**marié** [🔊](Media/marie-e49c65.m4a) · *형용사 · 남성* · 여성형 **mariée**
 
 ## 뜻
 1. 결혼한 (기혼)

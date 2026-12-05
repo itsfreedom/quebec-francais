@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["une direction"]
 ---
-une direction [🔊 yn diʁɛksjɔ̃](Media/une-direction-73ece7.m4a) · les directions [🔊 le diʁɛksjɔ̃](Media/les-directions-3863a9.m4a)
+une direction [🔊](Media/une-direction-73ece7.m4a) · les directions [🔊](Media/les-directions-3863a9.m4a)
 
 **une direction** · *명사 · 여성*
 

@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 tuʁne](Media/tourner-19754e.m4a)
-
-**tourner** · *동사*
+**tourner** [🔊](Media/tourner-19754e.m4a) · *동사*
 
 ## 뜻
 1. 돌다, (방향을) 꺾다

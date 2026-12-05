@@ -67,9 +67,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["etre"]
 ---
-[🔊 ɛtʁ](Media/etre-1e529d.m4a)
-
-**être** · *동사*
+**être** [🔊](Media/etre-1e529d.m4a) · *동사*
 
 ## 뜻
 1. ~이다
@@ -79,15 +77,15 @@ aliases: ["etre"]
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| je suis | [🔊 ʒə sɥi](Media/je-suis-950155.m4a) | 나는 ~이다 |
-| nous sommes | [🔊 nu sɔm](Media/nous-sommes-3e4959.m4a) | 우리는 ~이다 |
-| été | [🔊 ete](Media/ete-deaf6a.m4a) | ~였다 (과거분사, avoir와 함께) |
-| tu es | [🔊 ty ɛ](Media/tu-es-e64875.m4a) | 너는 ~이다 |
-| il est | [🔊 il ɛ](Media/il-est-429bdb.m4a) | 그는 ~이다 |
-| vous êtes | [🔊 vuzɛt](Media/vous-etes-0d9bf3.m4a) | 당신은 ~이다 |
-| ils sont | [🔊 il sɔ̃](Media/ils-sont-8e22cb.m4a) | 그들은 ~이다 |
+| 형태 | 뜻 |
+| --- | --- |
+| je suis [🔊](Media/je-suis-950155.m4a) | 나는 ~이다 |
+| nous sommes [🔊](Media/nous-sommes-3e4959.m4a) | 우리는 ~이다 |
+| été [🔊](Media/ete-deaf6a.m4a) | ~였다 (과거분사, avoir와 함께) |
+| tu es [🔊](Media/tu-es-e64875.m4a) | 너는 ~이다 |
+| il est [🔊](Media/il-est-429bdb.m4a) | 그는 ~이다 |
+| vous êtes [🔊](Media/vous-etes-0d9bf3.m4a) | 당신은 ~이다 |
+| ils sont [🔊](Media/ils-sont-8e22cb.m4a) | 그들은 ~이다 |
 
 ## 예문
 - **Je suis coréen.** — 나는 한국 사람이에요.

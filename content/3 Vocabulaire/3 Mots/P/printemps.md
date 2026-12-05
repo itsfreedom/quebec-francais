@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["le printemps"]
 ---
-un printemps [🔊 œ̃ pʁɛ̃tɑ̃](Media/un-printemps-5854ab.m4a) · les printemps [🔊 le pʁɛ̃tɑ̃](Media/les-printemps-c91a12.m4a)
+un printemps [🔊](Media/un-printemps-5854ab.m4a) · les printemps [🔊](Media/les-printemps-c91a12.m4a)
 
 **le printemps** · *명사 · 남성*
 

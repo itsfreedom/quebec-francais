@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 matɛʁnɛl](Media/maternel-c4570e.m4a)
-
-**maternel** · *형용사 · 남성* · 여성형 **maternelle**
+**maternel** [🔊](Media/maternel-c4570e.m4a) · *형용사 · 남성* · 여성형 **maternelle**
 
 ## 뜻
 1. 어머니의

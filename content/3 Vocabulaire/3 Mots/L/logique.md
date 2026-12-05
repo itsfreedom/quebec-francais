@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la logique"]
 ---
-une logique [🔊 yn lɔʒik](Media/une-logique-204dce.m4a) · les logiques [🔊 le lɔʒik](Media/les-logiques-27b056.m4a)
+une logique [🔊](Media/une-logique-204dce.m4a) · les logiques [🔊](Media/les-logiques-27b056.m4a)
 
 **la logique** · *명사 · 여성*
 

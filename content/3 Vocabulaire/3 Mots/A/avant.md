@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 avɑ̃](Media/avant-a5dba9.m4a)
-
-**avant** · *전치사*
+**avant** [🔊](Media/avant-a5dba9.m4a) · *전치사*
 
 ## 뜻
 1. ~ 전에, ~ 앞에

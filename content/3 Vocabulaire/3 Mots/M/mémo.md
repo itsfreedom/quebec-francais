@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["memo", "un mémo"]
 ---
-un mémo [🔊 œ̃ memo](Media/un-memo-8c1bdb.m4a) · les mémos [🔊 le memo](Media/les-memos-0994bd.m4a)
+un mémo [🔊](Media/un-memo-8c1bdb.m4a) · les mémos [🔊](Media/les-memos-0994bd.m4a)
 
 **un mémo** · *명사 · 남성*
 

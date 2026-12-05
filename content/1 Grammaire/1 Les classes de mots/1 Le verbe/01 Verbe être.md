@@ -10,14 +10,14 @@ aliases: [Verbe etre, Verbe être, être 동사]
 ---
 가장 중요한 불규칙 동사예요.
 
-| 주어 | [[être]] | 발음 |
-|---|---|---|
-| [[je]] | **[[être\|suis]]** | [ʒə sɥi] |
-| [[tu]] | **[[être\|es]]** | [ty ɛ] |
-| [[il]] / [[elle]] / [[on]] | **[[être\|est]]** | [il ɛ] |
-| [[nous]] | **[[être\|sommes]]** | [nu sɔm] |
-| [[vous]] | **[[être\|êtes]]** | [vu‿zɛt] |
-| [[ils]] / [[elles]] | **[[être\|sont]]** | [il sɔ̃] |
+| 주어 | [[être]] |
+| --- | --- |
+| [[je]] | **[[être\|suis]]** |
+| [[tu]] | **[[être\|es]]** |
+| [[il]] / [[elle]] / [[on]] | **[[être\|est]]** |
+| [[nous]] | **[[être\|sommes]]** |
+| [[vous]] | **[[être\|êtes]]** |
+| [[ils]] / [[elles]] | **[[être\|sont]]** |
 
 예시
 - [[je|Je]] [[être|suis]] [[coréen]]([[ne]]). 나는 한국 사람이에요.

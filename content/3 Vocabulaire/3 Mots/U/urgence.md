@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["une urgence"]
 ---
-une urgence [🔊 ynyʁʒɑ̃s](Media/une-urgence-1f0150.m4a) · les urgences [🔊 lez‿yʁʒɑ̃s](Media/les-urgences-1977d4.m4a)
+une urgence [🔊](Media/une-urgence-1f0150.m4a) · les urgences [🔊](Media/les-urgences-1977d4.m4a)
 
 **une urgence** · *명사 · 여성*
 

@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kɛ̃z](Media/quinze-c56148.m4a)
-
-**quinze** · *숫자*
+**quinze** [🔊](Media/quinze-c56148.m4a) · *숫자*
 
 ## 뜻
 1. 15

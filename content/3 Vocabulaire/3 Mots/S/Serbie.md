@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["serbie", "la Serbie"]
 ---
-[🔊 la sɛʁbi](Media/la-serbie-775939.m4a)
-
-**la Serbie** · *명사 · 여성*
+**la Serbie** [🔊](Media/la-serbie-775939.m4a) · *명사 · 여성*
 
 ## 뜻
 1. 세르비아

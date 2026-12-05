@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 səlɔ̃](Media/selon-b0a95e.m4a)
-
-**selon** · *전치사*
+**selon** [🔊](Media/selon-b0a95e.m4a) · *전치사*
 
 ## 뜻
 1. ~에 따라

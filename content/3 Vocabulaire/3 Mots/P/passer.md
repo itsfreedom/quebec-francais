@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 pase](Media/passer-e72477.m4a)
-
-**passer** · *동사*
+**passer** [🔊](Media/passer-e72477.m4a) · *동사*
 
 ## 뜻
 1. 지나가다

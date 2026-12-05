@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["un adjectif"]
 ---
-un adjectif [🔊 œ̃n‿adʒɛktif](Media/un-adjectif-78972b.m4a) · les adjectifs [🔊 lez‿adʒɛktif](Media/les-adjectifs-8f1f5b.m4a)
+un adjectif [🔊](Media/un-adjectif-78972b.m4a) · les adjectifs [🔊](Media/les-adjectifs-8f1f5b.m4a)
 
 **un adjectif** · *명사 · 남성*
 

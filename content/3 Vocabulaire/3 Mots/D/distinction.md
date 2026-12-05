@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["une distinction"]
 ---
-une distinction [🔊 yn distɛ̃ksjɔ̃](Media/une-distinction-0033d2.m4a) · les distinctions [🔊 le distɛ̃ksjɔ̃](Media/les-distinctions-b7739c.m4a)
+une distinction [🔊](Media/une-distinction-0033d2.m4a) · les distinctions [🔊](Media/les-distinctions-b7739c.m4a)
 
 **une distinction** · *명사 · 여성*
 

@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["un week-end"]
 ---
-un week-end [🔊 œ̃ wikɛnd](Media/un-week-end-867002.m4a) · les week-ends [🔊 le wikɛnd](Media/les-week-ends-5f6bd1.m4a)
+un week-end [🔊](Media/un-week-end-867002.m4a) · les week-ends [🔊](Media/les-week-ends-5f6bd1.m4a)
 
 **un week-end** · *명사 · 남성*
 

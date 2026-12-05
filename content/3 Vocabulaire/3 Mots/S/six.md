@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 sis](Media/six-f52b5e.m4a)
-
-**six** · *숫자*
+**six** [🔊](Media/six-f52b5e.m4a) · *숫자*
 
 ## 뜻
 1. 6

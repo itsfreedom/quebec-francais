@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 vit](Media/vite-4da066.m4a)
-
-**vite** · *부사*
+**vite** [🔊](Media/vite-4da066.m4a) · *부사*
 
 ## 뜻
 1. 빨리

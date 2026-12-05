@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["telephoner"]
 ---
-[🔊 telefɔne](Media/telephoner-079b87.m4a)
-
-**téléphoner** · *동사*
+**téléphoner** [🔊](Media/telephoner-079b87.m4a) · *동사*
 
 ## 뜻
 1. 전화하다

@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["ouganda", "l'Ouganda"]
 ---
-[🔊 luɡɑ̃da](Media/l-ouganda-d8b14d.m4a)
-
-**l'Ouganda** · *명사 · 남성*
+**l'Ouganda** [🔊](Media/l-ouganda-d8b14d.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 우간다

@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 se](Media/ces-9d89e2.m4a)
-
-**ces** · *한정사*
+**ces** [🔊](Media/ces-9d89e2.m4a) · *한정사*
 
 ## 뜻
 1. 이, 그 (복수)

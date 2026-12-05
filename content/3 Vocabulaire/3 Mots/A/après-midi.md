@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["apres-midi", "l'après-midi"]
 ---
-l'après-midi [🔊 lapʁɛmidi](Media/l-apres-midi-129e21.m4a) · un après-midi [🔊 œ̃n‿apʁɛmidi](Media/un-apres-midi-d031bb.m4a) · les après-midis [🔊 lez‿apʁɛmidi](Media/les-apres-midis-d2fa6d.m4a)
+l'après-midi [🔊](Media/l-apres-midi-129e21.m4a) · un après-midi [🔊](Media/un-apres-midi-d031bb.m4a) · les après-midis [🔊](Media/les-apres-midis-d2fa6d.m4a)
 
 **l'après-midi** · *명사 · 남성*
 

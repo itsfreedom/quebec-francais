@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["tres"]
 ---
-[🔊 tʁɛ](Media/tres-9a2a96.m4a)
-
-**très** · *부사*
+**très** [🔊](Media/tres-9a2a96.m4a) · *부사*
 
 ## 뜻
 1. 매우

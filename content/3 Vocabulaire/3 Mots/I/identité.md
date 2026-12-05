@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["identite", "l'identité"]
 ---
-[🔊 lidɑ̃tite](Media/l-identite-aa43f7.m4a)
-
-**l'identité** · *명사 · 여성*
+**l'identité** [🔊](Media/l-identite-aa43f7.m4a) · *명사 · 여성*
 
 ## 뜻
 1. 신원

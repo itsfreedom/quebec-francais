@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kɔm](Media/comme-791f59.m4a)
-
-**comme** · *접속사*
+**comme** [🔊](Media/comme-791f59.m4a) · *접속사*
 
 ## 뜻
 1. ~처럼, ~듯이

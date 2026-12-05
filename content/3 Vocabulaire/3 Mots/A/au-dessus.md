@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 o dəsy](Media/au-dessus-d1f7cf.m4a)
-
-**au-dessus** · *부사*
+**au-dessus** [🔊](Media/au-dessus-d1f7cf.m4a) · *부사*
 
 ## 뜻
 1. 위쪽에 (au-dessus de: ~ 위쪽에, 닿지 않고)

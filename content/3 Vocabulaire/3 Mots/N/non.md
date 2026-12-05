@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 nɔ̃](Media/non-14b8f0.m4a)
-
-**non** · *부사*
+**non** [🔊](Media/non-14b8f0.m4a) · *부사*
 
 ## 뜻
 1. 아니요
@@ -43,7 +41,7 @@ aliases: []
 - **Non, je ne suis pas marié.** — 아니요, 결혼 안 했어요.
 
 ## 발음 · 쓰임
-on = [[02 Voyelles nasales|비모음]] [ɔ̃]
+on = [[02 Voyelles nasales|비모음]]
 
 ---
 📂 주제: [[01 Salutations|Salutations]] · 🔤 [[3 Vocabulaire/3 Mots/index#N|사전 N]]

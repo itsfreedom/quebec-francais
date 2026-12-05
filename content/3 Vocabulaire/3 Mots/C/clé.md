@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["cle", "une clé"]
 ---
-une clé [🔊 yn kle](Media/une-cle-1cba6f.m4a) · les clés [🔊 le kle](Media/les-cles-ff15e8.m4a)
+une clé [🔊](Media/une-cle-1cba6f.m4a) · les clés [🔊](Media/les-cles-ff15e8.m4a)
 
 **une clé** · *명사 · 여성*
 

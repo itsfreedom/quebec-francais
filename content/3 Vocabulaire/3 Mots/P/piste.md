@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["une piste"]
 ---
-une piste [🔊 yn pist](Media/une-piste-72db29.m4a) · les pistes [🔊 le pist](Media/les-pistes-e6332e.m4a)
+une piste [🔊](Media/une-piste-72db29.m4a) · les pistes [🔊](Media/les-pistes-e6332e.m4a)
 
 **une piste** · *명사 · 여성*
 

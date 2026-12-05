@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kɔmynike](Media/communiquer-1a8614.m4a)
-
-**communiquer** · *동사*
+**communiquer** [🔊](Media/communiquer-1a8614.m4a) · *동사*
 
 ## 뜻
 1. 소통하다

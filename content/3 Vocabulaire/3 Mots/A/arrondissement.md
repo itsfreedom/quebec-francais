@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'arrondissement"]
 ---
-l'arrondissement [🔊 laʁɔ̃dismɑ̃](Media/l-arrondissement-7d8058.m4a) · un arrondissement [🔊 œ̃n‿aʁɔ̃dismɑ̃](Media/un-arrondissement-205e13.m4a) · les arrondissements [🔊 lez‿aʁɔ̃dismɑ̃](Media/les-arrondissements-eb29d1.m4a)
+l'arrondissement [🔊](Media/l-arrondissement-7d8058.m4a) · un arrondissement [🔊](Media/un-arrondissement-205e13.m4a) · les arrondissements [🔊](Media/les-arrondissements-eb29d1.m4a)
 
 **l'arrondissement** · *명사 · 남성*
 

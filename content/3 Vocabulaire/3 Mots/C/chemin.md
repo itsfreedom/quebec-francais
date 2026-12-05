@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["un chemin"]
 ---
-un chemin [🔊 œ̃ ʃəmɛ̃](Media/un-chemin-fdc8bb.m4a) · les chemins [🔊 le ʃəmɛ̃](Media/les-chemins-81065a.m4a)
+un chemin [🔊](Media/un-chemin-fdc8bb.m4a) · les chemins [🔊](Media/les-chemins-81065a.m4a)
 
 **un chemin** · *명사 · 남성*
 

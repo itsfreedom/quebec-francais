@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["japon", "le Japon"]
 ---
-[🔊 lə ʒapɔ̃](Media/le-japon-8f805e.m4a)
-
-**le Japon** · *명사 · 남성*
+**le Japon** [🔊](Media/le-japon-8f805e.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 일본

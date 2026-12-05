@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 aʁʒɑ̃tɛ̃](Media/argentin-5545de.m4a)
-
-**argentin** · *형용사 · 남성* · 여성형 **argentine**
+**argentin** [🔊](Media/argentin-5545de.m4a) · *형용사 · 남성* · 여성형 **argentine**
 
 ## 뜻
 1. 아르헨티나 사람
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| argentine | [🔊 aʁʒɑ̃tin](Media/argentine-4cd5a3.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| argentine [🔊](Media/argentine-4cd5a3.m4a) | 여성형 |
 
 ## 예문
 - **Il est argentin.** — 그는 아르헨티나 사람이에요.

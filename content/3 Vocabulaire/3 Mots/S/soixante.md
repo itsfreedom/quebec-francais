@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 swasɑ̃t](Media/soixante-101866.m4a)
-
-**soixante** · *숫자*
+**soixante** [🔊](Media/soixante-101866.m4a) · *숫자*
 
 ## 뜻
 1. 60
@@ -40,7 +38,7 @@ aliases: []
 - **Mon père a soixante ans.** — 우리 아버지는 예순 살이에요.
 
 ## 발음 · 쓰임
-x = [s]
+x
 
 ---
 📂 주제: [[05 Nombres|Nombres]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

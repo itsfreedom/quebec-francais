@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 isi](Media/ici-9ee592.m4a)
-
-**ici** · *부사*
+**ici** [🔊](Media/ici-9ee592.m4a) · *부사*
 
 ## 뜻
 1. 여기

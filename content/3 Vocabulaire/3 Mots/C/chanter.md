@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʃɑ̃te](Media/chanter-ef884f.m4a)
-
-**chanter** · *동사*
+**chanter** [🔊](Media/chanter-ef884f.m4a) · *동사*
 
 ## 뜻
 1. 노래하다

@@ -29,7 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["un symbole"]
 ---
-un symbole [🔊 œ̃ sɛ̃bɔl](Media/un-symbole-f7b01f.m4a) · les symboles [🔊 le sɛ̃bɔl](Media/les-symboles-57d77f.m4a)
+un symbole [🔊](Media/un-symbole-f7b01f.m4a) · les symboles [🔊](Media/les-symboles-57d77f.m4a)
 
 **un symbole** · *명사 · 남성*
 

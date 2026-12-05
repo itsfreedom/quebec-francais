@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la pointure"]
 ---
-une pointure [🔊 yn pwɛ̃tyʁ](Media/une-pointure-8999fa.m4a) · les pointures [🔊 le pwɛ̃tyʁ](Media/les-pointures-e3dac9.m4a)
+une pointure [🔊](Media/une-pointure-8999fa.m4a) · les pointures [🔊](Media/les-pointures-e3dac9.m4a)
 
 **la pointure** · *명사 · 여성*
 

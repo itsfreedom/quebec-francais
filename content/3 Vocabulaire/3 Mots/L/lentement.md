@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 lɑ̃tmɑ̃](Media/lentement-f7816d.m4a)
-
-**lentement** · *부사*
+**lentement** [🔊](Media/lentement-f7816d.m4a) · *부사*
 
 ## 뜻
 1. 천천히

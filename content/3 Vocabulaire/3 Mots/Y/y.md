@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 i](Media/y-415290.m4a)
-
-**y** · *대명사*
+**y** [🔊](Media/y-415290.m4a) · *대명사*
 
 ## 뜻
 1. 거기에, 그것에 (Allons-y ! 가자!)

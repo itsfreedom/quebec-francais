@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 sɛʁtɛ̃](Media/certain-efe6b2.m4a)
-
-**certain** · *형용사 · 남성* · 여성형 **certaine**
+**certain** [🔊](Media/certain-efe6b2.m4a) · *형용사 · 남성* · 여성형 **certaine**
 
 ## 뜻
 1. 어떤 (certains 몇몇)

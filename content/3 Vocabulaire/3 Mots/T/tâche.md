@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["tache", "la tâche"]
 ---
-une tâche [🔊 yn tɑʃ](Media/une-tache-e05e73.m4a) · les tâches [🔊 le tɑʃ](Media/les-taches-c71486.m4a)
+une tâche [🔊](Media/une-tache-e05e73.m4a) · les tâches [🔊](Media/les-taches-c71486.m4a)
 
 **la tâche** · *명사 · 여성*
 

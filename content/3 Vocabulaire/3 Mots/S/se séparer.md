@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["se-separer"]
 ---
-[🔊 sə sepaʁe](Media/se-separer-9cad45.m4a)
-
-**se séparer** · *동사*
+**se séparer** [🔊](Media/se-separer-9cad45.m4a) · *동사*
 
 ## 뜻
 1. 헤어지다, 갈라서다

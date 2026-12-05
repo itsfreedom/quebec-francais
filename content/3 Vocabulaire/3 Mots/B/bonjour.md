@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 bɔ̃ʒuʁ](Media/bonjour-f02368.m4a)
-
-**bonjour** · *감탄사*
+**bonjour** [🔊](Media/bonjour-f02368.m4a) · *감탄사*
 
 ## 뜻
 1. 안녕하세요 (낮 인사)
@@ -46,7 +44,7 @@ aliases: []
 - **Bonjour, c'est pour l'inscription.** — 안녕하세요, 등록하러 왔어요.
 
 ## 발음 · 쓰임
-on = [[02 Voyelles nasales|비모음]] [ɔ̃], ou = [u] ([[03 Voyelles composées|복합 모음]]), 끝 r은 읽어요 ([[02 Lettres muettes|CaReFuL]])
+on = [[02 Voyelles nasales|비모음]], ou ([[03 Voyelles composées|복합 모음]]), 끝 r은 읽어요 ([[02 Lettres muettes|CaReFuL]])
 
 ---
 📂 주제: [[01 Salutations|Salutations]] · 🔤 [[3 Vocabulaire/3 Mots/index#B|사전 B]]

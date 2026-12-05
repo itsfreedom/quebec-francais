@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 odjo](Media/audio-a5ca0b.m4a)
-
-**audio** · *형용사 · 남녀 공통*
+**audio** [🔊](Media/audio-a5ca0b.m4a) · *형용사 · 남녀 공통*
 
 ## 뜻
 1. 소리의, 오디오

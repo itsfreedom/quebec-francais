@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["se-marier"]
 ---
-[🔊 sə maʁje](Media/se-marier-7b3984.m4a)
-
-**se marier** · *동사*
+**se marier** [🔊](Media/se-marier-7b3984.m4a) · *동사*
 
 ## 뜻
 1. 결혼하다

@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["depart", "un départ"]
 ---
-un départ [🔊 œ̃ depaʁ](Media/un-depart-dad6df.m4a) · les départs [🔊 le depaʁ](Media/les-departs-a2bfb0.m4a)
+un départ [🔊](Media/un-depart-dad6df.m4a) · les départs [🔊](Media/les-departs-a2bfb0.m4a)
 
 **un départ** · *명사 · 남성*
 

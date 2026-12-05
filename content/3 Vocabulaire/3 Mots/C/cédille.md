@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["cedille", "une cédille"]
 ---
-une cédille [🔊 yn sedij](Media/une-cedille-45ca3c.m4a) · les cédilles [🔊 le sedij](Media/les-cedilles-8aa134.m4a)
+une cédille [🔊](Media/une-cedille-45ca3c.m4a) · les cédilles [🔊](Media/les-cedilles-8aa134.m4a)
 
 **une cédille** · *명사 · 여성*
 

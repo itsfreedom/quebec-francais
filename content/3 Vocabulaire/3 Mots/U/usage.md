@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["un usage"]
 ---
-un usage [🔊 œ̃n‿yzaʒ](Media/un-usage-33f8db.m4a) · les usages [🔊 lez‿yzaʒ](Media/les-usages-a46ac2.m4a)
+un usage [🔊](Media/un-usage-33f8db.m4a) · les usages [🔊](Media/les-usages-a46ac2.m4a)
 
 **un usage** · *명사 · 남성*
 

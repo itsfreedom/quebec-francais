@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 dyʁ](Media/dur-8ca195.m4a)
-
-**dur** · *형용사 · 남성* · 여성형 **dure**
+**dur** [🔊](Media/dur-8ca195.m4a) · *형용사 · 남성* · 여성형 **dure**
 
 ## 뜻
 1. 딱딱한
@@ -41,7 +39,7 @@ aliases: []
 - **Le français, c'est dur !** — 프랑스어는 어려워요!
 
 ## 발음 · 쓰임
-퀘벡에서는 d + u가 [dz]에 가깝게 들려요 ([[05 Accent québécois|Accent québécois]])
+퀘벡에서는 d + u가에 가깝게 들려요 ([[05 Accent québécois|Accent québécois]])
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

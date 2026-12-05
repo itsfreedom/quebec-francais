@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʁaʒute](Media/rajouter-5efa03.m4a)
-
-**rajouter** · *동사*
+**rajouter** [🔊](Media/rajouter-5efa03.m4a) · *동사*
 
 ## 뜻
 1. 덧붙이다

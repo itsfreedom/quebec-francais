@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɛ̃djɛ̃](Media/indien-3d39fd.m4a)
-
-**indien** · *형용사 · 남성* · 여성형 **indienne**
+**indien** [🔊](Media/indien-3d39fd.m4a) · *형용사 · 남성* · 여성형 **indienne**
 
 ## 뜻
 1. 인도 사람
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| indienne | [🔊 ɛ̃djɛn](Media/indienne-53f627.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| indienne [🔊](Media/indienne-53f627.m4a) | 여성형 |
 
 ## 예문
 - **Elle est indienne.** — 그녀는 인도 사람이에요.

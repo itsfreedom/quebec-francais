@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["une page"]
 ---
-une page [🔊 yn paʒ](Media/une-page-0fe4e2.m4a) · les pages [🔊 le paʒ](Media/les-pages-87ae0c.m4a)
+une page [🔊](Media/une-page-0fe4e2.m4a) · les pages [🔊](Media/les-pages-87ae0c.m4a)
 
 **une page** · *명사 · 여성*
 

@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 dy](Media/du-13a014.m4a)
-
-**du** · *전치사*
+**du** [🔊](Media/du-13a014.m4a) · *전치사*
 
 ## 뜻
 1. ~의, ~에서 (de + le)

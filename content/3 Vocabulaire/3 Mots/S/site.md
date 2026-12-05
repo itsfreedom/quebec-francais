@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le site"]
 ---
-un site [🔊 œ̃ sit](Media/un-site-cd9073.m4a) · les sites [🔊 le sit](Media/les-sites-138cb4.m4a)
+un site [🔊](Media/un-site-cd9073.m4a) · les sites [🔊](Media/les-sites-138cb4.m4a)
 
 **le site** · *명사 · 남성*
 

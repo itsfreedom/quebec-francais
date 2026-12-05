@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ytilize](Media/utiliser-9623a4.m4a)
-
-**utiliser** · *동사*
+**utiliser** [🔊](Media/utiliser-9623a4.m4a) · *동사*
 
 ## 뜻
 1. 사용하다, 쓰다

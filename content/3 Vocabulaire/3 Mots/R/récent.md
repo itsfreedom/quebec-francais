@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["recent"]
 ---
-[🔊 ʁesɑ̃](Media/recent-6ee9bc.m4a)
-
-**récent** · *형용사 · 남성* · 여성형 **récente**
+**récent** [🔊](Media/recent-6ee9bc.m4a) · *형용사 · 남성* · 여성형 **récente**
 
 ## 뜻
 1. 최근의

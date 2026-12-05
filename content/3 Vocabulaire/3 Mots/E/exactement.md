@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɛɡzaktəmɑ̃](Media/exactement-38e584.m4a)
-
-**exactement** · *부사*
+**exactement** [🔊](Media/exactement-38e584.m4a) · *부사*
 
 ## 뜻
 1. 정확히

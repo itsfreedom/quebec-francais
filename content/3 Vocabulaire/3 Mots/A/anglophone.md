@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɑ̃glɔfɔn](Media/anglophone-7b596d.m4a)
-
-**anglophone** · *형용사 · 남녀 공통*
+**anglophone** [🔊](Media/anglophone-7b596d.m4a) · *형용사 · 남녀 공통*
 
 ## 뜻
 1. 영어를 쓰는 (사람)

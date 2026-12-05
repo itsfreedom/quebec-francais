@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["bureau-de-poste", "le bureau de poste"]
 ---
-[🔊 œ̃ byʁo d(ə) pɔst](Media/un-bureau-de-poste-e7d450.m4a)
-
-**le bureau de poste** · *명사 · 남성*
+**le bureau de poste** [🔊](Media/un-bureau-de-poste-e7d450.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 우체국

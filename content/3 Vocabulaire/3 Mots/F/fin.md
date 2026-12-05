@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la fin"]
 ---
-une fin [🔊 yn fɛ̃](Media/une-fin-8c5735.m4a) · les fins [🔊 le fɛ̃](Media/les-fins-db4307.m4a)
+une fin [🔊](Media/une-fin-8c5735.m4a) · les fins [🔊](Media/les-fins-db4307.m4a)
 
 **la fin** · *명사 · 여성*
 

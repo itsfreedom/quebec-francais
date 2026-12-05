@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 vwasi](Media/voici-a08a11.m4a)
-
-**voici** · *부사*
+**voici** [🔊](Media/voici-a08a11.m4a) · *부사*
 
 ## 뜻
 1. 여기 ~이 있어요, 이분이 ~예요

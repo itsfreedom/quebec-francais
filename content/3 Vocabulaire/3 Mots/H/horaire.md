@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["l'horaire"]
 ---
-l'horaire [🔊 lɔʁɛʁ](Media/l-horaire-a43965.m4a) · un horaire [🔊 œ̃n‿ɔʁɛʁ](Media/un-horaire-270fd3.m4a) · les horaires [🔊 lez‿ɔʁɛʁ](Media/les-horaires-21267d.m4a)
+l'horaire [🔊](Media/l-horaire-a43965.m4a) · un horaire [🔊](Media/un-horaire-270fd3.m4a) · les horaires [🔊](Media/les-horaires-21267d.m4a)
 
 **l'horaire** · *명사 · 남성*
 

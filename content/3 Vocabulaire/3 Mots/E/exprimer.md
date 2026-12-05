@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɛkspʁime](Media/exprimer-3cc794.m4a)
-
-**exprimer** · *동사*
+**exprimer** [🔊](Media/exprimer-3cc794.m4a) · *동사*
 
 ## 뜻
 1. 나타내다, 표현하다

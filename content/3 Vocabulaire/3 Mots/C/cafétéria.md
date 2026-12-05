@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["cafeteria", "une cafétéria"]
 ---
-une cafétéria [🔊 yn kafeteʁja](Media/une-cafeteria-b992de.m4a) · les cafétérias [🔊 le kafeteʁja](Media/les-cafeterias-eab689.m4a)
+une cafétéria [🔊](Media/une-cafeteria-b992de.m4a) · les cafétérias [🔊](Media/les-cafeterias-eab689.m4a)
 
 **une cafétéria** · *명사 · 여성*
 

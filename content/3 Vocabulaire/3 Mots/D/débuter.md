@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["debuter"]
 ---
-[🔊 debyte](Media/debuter-b686bb.m4a)
-
-**débuter** · *동사*
+**débuter** [🔊](Media/debuter-b686bb.m4a) · *동사*
 
 ## 뜻
 1. 시작하다

@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'accueil"]
 ---
-l'accueil [🔊 lakœj](Media/l-accueil-8f6ee1.m4a) · un accueil [🔊 œ̃n‿akœj](Media/un-accueil-4e87e3.m4a) · les accueils [🔊 lez‿akœj](Media/les-accueils-d7fbbe.m4a)
+l'accueil [🔊](Media/l-accueil-8f6ee1.m4a) · un accueil [🔊](Media/un-accueil-4e87e3.m4a) · les accueils [🔊](Media/les-accueils-d7fbbe.m4a)
 
 **l'accueil** · *명사 · 남성*
 

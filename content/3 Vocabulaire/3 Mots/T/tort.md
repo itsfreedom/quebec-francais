@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["le tort"]
 ---
-un tort [🔊 œ̃ tɔʁ](Media/un-tort-c10229.m4a) · les torts [🔊 le tɔʁ](Media/les-torts-1e5d0d.m4a)
+un tort [🔊](Media/un-tort-c10229.m4a) · les torts [🔊](Media/les-torts-1e5d0d.m4a)
 
 **le tort** · *명사 · 남성*
 

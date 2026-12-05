@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["irregulier"]
 ---
-[🔊 iʁeɡylje](Media/irregulier-b0f541.m4a)
-
-**irrégulier** · *형용사 · 남성* · 여성형 **irrégulière**
+**irrégulier** [🔊](Media/irregulier-b0f541.m4a) · *형용사 · 남성* · 여성형 **irrégulière**
 
 ## 뜻
 1. 불규칙한

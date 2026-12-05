@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 fɛʁ](Media/faire-85be86.m4a)
-
-**faire** · *동사*
+**faire** [🔊](Media/faire-85be86.m4a) · *동사*
 
 ## 뜻
 1. 하다
@@ -43,9 +41,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| il fait | [🔊 il fɛ](Media/il-fait-a80b3a.m4a) | 그가 하다 |
+| 형태 | 뜻 |
+| --- | --- |
+| il fait [🔊](Media/il-fait-a80b3a.m4a) | 그가 하다 |
 
 ## 예문
 - **Il fait ses devoirs.** — 그는 숙제를 해요.

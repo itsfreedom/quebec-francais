@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 pʁɔpʁ](Media/propre-a7d959.m4a)
-
-**propre** · *형용사 · 남녀 공통*
+**propre** [🔊](Media/propre-a7d959.m4a) · *형용사 · 남녀 공통*
 
 ## 뜻
 1. 자기 자신의

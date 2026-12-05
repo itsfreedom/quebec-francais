@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 pʁɔʃɛ̃](Media/prochain-10a3c4.m4a)
-
-**prochain** · *형용사 · 남성* · 여성형 **prochaine**
+**prochain** [🔊](Media/prochain-10a3c4.m4a) · *형용사 · 남성* · 여성형 **prochaine**
 
 ## 뜻
 1. 다음의

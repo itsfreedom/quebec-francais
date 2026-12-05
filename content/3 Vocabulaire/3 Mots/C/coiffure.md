@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la coiffure"]
 ---
-[🔊 la kwafyʁ](Media/la-coiffure-f481b1.m4a)
-
-**la coiffure** · *명사 · 여성*
+**la coiffure** [🔊](Media/la-coiffure-f481b1.m4a) · *명사 · 여성*
 
 ## 뜻
 1. 헤어스타일

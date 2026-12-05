@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 tʁɑ̃kil](Media/tranquille-a114ed.m4a)
-
-**tranquille** · *형용사 · 남성*
+**tranquille** [🔊](Media/tranquille-a114ed.m4a) · *형용사 · 남성*
 
 ## 뜻
 1. 조용한, 평온한
@@ -40,7 +38,7 @@ aliases: []
 - **Mon quartier est tranquille.** — 우리 동네는 조용해요.
 
 ## 발음 · 쓰임
-ille인데 [il]로 읽는 예외 (ville, mille와 같이)
+ille인데로 읽는 예외 (ville, mille와 같이)
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#T|사전 T]]

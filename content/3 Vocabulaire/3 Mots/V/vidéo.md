@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["video", "une vidéo"]
 ---
-une vidéo [🔊 yn video](Media/une-video-c74bc8.m4a) · les vidéos [🔊 le video](Media/les-videos-111e73.m4a)
+une vidéo [🔊](Media/une-video-c74bc8.m4a) · les vidéos [🔊](Media/les-videos-111e73.m4a)
 
 **une vidéo** · *명사 · 여성*
 

@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 falwaʁ](Media/falloir-9fdd50.m4a)
-
-**falloir** · *동사*
+**falloir** [🔊](Media/falloir-9fdd50.m4a) · *동사*
 
 ## 뜻
 1. ~해야 한다 (il faut)

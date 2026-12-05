@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["phonetique", "la phonétique"]
 ---
-une phonétique [🔊 yn fɔnetik](Media/une-phonetique-a319f8.m4a) · les phonétiques [🔊 le fɔnetik](Media/les-phonetiques-3ff693.m4a)
+une phonétique [🔊](Media/une-phonetique-a319f8.m4a) · les phonétiques [🔊](Media/les-phonetiques-3ff693.m4a)
 
 **la phonétique** · *명사 · 여성*
 

@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["mathematiques", "les mathématiques"]
 ---
-les mathématiques [🔊 le matematik](Media/les-mathematiques-a2c27b.m4a) · des mathématiques [🔊 de matematik](Media/des-mathematiques-92d0dd.m4a)
+les mathématiques [🔊](Media/les-mathematiques-a2c27b.m4a) · des mathématiques [🔊](Media/des-mathematiques-92d0dd.m4a)
 
 **les mathématiques** · *명사 · 여성*
 

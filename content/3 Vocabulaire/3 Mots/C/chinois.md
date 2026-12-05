@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ʃinwa](Media/chinois-237864.m4a)
-
-**chinois** · *형용사 · 남성* · 여성형 **chinoise**
+**chinois** [🔊](Media/chinois-237864.m4a) · *형용사 · 남성* · 여성형 **chinoise**
 
 ## 뜻
 1. 중국 사람
@@ -43,9 +41,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| chinoise | [🔊 ʃinwaz](Media/chinoise-a81bd6.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| chinoise [🔊](Media/chinoise-a81bd6.m4a) | 여성형 |
 
 ## 예문
 - **Elle est chinoise.** — 그녀는 중국 사람이에요.

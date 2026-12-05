@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 o](Media/haut-3ebb3f.m4a)
-
-**haut** · *형용사 · 남성* · 여성형 **haute**
+**haut** [🔊](Media/haut-3ebb3f.m4a) · *형용사 · 남성* · 여성형 **haute**
 
 ## 뜻
 1. 높은 (à voix haute 큰 소리로)

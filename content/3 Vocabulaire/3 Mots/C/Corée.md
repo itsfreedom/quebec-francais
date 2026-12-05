@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["coree", "la Corée"]
 ---
-[🔊 la kɔʁe](Media/la-coree-6b5d33.m4a)
-
-**la Corée** · *명사 · 여성*
+**la Corée** [🔊](Media/la-coree-6b5d33.m4a) · *명사 · 여성*
 
 ## 뜻
 1. 한국

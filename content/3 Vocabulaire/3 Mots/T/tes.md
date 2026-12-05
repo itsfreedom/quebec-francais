@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 te](Media/tes-28b662.m4a)
-
-**tes** · *한정사*
+**tes** [🔊](Media/tes-28b662.m4a) · *한정사*
 
 ## 뜻
 1. 너의 (복수 명사 앞)

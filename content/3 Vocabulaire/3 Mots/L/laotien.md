@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 laɔsjɛ̃](Media/laotien-9e972c.m4a)
-
-**laotien** · *형용사 · 남성* · 여성형 **laotienne**
+**laotien** [🔊](Media/laotien-9e972c.m4a) · *형용사 · 남성* · 여성형 **laotienne**
 
 ## 뜻
 1. 라오스 사람
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| laotienne | [🔊 laɔsjɛn](Media/laotienne-d1a6fb.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| laotienne [🔊](Media/laotienne-d1a6fb.m4a) | 여성형 |
 
 ## 예문
 - **Il est laotien.** — 그는 라오스 사람이에요.

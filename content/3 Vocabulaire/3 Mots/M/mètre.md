@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["metre", "le mètre"]
 ---
-un mètre [🔊 œ̃ mɛtʁ](Media/un-metre-ab5d8e.m4a) · les mètres [🔊 le mɛtʁ](Media/les-metres-c095a7.m4a)
+un mètre [🔊](Media/un-metre-ab5d8e.m4a) · les mètres [🔊](Media/les-metres-c095a7.m4a)
 
 **le mètre** · *명사 · 남성*
 

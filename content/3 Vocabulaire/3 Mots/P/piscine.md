@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["une piscine"]
 ---
-une piscine [🔊 yn pisin](Media/une-piscine-5a3ba6.m4a) · les piscines [🔊 le pisin](Media/les-piscines-746c4b.m4a)
+une piscine [🔊](Media/une-piscine-5a3ba6.m4a) · les piscines [🔊](Media/les-piscines-746c4b.m4a)
 
 **une piscine** · *명사 · 여성*
 

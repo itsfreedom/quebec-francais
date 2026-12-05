@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["montreal"]
 ---
-[🔊 mɔ̃ʁeal](Media/montreal-6c9b44.m4a)
-
-**Montréal** · *명사 · 여성*
+**Montréal** [🔊](Media/montreal-6c9b44.m4a) · *명사 · 여성*
 
 ## 뜻
 1. 몬트리올 (도시)
@@ -40,7 +38,7 @@ aliases: ["montreal"]
 - **Je suis à Montréal.** — 몬트리올에 있어요.
 
 ## 발음 · 쓰임
-é = [e], on = [ɔ̃] ([[02 Voyelles nasales|Voyelles nasales]])
+é, on ([[02 Voyelles nasales|Voyelles nasales]])
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]

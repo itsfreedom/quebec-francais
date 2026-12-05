@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["difference", "une différence"]
 ---
-une différence [🔊 yn difeʁɑ̃s](Media/une-difference-a2fc2b.m4a) · les différences [🔊 le difeʁɑ̃s](Media/les-differences-bea84b.m4a)
+une différence [🔊](Media/une-difference-a2fc2b.m4a) · les différences [🔊](Media/les-differences-bea84b.m4a)
 
 **une différence** · *명사 · 여성*
 

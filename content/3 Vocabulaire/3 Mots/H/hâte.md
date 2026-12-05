@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["hate", "la hâte"]
 ---
-[🔊 la ɑt](Media/la-hate-ced6c8.m4a)
-
-**la hâte** · *명사 · 여성*
+**la hâte** [🔊](Media/la-hate-ced6c8.m4a) · *명사 · 여성*
 
 ## 뜻
 1. 서두름 · avoir hâte de: ~가 몹시 기다려지다

@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["au-moins"]
 ---
-[🔊 o mwɛ̃](Media/au-moins-0e6297.m4a)
-
-**au moins** · *부사*
+**au moins** [🔊](Media/au-moins-0e6297.m4a) · *부사*
 
 ## 뜻
 1. 적어도, 최소한

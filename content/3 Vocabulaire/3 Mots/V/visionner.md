@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 vizjɔne](Media/visionner-d24736.m4a)
-
-**visionner** · *동사*
+**visionner** [🔊](Media/visionner-d24736.m4a) · *동사*
 
 ## 뜻
 1. (영상을) 보다
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| visionnez | [🔊 vizjɔne](Media/visionnez-678ea6.m4a) | (영상을) 보세요 |
+| 형태 | 뜻 |
+| --- | --- |
+| visionnez [🔊](Media/visionnez-678ea6.m4a) | (영상을) 보세요 |
 
 ## 예문
 - **Visionnez la vidéo.** — 영상을 보세요.

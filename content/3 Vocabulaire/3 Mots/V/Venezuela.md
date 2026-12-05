@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["venezuela", "le Venezuela"]
 ---
-[🔊 lə venezɥela](Media/le-venezuela-cc55f6.m4a)
-
-**le Venezuela** · *명사 · 남성*
+**le Venezuela** [🔊](Media/le-venezuela-cc55f6.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 베네수엘라

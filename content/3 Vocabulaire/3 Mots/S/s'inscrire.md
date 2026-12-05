@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["sinscrire"]
 ---
-[🔊 sɛ̃skʁiʁ](Media/s-inscrire-2acd87.m4a)
-
-**s'inscrire** · *동사*
+**s'inscrire** [🔊](Media/s-inscrire-2acd87.m4a) · *동사*
 
 ## 뜻
 1. 등록하다

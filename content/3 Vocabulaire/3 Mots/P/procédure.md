@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["procedure", "une procédure"]
 ---
-une procédure [🔊 yn pʁɔsedyʁ](Media/une-procedure-01ab7f.m4a) · les procédures [🔊 le pʁɔsedyʁ](Media/les-procedures-ed1a63.m4a)
+une procédure [🔊](Media/une-procedure-01ab7f.m4a) · les procédures [🔊](Media/les-procedures-ed1a63.m4a)
 
 **une procédure** · *명사 · 여성*
 

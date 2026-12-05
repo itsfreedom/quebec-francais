@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɔktɔbʁ](Media/octobre-e13b12.m4a)
-
-**octobre** · *명사 · 남성*
+**octobre** [🔊](Media/octobre-e13b12.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 10월

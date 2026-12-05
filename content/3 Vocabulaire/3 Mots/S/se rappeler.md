@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["se-rappeler"]
 ---
-[🔊 sə ʁapəle](Media/se-rappeler-95c4dc.m4a)
-
-**se rappeler** · *동사*
+**se rappeler** [🔊](Media/se-rappeler-95c4dc.m4a) · *동사*
 
 ## 뜻
 1. 기억하다

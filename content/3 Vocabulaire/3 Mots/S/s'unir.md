@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["sunir"]
 ---
-[🔊 syniʁ](Media/s-unir-715f09.m4a)
-
-**s'unir** · *동사*
+**s'unir** [🔊](Media/s-unir-715f09.m4a) · *동사*
 
 ## 뜻
 1. 결합하다, 하나가 되다

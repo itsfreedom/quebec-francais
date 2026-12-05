@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["oppose"]
 ---
-[🔊 ɔpoze](Media/oppose-ed35c0.m4a)
-
-**opposé** · *형용사 · 남성* · 여성형 **opposée**
+**opposé** [🔊](Media/oppose-ed35c0.m4a) · *형용사 · 남성* · 여성형 **opposée**
 
 ## 뜻
 1. 반대의 (sexe opposé 이성)

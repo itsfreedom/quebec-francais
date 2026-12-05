@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["norvege", "la Norvège"]
 ---
-[🔊 la nɔʁvɛʒ](Media/la-norvege-edab57.m4a)
-
-**la Norvège** · *명사 · 여성*
+**la Norvège** [🔊](Media/la-norvege-edab57.m4a) · *명사 · 여성*
 
 ## 뜻
 1. 노르웨이

@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["la vue"]
 ---
-[🔊 la vy](Media/la-vue-797002.m4a)
-
-**la vue** · *명사 · 여성*
+**la vue** [🔊](Media/la-vue-797002.m4a) · *명사 · 여성*
 
 ## 뜻
 1. 시야

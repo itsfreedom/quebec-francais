@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["monaco"]
 ---
-[🔊 mɔnako](Media/monaco-d6a297.m4a)
-
-**Monaco** · *명사 · 남성*
+**Monaco** [🔊](Media/monaco-d6a297.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 모나코

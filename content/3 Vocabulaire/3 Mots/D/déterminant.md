@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["determinant", "un déterminant"]
 ---
-un déterminant [🔊 œ̃ detɛʁminɑ̃](Media/un-determinant-5ae625.m4a) · les déterminants [🔊 le detɛʁminɑ̃](Media/les-determinants-bf161f.m4a)
+un déterminant [🔊](Media/un-determinant-5ae625.m4a) · les déterminants [🔊](Media/les-determinants-bf161f.m4a)
 
 **un déterminant** · *명사 · 남성*
 

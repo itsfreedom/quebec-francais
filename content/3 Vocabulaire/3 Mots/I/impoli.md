@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɛ̃pɔli](Media/impoli-63a22a.m4a)
-
-**impoli** · *형용사 · 남성* · 여성형 **impolie**
+**impoli** [🔊](Media/impoli-63a22a.m4a) · *형용사 · 남성* · 여성형 **impolie**
 
 ## 뜻
 1. 무례한, 예의 없는

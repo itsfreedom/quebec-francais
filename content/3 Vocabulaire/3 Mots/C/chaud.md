@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["le chaud"]
 ---
-un chaud [🔊 œ̃ ʃo](Media/un-chaud-e44eb3.m4a) · les chauds [🔊 le ʃo](Media/les-chauds-c52d17.m4a)
+un chaud [🔊](Media/un-chaud-e44eb3.m4a) · les chauds [🔊](Media/les-chauds-c52d17.m4a)
 
 **le chaud** · *명사 · 남성*
 

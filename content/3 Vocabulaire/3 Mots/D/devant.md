@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 dəvɑ̃](Media/devant-ff42a8.m4a)
-
-**devant** · *전치사*
+**devant** [🔊](Media/devant-ff42a8.m4a) · *전치사*
 
 ## 뜻
 1. ~ 앞에

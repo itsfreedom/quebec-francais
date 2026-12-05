@@ -29,9 +29,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kɔʃe](Media/cocher-e97181.m4a)
-
-**cocher** · *동사*
+**cocher** [🔊](Media/cocher-e97181.m4a) · *동사*
 
 ## 뜻
 1. 체크 표시하다 (✓)

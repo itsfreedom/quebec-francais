@@ -31,7 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'infirmier"]
 ---
-l'infirmier [🔊 lɛ̃fiʁmje](Media/l-infirmier-bcaeee.m4a) · un infirmier [🔊 œ̃n‿ɛ̃fiʁmje](Media/un-infirmier-31436f.m4a) · les infirmiers [🔊 lez‿ɛ̃fiʁmje](Media/les-infirmiers-67ba8e.m4a)
+l'infirmier [🔊](Media/l-infirmier-bcaeee.m4a) · un infirmier [🔊](Media/un-infirmier-31436f.m4a) · les infirmiers [🔊](Media/les-infirmiers-67ba8e.m4a)
 
 **l'infirmier** · *명사 · 남성* · 여성형 **infirmière**
 
@@ -42,15 +42,15 @@ l'infirmier [🔊 lɛ̃fiʁmje](Media/l-infirmier-bcaeee.m4a) · un infirmier [�
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| infirmière | [🔊 ɛ̃fiʁmjɛʁ](Media/infirmiere-edea64.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| infirmière [🔊](Media/infirmiere-edea64.m4a) | 여성형 |
 
 ## 예문
 - **Elle est infirmière à l'hôpital.** — 그녀는 병원 간호사예요.
 
 ## 발음 · 쓰임
-남성 → 여성: -er → **-ère** [e] → [ɛʁ]
+남성 → 여성: -er → **-ère**
 
 ---
 📂 주제: [[19 Professions|Professions]] · 🔤 [[3 Vocabulaire/3 Mots/index#I|사전 I]]

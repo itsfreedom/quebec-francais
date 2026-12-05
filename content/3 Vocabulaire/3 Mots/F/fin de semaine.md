@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["fin-de-semaine", "la fin de semaine"]
 ---
-une fin de semaine [🔊 yn fɛ̃ d(ə) səmɛn](Media/une-fin-de-semaine-1e3c9e.m4a) · les fin de semaines [🔊 le fɛ̃ d(ə) səmɛn](Media/les-fin-de-semaines-34bf2f.m4a)
+une fin de semaine [🔊](Media/une-fin-de-semaine-1e3c9e.m4a) · les fin de semaines [🔊](Media/les-fin-de-semaines-34bf2f.m4a)
 
 **la fin de semaine** · *명사 · 여성*
 

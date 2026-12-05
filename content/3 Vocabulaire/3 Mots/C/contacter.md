@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 kɔ̃takte](Media/contacter-c35182.m4a)
-
-**contacter** · *동사*
+**contacter** [🔊](Media/contacter-c35182.m4a) · *동사*
 
 ## 뜻
 1. 연락하다

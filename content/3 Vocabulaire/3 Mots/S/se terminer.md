@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["se-terminer"]
 ---
-[🔊 sə tɛʁmine](Media/se-terminer-3d3bb6.m4a)
-
-**se terminer** · *동사*
+**se terminer** [🔊](Media/se-terminer-3d3bb6.m4a) · *동사*
 
 ## 뜻
 1. 끝나다

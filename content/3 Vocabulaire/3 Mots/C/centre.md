@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le centre"]
 ---
-un centre [🔊 œ̃ sɑ̃tʁ](Media/un-centre-e26118.m4a) · les centres [🔊 le sɑ̃tʁ](Media/les-centres-e73942.m4a)
+un centre [🔊](Media/un-centre-e26118.m4a) · les centres [🔊](Media/les-centres-e73942.m4a)
 
 **le centre** · *명사 · 남성*
 

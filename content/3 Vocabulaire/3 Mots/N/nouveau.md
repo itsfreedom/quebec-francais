@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 nuvo](Media/nouveau-b7ede4.m4a)
-
-**nouveau** · *형용사 · 남성* · 여성형 **nouvelle**
+**nouveau** [🔊](Media/nouveau-b7ede4.m4a) · *형용사 · 남성* · 여성형 **nouvelle**
 
 ## 뜻
 1. 새로운 (à nouveau 다시)

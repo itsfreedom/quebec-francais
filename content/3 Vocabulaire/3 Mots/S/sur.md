@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 syʁ](Media/sur-a587b1.m4a)
-
-**sur** · *전치사*
+**sur** [🔊](Media/sur-a587b1.m4a) · *전치사*
 
 ## 뜻
 1. ~위에

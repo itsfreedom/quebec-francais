@@ -33,9 +33,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɔpsɛʁve](Media/observer-dfda0d.m4a)
-
-**observer** · *동사*
+**observer** [🔊](Media/observer-dfda0d.m4a) · *동사*
 
 ## 뜻
 1. 관찰하다
@@ -45,9 +43,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| observez | [🔊 ɔpsɛʁve](Media/observez-534a81.m4a) | 잘 보세요 |
+| 형태 | 뜻 |
+| --- | --- |
+| observez [🔊](Media/observez-534a81.m4a) | 잘 보세요 |
 
 ## 예문
 - **Observez le tableau.** — 표를 잘 보세요.

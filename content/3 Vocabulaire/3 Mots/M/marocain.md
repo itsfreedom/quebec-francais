@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 maʁɔkɛ̃](Media/marocain-a6943c.m4a)
-
-**marocain** · *형용사 · 남성* · 여성형 **marocaine**
+**marocain** [🔊](Media/marocain-a6943c.m4a) · *형용사 · 남성* · 여성형 **marocaine**
 
 ## 뜻
 1. 모로코 사람
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| marocaine | [🔊 maʁɔkɛn](Media/marocaine-74ba03.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| marocaine [🔊](Media/marocaine-74ba03.m4a) | 여성형 |
 
 ## 예문
 - **Elle est marocaine.** — 그녀는 모로코 사람이에요.

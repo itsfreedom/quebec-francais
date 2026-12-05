@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["pays-bas", "les Pays-Bas"]
 ---
-[🔊 le peiba](Media/les-pays-bas-d88440.m4a)
-
-**les Pays-Bas** · *명사 · 남성*
+**les Pays-Bas** [🔊](Media/les-pays-bas-d88440.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 네덜란드

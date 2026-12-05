@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 vo](Media/vos-aa3807.m4a)
-
-**vos** · *한정사*
+**vos** [🔊](Media/vos-aa3807.m4a) · *한정사*
 
 ## 뜻
 1. 당신의, 너희의 (복수 명사 앞)

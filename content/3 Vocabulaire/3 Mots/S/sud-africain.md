@@ -31,9 +31,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 sydafʁikɛ̃](Media/sud-africain-7c0400.m4a)
-
-**sud-africain** · *형용사 · 남성* · 여성형 **sud-africaine**
+**sud-africain** [🔊](Media/sud-africain-7c0400.m4a) · *형용사 · 남성* · 여성형 **sud-africaine**
 
 ## 뜻
 1. 남아프리카 사람
@@ -42,9 +40,9 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| sud-africaine | [🔊 sydafʁikɛn](Media/sud-africaine-a6dfbc.m4a) | 여성형 |
+| 형태 | 뜻 |
+| --- | --- |
+| sud-africaine [🔊](Media/sud-africaine-a6dfbc.m4a) | 여성형 |
 
 ## 예문
 - **Elle est sud-africaine.** — 그녀는 남아프리카 사람이에요.

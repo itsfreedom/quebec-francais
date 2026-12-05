@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ede](Media/aider-ee692d.m4a)
-
-**aider** · *동사*
+**aider** [🔊](Media/aider-ee692d.m4a) · *동사*
 
 ## 뜻
 1. 돕다

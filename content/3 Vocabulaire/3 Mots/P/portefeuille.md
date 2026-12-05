@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["le portefeuille"]
 ---
-un portefeuille [🔊 œ̃ pɔʁtəfœj](Media/un-portefeuille-0d4d93.m4a) · les portefeuilles [🔊 le pɔʁtəfœj](Media/les-portefeuilles-e81aee.m4a)
+un portefeuille [🔊](Media/un-portefeuille-0d4d93.m4a) · les portefeuilles [🔊](Media/les-portefeuilles-e81aee.m4a)
 
 **le portefeuille** · *명사 · 남성*
 

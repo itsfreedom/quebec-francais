@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le produit"]
 ---
-un produit [🔊 œ̃ pʁɔdɥi](Media/un-produit-36e6c5.m4a) · les produits [🔊 le pʁɔdɥi](Media/les-produits-7e01c9.m4a)
+un produit [🔊](Media/un-produit-36e6c5.m4a) · les produits [🔊](Media/les-produits-7e01c9.m4a)
 
 **le produit** · *명사 · 남성*
 

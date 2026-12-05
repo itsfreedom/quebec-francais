@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 sɛt](Media/cette-8d204a.m4a)
-
-**cette** · *한정사 · 여성*
+**cette** [🔊](Media/cette-8d204a.m4a) · *한정사 · 여성*
 
 ## 뜻
 1. 이, 그 (여성)

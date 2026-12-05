@@ -10,8 +10,6 @@ tags: [francisation, cours]
 - Je suis célibataire / marié(e) / divorcé(e) / séparé(e) / veuf (veuve).
 - 🍁 퀘벡에는 사실혼(union de fait)도 많아요.
 
-📎 **수업 자료**: [[20261124_Nationalites.pdf|📄 Nationalites.pdf]]
-
 ## 연습
 
 ### 💍 L'état civil et la famille · 결혼 상태와 가족
@@ -59,69 +57,69 @@ a) 이름마다 결혼 상태를 그림이나 단어로 쓰기 (Yves = marié) �
 
 ### 4. État civil · 혼인 상태
 
-| 질문 | 발음 | 뜻 |
-|---|---|---|
-| [Est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다")-[ce](<3 Vocabulaire/3 Mots/C/ce.md#snd-ce-9b5394> "이것, 그것") [que](<3 Vocabulaire/3 Mots/Q/que.md#snd-que-8cfbcf> "~라는 것, 무엇") [tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") [es](<3 Vocabulaire/3 Mots/E/être.md#snd-es-12470f> "être · ~이다, 있다") [marié](<3 Vocabulaire/3 Mots/M/marié.md#snd-marie-e49c65> "결혼한 (기혼)") ? [🔊](Media/est-ce-que-tu-es-marie-d90f0d.m4a) | [ɛs kə ty ɛ maʁje] | 결혼했어? |
-| [Tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") [es](<3 Vocabulaire/3 Mots/E/être.md#snd-es-12470f> "être · ~이다, 있다") [marié](<3 Vocabulaire/3 Mots/M/marié.md#snd-marie-e49c65> "결혼한 (기혼)") ? [🔊](Media/tu-es-marie-f9555a.m4a) | [ty ɛ maʁje] | 결혼했어? (구어) |
-| [Vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") [êtes](<3 Vocabulaire/3 Mots/E/être.md#snd-etes-89ffef> "être · ~이다, 있다") [marié](<3 Vocabulaire/3 Mots/M/marié.md#snd-marie-e49c65> "결혼한 (기혼)") ? [🔊](Media/vous-etes-marie-f0894b.m4a) | [vuzɛt maʁje] | 결혼하셨어요? |
-| [Es](<3 Vocabulaire/3 Mots/E/être.md#snd-es-12470f> "être · ~이다, 있다")-[tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") [marié](<3 Vocabulaire/3 Mots/M/marié.md#snd-marie-e49c65> "결혼한 (기혼)") ? [🔊](Media/es-tu-marie-ff2688.m4a) | [ɛ ty maʁje] | 결혼했니? |
-| [Êtes](<3 Vocabulaire/3 Mots/E/être.md#snd-etes-89ffef> "être · ~이다, 있다")-[vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") [marié](<3 Vocabulaire/3 Mots/M/marié.md#snd-marie-e49c65> "결혼한 (기혼)") ? [🔊](Media/etes-vous-marie-b4863b.m4a) | [ɛt vu maʁje] | 결혼하셨어요? (격식) |
+| 질문 | 뜻 |
+| --- | --- |
+| [Est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다")-[ce](<3 Vocabulaire/3 Mots/C/ce.md#snd-ce-9b5394> "이것, 그것") [que](<3 Vocabulaire/3 Mots/Q/que.md#snd-que-8cfbcf> "~라는 것, 무엇") [tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") [es](<3 Vocabulaire/3 Mots/E/être.md#snd-es-12470f> "être · ~이다, 있다") [marié](<3 Vocabulaire/3 Mots/M/marié.md#snd-marie-e49c65> "결혼한 (기혼)") ? [🔊](Media/est-ce-que-tu-es-marie-d90f0d.m4a) | 결혼했어? |
+| [Tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") [es](<3 Vocabulaire/3 Mots/E/être.md#snd-es-12470f> "être · ~이다, 있다") [marié](<3 Vocabulaire/3 Mots/M/marié.md#snd-marie-e49c65> "결혼한 (기혼)") ? [🔊](Media/tu-es-marie-f9555a.m4a) | 결혼했어? (구어) |
+| [Vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") [êtes](<3 Vocabulaire/3 Mots/E/être.md#snd-etes-89ffef> "être · ~이다, 있다") [marié](<3 Vocabulaire/3 Mots/M/marié.md#snd-marie-e49c65> "결혼한 (기혼)") ? [🔊](Media/vous-etes-marie-f0894b.m4a) | 결혼하셨어요? |
+| [Es](<3 Vocabulaire/3 Mots/E/être.md#snd-es-12470f> "être · ~이다, 있다")-[tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") [marié](<3 Vocabulaire/3 Mots/M/marié.md#snd-marie-e49c65> "결혼한 (기혼)") ? [🔊](Media/es-tu-marie-ff2688.m4a) | 결혼했니? |
+| [Êtes](<3 Vocabulaire/3 Mots/E/être.md#snd-etes-89ffef> "être · ~이다, 있다")-[vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") [marié](<3 Vocabulaire/3 Mots/M/marié.md#snd-marie-e49c65> "결혼한 (기혼)") ? [🔊](Media/etes-vous-marie-b4863b.m4a) | 결혼하셨어요? (격식) |
 
 | 대답 | 발음 | 뜻 |
 |---|---|---|
-| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [célibataire](<3 Vocabulaire/3 Mots/C/célibataire.md#snd-celibataire-f1bc64> "미혼의, 싱글"). [🔊](Media/je-suis-celibataire-9d1f98.m4a) | [ʒə sɥi selibatɛʁ] | 미혼이에요 |
-| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [marié](<3 Vocabulaire/3 Mots/M/marié.md#snd-marie-e49c65> "결혼한 (기혼)") · [mariée](<3 Vocabulaire/3 Mots/M/marié.md#snd-mariee-7040e0> "결혼한 (기혼)"). [🔊](Media/je-suis-marie-mariee-ba1b00.m4a) | [ʒə sɥi maʁje] | 결혼했어요 |
-| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [divorcé](<3 Vocabulaire/3 Mots/D/divorcé.md#snd-divorce-4332d5> "이혼한") · [divorcée](<3 Vocabulaire/3 Mots/D/divorcé.md#snd-divorcee-472fbf> "이혼한"). [🔊](Media/je-suis-divorce-divorcee-731501.m4a) | [ʒə sɥi divɔʁse] | 이혼했어요 |
-| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [séparé](<3 Vocabulaire/3 Mots/S/séparé.md#snd-separe-faa761> "별거 중인") · [séparée](<3 Vocabulaire/3 Mots/S/séparé.md#snd-separee-f01861> "별거 중인"). [🔊](Media/je-suis-separe-separee-2eeb29.m4a) | [ʒə sɥi sepaʁe] | 별거 중이에요 |
-| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [veuf](<3 Vocabulaire/3 Mots/V/veuf.md#snd-veuf-f90b2f> "배우자를 잃은 (사별한)") · [veuve](<3 Vocabulaire/3 Mots/V/veuf.md#snd-veuve-b57fec> "배우자를 잃은 (사별한)"). [🔊](Media/je-suis-veuf-veuve-844f98.m4a) | [ʒə sɥi vœf · vœv] · 뵈브 | 사별했어요 |
-| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [en](<3 Vocabulaire/3 Mots/E/en.md#snd-en-9cfefe> "~에(서), ~로 (언어 · 달)") [couple](<3 Vocabulaire/3 Mots/C/couple.md#snd-couple-741f44> "커플, 부부"). [🔊](Media/je-suis-en-couple-035908.m4a) | [ʒə sɥi ɑ̃ kupl] | 사귀는 사람이 있어요 |
-| [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [chum](<3 Vocabulaire/3 Mots/C/chum.md#snd-chum-287add> "남자친구 (퀘벡), 친구"). [🔊](Media/j-ai-un-chum-b01279.m4a) | [ʒe œ̃ tʃɔm] | 남자친구가 있어요 🍁 |
-| [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [une](<3 Vocabulaire/3 Mots/U/un.md#snd-une-92df19> "un · 1, 한, 하나 (부정관사)") [blonde](<3 Vocabulaire/3 Mots/B/blonde.md#snd-blonde-030fdd> "여자친구 (퀘벡)"). [🔊](Media/j-ai-une-blonde-d0f660.m4a) | [ʒe yn blɔ̃d] | 여자친구가 있어요 🍁 |
+| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [célibataire](<3 Vocabulaire/3 Mots/C/célibataire.md#snd-celibataire-f1bc64> "미혼의, 싱글"). [🔊](Media/je-suis-celibataire-9d1f98.m4a) | | 미혼이에요 |
+| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [marié](<3 Vocabulaire/3 Mots/M/marié.md#snd-marie-e49c65> "결혼한 (기혼)") · [mariée](<3 Vocabulaire/3 Mots/M/marié.md#snd-mariee-7040e0> "결혼한 (기혼)"). [🔊](Media/je-suis-marie-mariee-ba1b00.m4a) | | 결혼했어요 |
+| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [divorcé](<3 Vocabulaire/3 Mots/D/divorcé.md#snd-divorce-4332d5> "이혼한") · [divorcée](<3 Vocabulaire/3 Mots/D/divorcé.md#snd-divorcee-472fbf> "이혼한"). [🔊](Media/je-suis-divorce-divorcee-731501.m4a) | | 이혼했어요 |
+| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [séparé](<3 Vocabulaire/3 Mots/S/séparé.md#snd-separe-faa761> "별거 중인") · [séparée](<3 Vocabulaire/3 Mots/S/séparé.md#snd-separee-f01861> "별거 중인"). [🔊](Media/je-suis-separe-separee-2eeb29.m4a) | | 별거 중이에요 |
+| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [veuf](<3 Vocabulaire/3 Mots/V/veuf.md#snd-veuf-f90b2f> "배우자를 잃은 (사별한)") · [veuve](<3 Vocabulaire/3 Mots/V/veuf.md#snd-veuve-b57fec> "배우자를 잃은 (사별한)"). [🔊](Media/je-suis-veuf-veuve-844f98.m4a) | · 뵈브 | 사별했어요 |
+| [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [en](<3 Vocabulaire/3 Mots/E/en.md#snd-en-9cfefe> "~에(서), ~로 (언어 · 달)") [couple](<3 Vocabulaire/3 Mots/C/couple.md#snd-couple-741f44> "커플, 부부"). [🔊](Media/je-suis-en-couple-035908.m4a) | | 사귀는 사람이 있어요 |
+| [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [chum](<3 Vocabulaire/3 Mots/C/chum.md#snd-chum-287add> "남자친구 (퀘벡), 친구"). [🔊](Media/j-ai-un-chum-b01279.m4a) | | 남자친구가 있어요 🍁 |
+| [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [une](<3 Vocabulaire/3 Mots/U/un.md#snd-une-92df19> "un · 1, 한, 하나 (부정관사)") [blonde](<3 Vocabulaire/3 Mots/B/blonde.md#snd-blonde-030fdd> "여자친구 (퀘벡)"). [🔊](Media/j-ai-une-blonde-d0f660.m4a) | | 여자친구가 있어요 🍁 |
 
 ## 단어 (19)
 
 > [!example]- 인사 (1)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[comment]] | [🔊 kɔmɑ̃](Media/comment-06d4cd.m4a) | 어떻게 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[comment]] [🔊](Media/comment-06d4cd.m4a) | 어떻게 |
 
 > [!example]- 나라 · 언어 (1)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[Canada\|le Canada]] | [🔊 lə kanada](Media/le-canada-003914.m4a) | 캐나다 · *Canada* |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[Canada\|le Canada]] [🔊](Media/le-canada-003914.m4a) | 캐나다 · *Canada* |
 
 > [!example]- 명사 (8)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[conjoint\|un(e) conjoint(e)]] | [🔊 œ̃ kɔ̃ʒwɛ̃](Media/un-conjoint-bb7722.m4a) | 배우자 |
-> | [[garçon\|un garçon]] | [🔊 œ̃ ɡaʁsɔ̃](Media/un-garcon-bcf8ae.m4a) | 소년, 남자아이, 아들 |
-> | [[enfant\|un/une enfant]] | [🔊 œ̃n‿ɑ̃fɑ̃](Media/un-enfant-11181b.m4a) | 아이, 자녀 |
-> | [[fille\|une fille]] | [🔊 yn fij](Media/une-fille-c7829a.m4a) | 딸, 소녀 |
-> | [[union\|une union]] | [🔊 ynynjɔ̃](Media/une-union-9ace71.m4a) | 결합 · *union* |
-> | [[mariage\|un mariage]] | [🔊 œ̃ maʁjaʒ](Media/un-mariage-686b11.m4a) | 결혼, 결혼식 · *marriage* |
-> | [[couple\|un couple]] | [🔊 œ̃ kupl](Media/un-couple-c7b7c2.m4a) | 커플, 부부 · *couple* |
-> | [[partenaire\|un/une partenaire]] | [🔊 œ̃ paʁtənɛʁ](Media/un-partenaire-f4c7ab.m4a) | 짝, 파트너 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[conjoint\|un(e) conjoint(e)]] [🔊](Media/un-conjoint-bb7722.m4a) | 배우자 |
+> | [[garçon\|un garçon]] [🔊](Media/un-garcon-bcf8ae.m4a) | 소년, 남자아이, 아들 |
+> | [[enfant\|un/une enfant]] [🔊](Media/un-enfant-11181b.m4a) | 아이, 자녀 |
+> | [[fille\|une fille]] [🔊](Media/une-fille-c7829a.m4a) | 딸, 소녀 |
+> | [[union\|une union]] [🔊](Media/une-union-9ace71.m4a) | 결합 · *union* |
+> | [[mariage\|un mariage]] [🔊](Media/un-mariage-686b11.m4a) | 결혼, 결혼식 · *marriage* |
+> | [[couple\|un couple]] [🔊](Media/un-couple-c7b7c2.m4a) | 커플, 부부 · *couple* |
+> | [[partenaire\|un/une partenaire]] [🔊](Media/un-partenaire-f4c7ab.m4a) | 짝, 파트너 |
 
 > [!example]- 동사 (2)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[rencontrer]] | [🔊 ʁɑ̃kɔ̃tʁe](Media/rencontrer-5e5f65.m4a) | 만나다 |
-> | [[s'appeler]] | [🔊 saple](Media/s-appeler-c5a4b3.m4a) | 이름이 ~이다 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[rencontrer]] [🔊](Media/rencontrer-5e5f65.m4a) | 만나다 |
+> | [[s'appeler]] [🔊](Media/s-appeler-c5a4b3.m4a) | 이름이 ~이다 |
 
 > [!example]- 형용사 (5)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[marié\|marié(e)]] | [🔊 maʁje](Media/marie-e49c65.m4a) | 결혼한 (기혼) · *married* |
-> | [[séparé\|séparé(e)]] | [🔊 sepaʁe](Media/separe-faa761.m4a) | 별거 중인 · *separated* |
-> | [[divorcé\|divorcé(e)]] | [🔊 divɔʁse](Media/divorce-4332d5.m4a) | 이혼한 · *divorced* |
-> | [[célibataire]] | [🔊 selibatɛʁ](Media/celibataire-f1bc64.m4a) | 미혼의, 싱글 |
-> | [[adorable]] | [🔊 adɔʁabl](Media/adorable-08b38d.m4a) | 사랑스러운, 귀여운 · *adorable* |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[marié\|marié(e)]] [🔊](Media/marie-e49c65.m4a) | 결혼한 (기혼) · *married* |
+> | [[séparé\|séparé(e)]] [🔊](Media/separe-faa761.m4a) | 별거 중인 · *separated* |
+> | [[divorcé\|divorcé(e)]] [🔊](Media/divorce-4332d5.m4a) | 이혼한 · *divorced* |
+> | [[célibataire]] [🔊](Media/celibataire-f1bc64.m4a) | 미혼의, 싱글 |
+> | [[adorable]] [🔊](Media/adorable-08b38d.m4a) | 사랑스러운, 귀여운 · *adorable* |
 
 > [!example]- 그 밖 (부사 · 대명사 · 전치사 …) (2)
-> | 단어 | 발음 | 뜻 |
-> |---|---|---|
-> | [[depuis]] | [🔊 dəpɥi](Media/depuis-2540c3.m4a) | ~부터, ~ 이후로, ~ 전부터 |
-> | [[longtemps]] | [🔊 lɔ̃tɑ̃](Media/longtemps-2bf350.m4a) | 오래, 오랫동안 |
+> | 단어 | 뜻 |
+> | --- | --- |
+> | [[depuis]] [🔊](Media/depuis-2540c3.m4a) | ~부터, ~ 이후로, ~ 전부터 |
+> | [[longtemps]] [🔊](Media/longtemps-2bf350.m4a) | 오래, 오랫동안 |
 
 ## 문법
 

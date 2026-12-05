@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 piʁ](Media/pire-4b0ccf.m4a)
-
-**pire** · *형용사 · 남성*
+**pire** [🔊](Media/pire-4b0ccf.m4a) · *형용사 · 남성*
 
 ## 뜻
 1. 더 나쁜

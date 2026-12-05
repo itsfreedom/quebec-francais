@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["celibataire"]
 ---
-[🔊 selibatɛʁ](Media/celibataire-f1bc64.m4a)
-
-**célibataire** · *형용사 · 남녀 공통*
+**célibataire** [🔊](Media/celibataire-f1bc64.m4a) · *형용사 · 남녀 공통*
 
 ## 뜻
 1. 미혼의

@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["le froid"]
 ---
-[🔊 lə fʁwa](Media/le-froid-d9bdf9.m4a)
-
-**le froid** · *명사 · 남성*
+**le froid** [🔊](Media/le-froid-d9bdf9.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 추위

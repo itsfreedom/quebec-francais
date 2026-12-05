@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ajœʁ](Media/ailleurs-4ef38f.m4a)
-
-**ailleurs** · *부사*
+**ailleurs** [🔊](Media/ailleurs-4ef38f.m4a) · *부사*
 
 ## 뜻
 1. 다른 곳에서

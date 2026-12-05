@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɑ̃sɛʁkle](Media/encercler-3e47ae.m4a)
-
-**encercler** · *동사*
+**encercler** [🔊](Media/encercler-3e47ae.m4a) · *동사*
 
 ## 뜻
 1. 동그라미 치다

@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["le futur"]
 ---
-un futur [🔊 œ̃ fytyʁ](Media/un-futur-a7a19f.m4a) · les futurs [🔊 le fytyʁ](Media/les-futurs-29e817.m4a)
+un futur [🔊](Media/un-futur-a7a19f.m4a) · les futurs [🔊](Media/les-futurs-29e817.m4a)
 
 **le futur** · *명사 · 남성*
 

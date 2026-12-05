@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la photo"]
 ---
-une photo [🔊 yn fɔto](Media/une-photo-d0aa8c.m4a) · les photos [🔊 le fɔto](Media/les-photos-c704c8.m4a)
+une photo [🔊](Media/une-photo-d0aa8c.m4a) · les photos [🔊](Media/les-photos-c704c8.m4a)
 
 **la photo** · *명사 · 여성*
 
@@ -40,7 +40,7 @@ une photo [🔊 yn fɔto](Media/une-photo-d0aa8c.m4a) · les photos [🔊 le fɔ
 - **Regardez la photo.** — 사진을 보세요.
 
 ## 발음 · 쓰임
-ph = [f] ([[01 Consonnes|Consonnes]])
+ph ([[01 Consonnes|Consonnes]])
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

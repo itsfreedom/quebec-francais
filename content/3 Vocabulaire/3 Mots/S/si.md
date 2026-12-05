@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 si](Media/si-ac5585.m4a)
-
-**si** · *접속사*
+**si** [🔊](Media/si-ac5585.m4a) · *접속사*
 
 ## 뜻
 1. 만약 ~면

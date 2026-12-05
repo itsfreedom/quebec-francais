@@ -27,7 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'exception"]
 ---
-l'exception [🔊 lɛksɛpsjɔ̃](Media/l-exception-6a3139.m4a) · une exception [🔊 ynɛksɛpsjɔ̃](Media/une-exception-8e3c3c.m4a) · les exceptions [🔊 lez‿ɛksɛpsjɔ̃](Media/les-exceptions-cd7132.m4a)
+l'exception [🔊](Media/l-exception-6a3139.m4a) · une exception [🔊](Media/une-exception-8e3c3c.m4a) · les exceptions [🔊](Media/les-exceptions-cd7132.m4a)
 
 **l'exception** · *명사 · 여성*
 

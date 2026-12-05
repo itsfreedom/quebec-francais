@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["un endroit"]
 ---
-un endroit [🔊 œ̃n‿ɑ̃dʁwa](Media/un-endroit-059d5d.m4a) · les endroits [🔊 lez‿ɑ̃dʁwa](Media/les-endroits-55f868.m4a)
+un endroit [🔊](Media/un-endroit-059d5d.m4a) · les endroits [🔊](Media/les-endroits-55f868.m4a)
 
 **un endroit** · *명사 · 남성*
 

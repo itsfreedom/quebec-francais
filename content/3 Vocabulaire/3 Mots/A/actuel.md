@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 aktɥɛl](Media/actuel-d04fe4.m4a)
-
-**actuel** · *형용사 · 남성* · 여성형 **actuelle**
+**actuel** [🔊](Media/actuel-d04fe4.m4a) · *형용사 · 남성* · 여성형 **actuelle**
 
 ## 뜻
 1. 현재의

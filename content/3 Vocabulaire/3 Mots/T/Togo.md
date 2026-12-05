@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["togo", "le Togo"]
 ---
-[🔊 lə tɔɡo](Media/le-togo-eb1f3a.m4a)
-
-**le Togo** · *명사 · 남성*
+**le Togo** [🔊](Media/le-togo-eb1f3a.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 토고

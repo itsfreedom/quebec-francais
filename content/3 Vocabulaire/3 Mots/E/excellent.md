@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 ɛksɛlɑ̃](Media/excellent-7a3af6.m4a)
-
-**excellent** · *형용사 · 남성* · 여성형 **excellente**
+**excellent** [🔊](Media/excellent-7a3af6.m4a) · *형용사 · 남성* · 여성형 **excellente**
 
 ## 뜻
 1. 아주 뛰어난

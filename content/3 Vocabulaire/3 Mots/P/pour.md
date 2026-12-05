@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 puʁ](Media/pour-37670f.m4a)
-
-**pour** · *전치사*
+**pour** [🔊](Media/pour-37670f.m4a) · *전치사*
 
 ## 뜻
 1. ~을 위해

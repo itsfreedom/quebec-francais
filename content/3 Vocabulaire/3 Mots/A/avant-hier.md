@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 avɑ̃tjɛʁ](Media/avant-hier-b20963.m4a)
-
-**avant-hier** · *부사*
+**avant-hier** [🔊](Media/avant-hier-b20963.m4a) · *부사*
 
 ## 뜻
 1. 그저께

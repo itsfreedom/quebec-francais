@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["quelque-part"]
 ---
-[🔊 kɛlkə paʁ](Media/quelque-part-b7c8eb.m4a)
-
-**quelque part** · *부사*
+**quelque part** [🔊](Media/quelque-part-b7c8eb.m4a) · *부사*
 
 ## 뜻
 1. 어딘가에

@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["memoriser"]
 ---
-[🔊 memɔʁize](Media/memoriser-f9becf.m4a)
-
-**mémoriser** · *동사*
+**mémoriser** [🔊](Media/memoriser-f9becf.m4a) · *동사*
 
 ## 뜻
 1. 외우다

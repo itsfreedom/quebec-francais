@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["probleme", "un problème"]
 ---
-un problème [🔊 œ̃ pʁɔblɛm](Media/un-probleme-75c15a.m4a) · les problèmes [🔊 le pʁɔblɛm](Media/les-problemes-7b2175.m4a)
+un problème [🔊](Media/un-probleme-75c15a.m4a) · les problèmes [🔊](Media/les-problemes-7b2175.m4a)
 
 **un problème** · *명사 · 남성*
 

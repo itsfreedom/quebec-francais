@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["element", "un élément"]
 ---
-un élément [🔊 œ̃n‿elemɑ̃](Media/un-element-79a798.m4a) · les éléments [🔊 lez‿elemɑ̃](Media/les-elements-e73444.m4a)
+un élément [🔊](Media/un-element-79a798.m4a) · les éléments [🔊](Media/les-elements-e73444.m4a)
 
 **un élément** · *명사 · 남성*
 

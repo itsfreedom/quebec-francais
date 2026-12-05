@@ -27,7 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["un texte"]
 ---
-un texte [🔊 œ̃ tɛkst](Media/un-texte-e7e223.m4a) · les textes [🔊 le tɛkst](Media/les-textes-243a16.m4a)
+un texte [🔊](Media/un-texte-e7e223.m4a) · les textes [🔊](Media/les-textes-243a16.m4a)
 
 **un texte** · *명사 · 남성*
 

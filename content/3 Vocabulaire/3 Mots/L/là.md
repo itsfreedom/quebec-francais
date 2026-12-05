@@ -27,9 +27,7 @@ origin: "base"
 tags: [francisation, word]
 aliases: ["la-there"]
 ---
-[🔊 la](Media/la-7c9ac3.m4a)
-
-**là** · *부사*
+**là** [🔊](Media/la-7c9ac3.m4a) · *부사*
 
 ## 뜻
 1. 거기, 저기

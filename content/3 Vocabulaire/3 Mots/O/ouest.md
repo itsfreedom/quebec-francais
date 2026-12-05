@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: ["l'ouest"]
 ---
-[🔊 lwɛst](Media/l-ouest-0153db.m4a)
-
-**l'ouest** · *명사 · 남성*
+**l'ouest** [🔊](Media/l-ouest-0153db.m4a) · *명사 · 남성*
 
 ## 뜻
 1. 서쪽
@@ -40,7 +38,7 @@ aliases: ["l'ouest"]
 - **J'habite sur l'avenue Laurier Ouest.** — 나는 로리에 대로 서쪽에 살아요.
 
 ## 발음 · 쓰임
-t를 읽어요. est(동쪽)도 [ɛst]
+t를 읽어요. est(동쪽)도
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#O|사전 O]]

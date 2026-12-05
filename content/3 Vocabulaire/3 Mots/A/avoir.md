@@ -67,9 +67,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 avwaʁ](Media/avoir-f6d928.m4a)
-
-**avoir** · *동사*
+**avoir** [🔊](Media/avoir-f6d928.m4a) · *동사*
 
 ## 뜻
 1. 가지다
@@ -79,16 +77,16 @@ aliases: []
 
 ## 형태
 
-| 형태 | 발음 | 뜻 |
-|---|---|---|
-| nous avons | [🔊 nuzavɔ̃](Media/nous-avons-097f11.m4a) | 우리는 가지고 있다 |
-| j'ai | [🔊 ʒe](Media/j-ai-552d0b.m4a) | 나는 가지고 있다 / (나이) ~살이다 |
-| as-tu ? | [🔊 a ty](Media/as-tu-1389f0.m4a) | 너는 가지고 있니? |
-| avez-vous ? | [🔊 ave vu](Media/avez-vous-1009f5.m4a) | 당신은 가지고 있나요? |
-| tu as | [🔊 ty a](Media/tu-as-1e54f1.m4a) | 너는 가지고 있다 |
-| il a | [🔊 il a](Media/il-a-3bc667.m4a) | 그는 가지고 있다 |
-| vous avez | [🔊 vuzave](Media/vous-avez-2d7f88.m4a) | 당신은 가지고 있다 |
-| ils ont | [🔊 ilzɔ̃](Media/ils-ont-e0f766.m4a) | 그들은 가지고 있다 |
+| 형태 | 뜻 |
+| --- | --- |
+| nous avons [🔊](Media/nous-avons-097f11.m4a) | 우리는 가지고 있다 |
+| j'ai [🔊](Media/j-ai-552d0b.m4a) | 나는 가지고 있다 / (나이) ~살이다 |
+| as-tu ? [🔊](Media/as-tu-1389f0.m4a) | 너는 가지고 있니? |
+| avez-vous ? [🔊](Media/avez-vous-1009f5.m4a) | 당신은 가지고 있나요? |
+| tu as [🔊](Media/tu-as-1e54f1.m4a) | 너는 가지고 있다 |
+| il a [🔊](Media/il-a-3bc667.m4a) | 그는 가지고 있다 |
+| vous avez [🔊](Media/vous-avez-2d7f88.m4a) | 당신은 가지고 있다 |
+| ils ont [🔊](Media/ils-ont-e0f766.m4a) | 그들은 가지고 있다 |
 
 ## 예문
 - **J'ai un frère.** — 나는 남자 형제가 한 명 있어요.

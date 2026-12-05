@@ -27,9 +27,7 @@ origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
-[🔊 jɛʁ](Media/hier-240723.m4a)
-
-**hier** · *부사*
+**hier** [🔊](Media/hier-240723.m4a) · *부사*
 
 ## 뜻
 1. 어제
