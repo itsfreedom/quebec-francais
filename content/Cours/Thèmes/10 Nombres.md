@@ -8,9 +8,11 @@ tags: [francisation, cours]
 ## 핵심 정리
 
 - 0~16은 외우고, 17부터는 규칙 (dix-sept = 10 + 7).
-- 70 · 80 · 90은 특별해요: soixante-dix, quatre-vingts, quatre-vingt-dix.
+- 70 · 80 · 90은 특별해요
+    - soixante-dix, quatre-vingts, quatre-vingt-dix.
 - 전화번호는 세 자리 · 세 자리 · 네 자리로 끊어 읽어요.
-- 나이: J'ai + 숫자 + **ans**. 숫자 끝소리를 ans에 이어 읽어요: deux‿ans · neuf‿ans
+- 나이
+    - J'ai + 숫자 + **ans**. 숫자 끝소리를 ans에 이어 읽어요: deux‿ans · neuf‿ans
 
 ## 연습
 

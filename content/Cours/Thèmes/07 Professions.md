@@ -7,8 +7,10 @@ tags: [francisation, cours]
 
 ## 핵심 정리
 
-- 직업을 말할 때는 관사 없이: Je suis infirmière.
-- 여성형은 끝 모양으로: -eur → -euse, -ien → -ienne, -er → -ère …
+- 직업을 말할 때는 관사 없이
+    - Je suis infirmière.
+- 여성형은 끝 모양으로
+    - -eur → -euse, -ien → -ienne, -er → -ère …
 
 ## 연습
 

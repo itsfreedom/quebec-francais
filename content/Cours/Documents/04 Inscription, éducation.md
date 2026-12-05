@@ -9,9 +9,12 @@ tags: [francisation, cours, explication]
 
 ## 핵심 정리
 
-- 생년월일: 말할 때 **[le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") 27 [novembre](<3 Vocabulaire/3 Mots/N/novembre.md#snd-novembre-732cad> "11월") 1974** [🔊](Media/le-27-novembre-1974-49a306.m4a) / 쓸 때 **1974-11-27** (AAAA-MM-JJ)
-- 존댓말 **[Quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [votre](<3 Vocabulaire/3 Mots/V/votre.md#snd-votre-8982fd> "당신의") [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") ?** [🔊](Media/quel-est-votre-nom-f6fa8f.m4a) · 반말 **[C'](<3 Vocabulaire/3 Mots/C/ce.md#snd-ce-9b5394> "ce · 이것, 그것")[est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [quoi](<3 Vocabulaire/3 Mots/Q/quoi.md#snd-quoi-6f6b9c> "무엇") [ton](<3 Vocabulaire/3 Mots/T/ton.md#snd-ton-511942> "너의") [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") ?** [🔊](Media/c-est-quoi-ton-nom-7c6801.m4a)
-- 서류 줄임말: **app.** [🔊](Media/app-3e7e2b.m4a) = [appartement](<3 Vocabulaire/3 Mots/A/appartement.md#snd-appartement-8eb1b8> "아파트 (한 세대), 집 호수") · **boul.** [🔊](Media/boul-d40300.m4a) = [boulevard](<3 Vocabulaire/3 Mots/B/boulevard.md#snd-boulevard-0c34e2> "큰길, 대로 (줄임 boul.)") · **tél.** [🔊](Media/tel-5a8131.m4a) = [téléphone](<3 Vocabulaire/3 Mots/T/téléphone.md#snd-telephone-210a95> "전화")
+- 생년월일
+    - 말할 때 **[le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") 27 [novembre](<3 Vocabulaire/3 Mots/N/novembre.md#snd-novembre-732cad> "11월") 1974** [🔊](Media/le-27-novembre-1974-49a306.m4a) / 쓸 때 **1974-11-27** (AAAA-MM-JJ)
+- 존댓말 **[Quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [votre](<3 Vocabulaire/3 Mots/V/votre.md#snd-votre-8982fd> "당신의") [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") ?** [🔊](Media/quel-est-votre-nom-f6fa8f.m4a)
+- 반말 **[C'](<3 Vocabulaire/3 Mots/C/ce.md#snd-ce-9b5394> "ce · 이것, 그것")[est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [quoi](<3 Vocabulaire/3 Mots/Q/quoi.md#snd-quoi-6f6b9c> "무엇") [ton](<3 Vocabulaire/3 Mots/T/ton.md#snd-ton-511942> "너의") [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") ?** [🔊](Media/c-est-quoi-ton-nom-7c6801.m4a)
+- 서류 줄임말
+    - **app.** [🔊](Media/app-3e7e2b.m4a) = [appartement](<3 Vocabulaire/3 Mots/A/appartement.md#snd-appartement-8eb1b8> "아파트 (한 세대), 집 호수") · **boul.** [🔊](Media/boul-d40300.m4a) = [boulevard](<3 Vocabulaire/3 Mots/B/boulevard.md#snd-boulevard-0c34e2> "큰길, 대로 (줄임 boul.)") · **tél.** [🔊](Media/tel-5a8131.m4a) = [téléphone](<3 Vocabulaire/3 Mots/T/téléphone.md#snd-telephone-210a95> "전화")
 
 > [!warning] 바꾼 곳
 > 학습지 속 이메일 주소는 만든 주소(pcaron@[exemple](<3 Vocabulaire/3 Mots/E/exemple.md#snd-exemple-771f59> "예, 보기").com)로 바꿨어요.

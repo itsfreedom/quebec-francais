@@ -8,9 +8,11 @@ tags: [francisation, cours]
 ## 핵심 정리
 
 - 요일과 달은 소문자로, 모두 남성 명사예요.
-- 날짜: le + 요일 + 숫자 + 달 + 연도 (le vendredi 27 novembre 2026). 1일만 le premier.
+- 날짜
+    - le + 요일 + 숫자 + 달 + 연도 (le vendredi 27 novembre 2026). 1일만 le premier.
 - 숫자로 쓰면 일/월/연도 (27/11/2026). 서류의 생년월일은 연도-월-일.
-- 달 앞에는 en: en novembre (= au mois de novembre).
+- 달 앞에는 en
+    - en novembre (= au mois de novembre).
 - le lundi = 월요일마다, lundi = 이번 월요일.
 
 ## 연습

@@ -9,9 +9,12 @@ tags: [francisation, cours, explication]
 
 ## 핵심 정리
 
-- 같은 단어를 세 가지 모양으로 읽어요: 대문자 · 소문자 · 필기체
-- 요일 · 달은 문장 안에서 소문자로 써요: **[lundi](<3 Vocabulaire/3 Mots/L/lundi.md#snd-lundi-84191b> "월요일")**, **[janvier](<3 Vocabulaire/3 Mots/J/janvier.md#snd-janvier-76951e> "1월")**
-- 서류 칸의 제목은 대문자로 쓸 때가 많아요. 예: **[NOM](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름")**, **[ADRESSE](<3 Vocabulaire/3 Mots/A/adresse.md#snd-adresse-4bef6b> "주소")**, **[SIGNATURE](<3 Vocabulaire/3 Mots/S/signature.md#snd-une-signature-10e468> "서명")**
+- 같은 단어를 세 가지 모양으로 읽어요
+    - 대문자 · 소문자 · 필기체
+- 요일 · 달은 문장 안에서 소문자로 써요
+    - **[lundi](<3 Vocabulaire/3 Mots/L/lundi.md#snd-lundi-84191b> "월요일")**, **[janvier](<3 Vocabulaire/3 Mots/J/janvier.md#snd-janvier-76951e> "1월")**
+- 서류 칸의 제목은 대문자로 쓸 때가 많아요. 예
+    - **[NOM](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름")**, **[ADRESSE](<3 Vocabulaire/3 Mots/A/adresse.md#snd-adresse-4bef6b> "주소")**, **[SIGNATURE](<3 Vocabulaire/3 Mots/S/signature.md#snd-une-signature-10e468> "서명")**
 
 ## Associez à l'aide d'une flèche les mots identiques (p. 10)
 

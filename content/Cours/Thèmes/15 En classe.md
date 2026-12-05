@@ -7,8 +7,11 @@ tags: [francisation, cours]
 
 ## 핵심 정리
 
-- 모르면 묻기: Pouvez-vous répéter ? · Comment on dit … en français ?
-- 지시문은 -ez 명령형: Écoutez, Répétez, Écrivez …
+- 모르면 묻기
+    - Pouvez-vous répéter ?
+    - Comment on dit … en français ?
+- 지시문은 -ez 명령형
+    - Écoutez, Répétez, Écrivez …
 
 ## 연습
 

@@ -9,10 +9,16 @@ tags: [francisation, cours, explication]
 
 ## 핵심 정리
 
-- 인사 공식: **[Bonjour](<3 Vocabulaire/3 Mots/B/bonjour.md#snd-bonjour-f02368> "안녕하세요 (낮 인사)") / [Salut](<3 Vocabulaire/3 Mots/S/salut.md#snd-salut-3ed7dc> "안녕 (친한 사이, 만날 때·헤어질 때)") / [Allo](<3 Vocabulaire/3 Mots/A/allo.md#snd-allo-ce92c2> "여보세요, 안녕 (퀘벡 일상 인사)")** + **이름** + **[enchanté](<3 Vocabulaire/3 Mots/E/enchanté.md#snd-enchante-fd4027> "만나서 반가워요")(e) !** [🔊](Media/enchante-8527b0.m4a)
-- 이름만 말해도 자기소개가 돼요: « Francis. » [🔊](Media/francis-a85303.m4a) = 저는 프랑시스예요.
-- 남을 소개할 때: **[Voici](<3 Vocabulaire/3 Mots/V/voici.md#snd-voici-a08a11> "여기 ~이 있어요, 이분이 ~예요")** + 사람 · **[le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [deuxième](<3 Vocabulaire/3 Mots/D/deuxième.md#snd-deuxieme-0d69c6> "두 번째의") / [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") [troisième](<3 Vocabulaire/3 Mots/T/troisième.md#snd-troisieme-659349> "세 번째의") [invité](<3 Vocabulaire/3 Mots/I/invité.md#snd-invite-37c19d> "손님, 초대받은 사람")(e)**, + 이름
-- 안부: **[Ça](<3 Vocabulaire/3 Mots/C/ça.md#snd-ca-25596d> "그것, 이것") [va](<3 Vocabulaire/3 Mots/A/aller.md#snd-va-43b1cc> "aller · 가다") ?** [🔊](Media/ca-va-a0b5e6.m4a) → **[Ça](<3 Vocabulaire/3 Mots/C/ça.md#snd-ca-25596d> "그것, 이것") [va](<3 Vocabulaire/3 Mots/A/aller.md#snd-va-43b1cc> "aller · 가다") [bien](<3 Vocabulaire/3 Mots/B/bien.md#snd-bien-67d6c2> "잘, 좋게").** [🔊](Media/ca-va-bien-2a0a34.m4a) · 건배: **[Santé](<3 Vocabulaire/3 Mots/S/santé.md#snd-sante-5eef57> "건강, 건배! (Santé !)") !** [🔊](Media/sante-acaedd.m4a)
+- 인사 공식
+    - **[Bonjour](<3 Vocabulaire/3 Mots/B/bonjour.md#snd-bonjour-f02368> "안녕하세요 (낮 인사)") / [Salut](<3 Vocabulaire/3 Mots/S/salut.md#snd-salut-3ed7dc> "안녕 (친한 사이, 만날 때·헤어질 때)") / [Allo](<3 Vocabulaire/3 Mots/A/allo.md#snd-allo-ce92c2> "여보세요, 안녕 (퀘벡 일상 인사)")** + **이름** + **[enchanté](<3 Vocabulaire/3 Mots/E/enchanté.md#snd-enchante-fd4027> "만나서 반가워요")(e) !** [🔊](Media/enchante-8527b0.m4a)
+- 이름만 말해도 자기소개가 돼요
+    - « Francis. » [🔊](Media/francis-a85303.m4a) = 저는 프랑시스예요.
+- 남을 소개할 때
+    - **[Voici](<3 Vocabulaire/3 Mots/V/voici.md#snd-voici-a08a11> "여기 ~이 있어요, 이분이 ~예요")** + 사람 · **[le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [deuxième](<3 Vocabulaire/3 Mots/D/deuxième.md#snd-deuxieme-0d69c6> "두 번째의") / [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") [troisième](<3 Vocabulaire/3 Mots/T/troisième.md#snd-troisieme-659349> "세 번째의") [invité](<3 Vocabulaire/3 Mots/I/invité.md#snd-invite-37c19d> "손님, 초대받은 사람")(e)**, + 이름
+- 안부
+    - **[Ça](<3 Vocabulaire/3 Mots/C/ça.md#snd-ca-25596d> "그것, 이것") [va](<3 Vocabulaire/3 Mots/A/aller.md#snd-va-43b1cc> "aller · 가다") ?** [🔊](Media/ca-va-a0b5e6.m4a) → **[Ça](<3 Vocabulaire/3 Mots/C/ça.md#snd-ca-25596d> "그것, 이것") [va](<3 Vocabulaire/3 Mots/A/aller.md#snd-va-43b1cc> "aller · 가다") [bien](<3 Vocabulaire/3 Mots/B/bien.md#snd-bien-67d6c2> "잘, 좋게").** [🔊](Media/ca-va-bien-2a0a34.m4a)
+- 건배
+    - **[Santé](<3 Vocabulaire/3 Mots/S/santé.md#snd-sante-5eef57> "건강, 건배! (Santé !)") !** [🔊](Media/sante-acaedd.m4a)
 - 🍁 **[Allo](<3 Vocabulaire/3 Mots/A/allo.md#snd-allo-ce92c2> "여보세요, 안녕 (퀘벡 일상 인사)")**는 퀘벡에서 전화뿐 아니라 만날 때 인사로도 써요 (반말).
 
 ![Salutations en québécois](https://www.youtube.com/watch?v=84XStyY04uY)

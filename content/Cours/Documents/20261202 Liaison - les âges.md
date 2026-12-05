@@ -9,8 +9,12 @@ tags: [francisation, cours, explication]
 
 ## 핵심 정리
 
-- 나이는 **[avoir](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avoir-f6d928> "가지다, 있다") + 숫자 + [an](<3 Vocabulaire/3 Mots/A/an.md#snd-an-18b049> "해, 살 (나이)")(s)**: **[J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20") [ans](<3 Vocabulaire/3 Mots/A/an.md#snd-ans-1298cb> "un an · 해, 살 (나이)").** [🔊](Media/j-ai-vingt-ans-f88bef.m4a)
-- 숫자 끝 글자가 [ans](<3 Vocabulaire/3 Mots/A/an.md#snd-ans-1298cb> "un an · 해, 살 (나이)") 앞에서 소리 나요: [deux](<3 Vocabulaire/3 Mots/D/deux.md#snd-deux-f83815> "2")‿[ans](<3 Vocabulaire/3 Mots/A/an.md#snd-ans-1298cb> "un an · 해, 살 (나이)") [🔊](Media/deux-ans-eb6441.m4a) · [neuf](<3 Vocabulaire/3 Mots/N/neuf.md#snd-neuf-dc0b8b> "9")‿[ans](<3 Vocabulaire/3 Mots/A/an.md#snd-ans-1298cb> "un an · 해, 살 (나이)") [🔊](Media/neuf-ans-30ff89.m4a) · [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)")‿[an](<3 Vocabulaire/3 Mots/A/an.md#snd-an-18b049> "해, 살 (나이)") [🔊](Media/un-an-4e5605.m4a)
+- 나이는 **[avoir](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avoir-f6d928> "가지다, 있다") + 숫자 + [an](<3 Vocabulaire/3 Mots/A/an.md#snd-an-18b049> "해, 살 (나이)")(s)**
+    - **[J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[ai](<3 Vocabulaire/3 Mots/A/avoir.md#snd-ai-4921c0> "avoir · 가지다, 있다") [vingt](<3 Vocabulaire/3 Mots/V/vingt.md#snd-vingt-254fe2> "20") [ans](<3 Vocabulaire/3 Mots/A/an.md#snd-ans-1298cb> "un an · 해, 살 (나이)").** [🔊](Media/j-ai-vingt-ans-f88bef.m4a)
+- 숫자 끝 글자가 [ans](<3 Vocabulaire/3 Mots/A/an.md#snd-ans-1298cb> "un an · 해, 살 (나이)") 앞에서 소리 나요
+    - [deux](<3 Vocabulaire/3 Mots/D/deux.md#snd-deux-f83815> "2")‿[ans](<3 Vocabulaire/3 Mots/A/an.md#snd-ans-1298cb> "un an · 해, 살 (나이)") [🔊](Media/deux-ans-eb6441.m4a)
+    - [neuf](<3 Vocabulaire/3 Mots/N/neuf.md#snd-neuf-dc0b8b> "9")‿[ans](<3 Vocabulaire/3 Mots/A/an.md#snd-ans-1298cb> "un an · 해, 살 (나이)") [🔊](Media/neuf-ans-30ff89.m4a)
+    - [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)")‿[an](<3 Vocabulaire/3 Mots/A/an.md#snd-an-18b049> "해, 살 (나이)") [🔊](Media/un-an-4e5605.m4a)
 - 1살만 **[an](<3 Vocabulaire/3 Mots/A/an.md#snd-an-18b049> "해, 살 (나이)")**, 나머지는 **[ans](<3 Vocabulaire/3 Mots/A/an.md#snd-ans-1298cb> "un an · 해, 살 (나이)")**
 
 ## Liaison : les âges

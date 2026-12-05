@@ -7,8 +7,10 @@ tags: [francisation, cours]
 
 ## 핵심 정리
 
-- 개인 정보 질문은 quel / quelle: Quel est votre nom ? Quelle est votre adresse ?
-- 이름은 철자로 말해요 (épeler): K-I-M.
+- 개인 정보 질문은 quel / quelle
+    - Quel est votre nom ? Quelle est votre adresse ?
+- 이름은 철자로 말해요 (épeler)
+    - K-I-M.
 - 서류에서는 존댓말 vous.
 
 ## 연습
