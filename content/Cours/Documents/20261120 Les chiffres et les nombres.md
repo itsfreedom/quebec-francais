@@ -17,9 +17,14 @@ tags: [francisation, cours, explication]
 
 [Vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") [pouvez](<3 Vocabulaire/3 Mots/P/pouvoir.md#snd-pouvez-1eddc5> "pouvoir · ~할 수 있다") [compter](<3 Vocabulaire/3 Mots/C/compter.md#snd-compter-873545> "세다, 숫자를 세다") [en](<3 Vocabulaire/3 Mots/E/en.md#snd-en-9cfefe> "~에(서), ~로 (언어 · 달)") [français](<3 Vocabulaire/3 Mots/F/français.md#snd-francais-616e89> "프랑스어, 프랑스의") ? [En](<3 Vocabulaire/3 Mots/E/en.md#snd-en-9cfefe> "~에(서), ~로 (언어 · 달)") [groupe](<3 Vocabulaire/3 Mots/G/groupe.md#snd-groupe-6b0ada> "그룹, 무리"), [trouvez](<3 Vocabulaire/3 Mots/T/trouver.md#snd-trouvez-210846> "trouver · 찾다, 발견하다") [les](<3 Vocabulaire/3 Mots/L/les.md#snd-les-3f816a> "그 (복수 정관사)") [chiffres](<3 Vocabulaire/3 Mots/C/chiffre.md#snd-chiffres-bf2d4c> "un chiffre · 숫자 (0~9 한 자리)") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [les](<3 Vocabulaire/3 Mots/L/les.md#snd-les-3f816a> "그 (복수 정관사)") [nombres](<3 Vocabulaire/3 Mots/N/nombre.md#snd-nombres-b5d904> "un nombre · 수") [en](<3 Vocabulaire/3 Mots/E/en.md#snd-en-9cfefe> "~에(서), ~로 (언어 · 달)") [français](<3 Vocabulaire/3 Mots/F/français.md#snd-francais-616e89> "프랑스어, 프랑스의") [dans](<3 Vocabulaire/3 Mots/D/dans.md#snd-dans-ef8691> "~안에, ~에") [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") [liste](<3 Vocabulaire/3 Mots/L/liste.md#snd-liste-5058ec> "목록") ! [🔊](Media/vous-pouvez-compter-en-francais-en-group-448b6b.m4a)
 
-1. cero, [y](<3 Vocabulaire/3 Mots/Y/y.md#snd-y-415290> "거기에, 그것에 (Allons-y ! 가자!)")ī, [deux](<3 Vocabulaire/3 Mots/D/deux.md#snd-deux-f83815> "2"), três [🔊](Media/1-cero-yi-deux-tres-80d3ea.m4a)
-2. [quatre](<3 Vocabulaire/3 Mots/Q/quatre.md#snd-quatre-2c862e> "4"), fünf, seis, sete [🔊](Media/2-quatre-funf-seis-sete-6f7d12.m4a)
-3. vocem, [neuf](<3 Vocabulaire/3 Mots/N/neuf.md#snd-neuf-dc0b8b> "9"), dici, elf [🔊](Media/3-vocem-neuf-dici-elf-6fb88a.m4a)
+1. cero, [y](<3 Vocabulaire/3 Mots/Y/y.md#snd-y-415290> "거기에, 그것에 (Allons-y ! 가자!)")ī, [deux](<3 Vocabulaire/3 Mots/D/deux.md#snd-deux-f83815> "2"), três [🔊](Media/1-cero-yi-deux-tres-80d3ea.m4a) → \_\_\_
+2. [quatre](<3 Vocabulaire/3 Mots/Q/quatre.md#snd-quatre-2c862e> "4"), fünf, seis, sete [🔊](Media/2-quatre-funf-seis-sete-6f7d12.m4a) → \_\_\_
+3. vocem, [neuf](<3 Vocabulaire/3 Mots/N/neuf.md#snd-neuf-dc0b8b> "9"), dici, elf [🔊](Media/3-vocem-neuf-dici-elf-6fb88a.m4a) → \_\_\_
+
+> [!answer]- 정답
+> 1. [deux](<3 Vocabulaire/3 Mots/D/deux.md#snd-deux-f83815> "2")
+> 2. [quatre](<3 Vocabulaire/3 Mots/Q/quatre.md#snd-quatre-2c862e> "4")
+> 3. [neuf](<3 Vocabulaire/3 Mots/N/neuf.md#snd-neuf-dc0b8b> "9")
 
 > [!abstract]- 번역
 > 프랑스어로 숫자를 셀 수 있어요? 모둠으로, 목록에서 프랑스어 숫자를 찾으세요! (여러 나라 말이 섞여 있어요)

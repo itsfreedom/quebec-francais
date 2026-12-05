@@ -17,19 +17,25 @@ tags: [francisation, cours, explication]
 
 **[Donner](<3 Vocabulaire/3 Mots/D/donner.md#snd-donner-e04c7a> "주다, (정보를) 말하다, 알려 주다") [son](<3 Vocabulaire/3 Mots/S/son.md#snd-son-498d3c> "그의, 그녀의 (남성 명사 앞)") [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") [au](<3 Vocabulaire/3 Mots/A/à.md#snd-au-8bcc25> "à · ~에, ~에서, ~로") [complet](<3 Vocabulaire/3 Mots/C/complet.md#snd-complet-20796c> "완전한, 전부의") : [Prénom](<3 Vocabulaire/3 Mots/P/prénom.md#snd-prenom-d82d2b> "이름 (성을 뺀 이름)") [Nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름").** [🔊](Media/donner-son-nom-au-complet-prenom-nom-339c7c.m4a)
 
-- [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [m'](<3 Vocabulaire/3 Mots/S/s'appeler.md#snd-appelle-d65b3c> "s'appeler · 이름이 ~이다")[appelle](<3 Vocabulaire/3 Mots/S/s'appeler.md#snd-appelle-d65b3c> "s'appeler · 이름이 ~이다") ___. [🔊](Media/je-m-appelle-68073a.m4a)
+- [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [m'](<3 Vocabulaire/3 Mots/S/s'appeler.md#snd-appelle-d65b3c> "s'appeler · 이름이 ~이다")[appelle](<3 Vocabulaire/3 Mots/S/s'appeler.md#snd-appelle-d65b3c> "s'appeler · 이름이 ~이다") ________. [🔊](Media/je-m-appelle-68073a.m4a)
+
+> [!answer]- 예시 답
+> - [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [m'](<3 Vocabulaire/3 Mots/S/s'appeler.md#snd-appelle-d65b3c> "s'appeler · 이름이 ~이다")[appelle](<3 Vocabulaire/3 Mots/S/s'appeler.md#snd-appelle-d65b3c> "s'appeler · 이름이 ~이다") Paul Martin.
 
 > [!abstract]- 번역
 > 이름을 전부 말하기: 이름 + 성
-> 제 이름은 ___예요.
+> 제 이름은 \_\_\_예요.
 
 **[Donner](<3 Vocabulaire/3 Mots/D/donner.md#snd-donner-e04c7a> "주다, (정보를) 말하다, 알려 주다") [son](<3 Vocabulaire/3 Mots/S/son.md#snd-son-498d3c> "그의, 그녀의 (남성 명사 앞)") [lieu](<3 Vocabulaire/3 Mots/L/lieu.md#snd-un-lieu-9b0c47> "장소") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [naissance](<3 Vocabulaire/3 Mots/N/naissance.md#snd-naissance-d932cb> "출생, 탄생") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [son](<3 Vocabulaire/3 Mots/S/son.md#snd-son-498d3c> "그의, 그녀의 (남성 명사 앞)") [pays](<3 Vocabulaire/3 Mots/P/pays.md#snd-pays-97a6d7> "나라") [d'](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "de · ~에서 (출신), ~의")[origine](<3 Vocabulaire/3 Mots/O/origine.md#snd-origine-f9765f> "출신").** [🔊](Media/donner-son-lieu-de-naissance-et-son-pays-d4f910.m4a)
 
-- [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [viens](<3 Vocabulaire/3 Mots/V/venir.md#snd-viens-13c031> "venir · 오다") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") ___. [🔊](Media/je-viens-de-c76e51.m4a)
+- [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [viens](<3 Vocabulaire/3 Mots/V/venir.md#snd-viens-13c031> "venir · 오다") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") ________. [🔊](Media/je-viens-de-c76e51.m4a)
+
+> [!answer]- 예시 답
+> - [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [viens](<3 Vocabulaire/3 Mots/V/venir.md#snd-viens-13c031> "venir · 오다") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [Montréal](<3 Vocabulaire/3 Mots/M/Montréal.md#snd-montreal-e1dfd1> "몬트리올 (도시)"), [au](<3 Vocabulaire/3 Mots/A/à.md#snd-au-8bcc25> "à · ~에, ~에서, ~로") [Canada](<3 Vocabulaire/3 Mots/C/Canada.md#snd-canada-c2aada> "캐나다").
 
 > [!abstract]- 번역
 > 태어난 곳과 출신 나라 말하기
-> 저는 ___에서 왔어요.
+> 저는 \_\_\_에서 왔어요.
 
 **[Donner](<3 Vocabulaire/3 Mots/D/donner.md#snd-donner-e04c7a> "주다, (정보를) 말하다, 알려 주다") [sa](<3 Vocabulaire/3 Mots/S/son.md#snd-son-498d3c> "그의, 그녀의 (남성 명사 앞)") [nationalité](<3 Vocabulaire/3 Mots/N/nationalité.md#snd-nationalite-17e35e> "국적") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [sa](<3 Vocabulaire/3 Mots/S/son.md#snd-son-498d3c> "그의, 그녀의 (남성 명사 앞)") [profession](<3 Vocabulaire/3 Mots/P/profession.md#snd-profession-4ac8c8> "직업").** [🔊](Media/donner-sa-nationalite-et-sa-profession-bc9fb8.m4a)
 
