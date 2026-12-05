@@ -13,7 +13,7 @@ article.ex-shown .callout[data-callout="answer"]{display:block}
 .ex-in:focus{border-bottom-color:var(--secondary);background:var(--block,#f7f7f7)}
 .ex-blank{width:4.8em;margin-left:0}
 .ex-free{width:min(16em,100%)}
-td .ex-free{width:100%;min-width:6em}
+td .ex-free,.ex-cell{width:100%;min-width:5em;margin:0}
 .ex-area{display:block;width:100%;min-height:4.5em;margin:.4em 0;border:1px solid var(--lightgray);border-radius:6px;padding:6px 8px;resize:vertical;line-height:1.5}
 .ex-area:focus{border-color:var(--secondary)}
 .ex-in.ok{border-bottom-color:#2A9D8F;background:#e9f6f4}
@@ -27,7 +27,7 @@ td .ex-free{width:100%;min-width:6em}
 
 export const EXERCISE_JS = `(function(){
 var RE=/_{3,}/g;
-function norm(s){return (s||'').replace(/[\\u2019\\u02BC]/g,"'").replace(/\\u00A0/g,' ').replace(/\\s+/g,' ').trim().toLowerCase().replace(/[.!?]$/,'').trim()}
+function norm(s){return (s||'').replace(/[\\u2019\\u02BC]/g,"'").replace(/\\([^)]*\\)/g,' ').replace(/[\\u00A0\\u202F]/g,' ').replace(/[,.;:!?\\u00AB\\u00BB]/g,' ').replace(/\\s+/g,' ').trim().toLowerCase()}
 function bare(s){return s.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'')}
 function setup(){
  var art=document.querySelector('article');
@@ -36,7 +36,7 @@ function setup(){
  art.querySelectorAll('strong,em,b,i').forEach(function(e){if(/^_+$/.test(e.textContent)&&!e.children.length)e.replaceWith(document.createTextNode('________'))});
  // 1) 밑줄을 입력칸으로
  var w=document.createTreeWalker(art,NodeFilter.SHOW_TEXT,null),n,todo=[];
- while(n=w.nextNode()){RE.lastIndex=0;if(RE.test(n.nodeValue)&&!n.parentNode.closest('.callout[data-callout="answer"],code,pre,script,style,textarea'))todo.push(n)}
+ while(n=w.nextNode()){RE.lastIndex=0;if(RE.test(n.nodeValue)&&!n.parentNode.closest('.callout,code,pre,script,style,textarea'))todo.push(n)}
  if(!todo.length&&!art.querySelector('.callout[data-callout="answer"]'))return;
  art.dataset.ex='1';
  var inputs=[];
@@ -54,6 +54,7 @@ function setup(){
   var rest=v.slice(last);if(rest)f.appendChild(document.createTextNode(rest));
   t.parentNode.replaceChild(f,t);
   if(isLine){p.classList.add('ex-line')}
+  if(p.tagName==='TD'&&p.textContent.replace(/[\\s_]/g,'')===''){p.querySelectorAll('input.ex-in').forEach(function(x){x.classList.add('ex-cell')})}
  });
  // 2) 정답 연결: 빈칸 다음에 오는 첫 check 칸의 번호 목록
  var pending=[],nodes=art.querySelectorAll('input.ex-in,textarea.ex-in,.callout[data-callout="answer"]');
@@ -82,7 +83,7 @@ function setup(){
    el.dataset.ans.split(' / ').forEach(function(a){var A=norm(a);if(first===null)first=a.trim();
     if(u&&(u===A||(st&&st+u===A)||(st&&A.indexOf(st)===0&&u===A.slice(st.length))))good=true});
    el.classList.toggle('ok',good);el.classList.toggle('bad',!good);
-   if(good)ok++;else{var s=document.createElement('span');s.className='ex-fix';s.textContent='→ '+first;el.parentNode.insertBefore(s,el.nextSibling)}});
+   if(good)ok++;else{var s=document.createElement('span');s.className='ex-fix';s.textContent='→ '+first.replace(/\\s*\\([^)]*\\)/g,'');el.parentNode.insertBefore(s,el.nextSibling)}});
   art.classList.add('ex-shown');
   art.querySelectorAll('.callout[data-callout="answer"].is-collapsed').forEach(function(c){var t=c.querySelector('.callout-title');if(t)t.click();else c.classList.remove('is-collapsed')});
   score.textContent=tot?(tot+'개 중 '+ok+'개 맞았어요.'+(ok<tot?' 고칠 곳 옆에 정답이 있어요.':'')+' 쓰기 문제는 예시 답을 보세요.'):'예시 답을 보고 내 답과 비교해 보세요.'});

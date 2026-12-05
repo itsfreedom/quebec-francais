@@ -54,11 +54,18 @@ tags: [francisation, cours, explication]
 
 | Fiche | Hiba |
 | --- | --- |
-| [Nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") [🔊](Media/nom-aee37c.m4a) |  |
-| [Sexe](<3 Vocabulaire/3 Mots/S/sexe.md#snd-le-sexe-cf145e> "성별") [🔊](Media/le-sexe-cf145e.m4a) |  |
-| [Âge](<3 Vocabulaire/3 Mots/A/âge.md#snd-age-bfb7c7> "나이") [🔊](Media/age-bfb7c7.m4a) |  |
-| [Pays](<3 Vocabulaire/3 Mots/P/pays.md#snd-pays-97a6d7> "나라") [d'](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "de · ~에서 (출신), ~의")[origine](<3 Vocabulaire/3 Mots/O/origine.md#snd-origine-f9765f> "출신") | [🔊](Media/pays-d-origine-e80bc3.m4a) |
-| [Langue](<3 Vocabulaire/3 Mots/L/langue.md#snd-langue-092d72> "언어")(s) | [🔊](Media/langue-s-f02678.m4a) |
+| [Nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") [🔊](Media/nom-aee37c.m4a) | ___ |
+| [Sexe](<3 Vocabulaire/3 Mots/S/sexe.md#snd-le-sexe-cf145e> "성별") [🔊](Media/le-sexe-cf145e.m4a) | ___ |
+| [Âge](<3 Vocabulaire/3 Mots/A/âge.md#snd-age-bfb7c7> "나이") [🔊](Media/age-bfb7c7.m4a) | ___ |
+| [Pays](<3 Vocabulaire/3 Mots/P/pays.md#snd-pays-97a6d7> "나라") [d'](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "de · ~에서 (출신), ~의")[origine](<3 Vocabulaire/3 Mots/O/origine.md#snd-origine-f9765f> "출신") [🔊](Media/pays-d-origine-e80bc3.m4a) | ___ |
+| [Langue](<3 Vocabulaire/3 Mots/L/langue.md#snd-langue-092d72> "언어")(s) [🔊](Media/langue-s-f02678.m4a) | ___ |
+
+> [!answer]- 정답
+> 1. Hiba Mizaoui
+> 2. [fille](<3 Vocabulaire/3 Mots/F/fille.md#snd-fille-f1fd2c> "딸, 소녀")
+> 3. 7 [ans](<3 Vocabulaire/3 Mots/A/an.md#snd-ans-1298cb> "un an · 해, 살 (나이)")
+> 4. [Maroc](<3 Vocabulaire/3 Mots/M/Maroc.md#snd-maroc-1eb8cd> "모로코")
+> 5. [arabe](<3 Vocabulaire/3 Mots/A/arabe.md#snd-arabe-f33569> "아랍어") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [français](<3 Vocabulaire/3 Mots/F/français.md#snd-francais-616e89> "프랑스어, 프랑스의") / [français](<3 Vocabulaire/3 Mots/F/français.md#snd-francais-616e89> "프랑스어, 프랑스의") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [arabe](<3 Vocabulaire/3 Mots/A/arabe.md#snd-arabe-f33569> "아랍어")
 
 > [!abstract]- 번역
 > 3- 영상을 한 번 더 보고 히바의 신상 카드를 채우세요. 단어를 카드의 알맞은 칸에 넣으세요.
@@ -87,6 +94,13 @@ tags: [francisation, cours, explication]
 | c) [Quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [âge](<3 Vocabulaire/3 Mots/A/âge.md#snd-age-bfb7c7> "나이") [as](<3 Vocabulaire/3 Mots/A/avoir.md#snd-as-f970e2> "avoir · 가지다, 있다")-[tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") ? [🔊](Media/quel-age-as-tu-04c0fd.m4a) | ___ | 3) [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[aime](<3 Vocabulaire/3 Mots/A/aimer.md#snd-aime-ef220f> "aimer · 좋아하다, 사랑하다") [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [karaté](<3 Vocabulaire/3 Mots/K/karaté.md#snd-karate-668997> "가라테"). [🔊](Media/j-aime-le-karate-bf155c.m4a) |
 | d) [Tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") [parles](<3 Vocabulaire/3 Mots/P/parler.md#snd-parles-cf4e43> "parler · 말하다") [français](<3 Vocabulaire/3 Mots/F/français.md#snd-francais-616e89> "프랑스어, 프랑스의") ? [🔊](Media/tu-parles-francais-ab7f9f.m4a) | ___ | 4) [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [viens](<3 Vocabulaire/3 Mots/V/venir.md#snd-viens-13c031> "venir · 오다") [du](<3 Vocabulaire/3 Mots/D/du.md#snd-du-13a014> "~의, ~에서 (de + le)") [Maroc](<3 Vocabulaire/3 Mots/M/Maroc.md#snd-maroc-1eb8cd> "모로코"). [🔊](Media/je-viens-du-maroc-b66b2e.m4a) |
 | e) [Quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [sport](<3 Vocabulaire/3 Mots/S/sport.md#snd-sport-382355> "운동, 스포츠") [tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") [aimes](<3 Vocabulaire/3 Mots/A/aimer.md#snd-aimes-033bb2> "aimer · 좋아하다, 사랑하다") ? [🔊](Media/quel-sport-tu-aimes-e4cf16.m4a) | ___ | 5) Hiba. [🔊](Media/hiba-f909c1.m4a) |
+
+> [!answer]- 정답
+> 1. 5
+> 2. 4
+> 3. 1
+> 4. 2
+> 5. 3
 
 > [!abstract]- 번역
 > 5- 질문과 대답을 이으세요.
@@ -144,13 +158,22 @@ tags: [francisation, cours, explication]
 
 9- [Remplissez](<3 Vocabulaire/3 Mots/R/remplir.md#snd-remplissez-ee908d> "remplir · 채우다, 작성하다") [maintenant](<3 Vocabulaire/3 Mots/M/maintenant.md#snd-maintenant-66b37b> "지금, 이제") [votre](<3 Vocabulaire/3 Mots/V/votre.md#snd-votre-8982fd> "당신의") [propre](<3 Vocabulaire/3 Mots/P/propre.md#snd-propre-a7d959> "자기 자신의, 깨끗한") [fiche](<3 Vocabulaire/3 Mots/F/fiche.md#snd-fiche-37178f> "카드, 서식") [d'](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "de · ~에서 (출신), ~의")[identité](<3 Vocabulaire/3 Mots/I/identité.md#snd-identite-b9c998> "신원, 정체"). [🔊](Media/9-remplissez-maintenant-votre-propre-fic-79cc83.m4a)
 
-| Fiche |
-| --- |
-| [Nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") [🔊](Media/nom-aee37c.m4a) |
-| [Âge](<3 Vocabulaire/3 Mots/A/âge.md#snd-age-bfb7c7> "나이") [🔊](Media/age-bfb7c7.m4a) |
-| [Pays](<3 Vocabulaire/3 Mots/P/pays.md#snd-pays-97a6d7> "나라") [d'](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "de · ~에서 (출신), ~의")[origine](<3 Vocabulaire/3 Mots/O/origine.md#snd-origine-f9765f> "출신") [🔊](Media/pays-d-origine-e80bc3.m4a) |
-| [Adresse](<3 Vocabulaire/3 Mots/A/adresse.md#snd-adresse-4bef6b> "주소") [🔊](Media/adresse-4bef6b.m4a) |
-| [Numéro](<3 Vocabulaire/3 Mots/N/numéro.md#snd-numero-391d87> "번호") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [téléphone](<3 Vocabulaire/3 Mots/T/téléphone.md#snd-telephone-210a95> "전화") [🔊](Media/numero-de-telephone-b5e97b.m4a) |
+| Fiche | |
+| --- |---|
+| [Nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") [🔊](Media/nom-aee37c.m4a) | ________ |
+| [Âge](<3 Vocabulaire/3 Mots/A/âge.md#snd-age-bfb7c7> "나이") [🔊](Media/age-bfb7c7.m4a) | ________ |
+| [Pays](<3 Vocabulaire/3 Mots/P/pays.md#snd-pays-97a6d7> "나라") [d'](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "de · ~에서 (출신), ~의")[origine](<3 Vocabulaire/3 Mots/O/origine.md#snd-origine-f9765f> "출신") [🔊](Media/pays-d-origine-e80bc3.m4a) | ________ |
+| [Adresse](<3 Vocabulaire/3 Mots/A/adresse.md#snd-adresse-4bef6b> "주소") [🔊](Media/adresse-4bef6b.m4a) | ________ |
+| [Numéro](<3 Vocabulaire/3 Mots/N/numéro.md#snd-numero-391d87> "번호") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [téléphone](<3 Vocabulaire/3 Mots/T/téléphone.md#snd-telephone-210a95> "전화") [🔊](Media/numero-de-telephone-b5e97b.m4a) | ________ |
+
+> [!answer]- 예시 답
+> | Fiche |  |
+> |---|---|
+> | [Nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") | Paul Martin |
+> | [Âge](<3 Vocabulaire/3 Mots/A/âge.md#snd-age-bfb7c7> "나이") | 40 [ans](<3 Vocabulaire/3 Mots/A/an.md#snd-ans-1298cb> "un an · 해, 살 (나이)") |
+> | [Pays](<3 Vocabulaire/3 Mots/P/pays.md#snd-pays-97a6d7> "나라") [d'](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "de · ~에서 (출신), ~의")[origine](<3 Vocabulaire/3 Mots/O/origine.md#snd-origine-f9765f> "출신") | [Canada](<3 Vocabulaire/3 Mots/C/Canada.md#snd-canada-c2aada> "캐나다") |
+> | [Adresse](<3 Vocabulaire/3 Mots/A/adresse.md#snd-adresse-4bef6b> "주소") | 100, [rue](<3 Vocabulaire/3 Mots/R/rue.md#snd-rue-a7dc58> "길, 거리") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") [Paix](<3 Vocabulaire/3 Mots/P/paix.md#snd-une-paix-346edf> "평화"), [Montréal](<3 Vocabulaire/3 Mots/M/Montréal.md#snd-montreal-e1dfd1> "몬트리올 (도시)") |
+> | [Numéro](<3 Vocabulaire/3 Mots/N/numéro.md#snd-numero-391d87> "번호") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [téléphone](<3 Vocabulaire/3 Mots/T/téléphone.md#snd-telephone-210a95> "전화") | 514 555-0123 |
 
 > [!abstract]- 번역
 > 9- 이제 내 신상 카드를 채워 보세요.
