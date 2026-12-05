@@ -98,6 +98,14 @@ tags: [francisation, cours, explication]
 | [tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") habit___ |  | [vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") habit___ |  |
 | [il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") / [elle](<3 Vocabulaire/3 Mots/E/elle.md#snd-elle-1aec34> "그녀는") / [on](<3 Vocabulaire/3 Mots/O/on.md#snd-on-ed2b5c> "우리는 (말할 때), 사람들은") habit___ |  | [ils](<3 Vocabulaire/3 Mots/I/ils.md#snd-ils-f86d49> "그들은") / [elles](<3 Vocabulaire/3 Mots/E/elles.md#snd-elles-610795> "그녀들은, 그것들은 (여성 복수)") habit___ |  |
 
+> [!answer]- 정답
+> 1. [habite](<3 Vocabulaire/3 Mots/H/habiter.md#snd-habite-d1d111> "habiter · 살다, 거주하다")
+> 2. [habitons](<3 Vocabulaire/3 Mots/H/habiter.md> "habiter · 살다, 거주하다")
+> 3. [habites](<3 Vocabulaire/3 Mots/H/habiter.md> "habiter · 살다, 거주하다")
+> 4. [habitez](<3 Vocabulaire/3 Mots/H/habiter.md#snd-habitez-546627> "habiter · 살다, 거주하다")
+> 5. [habite](<3 Vocabulaire/3 Mots/H/habiter.md#snd-habite-d1d111> "habiter · 살다, 거주하다")
+> 6. [habitent](<3 Vocabulaire/3 Mots/H/habiter.md#snd-habitent-258f68> "habiter · 살다, 거주하다")
+
 > [!abstract]- 번역
 > 동사: 특별한 동사 [être](<3 Vocabulaire/3 Mots/E/être.md#snd-etre-1e529d> "~이다, 있다") · [avoir](<3 Vocabulaire/3 Mots/A/avoir.md#snd-avoir-f6d928> "가지다, 있다") (1인칭 · 2인칭 · 3인칭, 단수 · 복수)
 > 1군 규칙 동사 [parler](<3 Vocabulaire/3 Mots/P/parler.md#snd-parler-4cecc2> "말하다"): 나는 프랑스어를 해요 · 너는 영어를 해 · 그는 스페인어를 해요
@@ -107,23 +115,39 @@ tags: [francisation, cours, explication]
 
 [Posez](<3 Vocabulaire/3 Mots/P/poser.md#snd-posez-98acbf> "poser · (질문을) 하다, 놓다") [ces](<3 Vocabulaire/3 Mots/C/ces.md#snd-ces-9d89e2> "이, 그 (복수)") [questions](<3 Vocabulaire/3 Mots/Q/question.md#snd-questions-478669> "une question · 질문") [à](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [au moins](<3 Vocabulaire/3 Mots/A/au moins.md#snd-au-moins-0e6297> "적어도, 최소한") 4 [collègues](<3 Vocabulaire/3 Mots/C/collègue.md#snd-collegues-7c261f> "un/une collègue · 동료, 같은 반 친구") : [🔊](Media/posez-ces-questions-a-au-moins-quatre-co-184036.m4a)
 
-| Question | Réponse |
-| --- | --- |
-| [Quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [ton](<3 Vocabulaire/3 Mots/T/ton.md#snd-ton-511942> "너의") [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") ? | [Mon](<3 Vocabulaire/3 Mots/M/mon.md#snd-mon-197639> "나의 (남성 명사 앞)") [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다")… [🔊](Media/quel-est-ton-nom-3f3e99.m4a) |
-| [Quelle](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quelle-0cd04b> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [ta](<3 Vocabulaire/3 Mots/T/ton.md#snd-ta-fec8f2> "너의") [nationalité](<3 Vocabulaire/3 Mots/N/nationalité.md#snd-nationalite-17e35e> "국적") ? | [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") + [nationalité](<3 Vocabulaire/3 Mots/N/nationalité.md#snd-nationalite-17e35e> "국적"). [🔊](Media/quelle-est-ta-nationalite-d8cdec.m4a) |
-| [Quelle](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quelle-0cd04b> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [ta](<3 Vocabulaire/3 Mots/T/ton.md#snd-ta-fec8f2> "너의") [profession](<3 Vocabulaire/3 Mots/P/profession.md#snd-profession-4ac8c8> "직업") ? | [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") + [profession](<3 Vocabulaire/3 Mots/P/profession.md#snd-profession-4ac8c8> "직업"). [🔊](Media/quelle-est-ta-profession-717814.m4a) |
-| [Vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") [parlez](<3 Vocabulaire/3 Mots/P/parler.md#snd-parlez-b82891> "parler · 말하다") [quelles](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quelles-020e49> "quel(le) · 어느, 무슨") [langues](<3 Vocabulaire/3 Mots/L/langue.md#snd-langues-b200a5> "une langue · 언어") ? | [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [parle](<3 Vocabulaire/3 Mots/P/parler.md#snd-parle-dd0c3a> "parler · 말하다")… [🔊](Media/vous-parlez-quelles-langues-ef4bc4.m4a) |
-| [Vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") [habitez](<3 Vocabulaire/3 Mots/H/habiter.md#snd-habitez-546627> "habiter · 살다, 거주하다") [où](<3 Vocabulaire/3 Mots/O/où.md#snd-ou-5ac527> "어디") ? | [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[habite](<3 Vocabulaire/3 Mots/H/habiter.md#snd-habite-d1d111> "habiter · 살다, 거주하다") [à](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") + [ville](<3 Vocabulaire/3 Mots/V/ville.md#snd-ville-2e8bb9> "도시") / [dans](<3 Vocabulaire/3 Mots/D/dans.md#snd-dans-ef8691> "~안에, ~에") + [arrondissement](<3 Vocabulaire/3 Mots/A/arrondissement.md#snd-arrondissement-98522c> "(도시의) 구, 행정 구역") / [sur](<3 Vocabulaire/3 Mots/S/sur.md#snd-sur-a587b1> "~위에, ~에 대해") + [rue](<3 Vocabulaire/3 Mots/R/rue.md#snd-rue-a7dc58> "길, 거리"). [🔊](Media/vous-habitez-ou-d53551.m4a) |
+| Question | Réponse | [Ma](<3 Vocabulaire/3 Mots/M/mon.md#snd-ma-b74df3> "나의 (남성 명사 앞)") [réponse](<3 Vocabulaire/3 Mots/R/réponse.md#snd-reponse-aae226> "대답") |
+| --- | --- | --- |
+| [Quel](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quel-4e1555> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [ton](<3 Vocabulaire/3 Mots/T/ton.md#snd-ton-511942> "너의") [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") ? | [Mon](<3 Vocabulaire/3 Mots/M/mon.md#snd-mon-197639> "나의 (남성 명사 앞)") [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다")… [🔊](Media/quel-est-ton-nom-3f3e99.m4a) | ________ |
+| [Quelle](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quelle-0cd04b> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [ta](<3 Vocabulaire/3 Mots/T/ton.md#snd-ta-fec8f2> "너의") [nationalité](<3 Vocabulaire/3 Mots/N/nationalité.md#snd-nationalite-17e35e> "국적") ? | [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") + [nationalité](<3 Vocabulaire/3 Mots/N/nationalité.md#snd-nationalite-17e35e> "국적"). [🔊](Media/quelle-est-ta-nationalite-d8cdec.m4a) | ________ |
+| [Quelle](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quelle-0cd04b> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [ta](<3 Vocabulaire/3 Mots/T/ton.md#snd-ta-fec8f2> "너의") [profession](<3 Vocabulaire/3 Mots/P/profession.md#snd-profession-4ac8c8> "직업") ? | [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") + [profession](<3 Vocabulaire/3 Mots/P/profession.md#snd-profession-4ac8c8> "직업"). [🔊](Media/quelle-est-ta-profession-717814.m4a) | ________ |
+| [Vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") [parlez](<3 Vocabulaire/3 Mots/P/parler.md#snd-parlez-b82891> "parler · 말하다") [quelles](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quelles-020e49> "quel(le) · 어느, 무슨") [langues](<3 Vocabulaire/3 Mots/L/langue.md#snd-langues-b200a5> "une langue · 언어") ? | [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [parle](<3 Vocabulaire/3 Mots/P/parler.md#snd-parle-dd0c3a> "parler · 말하다")… [🔊](Media/vous-parlez-quelles-langues-ef4bc4.m4a) | ________ |
+| [Vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") [habitez](<3 Vocabulaire/3 Mots/H/habiter.md#snd-habitez-546627> "habiter · 살다, 거주하다") [où](<3 Vocabulaire/3 Mots/O/où.md#snd-ou-5ac527> "어디") ? | [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[habite](<3 Vocabulaire/3 Mots/H/habiter.md#snd-habite-d1d111> "habiter · 살다, 거주하다") [à](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") + [ville](<3 Vocabulaire/3 Mots/V/ville.md#snd-ville-2e8bb9> "도시") / [dans](<3 Vocabulaire/3 Mots/D/dans.md#snd-dans-ef8691> "~안에, ~에") + [arrondissement](<3 Vocabulaire/3 Mots/A/arrondissement.md#snd-arrondissement-98522c> "(도시의) 구, 행정 구역") / [sur](<3 Vocabulaire/3 Mots/S/sur.md#snd-sur-a587b1> "~위에, ~에 대해") + [rue](<3 Vocabulaire/3 Mots/R/rue.md#snd-rue-a7dc58> "길, 거리"). [🔊](Media/vous-habitez-ou-d53551.m4a) | ________ |
+
+> [!answer]- 예시 답
+> - [Mon](<3 Vocabulaire/3 Mots/M/mon.md#snd-mon-197639> "나의 (남성 명사 앞)") [nom](<3 Vocabulaire/3 Mots/N/nom.md#snd-nom-aee37c> "이름") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") Paul.
+> - [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [canadien](<3 Vocabulaire/3 Mots/C/canadien.md#snd-canadien-0e2c27> "캐나다 사람, 캐나다의").
+> - [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [cuisinier](<3 Vocabulaire/3 Mots/C/cuisinier.md#snd-cuisinier-c62bbb> "요리사").
+> - [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [parle](<3 Vocabulaire/3 Mots/P/parler.md#snd-parle-dd0c3a> "parler · 말하다") [français](<3 Vocabulaire/3 Mots/F/français.md#snd-francais-616e89> "프랑스어, 프랑스의") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [anglais](<3 Vocabulaire/3 Mots/A/anglais.md#snd-anglais-fb4edd> "영어, 영국 사람").
+> - [J'](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "je · 나는")[habite](<3 Vocabulaire/3 Mots/H/habiter.md#snd-habite-d1d111> "habiter · 살다, 거주하다") [à](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [Montréal](<3 Vocabulaire/3 Mots/M/Montréal.md#snd-montreal-e1dfd1> "몬트리올 (도시)").
 
 [Remplissez](<3 Vocabulaire/3 Mots/R/remplir.md#snd-remplissez-ee908d> "remplir · 채우다, 작성하다") [cette](<3 Vocabulaire/3 Mots/C/cette.md#snd-cette-8d204a> "이, 그 (여성)") [fiche](<3 Vocabulaire/3 Mots/F/fiche.md#snd-fiche-37178f> "카드, 서식") : [🔊](Media/remplissez-cette-fiche-68fdcb.m4a)
 
 | | 1 | 2 | 3 | 4 |
 |---|---|---|---|---|
-| **[Noms](<3 Vocabulaire/3 Mots/N/nom.md#snd-un-nom-3fe218> "un nom · 이름")** | | | | |
-| **[Nationalité](<3 Vocabulaire/3 Mots/N/nationalité.md#snd-nationalite-17e35e> "국적")** | | | | |
-| **[Profession](<3 Vocabulaire/3 Mots/P/profession.md#snd-profession-4ac8c8> "직업")** | | | | |
-| **[Langues](<3 Vocabulaire/3 Mots/L/langue.md#snd-langues-b200a5> "une langue · 언어")** | | | | |
-| **[Où](<3 Vocabulaire/3 Mots/O/où.md#snd-ou-5ac527> "어디") [habiter](<3 Vocabulaire/3 Mots/H/habiter.md#snd-habiter-ed9477> "살다, 거주하다")** | | | | |
+| **[Noms](<3 Vocabulaire/3 Mots/N/nom.md#snd-un-nom-3fe218> "un nom · 이름")** | ________ | ________ | ________ | ________ |
+| **[Nationalité](<3 Vocabulaire/3 Mots/N/nationalité.md#snd-nationalite-17e35e> "국적")** | ________ | ________ | ________ | ________ |
+| **[Profession](<3 Vocabulaire/3 Mots/P/profession.md#snd-profession-4ac8c8> "직업")** | ________ | ________ | ________ | ________ |
+| **[Langues](<3 Vocabulaire/3 Mots/L/langue.md#snd-langues-b200a5> "une langue · 언어")** | ________ | ________ | ________ | ________ |
+| **[Où](<3 Vocabulaire/3 Mots/O/où.md#snd-ou-5ac527> "어디") [habiter](<3 Vocabulaire/3 Mots/H/habiter.md#snd-habiter-ed9477> "살다, 거주하다")** | ________ | ________ | ________ | ________ |
+
+> [!answer]- 예시 답
+> | | 1 |
+> |---|---|
+> | **[Noms](<3 Vocabulaire/3 Mots/N/nom.md#snd-un-nom-3fe218> "un nom · 이름")** | Paul |
+> | **[Nationalité](<3 Vocabulaire/3 Mots/N/nationalité.md#snd-nationalite-17e35e> "국적")** | [canadien](<3 Vocabulaire/3 Mots/C/canadien.md#snd-canadien-0e2c27> "캐나다 사람, 캐나다의") |
+> | **[Profession](<3 Vocabulaire/3 Mots/P/profession.md#snd-profession-4ac8c8> "직업")** | [cuisinier](<3 Vocabulaire/3 Mots/C/cuisinier.md#snd-cuisinier-c62bbb> "요리사") |
+> | **[Langues](<3 Vocabulaire/3 Mots/L/langue.md#snd-langues-b200a5> "une langue · 언어")** | [français](<3 Vocabulaire/3 Mots/F/français.md#snd-francais-616e89> "프랑스어, 프랑스의"), [anglais](<3 Vocabulaire/3 Mots/A/anglais.md#snd-anglais-fb4edd> "영어, 영국 사람") |
+> | **[Où](<3 Vocabulaire/3 Mots/O/où.md#snd-ou-5ac527> "어디") [habiter](<3 Vocabulaire/3 Mots/H/habiter.md#snd-habiter-ed9477> "살다, 거주하다")** | [à](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [Montréal](<3 Vocabulaire/3 Mots/M/Montréal.md#snd-montreal-e1dfd1> "몬트리올 (도시)") |
 
 **[Présentations](<3 Vocabulaire/3 Mots/P/présentation.md#snd-une-presentation-263c39> "une présentation · 소개, 발표")** [🔊](Media/presentations-033ea0.m4a)
 
@@ -132,6 +156,15 @@ tags: [francisation, cours, explication]
 - [Il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") / [Elle](<3 Vocabulaire/3 Mots/E/elle.md#snd-elle-1aec34> "그녀는") [parle](<3 Vocabulaire/3 Mots/P/parler.md#snd-parle-dd0c3a> "parler · 말하다")… [🔊](Media/il-elle-parle-100f92.m4a)
 - [Il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") / [Elle](<3 Vocabulaire/3 Mots/E/elle.md#snd-elle-1aec34> "그녀는") [habite](<3 Vocabulaire/3 Mots/H/habiter.md#snd-habite-d1d111> "habiter · 살다, 거주하다")… [🔊](Media/il-elle-habite-f8f06a.m4a)
 - [Mon](<3 Vocabulaire/3 Mots/M/mon.md#snd-mon-197639> "나의 (남성 명사 앞)") [deuxième](<3 Vocabulaire/3 Mots/D/deuxième.md#snd-deuxieme-0d69c6> "두 번째의") / [troisième](<3 Vocabulaire/3 Mots/T/troisième.md#snd-troisieme-659349> "세 번째의") / [quatrième](<3 Vocabulaire/3 Mots/Q/quatrième.md#snd-quatrieme-4519c5> "네 번째의") [collègue](<3 Vocabulaire/3 Mots/C/collègue.md#snd-collegue-30e6eb> "동료, 같은 반 친구") [s'](<3 Vocabulaire/3 Mots/S/s'appeler.md#snd-appelle-d65b3c> "s'appeler · 이름이 ~이다")[appelle](<3 Vocabulaire/3 Mots/S/s'appeler.md#snd-appelle-d65b3c> "s'appeler · 이름이 ~이다")… [🔊](Media/mon-deuxieme-troisieme-quatrieme-collegu-689e3a.m4a)
+
+✏️ ________
+
+> [!answer]- 예시 답
+> - [Mon](<3 Vocabulaire/3 Mots/M/mon.md#snd-mon-197639> "나의 (남성 명사 앞)") [premier](<3 Vocabulaire/3 Mots/P/premier.md#snd-premier-7168f8> "첫 번째의") [collègue](<3 Vocabulaire/3 Mots/C/collègue.md#snd-collegue-30e6eb> "동료, 같은 반 친구") [s'](<3 Vocabulaire/3 Mots/S/se.md#snd-se-efad7a> "se · 자기를, 자기에게 (모음 앞 s')")[appelle](<3 Vocabulaire/3 Mots/S/s'appeler.md#snd-appelle-d65b3c> "s'appeler · 이름이 ~이다") Paul.
+> - [Il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [canadien](<3 Vocabulaire/3 Mots/C/canadien.md#snd-canadien-0e2c27> "캐나다 사람, 캐나다의").
+> - [Il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [cuisinier](<3 Vocabulaire/3 Mots/C/cuisinier.md#snd-cuisinier-c62bbb> "요리사").
+> - [Il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") [parle](<3 Vocabulaire/3 Mots/P/parler.md#snd-parle-dd0c3a> "parler · 말하다") [français](<3 Vocabulaire/3 Mots/F/français.md#snd-francais-616e89> "프랑스어, 프랑스의") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [anglais](<3 Vocabulaire/3 Mots/A/anglais.md#snd-anglais-fb4edd> "영어, 영국 사람").
+> - [Il](<3 Vocabulaire/3 Mots/I/il.md#snd-il-4605f6> "그는, (날씨 · 시간) 그것은") [habite](<3 Vocabulaire/3 Mots/H/habiter.md#snd-habite-d1d111> "habiter · 살다, 거주하다") [à](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [Montréal](<3 Vocabulaire/3 Mots/M/Montréal.md#snd-montreal-e1dfd1> "몬트리올 (도시)").
 
 > [!abstract]- 번역
 > 조사: 적어도 동료 4명에게 이 질문을 하세요. 어디 살아요? → 나는 + 도시에 / + 구(區)에 / + 길에 살아요.

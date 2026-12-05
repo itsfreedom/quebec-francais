@@ -13,39 +13,6 @@ tags: [francisation, cours]
 
 ## 연습
 
-### 📝 Questions d'identité · 신상 질문 (프린트)
-
-**Donner son nom au complet : Prénom Nom.** · 이름 전체 말하기 (이름 + 성)
-
-> [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [m'appelle](<3 Vocabulaire/3 Mots/S/s'appeler.md#snd-m-appelle-cd571d> "s'appeler · 이름이 ~이다") ______. [🔊](Media/je-m-appelle-68073a.m4a)
-
-**Donner son lieu de naissance et son pays d'origine.** · 태어난 곳 · 출신 나라 말하기
-
-> [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [viens](<3 Vocabulaire/3 Mots/V/venir.md#snd-viens-13c031> "venir · 오다") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") ______. [🔊](Media/je-viens-de-c76e51.m4a)
-
-**Donner sa nationalité et sa profession.** · 국적 · 직업 말하기
-
-> [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [éthiopienne](<3 Vocabulaire/3 Mots/E/éthiopien.md#snd-ethiopien-6993e4> "에티오피아 사람") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [informaticienne](<3 Vocabulaire/3 Mots/I/informaticien.md#snd-informaticienne-679d6b> "IT 전문가, 프로그래머"). [🔊](Media/je-suis-ethiopienne-et-je-suis-informati-50386b.m4a)
-> [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [iranienne](<3 Vocabulaire/3 Mots/I/iranien.md#snd-iranienne-9001fe> "이란 사람") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [cheffe](<3 Vocabulaire/3 Mots/C/chef.md#snd-un-chef-e918ce> "주방장 (chef cuisinier), 우두머리") [cuisinière](<3 Vocabulaire/3 Mots/C/cuisinier.md#snd-cuisiniere-3ea4cf> "요리사") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [secrétaire](<3 Vocabulaire/3 Mots/S/secrétaire.md#snd-secretaire-e28b00> "비서, 사무 직원"). [🔊](Media/je-suis-iranienne-et-je-suis-cheffe-cuis-385c25.m4a)
-> [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [coréen](<3 Vocabulaire/3 Mots/C/coréen.md#snd-coreen-9c306a> "한국 사람, 한국어") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [chef](<3 Vocabulaire/3 Mots/C/chef.md#snd-un-chef-e918ce> "주방장 (chef cuisinier), 우두머리") [cuisinier](<3 Vocabulaire/3 Mots/C/cuisinier.md#snd-cuisinier-c62bbb> "요리사"). [🔊](Media/je-suis-coreen-et-je-suis-chef-cuisinier-860436.m4a)
-> [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [ukrainien](<3 Vocabulaire/3 Mots/U/ukrainien.md#snd-ukrainien-94c8c1> "우크라이나 사람, 우크라이나어") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [cinéaste](<3 Vocabulaire/3 Mots/C/cinéaste.md#snd-un-cineaste-2648c5> "영화감독, 영화인"). [🔊](Media/je-suis-ukrainien-et-je-suis-cineaste-5713f5.m4a)
-
-**Donner son état civil et sa situation familiale.** · 결혼 상태 · 가족 말하기
-
-> [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [marié](<3 Vocabulaire/3 Mots/M/marié.md#snd-marie-e49c65> "결혼한 (기혼)")(e). [🔊](Media/je-suis-marie-e-4aa954.m4a)
-> [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [célibataire](<3 Vocabulaire/3 Mots/C/célibataire.md#snd-celibataire-f1bc64> "미혼의, 싱글"). [🔊](Media/je-suis-celibataire-9d1f98.m4a)
-
-**Donner sa langue maternelle et ses langues parlées.** · 모국어 · 할 줄 아는 언어 말하기
-
-> [Ma](<3 Vocabulaire/3 Mots/M/mon.md#snd-ma-b74df3> "나의 (남성 명사 앞)") [langue](<3 Vocabulaire/3 Mots/L/langue.md#snd-langue-092d72> "언어") [maternelle](<3 Vocabulaire/3 Mots/M/maternel.md#snd-maternelle-41849c> "어머니의") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [persan](<3 Vocabulaire/3 Mots/P/persan.md#snd-persan-a531ca> "페르시아어 (이란어)") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [parle](<3 Vocabulaire/3 Mots/P/parler.md#snd-parle-dd0c3a> "parler · 말하다") [bien](<3 Vocabulaire/3 Mots/B/bien.md#snd-bien-67d6c2> "잘, 좋게") [l'](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (모음 앞 정관사 le · la)")[anglais](<3 Vocabulaire/3 Mots/A/anglais.md#snd-anglais-fb4edd> "영어, 영국 사람") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [peu](<3 Vocabulaire/3 Mots/P/peu.md#snd-peu-a9539d> "조금, 별로") [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [français](<3 Vocabulaire/3 Mots/F/français.md#snd-francais-616e89> "프랑스어, 프랑스의"). [🔊](Media/ma-langue-maternelle-est-le-persan-et-je-bb2b0e.m4a)
-> [Ma](<3 Vocabulaire/3 Mots/M/mon.md#snd-ma-b74df3> "나의 (남성 명사 앞)") [langue](<3 Vocabulaire/3 Mots/L/langue.md#snd-langue-092d72> "언어") [maternelle](<3 Vocabulaire/3 Mots/M/maternel.md#snd-maternelle-41849c> "어머니의") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [mandarin](<3 Vocabulaire/3 Mots/M/mandarin.md#snd-le-mandarin-06053e> "중국어 (표준어)") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [parle](<3 Vocabulaire/3 Mots/P/parler.md#snd-parle-dd0c3a> "parler · 말하다") [bien](<3 Vocabulaire/3 Mots/B/bien.md#snd-bien-67d6c2> "잘, 좋게") [l'](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (모음 앞 정관사 le · la)")[anglais](<3 Vocabulaire/3 Mots/A/anglais.md#snd-anglais-fb4edd> "영어, 영국 사람") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [peu](<3 Vocabulaire/3 Mots/P/peu.md#snd-peu-a9539d> "조금, 별로") [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [français](<3 Vocabulaire/3 Mots/F/français.md#snd-francais-616e89> "프랑스어, 프랑스의"). [🔊](Media/ma-langue-maternelle-est-le-mandarin-et--2b0d38.m4a)
-
-**Donner sa ville de résidence et son adresse.** · 사는 도시 · 주소 말하기 (예시 주소)
-
-> [Mon](<3 Vocabulaire/3 Mots/M/mon.md#snd-mon-197639> "나의 (남성 명사 앞)") [adresse](<3 Vocabulaire/3 Mots/A/adresse.md#snd-adresse-4bef6b> "주소") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") 1234, [rue](<3 Vocabulaire/3 Mots/R/rue.md#snd-rue-a7dc58> "길, 거리") [Exemple](<3 Vocabulaire/3 Mots/E/exemple.md#snd-exemple-771f59> "예, 보기"), [appartement](<3 Vocabulaire/3 Mots/A/appartement.md#snd-appartement-8eb1b8> "아파트 (한 세대), 집 호수") 5, [Montréal](<3 Vocabulaire/3 Mots/M/Montréal.md#snd-montreal-e1dfd1> "몬트리올 (도시)") (MTL), [Québec](<3 Vocabulaire/3 Mots/Q/Québec.md#snd-le-quebec-25080f> "퀘벡 (주), 퀘벡시 (도시, 관사 없이)") (QC), [Canada](<3 Vocabulaire/3 Mots/C/Canada.md#snd-canada-c2aada> "캐나다"), H0H 0H0. [🔊](Media/mon-adresse-est-le-1234-rue-exemple-appa-9975c7.m4a)
-
-Abréviations : Chemin (**ch.**), Boulevard (**boul.**), Rue — 주소 줄임말
-
 ### Mise en situation · 상황
 
 > **[Vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") [souhaitez](<3 Vocabulaire/3 Mots/S/souhaiter.md#snd-souhaitez-deefa0> "souhaiter · 바라다, 원하다") [vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") [inscrire](<3 Vocabulaire/3 Mots/S/s'inscrire.md#snd-inscrire-906013> "s'inscrire · 등록하다") [à](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [cours](<3 Vocabulaire/3 Mots/C/cours.md#snd-cours-456c79> "수업, 강의") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") [langue](<3 Vocabulaire/3 Mots/L/langue.md#snd-langue-092d72> "언어").** [🔊](Media/vous-souhaitez-vous-inscrire-a-un-cours--94dafb.m4a)
@@ -591,6 +558,39 @@ LANGUE · NOM · SEXE · ÂGE · PAYS
 > **Je suis capable de transcrire des informations dans un formulaire.** → 신청서에 정보를 옮겨 적을 수 있어요.
 
 > 📤 Envoyez votre travail à votre professeur. — 과제를 선생님께 보내세요.
+
+### 📝 Questions d'identité · 신상 질문 (프린트)
+
+**Donner son nom au complet : Prénom Nom.** · 이름 전체 말하기 (이름 + 성)
+
+> [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [m'appelle](<3 Vocabulaire/3 Mots/S/s'appeler.md#snd-m-appelle-cd571d> "s'appeler · 이름이 ~이다") ______. [🔊](Media/je-m-appelle-68073a.m4a)
+
+**Donner son lieu de naissance et son pays d'origine.** · 태어난 곳 · 출신 나라 말하기
+
+> [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [viens](<3 Vocabulaire/3 Mots/V/venir.md#snd-viens-13c031> "venir · 오다") [de](<3 Vocabulaire/3 Mots/D/de.md#snd-de-5f02f0> "~에서 (출신), ~의") ______. [🔊](Media/je-viens-de-c76e51.m4a)
+
+**Donner sa nationalité et sa profession.** · 국적 · 직업 말하기
+
+> [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [éthiopienne](<3 Vocabulaire/3 Mots/E/éthiopien.md#snd-ethiopien-6993e4> "에티오피아 사람") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [informaticienne](<3 Vocabulaire/3 Mots/I/informaticien.md#snd-informaticienne-679d6b> "IT 전문가, 프로그래머"). [🔊](Media/je-suis-ethiopienne-et-je-suis-informati-50386b.m4a)
+> [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [iranienne](<3 Vocabulaire/3 Mots/I/iranien.md#snd-iranienne-9001fe> "이란 사람") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [cheffe](<3 Vocabulaire/3 Mots/C/chef.md#snd-un-chef-e918ce> "주방장 (chef cuisinier), 우두머리") [cuisinière](<3 Vocabulaire/3 Mots/C/cuisinier.md#snd-cuisiniere-3ea4cf> "요리사") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [secrétaire](<3 Vocabulaire/3 Mots/S/secrétaire.md#snd-secretaire-e28b00> "비서, 사무 직원"). [🔊](Media/je-suis-iranienne-et-je-suis-cheffe-cuis-385c25.m4a)
+> [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [coréen](<3 Vocabulaire/3 Mots/C/coréen.md#snd-coreen-9c306a> "한국 사람, 한국어") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [chef](<3 Vocabulaire/3 Mots/C/chef.md#snd-un-chef-e918ce> "주방장 (chef cuisinier), 우두머리") [cuisinier](<3 Vocabulaire/3 Mots/C/cuisinier.md#snd-cuisinier-c62bbb> "요리사"). [🔊](Media/je-suis-coreen-et-je-suis-chef-cuisinier-860436.m4a)
+> [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [ukrainien](<3 Vocabulaire/3 Mots/U/ukrainien.md#snd-ukrainien-94c8c1> "우크라이나 사람, 우크라이나어") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [cinéaste](<3 Vocabulaire/3 Mots/C/cinéaste.md#snd-un-cineaste-2648c5> "영화감독, 영화인"). [🔊](Media/je-suis-ukrainien-et-je-suis-cineaste-5713f5.m4a)
+
+**Donner son état civil et sa situation familiale.** · 결혼 상태 · 가족 말하기
+
+> [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [marié](<3 Vocabulaire/3 Mots/M/marié.md#snd-marie-e49c65> "결혼한 (기혼)")(e). [🔊](Media/je-suis-marie-e-4aa954.m4a)
+> [Je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [suis](<3 Vocabulaire/3 Mots/E/être.md#snd-suis-3927fe> "être · ~이다, 있다") [célibataire](<3 Vocabulaire/3 Mots/C/célibataire.md#snd-celibataire-f1bc64> "미혼의, 싱글"). [🔊](Media/je-suis-celibataire-9d1f98.m4a)
+
+**Donner sa langue maternelle et ses langues parlées.** · 모국어 · 할 줄 아는 언어 말하기
+
+> [Ma](<3 Vocabulaire/3 Mots/M/mon.md#snd-ma-b74df3> "나의 (남성 명사 앞)") [langue](<3 Vocabulaire/3 Mots/L/langue.md#snd-langue-092d72> "언어") [maternelle](<3 Vocabulaire/3 Mots/M/maternel.md#snd-maternelle-41849c> "어머니의") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [persan](<3 Vocabulaire/3 Mots/P/persan.md#snd-persan-a531ca> "페르시아어 (이란어)") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [parle](<3 Vocabulaire/3 Mots/P/parler.md#snd-parle-dd0c3a> "parler · 말하다") [bien](<3 Vocabulaire/3 Mots/B/bien.md#snd-bien-67d6c2> "잘, 좋게") [l'](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (모음 앞 정관사 le · la)")[anglais](<3 Vocabulaire/3 Mots/A/anglais.md#snd-anglais-fb4edd> "영어, 영국 사람") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [peu](<3 Vocabulaire/3 Mots/P/peu.md#snd-peu-a9539d> "조금, 별로") [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [français](<3 Vocabulaire/3 Mots/F/français.md#snd-francais-616e89> "프랑스어, 프랑스의"). [🔊](Media/ma-langue-maternelle-est-le-persan-et-je-bb2b0e.m4a)
+> [Ma](<3 Vocabulaire/3 Mots/M/mon.md#snd-ma-b74df3> "나의 (남성 명사 앞)") [langue](<3 Vocabulaire/3 Mots/L/langue.md#snd-langue-092d72> "언어") [maternelle](<3 Vocabulaire/3 Mots/M/maternel.md#snd-maternelle-41849c> "어머니의") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [mandarin](<3 Vocabulaire/3 Mots/M/mandarin.md#snd-le-mandarin-06053e> "중국어 (표준어)") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [je](<3 Vocabulaire/3 Mots/J/je.md#snd-je-79563e> "나는") [parle](<3 Vocabulaire/3 Mots/P/parler.md#snd-parle-dd0c3a> "parler · 말하다") [bien](<3 Vocabulaire/3 Mots/B/bien.md#snd-bien-67d6c2> "잘, 좋게") [l'](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (모음 앞 정관사 le · la)")[anglais](<3 Vocabulaire/3 Mots/A/anglais.md#snd-anglais-fb4edd> "영어, 영국 사람") [et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [un](<3 Vocabulaire/3 Mots/U/un.md#snd-un-067427> "1, 한, 하나 (부정관사)") [peu](<3 Vocabulaire/3 Mots/P/peu.md#snd-peu-a9539d> "조금, 별로") [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") [français](<3 Vocabulaire/3 Mots/F/français.md#snd-francais-616e89> "프랑스어, 프랑스의"). [🔊](Media/ma-langue-maternelle-est-le-mandarin-et--2b0d38.m4a)
+
+**Donner sa ville de résidence et son adresse.** · 사는 도시 · 주소 말하기 (예시 주소)
+
+> [Mon](<3 Vocabulaire/3 Mots/M/mon.md#snd-mon-197639> "나의 (남성 명사 앞)") [adresse](<3 Vocabulaire/3 Mots/A/adresse.md#snd-adresse-4bef6b> "주소") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [le](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (남성 정관사)") 1234, [rue](<3 Vocabulaire/3 Mots/R/rue.md#snd-rue-a7dc58> "길, 거리") [Exemple](<3 Vocabulaire/3 Mots/E/exemple.md#snd-exemple-771f59> "예, 보기"), [appartement](<3 Vocabulaire/3 Mots/A/appartement.md#snd-appartement-8eb1b8> "아파트 (한 세대), 집 호수") 5, [Montréal](<3 Vocabulaire/3 Mots/M/Montréal.md#snd-montreal-e1dfd1> "몬트리올 (도시)") (MTL), [Québec](<3 Vocabulaire/3 Mots/Q/Québec.md#snd-le-quebec-25080f> "퀘벡 (주), 퀘벡시 (도시, 관사 없이)") (QC), [Canada](<3 Vocabulaire/3 Mots/C/Canada.md#snd-canada-c2aada> "캐나다"), H0H 0H0. [🔊](Media/mon-adresse-est-le-1234-rue-exemple-appa-9975c7.m4a)
+
+Abréviations : Chemin (**ch.**), Boulevard (**boul.**), Rue — 주소 줄임말
 
 ## 대화
 

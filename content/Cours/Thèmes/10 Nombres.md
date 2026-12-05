@@ -14,36 +14,6 @@ tags: [francisation, cours]
 
 ## 연습
 
-### 📝 Liaison : les âges · 나이와 이어 읽기 (프린트)
-
-숫자 끝소리를 **ans**에 이어 읽어요 → [[01 Liaison|Liaison]]
-
-| 나이 | 이어 읽기 |
-| --- | --- |
-| 1 | un‿an [🔊](Media/un-an-4e5605.m4a) |
-| 2 | deux‿ans [🔊](Media/deux-ans-eb6441.m4a) |
-| 3 | trois‿ans [🔊](Media/trois-ans-f69c5f.m4a) |
-| 4 | quatre‿ans [🔊](Media/quatre-ans-06b2f5.m4a) |
-| 5 | cinq‿ans [🔊](Media/cinq-ans-eda3b9.m4a) |
-| 6 | six‿ans [🔊](Media/six-ans-828346.m4a) |
-| 7 | sept‿ans [🔊](Media/sept-ans-cef78f.m4a) |
-| 8 | huit‿ans [🔊](Media/huit-ans-d2d167.m4a) |
-| 9 | neuf‿ans [🔊](Media/neuf-ans-30ff89.m4a) |
-| 10 | dix‿ans [🔊](Media/dix-ans-f04eb5.m4a) |
-| 11 | onze‿ans [🔊](Media/onze-ans-4a2935.m4a) |
-| 12 | douze‿ans [🔊](Media/douze-ans-293e8e.m4a) |
-| 13 | treize‿ans [🔊](Media/treize-ans-fcfe18.m4a) |
-| 14 | quatorze‿ans [🔊](Media/quatorze-ans-7d81b2.m4a) |
-| 15 | quinze‿ans [🔊](Media/quinze-ans-bd8be6.m4a) |
-| 16 | seize‿ans [🔊](Media/seize-ans-0d66f0.m4a) |
-| 17 | dix-sept‿ans [🔊](Media/dix-sept-ans-f6e118.m4a) |
-| 18 | dix-huit‿ans [🔊](Media/dix-huit-ans-303c26.m4a) |
-| 19 | dix-neuf‿ans [🔊](Media/dix-neuf-ans-0d24b7.m4a) |
-| 20 | vingt‿ans [🔊](Media/vingt-ans-35c852.m4a) |
-| 21 | vingt‿et un‿ans [🔊](Media/vingt-et-un-ans-46ef73.m4a) |
-
-> [!warning] et 뒤에서는 이어 읽지 않아요: vingt‿et / un‿ans (et와 un 사이는 끊어요).
-
 ### 🔢 Les nombres de 1 à 10 · 숫자 1~10
 
 - [[un]] [🔊](Media/un-067427.m4a) · [[deux]] [🔊](Media/deux-f83815.m4a) · [[trois]] [🔊](Media/trois-df8091.m4a) · [[quatre]] [🔊](Media/quatre-2c862e.m4a) · [[cinq]] [🔊](Media/cinq-bfe30f.m4a)
@@ -272,6 +242,36 @@ bureau 330 → **trois cent trente** [🔊](Media/trois-cent-trente-f63eef.m4a)
 > [!tip] 주소 줄임말
 > av. = avenue · ch. = chemin · app. = appartement · Ste = Sainte · Ont. = Ontario · Qc = Québec
 > 번지를 맨 앞에 쓰고 쉼표: **255, avenue Laurier Ouest**
+
+### 📝 Liaison : les âges · 나이와 이어 읽기 (프린트)
+
+숫자 끝소리를 **ans**에 이어 읽어요 → [[01 Liaison|Liaison]]
+
+| 나이 | 이어 읽기 |
+| --- | --- |
+| 1 | un‿an [🔊](Media/un-an-4e5605.m4a) |
+| 2 | deux‿ans [🔊](Media/deux-ans-eb6441.m4a) |
+| 3 | trois‿ans [🔊](Media/trois-ans-f69c5f.m4a) |
+| 4 | quatre‿ans [🔊](Media/quatre-ans-06b2f5.m4a) |
+| 5 | cinq‿ans [🔊](Media/cinq-ans-eda3b9.m4a) |
+| 6 | six‿ans [🔊](Media/six-ans-828346.m4a) |
+| 7 | sept‿ans [🔊](Media/sept-ans-cef78f.m4a) |
+| 8 | huit‿ans [🔊](Media/huit-ans-d2d167.m4a) |
+| 9 | neuf‿ans [🔊](Media/neuf-ans-30ff89.m4a) |
+| 10 | dix‿ans [🔊](Media/dix-ans-f04eb5.m4a) |
+| 11 | onze‿ans [🔊](Media/onze-ans-4a2935.m4a) |
+| 12 | douze‿ans [🔊](Media/douze-ans-293e8e.m4a) |
+| 13 | treize‿ans [🔊](Media/treize-ans-fcfe18.m4a) |
+| 14 | quatorze‿ans [🔊](Media/quatorze-ans-7d81b2.m4a) |
+| 15 | quinze‿ans [🔊](Media/quinze-ans-bd8be6.m4a) |
+| 16 | seize‿ans [🔊](Media/seize-ans-0d66f0.m4a) |
+| 17 | dix-sept‿ans [🔊](Media/dix-sept-ans-f6e118.m4a) |
+| 18 | dix-huit‿ans [🔊](Media/dix-huit-ans-303c26.m4a) |
+| 19 | dix-neuf‿ans [🔊](Media/dix-neuf-ans-0d24b7.m4a) |
+| 20 | vingt‿ans [🔊](Media/vingt-ans-35c852.m4a) |
+| 21 | vingt‿et un‿ans [🔊](Media/vingt-et-un-ans-46ef73.m4a) |
+
+> [!warning] et 뒤에서는 이어 읽지 않아요: vingt‿et / un‿ans (et와 un 사이는 끊어요).
 
 ## 단어 (46)
 
