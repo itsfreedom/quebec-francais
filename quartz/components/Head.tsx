@@ -5,6 +5,7 @@ import { googleFontHref, googleFontSubsetHref } from "../util/theme"
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 import { unescapeHTML } from "../util/escape"
 import { EXERCISE_CSS, EXERCISE_JS } from "./exercise"
+import { TRANSLATE_JS } from "./translate"
 
 // 모바일(마우스 올리기가 없는 기기)에서 단어 링크를 누르면 페이지로 넘어가지 않고 뜻만 작은 팝업으로 보여 줌.
 // 데스크톱은 그대로(마우스 올리면 Quartz 미리보기, 누르면 이동).
@@ -157,6 +158,7 @@ export default (() => {
         {/* 연습문제 입력폼 · 정답 확인 · 다시 풀기 (exercise.ts, 2026-12-05) */}
         <style dangerouslySetInnerHTML={{ __html: EXERCISE_CSS }} />
         <script dangerouslySetInnerHTML={{ __html: EXERCISE_JS }} />
+        <script dangerouslySetInnerHTML={{ __html: TRANSLATE_JS }} />
         {/* 새 탭(_blank) 링크는 오른쪽 절반 새 창으로: 사이트와 나란히 보기 (2026-11-29) */}
         <script dangerouslySetInnerHTML={{ __html: "(function(){document.addEventListener('click',function(e){if(e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;var a=e.target.closest&&e.target.closest('a[target=\"_blank\"]');if(!a||!a.href)return;var W=screen.availWidth||1440,H=screen.availHeight||900,w=Math.round(W/2),f='popup,width='+w+',height='+H+',left='+(W-w)+',top=0';var win=window.open(a.href,'qf-ref',f);if(win){e.preventDefault();try{win.focus()}catch(_){}}})})();" }} />
       </head>

@@ -316,7 +316,7 @@ html body :is(h1, h2, h3, h4, h5, h6) {
   }
   & li {
     display: grid;
-    grid-template-columns: 6.5rem minmax(0, 1fr) 1.6rem;
+    grid-template-columns: 6.5rem minmax(0, 1fr) 1.6rem 1.4rem;
     column-gap: 0.8rem;
     align-items: start;
     padding: 0.4rem 0;
@@ -355,42 +355,56 @@ html body :is(h1, h2, h3, h4, h5, h6) {
 }
 @media all and ($mobile) {
   .callout[data-callout="dialogue"] li {
-    grid-template-columns: 4.8rem minmax(0, 1fr) 1.4rem;
-    column-gap: 0.6rem;
+    grid-template-columns: 4.8rem minmax(0, 1fr) 1.4rem 1.4rem;
+    column-gap: 0.5rem;
   }
 }
-article:has(.ko-toggle input:checked) .callout[data-callout="dialogue"] .dl-ko {
-  display: block;
-}
-.ko-toggle {
-  display: inline-flex;
-  align-items: center;
-  min-height: 2rem;
-  padding: 0 0.8rem;
-  border: 1px solid #e2e2e2;
-  border-radius: 6px;
-  font-size: 0.85rem;
+
+// 번역 버튼 (2026-12-06, fr_interactive.py tr_btn): 🔊 옆 文A 아이콘 → 마우스를 올리거나 누르면 번역 (translate.ts)
+.tr {
+  display: inline-block;
+  width: 1.05em;
+  height: 1.05em;
+  vertical-align: -0.17em;
+  margin-left: 0.2em;
+  color: var(--gray);
+  background-color: currentColor;
   cursor: pointer;
-  user-select: none;
-  & input {
-    position: absolute;
-    opacity: 0;
-    width: 1px;
-    height: 1px;
+  border-radius: 3px;
+  -webkit-mask: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12.87 15.07l-2.54-2.51.03-.03A17.52 17.52 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"/></svg>') center / contain no-repeat;
+  mask: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12.87 15.07l-2.54-2.51.03-.03A17.52 17.52 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"/></svg>') center / contain no-repeat;
+  &:hover,
+  &.on {
+    color: var(--dark);
   }
-  & .kt-on {
-    display: none;
-  }
-  &:has(input:checked) {
-    background: var(--dark);
-    color: var(--light);
-    border-color: var(--dark);
-    & .kt-on { display: inline; }
-    & .kt-off { display: none; }
-  }
-  &:has(input:focus-visible) {
+  &:focus-visible {
     outline: 2px solid var(--dark);
     outline-offset: 2px;
+  }
+  & > .tr-pop {
+    display: none;
+  }
+}
+.callout[data-callout="dialogue"] li > .tr {
+  grid-column: 4;
+  grid-row: 1;
+  justify-self: start;
+  margin: 0.3em 0 0 0;
+}
+.tr-float {
+  position: fixed;
+  z-index: 60;
+  max-width: min(24rem, calc(100vw - 16px));
+  padding: 0.5rem 0.75rem;
+  background: #fff;
+  color: var(--darkgray);
+  border: 1px solid #e2e2e2;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  font-size: 0.92rem;
+  line-height: 1.55;
+  & a {
+    color: inherit;
   }
 }
 
