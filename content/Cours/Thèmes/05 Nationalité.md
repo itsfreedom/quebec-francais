@@ -97,18 +97,18 @@ tags: [francisation, cours]
 | [Quelle](<3 Vocabulaire/3 Mots/Q/quel.md#snd-quelle-0cd04b> "어느, 무슨") [est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [votre](<3 Vocabulaire/3 Mots/V/votre.md#snd-votre-8982fd> "당신의") [nationalité](<3 Vocabulaire/3 Mots/N/nationalité.md#snd-nationalite-17e35e> "국적") ? [🔊](Media/quelle-est-votre-nationalite-de52fa.m4a) | 국적이 어떻게 되세요? |
 | [C'](<3 Vocabulaire/3 Mots/C/ce.md#snd-ce-9b5394> "ce · 이것, 그것")[est](<3 Vocabulaire/3 Mots/E/être.md#snd-est-1c52bd> "être · ~이다, 있다") [quoi](<3 Vocabulaire/3 Mots/Q/quoi.md#snd-quoi-6f6b9c> "무엇") [ta](<3 Vocabulaire/3 Mots/T/ton.md#snd-ta-fec8f2> "너의") [nationalité](<3 Vocabulaire/3 Mots/N/nationalité.md#snd-nationalite-17e35e> "국적") ? [🔊](Media/c-est-quoi-ta-nationalite-13b64b.m4a) | 국적이 뭐야? (구어) |
 
-| 대답: Je suis … | 발음 | 뜻 |
-|---|---|---|
-| Syrien · Syrienne | [🔊](Media/syrien-syrienne-0260f5.m4a) · 씨히엔 | 시리아 사람 |
-| Iranien · Iranienne | [🔊](Media/iranien-iranienne-fc9bc7.m4a) · 이하니엔 | 이란 사람 |
-| Indien · Indienne | [🔊](Media/indien-indienne-cac93f.m4a) · 앵디엔 | 인도 사람 |
-| Philippin · Philippine | [🔊](Media/philippin-philippine-1d4363.m4a) · 필리삔 | 필리핀 사람 |
-| Chinois · Chinoise | [🔊](Media/chinois-chinoise-c226d2.m4a) · 시누아즈 | 중국 사람 |
-| Vietnamien · Vietnamienne | [🔊](Media/vietnamien-vietnamienne-762da5.m4a) · 비엣나미엔 | 베트남 사람 |
-| Pakistanais · Pakistanaise | [🔊](Media/pakistanais-pakistanaise-efaca7.m4a) · 빠끼스따네즈 | 파키스탄 사람 |
-| Colombien · Colombienne | [🔊](Media/colombien-colombienne-d6eb98.m4a) · 꼴롱비엔 | 콜롬비아 사람 |
-| Américain · Américaine | [🔊](Media/americain-americaine-020387.m4a) · 아메히껜 | 미국 사람 |
-| Coréen · Coréenne | [🔊](Media/coreen-coreenne-382c07.m4a) · 꼬헤엔 | 한국 사람 ⭐ |
+| 대답: Je suis … | 뜻 |
+| --- | --- |
+| Syrien · Syrienne [🔊](Media/syrien-syrienne-0260f5.m4a) | 시리아 사람 |
+| Iranien · Iranienne [🔊](Media/iranien-iranienne-fc9bc7.m4a) | 이란 사람 |
+| Indien · Indienne [🔊](Media/indien-indienne-cac93f.m4a) | 인도 사람 |
+| Philippin · Philippine [🔊](Media/philippin-philippine-1d4363.m4a) | 필리핀 사람 |
+| Chinois · Chinoise [🔊](Media/chinois-chinoise-c226d2.m4a) | 중국 사람 |
+| Vietnamien · Vietnamienne [🔊](Media/vietnamien-vietnamienne-762da5.m4a) | 베트남 사람 |
+| Pakistanais · Pakistanaise [🔊](Media/pakistanais-pakistanaise-efaca7.m4a) | 파키스탄 사람 |
+| Colombien · Colombienne [🔊](Media/colombien-colombienne-d6eb98.m4a) | 콜롬비아 사람 |
+| Américain · Américaine [🔊](Media/americain-americaine-020387.m4a) | 미국 사람 |
+| Coréen · Coréenne [🔊](Media/coreen-coreenne-382c07.m4a) | 한국 사람 ⭐ |
 
 > [!note] 프린트물에는 "Américain / Américain"으로 되어 있는데, 여성형은 **Américaine**이에요.
 

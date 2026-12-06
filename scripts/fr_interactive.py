@@ -249,6 +249,12 @@ LINK = r"\(Media/([^)\s]+\.m4a)\)"
 def is_sentence(t):
     return bool(re.search(r'[?.!…]$', t.strip())) or len(t.split()) >= 3
 
+# 번역 버튼 (2026-12-06): 🔊 옆 「번역」 아이콘, 마우스를 올리거나 누르면 한국어 번역이 뜸. 따로 있던 번역 상자는 없앰
+def tr_btn(lines, cell=False):
+    t = '<br>'.join(l.strip() for l in lines if l.strip())
+    if cell: t = re.sub(r'(?<!\\)\|', r'\\|', t)
+    return f' <span class="tr" tabindex="0" role="button" aria-label="번역 보기"><span class="tr-pop">{t}</span></span>'
+
 DL_LINE = re.compile(r'^> <font color=(#[0-9A-Fa-f]{3,8})><i>(.*?)</i></font>\s*:\s*(.*?)\s*$')
 KO_LINE = re.compile(r'^> \*([^*\n]+)\*\s*:\s*(.*?)\s*$')
 DL_SND = re.compile(r'\s*(\[🔊\]\(Media/[^)\s]+\))\s*$')
@@ -276,24 +282,15 @@ def dialogue_rows(body):
                 notes = [t[1:].strip() for t, m in zip(tl, said) if not m and t[1:].strip()]
                 end = e
         out.append('> [!dialogue]')
-        for nt in notes:
-            out.append(f'> <p class="dl-ko dl-note">{nt}</p>')
-            out.append('>')
         for n, (col, who, fr) in enumerate(rows):
             who = re.sub(r'\[([^\]]*)\]\((?:<[^>]*>|[^)\s]*)(?: "[^"]*")?\)', r'\1', who)   # 화자 이름표는 글자만 (줄마다 링크가 들쭉날쭉해서)
             snd = ''
             m = DL_SND.search(fr)
             if m: snd = ' ' + m.group(1); fr = fr[:m.start()]
             line = f'> - <span class="dl-who" style="color:{col}">{who}</span><span class="dl-fr">{fr}</span>{snd}'
-            if ko: line += f'<span class="dl-ko">{ko[n]}</span>'
+            if ko: line += tr_btn(([*notes] if n == 0 else []) + [ko[n]])   # 무대 설명(괄호)은 첫 줄 번역에
             out.append(line)
-        made = made or bool(ko)
         i = end
-    if made:   # 번역 보기 버튼: "## 대화" 제목 바로 밑 (없으면 첫 대화 위)
-        btn = '<label class="ko-toggle"><input type="checkbox" aria-label="번역 보기"><span class="kt-off">번역 보기</span><span class="kt-on">번역 숨기기</span></label>'
-        h = next((n for n, l in enumerate(out) if re.match(r'^## .*대화', l)), None)
-        if h is None: h = next(n for n, l in enumerate(out) if l == '> [!dialogue]') - 1
-        out[h+1:h+1] = ['', btn, '']
     return '\n'.join(out)
 
 # 13) 필기체(attachée) 칸은 정말 필기체 글꼴로 (2026-12-05): 머리 칸이 Attachée/Cursive인 표의 그 칸 글자 → <span class="attachee">
@@ -320,6 +317,60 @@ def cursive_cols(body):
             txt = re.sub(r'^\*([^*]+)\*$', r'\1', txt)
             cs[j] = f' <span class="attachee">{txt}</span>{mm.group(3) if mm.group(3).strip() else " "}'
         out.append(m.group(1) + '|' + '|'.join(cs) + '|')
+    return '\n'.join(out)
+
+# 14) 남은 「> [!abstract]- 번역」 상자 → 바로 위 덩어리의 🔊 옆 번역 버튼 (2026-12-06)
+#     🔊 줄 수 = 번역 줄 수면 줄마다 하나씩, 아니면 덩어리 끝 🔊 옆에 번역 전체를 하나로
+TR_BOX = re.compile(r'^> \[!abstract\][-+]? 번역(?: · [^\n]*)?\s*$')
+TR_SND = re.compile(r'\[🔊[^\]]*\]\((?:Media/[^)\s]+|<[^>]+>)\)')
+def ko_line(l, one=True):
+    l = l.strip()
+    if re.match(r'^\|[\s:|-]+\|$', l): return ''
+    if l.startswith('|'): return ' · '.join(c.strip() for c in l.strip('|').split('|') if c.strip())
+    if one:
+        l = re.sub(r'^(?:[-*+] |\d+[.)] )', '', l)
+        m = re.match(r'^\*\*.+?\*\*\s*(?:→|:)\s*(.+)$', l)        # **불어** → 번역
+        if m: l = m.group(1)
+        l = re.sub(r'^\*[^*\n]+\*\s*:\s*', '', l)                  # *화자* : 번역
+    return l
+def tr_put(line, btn):
+    """줄의 마지막 🔊 바로 뒤 (없으면 줄 끝, 표 줄이면 마지막 칸 안)에 버튼"""
+    ms = list(TR_SND.finditer(line))
+    if ms: e = ms[-1].end(); return line[:e] + btn + line[e:]
+    r = line.rstrip()
+    if re.match(r'^(?:> ?)*\|.*\|$', r): return r[:-1].rstrip() + btn + ' |'
+    return r + btn
+def tr_boxes(body):
+    L = body.split('\n'); out = []; i = 0
+    while i < len(L):
+        if not TR_BOX.match(L[i]):
+            out.append(L[i]); i += 1; continue
+        e = i + 1; ko = []
+        while e < len(L) and L[e].startswith('>'):
+            t = L[e][1:].strip()
+            if t: ko.append(t)
+            e += 1
+        # 바로 위 덩어리 (빈 줄 건너뛰고): 같은 모양 줄들
+        j = len(out) - 1
+        while j >= 0 and not out[j].strip(): j -= 1
+        if j < 0 or not ko or out[j].startswith('#'):
+            out.append(L[i]); i += 1; continue
+        k = out[j][:1]; a = j
+        same = (lambda l: l[:1] == k) if k in '>|' else (lambda l: not l.startswith(('#', '>', '|', '<')))
+        while a - 1 >= 0 and out[a-1].strip() and same(out[a-1]): a -= 1
+        blk = list(range(a, j + 1))
+        cell = lambda n: bool(re.match(r'^(?:> ?)*\|', out[n]))
+        snd = [n for n in blk if TR_SND.search(out[n])]
+        one = [ko_line(x) for x in ko]
+        if snd and len(snd) == len(ko) and all(one):
+            for n, t in zip(snd, one): out[n] = tr_put(out[n], tr_btn([t], cell(n)))
+        else:
+            n = snd[-1] if snd else j
+            hd = next((m for m in blk if re.match(r'^> \[![^\]]+\]-', out[m])), None)   # 접힌 상자 속이면 상자 제목 옆에
+            if hd is not None and not snd: n = hd
+            out[n] = tr_put(out[n], tr_btn([x for x in (ko_line(y, False) for y in ko) if x], cell(n)))
+        while e < len(L) and not L[e].strip() and out and not out[-1].strip(): e += 1
+        i = e
     return '\n'.join(out)
 
 def transform(t):
@@ -453,6 +504,7 @@ def transform(t):
     body = table_gap(body)
     # 12) 설명 노트 대화: 「화자 | 불어 | 🔊」 한 줄씩 + 번역은 줄 밑에 (번역 보기 버튼 하나로 켜고 끔) — 2026-12-04
     body = dialogue_rows(body)
+    body = tr_boxes(body)
     body = cursive_cols(body)
     # 8) 한글 발음 표기 빼기 (소리로 들으니까 · 발음기호는 그대로)
     body = strip_hangul(body)
