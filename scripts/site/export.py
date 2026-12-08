@@ -37,6 +37,15 @@ def fix_common(t):
 DLG={'01 Se présenter':'03 Se présenter','02 Au secrétariat':'04 Identité','03 Au centre sportif':'04 Identité','00 Dialogues':''}   # Cours 순서가 바뀌면 같이 (theme.py ORDER)
 EXPLP={os.path.basename(f)[:-3]:f for f in glob.glob(f'{V}/5 Cours/설명/**/*.md',recursive=True)}; EXPL=sorted(EXPLP)   # 설명/<선생님>/ 폴더 (2026-12-04)   # 사이트에 올리는 설명 노트 (볼트 5 Cours/설명) — 전부 (2026-12-04 사용자: 올린 걸 보고 고칠게요)
 TEACHER=re.compile(r'(\d{8})_(?:Isabelle|YiLing)_')
+# 사이트 목차 Cours > Documents 순서: 쉬운 것부터 (2026-12-08 사용자). 사이트 파일 이름 앞에 01, 02 … 를 붙여요 (목차는 파일 이름 순, 보이는 건 제목). 목록에 없는 노트는 맨 뒤
+SIDE=["01 Les lettres de l'alphabet",'02 Majuscules et minuscules','20261118 Phonétique','20261208 Opposition e, é, è','20261202 Liaison - les âges',
+      '20261123 Salutations en québécois','20261119 Séance 2',"07 Questions d'identité",'20261124 Nationalités','20261125 Les professions',
+      '20261207 Le matériel scolaire','20261130 Les jours, les mois et la date','20261120 Les chiffres et les nombres','20261204 Les informations personnelles',
+      '06 Être et avoir','20261203 Les questions','20261126 Pronom interrogatif',"20261208 C'est par là",
+      '03 Inscription','04 Inscription, éducation','05 Éducation, orientation']   # 마지막 셋: Inscription 묶음 (지금 순서대로)
+def side_name(n):
+    import unicodedata; k=unicodedata.normalize('NFC',n)   # 맥 파일 이름은 é가 나뉘어 있을 수 있어요
+    return f'{SIDE.index(k)+1 if k in SIDE else 99:02d} '+re.sub(r'^\d+ ','',n)
 TEACHER_HEAD={'Isabelle':'Cours A','Yi-ling':'Cours B','Yiling':'Cours B'}   # 사이트 Documents 표 제목: 볼트 선생님 이름 → 사이트에 보일 이름 (비어 있으면 그대로)   # 수업 자료 파일 이름의 선생님 이름
 def run():
     shutil.rmtree(Q,ignore_errors=True); os.makedirs(Q)
@@ -84,7 +93,7 @@ def run():
         for f,_ in themes: t=re.sub(r'\[\['+re.escape(f)+r'(?=[\]|#])',(f'[[{f}' if f=='Documents' else f'[[Cours/Thèmes/{f}'),t)   # 주제 링크는 경로를 붙여요 (단어 주제 노트와 이름이 겹칠 수 있어서)
         t=TEACHER.sub(r'\1_',t)
         m=re.search(r'(?m)^title:\s*"?(.*?)"?\s*$',t); title=m.group(1) if m else name[9:]
-        open(f'{Q}/Cours/Documents/{name}.md','w').write(fix_common(t))
+        open(f'{Q}/Cours/Documents/{side_name(name)}.md','w').write(fix_common(t))
         expl.append((name,title,re.findall(r'\[\[(\d{8}_[^\]|]+?)(?:_글자)?\.pdf',t)))
     for f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)),'img','*.png')): shutil.copy(f,f'{Q}/Cours/자료/')   # 자료에서 잘라 온 그림
     # 수업 PDF 사본에서 선생님 · 학생 이름 가리기 (볼트 원본은 그대로) — redact.py (PyMuPDF)
@@ -95,7 +104,7 @@ def run():
     open(f'{Q}/Cours/index.md','w').write('---\ntitle: "Cours"\n---\n\n- [[00 Cours|Thèmes]] — 주제별 수업 내용\n- [[Documents|Documents]] — 수업 자료 · 설명 노트\n')   # 폴더 첫 화면 (자료 폴더는 빼요)
     if expl and os.path.exists(f'{Q}/Cours/Documents/Documents.md'):   # 수업 자료 한눈에: 볼트 표의 설명 칸(📝) 링크 → 사이트 Cours/Documents/<설명 노트> (2026-12-04: 볼트 documents.py가 설명 칸을 만들어요)
         d=open(f'{Q}/Cours/Documents/Documents.md').read()
-        for n,_,_ in expl: d=d.replace(f'[[{n}\\|📝',f'[[Cours/Documents/{n}\\|📝')
+        for n,_,_ in expl: d=d.replace(f'[[{n}\\|📝',f'[[Cours/Documents/{side_name(n)}\\|📝')
         for a_,b_ in TEACHER_HEAD.items(): d=re.sub(r'(?m)^## '+re.escape(a_)+r'$','## '+b_,d)   # 선생님 표 제목
         open(f'{Q}/Cours/Documents/Documents.md','w').write(d)
     themes.sort(key=lambda x:x[0]!='Documents')   # 수업 자료 한눈에가 맨 위 (볼트 notes/documents.py, 2026-12-02)
