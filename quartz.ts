@@ -14,6 +14,9 @@ componentRegistry.setOptionOverrides("@quartz-community/explorer", {
     const da = (a.slugSegment || "").toLowerCase() === "documents"
     const db = (b.slugSegment || "").toLowerCase() === "documents"
     if (da !== db) return da ? -1 : 1
+    // Agir: 내 교재는 N1-02부터 시작 → 듣기 · 읽기 · 말하기의 N1 …-01은 맨 끝 (볼트 agir.py book_order와 같게, 2026-12-08)
+    const late = (n: any) => /^n1-(co|ce|po)-(int|s)-01$/i.test((n.slugSegment || "").normalize("NFC"))
+    if (late(a) !== late(b)) return late(a) ? 1 : -1
     return (a.slugSegment || "").localeCompare(b.slugSegment || "", undefined, {
       numeric: true,
       sensitivity: "base",
@@ -27,6 +30,8 @@ componentRegistry.setOptionOverrides("@quartz-community/folder-page", {
     const d1 = s1.endsWith("/index")
     const d2 = s2.endsWith("/index")
     if (d1 !== d2) return d1 ? -1 : 1
+    const late = (s: string) => /(^|\/)n1-(co|ce|po)-(int|s)-01$/i.test(s.normalize("NFC"))   // Agir N1 …-01은 맨 끝 (위 sortFn과 같게)
+    if (late(s1) !== late(s2)) return late(s1) ? 1 : -1
     return s1.localeCompare(s2, undefined, { numeric: true, sensitivity: "base" })
   },
 })
