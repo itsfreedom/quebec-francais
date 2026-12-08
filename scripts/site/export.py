@@ -42,7 +42,8 @@ SIDE=["01 Les lettres de l'alphabet",'02 Majuscules et minuscules','20261118 Pho
       '20261123 Salutations en québécois','20261119 Séance 2',"07 Questions d'identité",'20261124 Nationalités','20261125 Les professions',
       '20261207 Le matériel scolaire','20261130 Les jours, les mois et la date','20261120 Les chiffres et les nombres','20261204 Les informations personnelles',
       '06 Être et avoir','20261203 Les questions','20261126 Pronom interrogatif',"20261208 C'est par là",
-      '03 Inscription','04 Inscription, éducation','05 Éducation, orientation']   # 마지막 셋: Inscription 묶음 (지금 순서대로)
+      '03 Inscription','04 Inscription, éducation','05 Éducation, orientation',
+      "08 Fonctionnement de l'établissement"]   # Inscription 묶음 셋 다음 맨 끝: 12/08 Fonctionnement de l'établissement
 def side_name(n):
     import unicodedata; k=unicodedata.normalize('NFC',n)   # 맥 파일 이름은 é가 나뉘어 있을 수 있어요
     return f'{SIDE.index(k)+1 if k in SIDE else 99:02d} '+re.sub(r'^\d+ ','',n)
