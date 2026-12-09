@@ -40,7 +40,7 @@ TEACHER=re.compile(r'(\d{8})_(?:Isabelle|YiLing)_')
 # 사이트 목차 Cours > Documents 순서: 쉬운 것부터 (2026-12-08 사용자). 사이트 파일 이름 앞에 01, 02 … 를 붙여요 (목차는 파일 이름 순, 보이는 건 제목). 목록에 없는 노트는 맨 뒤
 SIDE=["01 Les lettres de l'alphabet",'02 Majuscules et minuscules','20261118 Phonétique','20261208 Opposition e, é, è','20261202 Liaison - les âges',
       '20261123 Salutations en québécois','20261119 Séance 2',"07 Questions d'identité",'20261124 Nationalités','20261125 Les professions',
-      '20261207 Le matériel scolaire','20261130 Les jours, les mois et la date','20261120 Les chiffres et les nombres','20261204 Les informations personnelles',
+      '20261207 Le matériel scolaire','20261130 Les jours, les mois et la date','20261120 Les chiffres et les nombres','20261209 Les liaisons des heures','20261204 Les informations personnelles',
       '06 Être et avoir','20261203 Les questions','20261126 Pronom interrogatif',"20261208 C'est par là",
       '03 Inscription','04 Inscription, éducation','05 Éducation, orientation']   # 마지막 셋: Inscription 묶음 (지금 순서대로)
 def side_name(n):
