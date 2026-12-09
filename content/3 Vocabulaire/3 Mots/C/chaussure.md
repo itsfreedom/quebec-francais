@@ -23,7 +23,7 @@ examples:
   - text: "J'enlève mes chaussures."
     meaning: "신발을 벗어요."
 theme: "Lieux et objets"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: ["la chaussure"]
 ---

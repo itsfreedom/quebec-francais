@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "La piscine est au sous-sol."
     meaning: "수영장은 지하에 있어요."
+  - text: "La piscine est au premier sous-sol."
+    meaning: "수영장은 지하 1층에 있어요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -38,6 +40,7 @@ une piscine [🔊](Media/une-piscine-5a3ba6.m4a) · les piscines [🔊](Media/le
 
 ## 예문
 - **La piscine est au sous-sol.** — 수영장은 지하에 있어요.
+- **La piscine est au premier sous-sol.** — 수영장은 지하 1층에 있어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

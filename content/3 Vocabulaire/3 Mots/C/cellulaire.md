@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "Quel est votre numéro de cellulaire ?"
     meaning: "휴대전화 번호가 어떻게 되세요?"
+  - text: "Nous ne pouvons pas avoir notre cellulaire en classe."
+    meaning: "교실에서는 휴대폰을 가지고 있으면 안 돼요."
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -38,6 +40,7 @@ un cellulaire [🔊](Media/un-cellulaire-cbbe76.m4a) · les cellulaires [🔊](M
 
 ## 예문
 - **Quel est votre numéro de cellulaire ?** — 휴대전화 번호가 어떻게 되세요?
+- **Nous ne pouvons pas avoir notre cellulaire en classe.** — 교실에서는 휴대폰을 가지고 있으면 안 돼요.
 
 ## 발음 · 쓰임
 🍁 퀘벡에서는 cell이라고도 해요

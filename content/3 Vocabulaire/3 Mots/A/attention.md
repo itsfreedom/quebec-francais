@@ -23,7 +23,7 @@ examples:
   - text: "Portez attention à la prononciation."
     meaning: "발음에 주의하세요."
 theme: "Consignes"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: ["l'attention"]
 ---
@@ -41,4 +41,3 @@ l'attention [🔊](Media/l-attention-461a08.m4a) · une attention [🔊](Media/u
 
 ---
 📂 주제: [[18 Consignes|Consignes]] · 🔤 [[3 Vocabulaire/3 Mots/index#A|사전 A]]
-📌 기본 단어

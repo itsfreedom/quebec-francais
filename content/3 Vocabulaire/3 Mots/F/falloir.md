@@ -23,7 +23,7 @@ examples:
   - text: "Il faut comprendre."
     meaning: "이해해야 해요."
 theme: "Verbes"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: []
 ---

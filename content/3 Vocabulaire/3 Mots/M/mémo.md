@@ -15,8 +15,8 @@ meaning: ["메모, 정리 상자"]
 display: "un mémo"
 display_ipa: "œ̃ memo"
 display_say: "un mémo"
-meaning_en: ""
-cognate: ""
+meaning_en: "memo, note box"
+cognate: "memo"
 faux_ami: ""
 forms: []
 examples:
@@ -33,6 +33,8 @@ un mémo [🔊](Media/un-memo-8c1bdb.m4a) · les mémos [🔊](Media/les-memos-0
 
 ## 뜻
 1. 메모, 정리 상자
+
+**English** · memo, note box · ≈ *memo* (비슷한 영어 단어)
 
 ## 예문
 - **Lisez le mémo.** — 정리 상자를 읽으세요.

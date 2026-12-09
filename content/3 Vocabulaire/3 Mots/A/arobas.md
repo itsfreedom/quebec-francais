@@ -15,7 +15,7 @@ meaning: ["골뱅이 기호 @"]
 display: "un arobas"
 display_ipa: "œ̃n‿aʁɔbas"
 display_say: "un arobas"
-meaning_en: ""
+meaning_en: "at sign (@)"
 cognate: ""
 faux_ami: ""
 forms: []
@@ -33,6 +33,8 @@ l'arobas [🔊](Media/l-arobas-db2add.m4a) · un arobas [🔊](Media/un-arobas-5
 
 ## 뜻
 1. 골뱅이 기호 @
+
+**English** · at sign (@)
 
 ## 예문
 - **Le symbole @ se dit « arobas ».** — @ 기호는 "아로바스"라고 읽어요.

@@ -23,7 +23,7 @@ examples:
   - text: "En fin de semaine, je vais au parc."
     meaning: "주말에 공원에 가요."
 theme: "Temps et jours"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: ["fin-de-semaine", "la fin de semaine"]
 ---
@@ -44,4 +44,3 @@ une fin de semaine [🔊](Media/une-fin-de-semaine-1e3c9e.m4a) · les fin de sem
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#F|사전 F]]
-📌 기본 단어

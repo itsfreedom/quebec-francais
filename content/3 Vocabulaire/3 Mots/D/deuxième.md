@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "Voici le deuxième invité."
     meaning: "두 번째 손님이에요."
+  - text: "La banque est au deuxième étage."
+    meaning: "은행은 2층에 있어요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -36,6 +38,7 @@ aliases: ["deuxieme"]
 
 ## 예문
 - **Voici le deuxième invité.** — 두 번째 손님이에요.
+- **La banque est au deuxième étage.** — 은행은 2층에 있어요.
 
 ## 발음 · 쓰임
 숫자 + **-ième**: deux → deuxième

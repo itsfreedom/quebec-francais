@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "Où est la garderie ?"
     meaning: "어린이집이 어디 있어요?"
+  - text: "La garderie est au rez-de-chaussée."
+    meaning: "어린이집은 1층에 있어요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -38,6 +40,7 @@ une garderie [🔊](Media/une-garderie-3efcea.m4a) · les garderies [🔊](Media
 
 ## 예문
 - **Où est la garderie ?** — 어린이집이 어디 있어요?
+- **La garderie est au rez-de-chaussée.** — 어린이집은 1층에 있어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#G|사전 G]]

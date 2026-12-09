@@ -22,8 +22,10 @@ forms: []
 examples:
   - text: "J'écris avec un stylo."
     meaning: "볼펜으로 써요."
+  - text: "J'écris avec un stylo."
+    meaning: "볼펜으로 써요."
 theme: "Classe"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: ["un stylo"]
 ---
@@ -38,7 +40,7 @@ un stylo [🔊](Media/un-stylo-74a669.m4a) · les stylos [🔊](Media/les-stylos
 
 ## 예문
 - **J'écris avec un stylo.** — 볼펜으로 써요.
+- **J'écris avec un stylo.** — 볼펜으로 써요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]
-📌 기본 단어

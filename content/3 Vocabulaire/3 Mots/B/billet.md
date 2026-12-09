@@ -23,7 +23,7 @@ examples:
   - text: "J'ai un billet du médecin."
     meaning: "진단서가 있어요."
 theme: "Lieux et objets"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: ["le billet"]
 ---

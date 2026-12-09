@@ -22,8 +22,10 @@ forms: []
 examples:
   - text: "Je n'entends pas bien."
     meaning: "잘 안 들려요."
+  - text: "J'entends le son é."
+    meaning: "é 소리가 들려요."
 theme: "Verbes"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
@@ -36,7 +38,7 @@ aliases: []
 
 ## 예문
 - **Je n'entends pas bien.** — 잘 안 들려요.
+- **J'entends le son é.** — é 소리가 들려요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]
-📌 기본 단어

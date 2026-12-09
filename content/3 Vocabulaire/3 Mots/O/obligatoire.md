@@ -23,7 +23,7 @@ examples:
   - text: "La présence est obligatoire."
     meaning: "출석은 의무예요."
 theme: "Adjectifs"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: []
 ---

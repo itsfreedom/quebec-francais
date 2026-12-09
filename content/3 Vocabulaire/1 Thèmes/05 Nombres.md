@@ -38,15 +38,24 @@ aliases: [숫자]
 | [[cent]] [🔊](Media/cent-2d95b1.m4a) | 100 |
 | [[mille]] [🔊](Media/mille-cd827c.m4a) | 1000 |
 | [[million]] [🔊](Media/million-bafd00.m4a) | 1 000 000 · *million* |
+| [[centième]] [🔊](Media/centieme-daef50.m4a) | 백 번째의 |
 | [[chiffre\|un chiffre]] [🔊](Media/un-chiffre-982cbb.m4a) | 숫자 (0~9 한 자리) |
 | [[cinquantième]] [🔊](Media/cinquantieme-81dba1.m4a) | 쉰 번째의 |
 | [[cinquième]] [🔊](Media/cinquieme-69072f.m4a) | 다섯 번째의 |
 | [[dernier\|dernier / dernière]] [🔊](Media/dernier-048c5f.m4a) | 마지막의 |
 | [[deuxième]] [🔊](Media/deuxieme-0d69c6.m4a) | 두 번째의 |
 | [[dixième]] [🔊](Media/dixieme-18cc21.m4a) | 열 번째의 |
+| [[douzième]] [🔊](Media/douzieme-b19ba8.m4a) | 열두 번째의 |
+| [[huitième]] [🔊](Media/huitieme-bf4c11.m4a) | 여덟 번째의 |
 | [[mètre\|un mètre]] [🔊](Media/un-metre-ab5d8e.m4a) | 미터 (1 m 69 = un mètre soixante-neuf) · *metre* |
+| [[neuvième]] [🔊](Media/neuvieme-69c59b.m4a) | 아홉 번째의 |
 | [[nombre\|un nombre]] [🔊](Media/un-nombre-cb0865.m4a) | 수 |
+| [[onzième]] [🔊](Media/onzieme-0c3c72.m4a) | 열한 번째의 |
 | [[premier\|premier / première]] [🔊](Media/premier-7168f8.m4a) | 첫 번째의 |
 | [[quantité\|une quantité]] [🔊](Media/une-quantite-d625f1.m4a) | 양, 수량 · *quantity* |
 | [[quatrième]] [🔊](Media/quatrieme-4519c5.m4a) | 네 번째의 |
+| [[septième]] [🔊](Media/septieme-f9f0a3.m4a) | 일곱 번째의 |
+| [[sixième]] [🔊](Media/sixieme-88e111.m4a) | 여섯 번째의 |
+| [[trentième]] [🔊](Media/trentieme-8ea3ac.m4a) | 서른 번째의 |
 | [[troisième]] [🔊](Media/troisieme-659349.m4a) | 세 번째의 |
+| [[vingt-et-unième]] [🔊](Media/vingt-et-unieme-c60b10.m4a) | 스물한 번째의 |

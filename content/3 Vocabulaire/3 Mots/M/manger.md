@@ -27,7 +27,7 @@ examples:
   - text: "Nous mangeons à midi."
     meaning: "우리는 정오에 먹어요."
 theme: "Verbes"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
@@ -52,4 +52,3 @@ nous mangeons: g 뒤에 e를 넣어 소리를 지켜요
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]
-📌 기본 단어

@@ -26,6 +26,8 @@ forms:
 examples:
   - text: "Il dort bien."
     meaning: "그는 잘 자요."
+  - text: "Est-ce que c'est possible de dormir ?"
+    meaning: "자도 돼요?"
 theme: "Verbes"
 origin: "class"
 tags: [francisation, word]
@@ -46,6 +48,7 @@ aliases: []
 
 ## 예문
 - **Il dort bien.** — 그는 잘 자요.
+- **Est-ce que c'est possible de dormir ?** — 자도 돼요?
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

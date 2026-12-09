@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "Ma sœur est dentiste."
     meaning: "내 언니는 치과의사예요."
+  - text: "Le dentiste est au troisième étage."
+    meaning: "치과는 3층에 있어요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -38,6 +40,7 @@ un dentiste [🔊](Media/un-dentiste-ce74b3.m4a) · une dentiste [🔊](Media/un
 
 ## 예문
 - **Ma sœur est dentiste.** — 내 언니는 치과의사예요.
+- **Le dentiste est au troisième étage.** — 치과는 3층에 있어요.
 
 ---
 📂 주제: [[19 Professions|Professions]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

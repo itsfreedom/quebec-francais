@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "Où est le stationnement ?"
     meaning: "주차장이 어디 있어요?"
+  - text: "Le stationnement est au deuxième sous-sol."
+    meaning: "주차장은 지하 2층에 있어요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -38,6 +40,7 @@ un stationnement [🔊](Media/un-stationnement-886458.m4a) · les stationnements
 
 ## 예문
 - **Où est le stationnement ?** — 주차장이 어디 있어요?
+- **Le stationnement est au deuxième sous-sol.** — 주차장은 지하 2층에 있어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

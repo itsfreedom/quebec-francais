@@ -23,7 +23,7 @@ examples:
   - text: "Le professeur explique le fonctionnement de la classe."
     meaning: "선생님이 수업 운영 방식을 설명해요."
 theme: "Classe"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: ["le fonctionnement"]
 ---

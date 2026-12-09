@@ -26,6 +26,8 @@ forms:
 examples:
   - text: "Vous devez remplir le formulaire."
     meaning: "신청서를 채워야 해요."
+  - text: "On doit arriver à l'heure."
+    meaning: "제시간에 와야 해요."
 theme: "Verbes"
 origin: "class"
 tags: [francisation, word]
@@ -46,6 +48,7 @@ aliases: []
 
 ## 예문
 - **Vous devez remplir le formulaire.** — 신청서를 채워야 해요.
+- **On doit arriver à l'heure.** — 제시간에 와야 해요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

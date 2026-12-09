@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "Allez à la réception."
     meaning: "접수처로 가세요."
+  - text: "La réception est au rez-de-chaussée."
+    meaning: "접수처는 1층에 있어요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -38,6 +40,7 @@ une réception [🔊](Media/une-reception-987761.m4a) · les réceptions [🔊](
 
 ## 예문
 - **Allez à la réception.** — 접수처로 가세요.
+- **La réception est au rez-de-chaussée.** — 접수처는 1층에 있어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#R|사전 R]]

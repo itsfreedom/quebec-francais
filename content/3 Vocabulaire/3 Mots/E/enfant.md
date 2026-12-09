@@ -24,6 +24,8 @@ examples:
     meaning: "자녀가 있으세요?"
   - text: "Oui, j'ai deux enfants."
     meaning: "네, 아이가 둘 있어요."
+  - text: "Le cours est pour les enfants de 8 à 12 ans."
+    meaning: "이 수업은 8~12세 어린이를 위한 거예요."
 theme: "État civil et famille"
 origin: "class"
 tags: [francisation, word]
@@ -42,6 +44,7 @@ l'enfant [🔊](Media/l-enfant-6e5b94.m4a) · un enfant [🔊](Media/un-enfant-1
 ## 예문
 - **Vous avez des enfants ?** — 자녀가 있으세요?
 - **Oui, j'ai deux enfants.** — 네, 아이가 둘 있어요.
+- **Le cours est pour les enfants de 8 à 12 ans.** — 이 수업은 8~12세 어린이를 위한 거예요.
 
 ## 발음 · 쓰임
 en 두 번, 끝 t 묵음

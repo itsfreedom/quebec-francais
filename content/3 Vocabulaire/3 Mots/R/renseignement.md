@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "Écrivez vos renseignements personnels."
     meaning: "개인 정보를 쓰세요."
+  - text: "Je voudrais des renseignements sur le cours."
+    meaning: "수업에 대해 알고 싶어요."
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -39,6 +41,7 @@ un renseignement [🔊](Media/un-renseignement-d3d80e.m4a) · les renseignements
 
 ## 예문
 - **Écrivez vos renseignements personnels.** — 개인 정보를 쓰세요.
+- **Je voudrais des renseignements sur le cours.** — 수업에 대해 알고 싶어요.
 
 ## 발음 · 쓰임
 gn ([[01 Consonnes|Consonnes]])

@@ -17,8 +17,8 @@ tags: [agir]
 
 | 단계 | 활동 | 영상 | 주제 |
 | --- | --- | --- | --- |
-| N1 | [[N1 CO Int-01\|Int-01]] | J'adopte un pays | 개인 정보 묻기 |
 | N1 | [[N1 CO Int-02\|Int-02]] | Fonctionnement de la classe | 수업 시간·규칙 |
+| N1 | [[N1 CO Int-01\|Int-01]] | J'adopte un pays | 개인 정보 묻기 |
 | N1 | [[N1 CO Int-03\|Int-03]] | Consignes de classe | 교실 지시문 |
 | N1 | [[N1 CO Int-04\|Int-04]] | (영상 없음) Tag de Sarah | 신상 질문 |
 | N1 | [[N1 CO Int-05\|Int-05]] | Sarah et Angélique | 신상 질문에 대한 대답 |

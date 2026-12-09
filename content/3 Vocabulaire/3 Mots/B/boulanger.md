@@ -26,6 +26,8 @@ forms:
 examples:
   - text: "Ma voisine est boulangère."
     meaning: "내 이웃은 제빵사예요."
+  - text: "Le boulanger fait du pain."
+    meaning: "제빵사가 빵을 만들어요."
 theme: "Professions"
 origin: "class"
 tags: [francisation, word]
@@ -48,6 +50,7 @@ un boulanger [🔊](Media/un-boulanger-2f9354.m4a) · les boulangers [🔊](Medi
 
 ## 예문
 - **Ma voisine est boulangère.** — 내 이웃은 제빵사예요.
+- **Le boulanger fait du pain.** — 제빵사가 빵을 만들어요.
 
 ## 발음 · 쓰임
 남성 → 여성: -er → **-ère**

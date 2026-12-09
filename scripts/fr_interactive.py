@@ -86,6 +86,8 @@ IRR.update({'aller': IRR['aller'] + " allais allait", 'pouvoir': IRR['pouvoir'] 
 IRR.update({'servir': "sers sert servons servez servent", 'falloir': "faut", 'posseder': "possède possèdent", 'verbal': "verbaux",
             'connaitre': "connais connaît connaissons connaissez connaissent", 'ce': "cet", 'lorsque': "lorsqu", 'machine-distributrice': "distributrice distributrices machines", 'porte': "portes", 'repeter': "répète répètes répètent", 'envoyer': "envoie envoies envoient", 'descendre': "descends descend descendons descendez descendent", 'apprendre': "apprends apprend apprenons apprenez apprennent", 'repondre': "réponds répond répondons répondez répondent", 'ecrire': "écris écrit écrivons écrivez écrivent", 'entendre': "entends entend entendons entendez entendent"})   # 설명 노트 (볼트 scriptlink.py와 같게, 2026-12-04)
 IRR.update({'ouvrir': "ouvre ouvres ouvrez ouvrons ouvrent ouvert", 'reconnaitre': "reconnaitre reconnais reconnaît reconnaissez"})   # 12/03 Les questions
+IRR.update({'decrire': "décris décrit décrivez décrivons décrivent", 'boire': "bois boit buvons buvez boivent", 'retenir': "retiens retient retenons retenez retiennent",
+            'rejoindre': "rejoins rejoint rejoignez", 'toilettes': "toilette", 'entendre': "entends entend entendons entendez entendent entendu entendus entendue entendues"})   # 12/08 Fonctionnement de l'établissement
 for sid, fs in IRR.items():
     if sid in WORDS:
         for f in fs.split(): put(f, sid)

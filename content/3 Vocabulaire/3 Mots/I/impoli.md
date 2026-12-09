@@ -15,8 +15,8 @@ meaning: ["무례한, 예의 없는"]
 display: "impoli(e)"
 display_ipa: "ɛ̃pɔli"
 display_say: "impoli"
-meaning_en: ""
-cognate: ""
+meaning_en: "impolite, rude"
+cognate: "impolite"
 faux_ami: ""
 forms: []
 examples:
@@ -31,6 +31,8 @@ aliases: []
 
 ## 뜻
 1. 무례한, 예의 없는
+
+**English** · impolite, rude · ≈ *impolite* (비슷한 영어 단어)
 
 ## 예문
 - **Est-ce impoli de demander son âge ?** — 나이를 묻는 건 무례한가요?

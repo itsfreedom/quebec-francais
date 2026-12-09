@@ -22,8 +22,10 @@ forms: []
 examples:
   - text: "La bibliothèque est au deuxième étage."
     meaning: "도서관은 2층에 있어요."
+  - text: "Le dentiste est au troisième étage."
+    meaning: "치과는 3층에 있어요."
 theme: "Lieux et objets"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: ["etage", "l'étage"]
 ---
@@ -38,6 +40,7 @@ l'étage [🔊](Media/l-etage-de3b0e.m4a) · un étage [🔊](Media/un-etage-af6
 
 ## 예문
 - **La bibliothèque est au deuxième étage.** — 도서관은 2층에 있어요.
+- **Le dentiste est au troisième étage.** — 치과는 3층에 있어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

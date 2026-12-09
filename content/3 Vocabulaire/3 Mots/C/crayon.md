@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "J'écris avec un crayon."
     meaning: "연필로 써요."
+  - text: "Je n'ai pas de crayon."
+    meaning: "연필이 없어요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -41,6 +43,7 @@ un crayon [🔊](Media/un-crayon-2b77b7.m4a) · les crayons [🔊](Media/les-cra
 
 ## 예문
 - **J'écris avec un crayon.** — 연필로 써요.
+- **Je n'ai pas de crayon.** — 연필이 없어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

@@ -23,7 +23,7 @@ examples:
   - text: "La salle est à droite."
     meaning: "교실은 오른쪽에 있어요."
 theme: "Lieux et objets"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: ["la droite"]
 ---

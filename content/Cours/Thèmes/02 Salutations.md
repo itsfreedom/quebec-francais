@@ -115,33 +115,33 @@ a. Marie-Claude · b. Stéphane · c. Félix · d. Christiane · e. Sarah · f. 
 | **[Vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") [allez](<3 Vocabulaire/3 Mots/A/aller.md#snd-allez-b86f54> "aller · 가다") [bien](<3 Vocabulaire/3 Mots/B/bien.md#snd-bien-67d6c2> "잘, 좋게") ?** [🔊](Media/vous-allez-bien-0cb789.m4a) | 잘 지내세요? |
 | **[Et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [vous](<3 Vocabulaire/3 Mots/V/vous.md#snd-vous-593ffa> "당신 (존댓말), 너희") ?** [🔊](Media/et-vous-0a5731.m4a) | 당신은요? |
 
-| Informelles (–) | 뜻 |
-| --- | --- |
-| **[Bonjour](<3 Vocabulaire/3 Mots/B/bonjour.md#snd-bonjour-f02368> "안녕하세요 (낮 인사)") ! [Bonsoir](<3 Vocabulaire/3 Mots/B/bonsoir.md#snd-bonsoir-b9a6d0> "안녕하세요 (저녁 인사)") !** [🔊](Media/bonjour-bonsoir-2bd425.m4a) | 안녕! (낮 / 저녁) |
-| **[Salut](<3 Vocabulaire/3 Mots/S/salut.md#snd-salut-3ed7dc> "안녕 (친한 사이, 만날 때·헤어질 때)") !** [🔊](Media/salut-f36161.m4a) | 안녕! |
-| **[Coucou](<3 Vocabulaire/3 Mots/C/coucou.md#snd-coucou-721a9b> "안녕! (아주 친한 사이)") !** [🔊](Media/coucou-cc820c.m4a) | 안녕! (아주 친한 사이) |
-| **[Ça](<3 Vocabulaire/3 Mots/C/ça.md#snd-ca-25596d> "그것, 이것") [va](<3 Vocabulaire/3 Mots/A/aller.md#snd-va-43b1cc> "aller · 가다") ? · [Ça](<3 Vocabulaire/3 Mots/C/ça.md#snd-ca-25596d> "그것, 이것") [va](<3 Vocabulaire/3 Mots/A/aller.md#snd-va-43b1cc> "aller · 가다") [bien](<3 Vocabulaire/3 Mots/B/bien.md#snd-bien-67d6c2> "잘, 좋게") ?** [🔊](Media/ca-va-ca-va-bien-f87c85.m4a) | 잘 지내? |
-| **[Comment](<3 Vocabulaire/3 Mots/C/comment.md#snd-comment-06d4cd> "어떻게") [ça](<3 Vocabulaire/3 Mots/C/ça.md#snd-ca-25596d> "그것, 이것") [va](<3 Vocabulaire/3 Mots/A/aller.md#snd-va-43b1cc> "aller · 가다") ?** [🔊](Media/comment-ca-va-0b1616.m4a) | 어떻게 지내? |
-| **[Comment](<3 Vocabulaire/3 Mots/C/comment.md#snd-comment-06d4cd> "어떻게") [vas](<3 Vocabulaire/3 Mots/A/aller.md#snd-vas-233692> "aller · 가다")-[tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") ?** [🔊](Media/comment-vas-tu-f8ca96.m4a) | 어떻게 지내? |
-| **[Tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") [vas](<3 Vocabulaire/3 Mots/A/aller.md#snd-vas-233692> "aller · 가다") [bien](<3 Vocabulaire/3 Mots/B/bien.md#snd-bien-67d6c2> "잘, 좋게") ? [Et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [toi](<3 Vocabulaire/3 Mots/T/toi.md#snd-toi-501446> "너 (강조)") ?** [🔊](Media/tu-vas-bien-et-toi-d8828c.m4a) | 잘 지내? 너는? |
+| Informelles (–) | 발음 | 뜻 |
+|---|---|---|
+| **[Bonjour](<3 Vocabulaire/3 Mots/B/bonjour.md#snd-bonjour-f02368> "안녕하세요 (낮 인사)") ! [Bonsoir](<3 Vocabulaire/3 Mots/B/bonsoir.md#snd-bonsoir-b9a6d0> "안녕하세요 (저녁 인사)") !** [🔊](Media/bonjour-bonsoir-2bd425.m4a) | | 안녕! (낮 / 저녁) |
+| **[Salut](<3 Vocabulaire/3 Mots/S/salut.md#snd-salut-3ed7dc> "안녕 (친한 사이, 만날 때·헤어질 때)") !** [🔊](Media/salut-f36161.m4a) | | 안녕! |
+| **[Coucou](<3 Vocabulaire/3 Mots/C/coucou.md#snd-coucou-721a9b> "안녕! (아주 친한 사이)") !** [🔊](Media/coucou-cc820c.m4a) | | 안녕! (아주 친한 사이) |
+| **[Ça](<3 Vocabulaire/3 Mots/C/ça.md#snd-ca-25596d> "그것, 이것") [va](<3 Vocabulaire/3 Mots/A/aller.md#snd-va-43b1cc> "aller · 가다") ? · [Ça](<3 Vocabulaire/3 Mots/C/ça.md#snd-ca-25596d> "그것, 이것") [va](<3 Vocabulaire/3 Mots/A/aller.md#snd-va-43b1cc> "aller · 가다") [bien](<3 Vocabulaire/3 Mots/B/bien.md#snd-bien-67d6c2> "잘, 좋게") ?** [🔊](Media/ca-va-ca-va-bien-f87c85.m4a) | · 싸 바 비앙 | 잘 지내? |
+| **[Comment](<3 Vocabulaire/3 Mots/C/comment.md#snd-comment-06d4cd> "어떻게") [ça](<3 Vocabulaire/3 Mots/C/ça.md#snd-ca-25596d> "그것, 이것") [va](<3 Vocabulaire/3 Mots/A/aller.md#snd-va-43b1cc> "aller · 가다") ?** [🔊](Media/comment-ca-va-0b1616.m4a) | | 어떻게 지내? |
+| **[Comment](<3 Vocabulaire/3 Mots/C/comment.md#snd-comment-06d4cd> "어떻게") [vas](<3 Vocabulaire/3 Mots/A/aller.md#snd-vas-233692> "aller · 가다")-[tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") ?** [🔊](Media/comment-vas-tu-f8ca96.m4a) | | 어떻게 지내? |
+| **[Tu](<3 Vocabulaire/3 Mots/T/tu.md#snd-tu-b6b4ce> "너는") [vas](<3 Vocabulaire/3 Mots/A/aller.md#snd-vas-233692> "aller · 가다") [bien](<3 Vocabulaire/3 Mots/B/bien.md#snd-bien-67d6c2> "잘, 좋게") ? [Et](<3 Vocabulaire/3 Mots/E/et.md#snd-et-4de1b7> "그리고") [toi](<3 Vocabulaire/3 Mots/T/toi.md#snd-toi-501446> "너 (강조)") ?** [🔊](Media/tu-vas-bien-et-toi-d8828c.m4a) | | 잘 지내? 너는? |
 
 ### Prendre congé (작별 인사)
 
-|  | 뜻 |
-| --- | --- |
-| **[Au revoir](<3 Vocabulaire/3 Mots/A/au revoir.md#snd-au-revoir-9f1c99> "안녕히 가세요, 안녕히 계세요") !** [🔊](Media/au-revoir-46fab5.m4a) | 안녕히 가세요 / 계세요 |
-| **[À](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [bientôt](<3 Vocabulaire/3 Mots/B/bientôt.md#snd-bientot-65232e> "곧") !** [🔊](Media/a-bientot-bf476e.m4a) | 곧 봐요 |
-| **[À](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [plus](<3 Vocabulaire/3 Mots/P/plus.md#snd-plus-d7d18c> "(ne … plus) 더 이상 ~않다") [tard](<3 Vocabulaire/3 Mots/T/tard.md#snd-tard-e6dab8> "늦게") !** [🔊](Media/a-plus-tard-8bf46e.m4a) | 나중에 봐요 |
-| **[À](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [toute](<3 Vocabulaire/3 Mots/T/tout.md#snd-toute-faaaa8> "tout · 모두, 전부") [à](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [l'](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (모음 앞 정관사 le · la)")[heure](<3 Vocabulaire/3 Mots/H/heure.md#snd-heure-265534> "시간, ~시") !** [🔊](Media/a-toute-a-l-heure-2a2be2.m4a) | 조금 이따 봐요 |
-| **[À](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [demain](<3 Vocabulaire/3 Mots/D/demain.md#snd-demain-2fdb30> "내일") !** [🔊](Media/a-demain-6c94cd.m4a) | 내일 봐요 |
-| **[À](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [lundi](<3 Vocabulaire/3 Mots/L/lundi.md#snd-lundi-84191b> "월요일") ! · [À](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [mardi](<3 Vocabulaire/3 Mots/M/mardi.md#snd-mardi-a06ab0> "화요일") !** [🔊](Media/a-lundi-a-mardi-5fc207.m4a) | 월요일에 봐요 · 화요일에 봐요 |
-| **[Bonne](<3 Vocabulaire/3 Mots/B/bon.md#snd-bonne-2faefd> "좋은, 맛있는") [journée](<3 Vocabulaire/3 Mots/J/journée.md#snd-journee-ec10f3> "하루, 낮") !** [🔊](Media/bonne-journee-616c24.m4a) | 좋은 하루 보내세요 |
-| **[Bonne](<3 Vocabulaire/3 Mots/B/bon.md#snd-bonne-2faefd> "좋은, 맛있는") [soirée](<3 Vocabulaire/3 Mots/S/soirée.md#snd-soiree-d84eb8> "저녁 (시간)") !** [🔊](Media/bonne-soiree-3264b6.m4a) | 좋은 저녁 보내세요 |
-| **[Bon](<3 Vocabulaire/3 Mots/B/bon.md#snd-bon-c7f86e> "좋은, 맛있는") [week-end](<3 Vocabulaire/3 Mots/W/week-end.md#snd-week-end-9e4dcc> "주말") !** [🔊](Media/bon-week-end-2154f1.m4a) | 주말 잘 보내세요 |
-| **[À](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") [prochaine](<3 Vocabulaire/3 Mots/P/prochain.md#snd-prochaine-55b5a5> "다음의") !** [🔊](Media/a-la-prochaine-cbc8b0.m4a) | 다음에 봐요 |
-| **[À](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [plus](<3 Vocabulaire/3 Mots/P/plus.md#snd-plus-d7d18c> "(ne … plus) 더 이상 ~않다") ! (–)** [🔊](Media/a-plus-988fce.m4a) | 이따 봐! (반말) |
-| **Salut ! (–)** [🔊](Media/salut-f36161.m4a) | 안녕! (반말) |
-| **[À](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [ce](<3 Vocabulaire/3 Mots/C/ce.md#snd-ce-9b5394> "이것, 그것") [soir](<3 Vocabulaire/3 Mots/S/soir.md#snd-soir-4c0eb0> "저녁") !** [🔊](Media/a-ce-soir-3c3bb2.m4a) | 오늘 저녁에 봐요 |
+| | 발음 | 뜻 |
+|---|---|---|
+| **[Au revoir](<3 Vocabulaire/3 Mots/A/au revoir.md#snd-au-revoir-9f1c99> "안녕히 가세요, 안녕히 계세요") !** [🔊](Media/au-revoir-46fab5.m4a) | | 안녕히 가세요 / 계세요 |
+| **[À](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [bientôt](<3 Vocabulaire/3 Mots/B/bientôt.md#snd-bientot-65232e> "곧") !** [🔊](Media/a-bientot-bf476e.m4a) | | 곧 봐요 |
+| **[À](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [plus](<3 Vocabulaire/3 Mots/P/plus.md#snd-plus-d7d18c> "(ne … plus) 더 이상 ~않다") [tard](<3 Vocabulaire/3 Mots/T/tard.md#snd-tard-e6dab8> "늦게") !** [🔊](Media/a-plus-tard-8bf46e.m4a) | | 나중에 봐요 |
+| **[À](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [toute](<3 Vocabulaire/3 Mots/T/tout.md#snd-toute-faaaa8> "tout · 모두, 전부") [à](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [l'](<3 Vocabulaire/3 Mots/L/le.md#snd-le-d91805> "그 (모음 앞 정관사 le · la)")[heure](<3 Vocabulaire/3 Mots/H/heure.md#snd-heure-265534> "시간, ~시") !** [🔊](Media/a-toute-a-l-heure-2a2be2.m4a) | | 조금 이따 봐요 |
+| **[À](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [demain](<3 Vocabulaire/3 Mots/D/demain.md#snd-demain-2fdb30> "내일") !** [🔊](Media/a-demain-6c94cd.m4a) | | 내일 봐요 |
+| **[À](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [lundi](<3 Vocabulaire/3 Mots/L/lundi.md#snd-lundi-84191b> "월요일") ! · [À](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [mardi](<3 Vocabulaire/3 Mots/M/mardi.md#snd-mardi-a06ab0> "화요일") !** [🔊](Media/a-lundi-a-mardi-5fc207.m4a) | · 아 마흐디 | 월요일에 봐요 · 화요일에 봐요 |
+| **[Bonne](<3 Vocabulaire/3 Mots/B/bon.md#snd-bonne-2faefd> "좋은, 맛있는") [journée](<3 Vocabulaire/3 Mots/J/journée.md#snd-journee-ec10f3> "하루, 낮") !** [🔊](Media/bonne-journee-616c24.m4a) | | 좋은 하루 보내세요 |
+| **[Bonne](<3 Vocabulaire/3 Mots/B/bon.md#snd-bonne-2faefd> "좋은, 맛있는") [soirée](<3 Vocabulaire/3 Mots/S/soirée.md#snd-soiree-d84eb8> "저녁 (시간)") !** [🔊](Media/bonne-soiree-3264b6.m4a) | | 좋은 저녁 보내세요 |
+| **[Bon](<3 Vocabulaire/3 Mots/B/bon.md#snd-bon-c7f86e> "좋은, 맛있는") [week-end](<3 Vocabulaire/3 Mots/W/week-end.md#snd-week-end-9e4dcc> "주말") !** [🔊](Media/bon-week-end-2154f1.m4a) | | 주말 잘 보내세요 |
+| **[À](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [la](<3 Vocabulaire/3 Mots/L/le.md#snd-la-c9089f> "그 (여성 정관사)") [prochaine](<3 Vocabulaire/3 Mots/P/prochain.md#snd-prochaine-55b5a5> "다음의") !** [🔊](Media/a-la-prochaine-cbc8b0.m4a) | | 다음에 봐요 |
+| **[À](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [plus](<3 Vocabulaire/3 Mots/P/plus.md#snd-plus-d7d18c> "(ne … plus) 더 이상 ~않다") ! (–)** [🔊](Media/a-plus-988fce.m4a) | | 이따 봐! (반말) |
+| **Salut ! (–)** | [🔊](Media/salut-f36161.m4a) | 안녕! (반말) |
+| **[À](<3 Vocabulaire/3 Mots/A/à.md#snd-a-c9759c> "~에, ~에서, ~로") [ce](<3 Vocabulaire/3 Mots/C/ce.md#snd-ce-9b5394> "이것, 그것") [soir](<3 Vocabulaire/3 Mots/S/soir.md#snd-soir-4c0eb0> "저녁") !** [🔊](Media/a-ce-soir-3c3bb2.m4a) | | 오늘 저녁에 봐요 |
 
 ## 대화
 

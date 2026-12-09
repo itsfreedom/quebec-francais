@@ -22,8 +22,10 @@ forms: []
 examples:
   - text: "Ces livres sont à moi."
     meaning: "이 책들은 내 거예요."
+  - text: "Ces dés sont à moi."
+    meaning: "이 주사위들은 내 거예요."
 theme: "Mots-outils"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
@@ -36,7 +38,7 @@ aliases: []
 
 ## 예문
 - **Ces livres sont à moi.** — 이 책들은 내 거예요.
+- **Ces dés sont à moi.** — 이 주사위들은 내 거예요.
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]
-📌 기본 단어

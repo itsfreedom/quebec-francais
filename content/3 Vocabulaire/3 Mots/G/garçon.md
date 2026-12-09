@@ -24,6 +24,8 @@ examples:
     meaning: "클라랑스는 남자아이예요, 여자아이예요?"
   - text: "J'ai un garçon et une fille."
     meaning: "아들 하나와 딸 하나가 있어요."
+  - text: "C'est un petit garçon."
+    meaning: "꼬마 남자아이예요."
 theme: "État civil et famille"
 origin: "class"
 tags: [francisation, word]
@@ -42,6 +44,7 @@ un garçon [🔊](Media/un-garcon-bcf8ae.m4a) · les garçons [🔊](Media/les-g
 ## 예문
 - **Est-ce que Clarence est un garçon ou une fille ?** — 클라랑스는 남자아이예요, 여자아이예요?
 - **J'ai un garçon et une fille.** — 아들 하나와 딸 하나가 있어요.
+- **C'est un petit garçon.** — 꼬마 남자아이예요.
 
 ## 발음 · 쓰임
 ç

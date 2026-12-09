@@ -22,8 +22,10 @@ forms: []
 examples:
   - text: "Faites l'exercice à la page 5."
     meaning: "5쪽 연습 문제를 하세요."
+  - text: "Faites l'exercice 1."
+    meaning: "1번 연습 문제를 하세요."
 theme: "Classe"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: ["un exercice"]
 ---
@@ -38,7 +40,7 @@ un exercice [🔊](Media/un-exercice-e388a8.m4a) · les exercices [🔊](Media/l
 
 ## 예문
 - **Faites l'exercice à la page 5.** — 5쪽 연습 문제를 하세요.
+- **Faites l'exercice 1.** — 1번 연습 문제를 하세요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]
-📌 기본 단어

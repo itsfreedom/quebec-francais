@@ -23,7 +23,7 @@ examples:
   - text: "Que signifie ce mot ?"
     meaning: "이 단어는 무슨 뜻이에요?"
 theme: "Verbes"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
@@ -39,4 +39,3 @@ aliases: []
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]
-📌 기본 단어

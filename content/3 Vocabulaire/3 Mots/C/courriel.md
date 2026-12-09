@@ -24,6 +24,8 @@ examples:
     meaning: "이메일 주소가 어떻게 되세요?"
   - text: "Le symbole @ est dans l'adresse courriel."
     meaning: "@ 기호는 이메일 주소에 있어요."
+  - text: "Écrivez votre courriel dans le formulaire."
+    meaning: "신청서에 이메일을 쓰세요."
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -41,6 +43,7 @@ un courriel [🔊](Media/un-courriel-72d3b9.m4a) · les courriels [🔊](Media/l
 ## 예문
 - **Quelle est votre adresse courriel ?** — 이메일 주소가 어떻게 되세요?
 - **Le symbole @ est dans l'adresse courriel.** — @ 기호는 이메일 주소에 있어요.
+- **Écrivez votre courriel dans le formulaire.** — 신청서에 이메일을 쓰세요.
 
 ## 발음 · 쓰임
 🍁 퀘벡에서 e-mail 대신 쓰는 말

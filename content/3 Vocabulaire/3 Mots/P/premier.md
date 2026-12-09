@@ -26,6 +26,8 @@ forms:
 examples:
   - text: "La première invitée s'appelle Sophie."
     meaning: "첫 번째 손님 이름은 소피예요."
+  - text: "La clinique est au premier étage."
+    meaning: "의원은 1층에 있어요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -46,6 +48,7 @@ aliases: []
 
 ## 예문
 - **La première invitée s'appelle Sophie.** — 첫 번째 손님 이름은 소피예요.
+- **La clinique est au premier étage.** — 의원은 1층에 있어요.
 
 ## 발음 · 쓰임
 1번째만 특별한 모양 (un → premier)

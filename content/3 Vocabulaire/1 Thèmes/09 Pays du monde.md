@@ -17,6 +17,7 @@ aliases: [나라]
 | [[Corée\|la Corée]] [🔊](Media/la-coree-6b5d33.m4a) | 한국 |
 | [[Égypte\|l'Égypte]] (f.) [🔊](Media/l-egypte-74a825.m4a) | 이집트 · *Egypt* |
 | [[Érythrée\|l'Érythrée]] (f.) [🔊](Media/l-erythree-2e67b2.m4a) | 에리트레아 |
+| [[Espagne\|l'Espagne]] (f.) [🔊](Media/l-espagne-d3ba39.m4a) | 스페인 |
 | [[espagnol\|l'espagnol]] (m.) [🔊](Media/l-espagnol-5a3fcd.m4a) | 스페인어 |
 | [[États-Unis\|les États-Unis]] (m.) [🔊](Media/les-etats-unis-d507fe.m4a) | 미국 |
 | [[Haïti]] [🔊](Media/haiti-565662.m4a) | 아이티 · *Haiti* |

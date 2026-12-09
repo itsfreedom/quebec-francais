@@ -23,7 +23,7 @@ examples:
   - text: "Il est obligatoire d'arriver à l'heure."
     meaning: "제시간에 와야 해요."
 theme: "Verbes"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: []
 ---

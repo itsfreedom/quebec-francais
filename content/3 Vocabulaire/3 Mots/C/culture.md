@@ -15,8 +15,8 @@ meaning: ["문화"]
 display: "une culture"
 display_ipa: "yn kyltyʁ"
 display_say: "une culture"
-meaning_en: ""
-cognate: ""
+meaning_en: "culture"
+cognate: "culture"
 faux_ami: ""
 forms: []
 examples:
@@ -33,6 +33,8 @@ une culture [🔊](Media/une-culture-8ae427.m4a) · les cultures [🔊](Media/le
 
 ## 뜻
 1. 문화
+
+**English** · culture · ≈ *culture* (비슷한 영어 단어)
 
 ## 예문
 - **Dans ma culture, on ne demande pas l'âge.** — 우리 문화에서는 나이를 묻지 않아요.

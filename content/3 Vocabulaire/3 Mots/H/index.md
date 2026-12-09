@@ -16,6 +16,7 @@ title: "H"
 - [[3 Vocabulaire/3 Mots/H/horaire|horaire]]
 - [[3 Vocabulaire/3 Mots/H/horloge|horloge]]
 - [[3 Vocabulaire/3 Mots/H/huit|huit]]
+- [[3 Vocabulaire/3 Mots/H/huitième|huitième]]
 - [[3 Vocabulaire/3 Mots/H/hâte|hâte]]
 - [[3 Vocabulaire/3 Mots/H/hôte de l'air|hôte de l'air]]
 - [[3 Vocabulaire/3 Mots/H/hôte|hôte]]

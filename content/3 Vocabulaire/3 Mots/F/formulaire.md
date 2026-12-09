@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "Remplissez le formulaire d'inscription."
     meaning: "등록 신청서를 채우세요."
+  - text: "Puis-je avoir un formulaire, s'il vous plaît ?"
+    meaning: "신청서 한 장 받을 수 있을까요?"
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -39,6 +41,7 @@ un formulaire [🔊](Media/un-formulaire-21b53a.m4a) · les formulaires [🔊](M
 
 ## 예문
 - **Remplissez le formulaire d'inscription.** — 등록 신청서를 채우세요.
+- **Puis-je avoir un formulaire, s'il vous plaît ?** — 신청서 한 장 받을 수 있을까요?
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#F|사전 F]]

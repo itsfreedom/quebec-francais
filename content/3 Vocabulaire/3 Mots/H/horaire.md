@@ -23,7 +23,7 @@ examples:
   - text: "Quel est l'horaire de la bibliothèque ?"
     meaning: "도서관은 몇 시에 열어요?"
 theme: "Temps et jours"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: ["l'horaire"]
 ---

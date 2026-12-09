@@ -26,8 +26,10 @@ forms:
 examples:
   - text: "C'est mon livre."
     meaning: "이건 내 책이에요."
+  - text: "Ce thé est bon."
+    meaning: "이 차는 맛있어요."
 theme: "Mots-outils"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
@@ -46,10 +48,10 @@ aliases: []
 
 ## 예문
 - **C'est mon livre.** — 이건 내 책이에요.
+- **Ce thé est bon.** — 이 차는 맛있어요.
 
 ## 발음 · 쓰임
 모음 앞에서 c' ([[02 Élision|Élision]])
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]
-📌 기본 단어

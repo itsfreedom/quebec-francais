@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "J'ai un projet pour l'été."
     meaning: "여름 계획이 있어요."
+  - text: "Elle accepte le projet."
+    meaning: "그녀는 계획을 받아들여요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -39,6 +41,7 @@ un projet [🔊](Media/un-projet-14b93f.m4a) · les projets [🔊](Media/les-pro
 
 ## 예문
 - **J'ai un projet pour l'été.** — 여름 계획이 있어요.
+- **Elle accepte le projet.** — 그녀는 계획을 받아들여요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

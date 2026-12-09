@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "Je m'assois sur le banc."
     meaning: "벤치에 앉아요."
+  - text: "C'est interdit de mettre ses pieds sur les bancs."
+    meaning: "벤치에 발을 올리면 안 돼요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -38,6 +40,7 @@ un banc [🔊](Media/un-banc-ef0508.m4a) · les bancs [🔊](Media/les-bancs-d1b
 
 ## 예문
 - **Je m'assois sur le banc.** — 벤치에 앉아요.
+- **C'est interdit de mettre ses pieds sur les bancs.** — 벤치에 발을 올리면 안 돼요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#B|사전 B]]

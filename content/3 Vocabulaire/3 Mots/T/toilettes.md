@@ -23,7 +23,7 @@ examples:
   - text: "Où sont les toilettes ?"
     meaning: "화장실이 어디 있어요?"
 theme: "Lieux et objets"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: ["les toilettes"]
 ---

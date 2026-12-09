@@ -23,7 +23,7 @@ examples:
   - text: "Je tourne à droite."
     meaning: "오른쪽으로 돌아요."
 theme: "Verbes"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: []
 ---

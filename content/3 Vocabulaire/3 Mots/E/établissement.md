@@ -23,7 +23,7 @@ examples:
   - text: "L'établissement ouvre à 8 h."
     meaning: "그 기관은 8시에 문을 열어요."
 theme: "Lieux et objets"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: ["etablissement", "un établissement"]
 ---
@@ -41,4 +41,3 @@ un établissement [🔊](Media/un-etablissement-fe3456.m4a) · les établissemen
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]
-📌 기본 단어

@@ -30,6 +30,8 @@ examples:
     meaning: "프랑스어 라디오를 들어요."
   - text: "Écoutez et associez."
     meaning: "듣고 연결하세요."
+  - text: "Écoutez la phrase."
+    meaning: "문장을 들으세요."
 theme: "Consignes"
 origin: "class"
 tags: [francisation, word]
@@ -52,6 +54,7 @@ aliases: ["ecouter"]
 - **Écoutez et répétez.** — 듣고 따라 하세요.
 - **J'écoute la radio en français.** — 프랑스어 라디오를 들어요.
 - **Écoutez et associez.** — 듣고 연결하세요.
+- **Écoutez la phrase.** — 문장을 들으세요.
 
 ## 발음 · 쓰임
 명령형 → [[04 Impératif|Impératif]]

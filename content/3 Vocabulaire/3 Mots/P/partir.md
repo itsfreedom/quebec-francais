@@ -23,7 +23,7 @@ examples:
   - text: "L'autobus part à 8 heures."
     meaning: "버스는 8시에 출발해요."
 theme: "Verbes"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: []
 ---

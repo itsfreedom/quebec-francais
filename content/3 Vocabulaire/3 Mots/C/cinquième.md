@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "C'est la cinquième porte à gauche."
     meaning: "왼쪽 다섯 번째 문이에요."
+  - text: "Le restaurant est au cinquième étage."
+    meaning: "식당은 5층에 있어요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -36,6 +38,7 @@ aliases: ["cinquieme"]
 
 ## 예문
 - **C'est la cinquième porte à gauche.** — 왼쪽 다섯 번째 문이에요.
+- **Le restaurant est au cinquième étage.** — 식당은 5층에 있어요.
 
 ## 발음 · 쓰임
 cinq → cinquième (q 뒤에 u를 넣어요)

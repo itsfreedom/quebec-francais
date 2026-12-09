@@ -22,8 +22,10 @@ forms: []
 examples:
   - text: "J'ai un petit chien."
     meaning: "나는 작은 개가 있어요."
+  - text: "J'ai un petit sac."
+    meaning: "작은 가방이 있어요."
 theme: "Adjectifs"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
@@ -36,6 +38,7 @@ aliases: []
 
 ## 예문
 - **J'ai un petit chien.** — 나는 작은 개가 있어요.
+- **J'ai un petit sac.** — 작은 가방이 있어요.
 
 ## 발음 · 쓰임
 끝 t는 읽지 않아요. 여성형 petite은 t를 읽어요 ([[02 Lettres muettes|Lettres muettes]])

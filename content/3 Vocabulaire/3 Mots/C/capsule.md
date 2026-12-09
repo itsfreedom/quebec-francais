@@ -23,7 +23,7 @@ examples:
   - text: "Regardez la capsule vidéo."
     meaning: "짧은 영상을 보세요."
 theme: "Classe"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: ["une capsule"]
 ---
@@ -41,4 +41,3 @@ une capsule [🔊](Media/une-capsule-f6db2e.m4a) · les capsules [🔊](Media/le
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]
-📌 기본 단어

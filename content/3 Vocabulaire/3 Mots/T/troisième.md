@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "Voici la troisième invitée."
     meaning: "세 번째 손님이에요."
+  - text: "Le dentiste est au troisième étage."
+    meaning: "치과는 3층에 있어요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -36,6 +38,7 @@ aliases: ["troisieme"]
 
 ## 예문
 - **Voici la troisième invitée.** — 세 번째 손님이에요.
+- **Le dentiste est au troisième étage.** — 치과는 3층에 있어요.
 
 ## 발음 · 쓰임
 trois → troisième

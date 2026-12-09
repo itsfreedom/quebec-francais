@@ -23,7 +23,7 @@ examples:
   - text: "Je suis débutant en français."
     meaning: "나는 프랑스어 초보자예요."
 theme: "Classe"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: ["debutant", "un débutant"]
 ---
@@ -41,4 +41,3 @@ un débutant [🔊](Media/un-debutant-1f44d3.m4a) · les débutants [🔊](Media
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]
-📌 기본 단어

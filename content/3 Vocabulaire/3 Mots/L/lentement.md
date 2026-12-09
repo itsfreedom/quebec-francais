@@ -15,7 +15,7 @@ meaning: ["천천히"]
 display: "lentement"
 display_ipa: "lɑ̃tmɑ̃"
 display_say: "lentement"
-meaning_en: ""
+meaning_en: "slowly"
 cognate: ""
 faux_ami: ""
 forms: []
@@ -31,6 +31,8 @@ aliases: []
 
 ## 뜻
 1. 천천히
+
+**English** · slowly
 
 ## 예문
 - **Pouvez-vous parler lentement, s'il vous plaît ?** — 천천히 말해 주시겠어요?

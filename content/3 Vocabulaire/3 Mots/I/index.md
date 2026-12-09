@@ -2,6 +2,7 @@
 title: "I"
 ---
 - [[3 Vocabulaire/3 Mots/I/ici|ici]]
+- [[3 Vocabulaire/3 Mots/I/icône|icône]]
 - [[3 Vocabulaire/3 Mots/I/identique|identique]]
 - [[3 Vocabulaire/3 Mots/I/identité|identité]]
 - [[3 Vocabulaire/3 Mots/I/idée|idée]]
@@ -18,6 +19,7 @@ title: "I"
 - [[3 Vocabulaire/3 Mots/I/indicatif régional|indicatif régional]]
 - [[3 Vocabulaire/3 Mots/I/indien|indien]]
 - [[3 Vocabulaire/3 Mots/I/indiquer|indiquer]]
+- [[3 Vocabulaire/3 Mots/I/infinitif|infinitif]]
 - [[3 Vocabulaire/3 Mots/I/infirmier|infirmier]]
 - [[3 Vocabulaire/3 Mots/I/informaticien|informaticien]]
 - [[3 Vocabulaire/3 Mots/I/information|information]]
@@ -25,7 +27,12 @@ title: "I"
 - [[3 Vocabulaire/3 Mots/I/ingénieur|ingénieur]]
 - [[3 Vocabulaire/3 Mots/I/inscription|inscription]]
 - [[3 Vocabulaire/3 Mots/I/intelligent|intelligent]]
+- [[3 Vocabulaire/3 Mots/I/Interac|Interac]]
+- [[3 Vocabulaire/3 Mots/I/interdiction|interdiction]]
+- [[3 Vocabulaire/3 Mots/I/interdit|interdit]]
+- [[3 Vocabulaire/3 Mots/I/intermédiaire|intermédiaire]]
 - [[3 Vocabulaire/3 Mots/I/interrogatif|interrogatif]]
+- [[3 Vocabulaire/3 Mots/I/intérieur|intérieur]]
 - [[3 Vocabulaire/3 Mots/I/invité|invité]]
 - [[3 Vocabulaire/3 Mots/I/iranien|iranien]]
 - [[3 Vocabulaire/3 Mots/I/irlandais|irlandais]]

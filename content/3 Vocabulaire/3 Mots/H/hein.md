@@ -15,7 +15,7 @@ meaning: ["응? 뭐? (편한 말)"]
 display: "hein"
 display_ipa: "ɛ̃"
 display_say: "hein"
-meaning_en: ""
+meaning_en: "eh? huh?"
 cognate: ""
 faux_ami: ""
 forms: []
@@ -31,6 +31,8 @@ aliases: []
 
 ## 뜻
 1. 응? 뭐? (편한 말)
+
+**English** · eh? huh?
 
 ## 예문
 - **Hein ? Tu peux répéter ?** — 응? 다시 말해 줄래?

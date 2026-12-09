@@ -23,7 +23,7 @@ examples:
   - text: "Je suis capable de lire."
     meaning: "나는 읽을 수 있어요."
 theme: "Adjectifs"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
@@ -39,4 +39,3 @@ aliases: []
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]
-📌 기본 단어
