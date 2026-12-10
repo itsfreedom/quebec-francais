@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "Mon fils a douze ans."
     meaning: "내 아들은 열두 살이에요."
+  - text: "Il est douze heures."
+    meaning: "지금 12시예요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -36,6 +38,7 @@ aliases: []
 
 ## 예문
 - **Mon fils a douze ans.** — 내 아들은 열두 살이에요.
+- **Il est douze heures.** — 지금 12시예요.
 
 ---
 📂 주제: [[05 Nombres|Nombres]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "Ma fille a quatorze ans."
     meaning: "내 딸은 열네 살이에요."
+  - text: "Le cours finit à quatorze heures."
+    meaning: "수업은 14시에 끝나요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -36,6 +38,7 @@ aliases: []
 
 ## 예문
 - **Ma fille a quatorze ans.** — 내 딸은 열네 살이에요.
+- **Le cours finit à quatorze heures.** — 수업은 14시에 끝나요.
 
 ---
 📂 주제: [[05 Nombres|Nombres]] · 🔤 [[3 Vocabulaire/3 Mots/index#Q|사전 Q]]

@@ -56,6 +56,7 @@ aliases: [수업 용어]
 | [[différence\|une différence]] [🔊](Media/une-difference-a2fc2b.m4a) | 차이 · *difference* |
 | [[difficulté\|une difficulté]] [🔊](Media/une-difficulte-8a1215.m4a) | 어려움 · *difficulty* |
 | [[distinction\|une distinction]] [🔊](Media/une-distinction-0033d2.m4a) | 구분 · *distinction* |
+| [[écriture\|une écriture]] [🔊](Media/une-ecriture-c06ef4.m4a) | 글자, 쓰기, 표기 |
 | [[efface\|une efface]] [🔊](Media/une-efface-10c876.m4a) | 지우개 |
 | [[élément\|un élément]] [🔊](Media/un-element-79a798.m4a) | 요소 · *element* |
 | [[émotion\|une émotion]] [🔊](Media/une-emotion-f5e2ae.m4a) | 감정 · *emotion* |

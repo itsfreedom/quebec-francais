@@ -26,6 +26,8 @@ examples:
     meaning: "수업은 6시에 끝나요."
   - text: "Il y a six chaises."
     meaning: "의자가 여섯 개 있어요."
+  - text: "Il est six heures."
+    meaning: "지금 6시예요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -42,6 +44,7 @@ aliases: []
 - **J'ai six ans.** — 나는 여섯 살이에요.
 - **Le cours finit à six heures.** — 수업은 6시에 끝나요.
 - **Il y a six chaises.** — 의자가 여섯 개 있어요.
+- **Il est six heures.** — 지금 6시예요.
 
 ---
 📂 주제: [[05 Nombres|Nombres]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

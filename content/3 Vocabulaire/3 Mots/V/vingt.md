@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "J'ai vingt ans."
     meaning: "나는 스무 살이에요."
+  - text: "Il est vingt heures."
+    meaning: "지금 20시예요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -36,6 +38,7 @@ aliases: []
 
 ## 예문
 - **J'ai vingt ans.** — 나는 스무 살이에요.
+- **Il est vingt heures.** — 지금 20시예요.
 
 ## 발음 · 쓰임
 g와 t 묵음. 21은 vingt et un

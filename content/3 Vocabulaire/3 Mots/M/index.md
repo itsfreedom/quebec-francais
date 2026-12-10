@@ -45,6 +45,7 @@ title: "M"
 - [[3 Vocabulaire/3 Mots/M/mille|mille]]
 - [[3 Vocabulaire/3 Mots/M/million|million]]
 - [[3 Vocabulaire/3 Mots/M/mine|mine]]
+- [[3 Vocabulaire/3 Mots/M/minuit|minuit]]
 - [[3 Vocabulaire/3 Mots/M/minuscule|minuscule]]
 - [[3 Vocabulaire/3 Mots/M/minute|minute]]
 - [[3 Vocabulaire/3 Mots/M/misère|misère]]

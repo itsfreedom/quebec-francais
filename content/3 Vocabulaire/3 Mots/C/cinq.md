@@ -26,6 +26,8 @@ examples:
     meaning: "모음이 다섯 개 있어요: a, e, i, o, u."
   - text: "J'habite au 5, rue Sainte-Catherine."
     meaning: "나는 생트카트린 거리 5번지에 살아요."
+  - text: "Il est cinq heures."
+    meaning: "지금 5시예요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -42,6 +44,7 @@ aliases: []
 - **J'ai cinq ans.** — 나는 다섯 살이에요.
 - **Il y a cinq voyelles : a, e, i, o, u.** — 모음이 다섯 개 있어요: a, e, i, o, u.
 - **J'habite au 5, rue Sainte-Catherine.** — 나는 생트카트린 거리 5번지에 살아요.
+- **Il est cinq heures.** — 지금 5시예요.
 
 ---
 📂 주제: [[05 Nombres|Nombres]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

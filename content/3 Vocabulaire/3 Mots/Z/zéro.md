@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "Mon numéro commence par zéro."
     meaning: "내 번호는 0으로 시작해요."
+  - text: "À zéro heure, c'est minuit."
+    meaning: "0시는 자정이에요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -36,6 +38,7 @@ aliases: ["zero"]
 
 ## 예문
 - **Mon numéro commence par zéro.** — 내 번호는 0으로 시작해요.
+- **À zéro heure, c'est minuit.** — 0시는 자정이에요.
 
 ---
 📂 주제: [[05 Nombres|Nombres]] · 🔤 [[3 Vocabulaire/3 Mots/index#Z|사전 Z]]

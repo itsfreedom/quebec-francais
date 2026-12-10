@@ -17,6 +17,7 @@ aliases: [작은 단어]
 | [[après]] [🔊](Media/apres-1b4815.m4a) | ~ 뒤에, ~ 후에 |
 | [[au moins]] [🔊](Media/au-moins-0e6297.m4a) | 적어도, 최소한 |
 | [[au-dessus]] [🔊](Media/au-dessus-d1f7cf.m4a) | 위쪽에 (au-dessus de: ~ 위쪽에, 닿지 않고) |
+| [[aucun\|aucun(e)]] [🔊](Media/aucun-520f22.m4a) | 어떤 ~도 (없는) |
 | [[aussi]] [🔊](Media/aussi-baadce.m4a) | ~도, 또한 |
 | [[autrement]] [🔊](Media/autrement-4541b3.m4a) | 다르게 (autrement dit 다시 말해) |
 | [[avant]] [🔊](Media/avant-a5dba9.m4a) | ~ 전에, ~ 앞에 |

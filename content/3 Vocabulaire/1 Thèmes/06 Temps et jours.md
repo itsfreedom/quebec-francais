@@ -65,6 +65,7 @@ aliases: [시간·날, 날짜 말하는 법, Dates et jours, 날짜, 요일, 생
 | [[mensuel\|mensuel(le)]] [🔊](Media/mensuel-7e7565.m4a) | 매달의, 월간 |
 | [[mercredi\|le mercredi]] [🔊](Media/le-mercredi-22b9ba.m4a) | 수요일 |
 | [[midi\|le midi]] [🔊](Media/le-midi-5b882a.m4a) | 정오, 낮 12시 |
+| [[minuit]] [🔊](Media/minuit-eb4fa8.m4a) | 자정, 밤 12시 |
 | [[minute\|une minute]] [🔊](Media/une-minute-105931.m4a) | 분 · *minute* |
 | [[mois\|un mois]] [🔊](Media/un-mois-8376b3.m4a) | 달, 월 |
 | [[Noël]] [🔊](Media/noel-6b025d.m4a) | 크리스마스 |

@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "Mon fils a treize ans."
     meaning: "내 아들은 열세 살이에요."
+  - text: "Le cours commence à treize heures."
+    meaning: "수업은 13시에 시작해요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -36,6 +38,7 @@ aliases: []
 
 ## 예문
 - **Mon fils a treize ans.** — 내 아들은 열세 살이에요.
+- **Le cours commence à treize heures.** — 수업은 13시에 시작해요.
 
 ---
 📂 주제: [[05 Nombres|Nombres]] · 🔤 [[3 Vocabulaire/3 Mots/index#T|사전 T]]

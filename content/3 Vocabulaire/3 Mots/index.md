@@ -86,6 +86,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[au moins]] — 적어도, 최소한
 - [[au revoir]] — 안녕히 가세요, 안녕히 계세요
 - [[au-dessus]] — 위쪽에 (au-dessus de: ~ 위쪽에, 닿지 않고)
+- [[aucun]] — 어떤 ~도 (없는)
 - [[audio]] — 소리의, 오디오
 - [[aujourd'hui]] — 오늘
 - [[aussi]] — ~도, 또한
@@ -364,6 +365,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[école|l'école]] — 학교
 - [[écouter]] — 듣다
 - [[écrire]] — 쓰다
+- [[écriture|une écriture]] — 글자, 쓰기, 표기
 - [[écrivain|l'écrivain]] — 작가
 - [[édifice|l'édifice]] — 건물
 - [[efface|une efface]] — 지우개
@@ -695,6 +697,7 @@ aliases: [사전, 단어 색인, 알파벳순]
 - [[mille]] — 1000
 - [[million]] — 1 000 000
 - [[mine|une mine]] — (연필 · 샤프) 심
+- [[minuit]] — 자정, 밤 12시
 - [[minuscule|une minuscule]] — 소문자
 - [[minute|la minute]] — 분
 - [[misère|la misère]] — 고생, 가난 · 🍁 avoir de la misère à: ~하기 힘들다

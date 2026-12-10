@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "Il y a quinze élèves."
     meaning: "학생이 열다섯 명 있어요."
+  - text: "Le cours finit à quinze heures."
+    meaning: "수업은 15시에 끝나요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -36,6 +38,7 @@ aliases: []
 
 ## 예문
 - **Il y a quinze élèves.** — 학생이 열다섯 명 있어요.
+- **Le cours finit à quinze heures.** — 수업은 15시에 끝나요.
 
 ---
 📂 주제: [[05 Nombres|Nombres]] · 🔤 [[3 Vocabulaire/3 Mots/index#Q|사전 Q]]
