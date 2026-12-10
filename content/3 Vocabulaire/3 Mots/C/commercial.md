@@ -15,8 +15,8 @@ meaning: ["상업의 (a commercial: @)"]
 display: "commercial(e)"
 display_ipa: "kɔmɛʁsjal"
 display_say: "commercial"
-meaning_en: ""
-cognate: ""
+meaning_en: "commercial"
+cognate: "commercial"
 faux_ami: ""
 forms: []
 examples:
@@ -31,6 +31,8 @@ aliases: []
 
 ## 뜻
 1. 상업의 (a commercial: @)
+
+**English** · commercial · ≈ *commercial* (비슷한 영어 단어)
 
 ## 예문
 - **On dit aussi « a commercial » pour @.** — @는 "아 코메르시알"이라고도 해요.

@@ -23,7 +23,7 @@ examples:
   - text: "Regardez la photo."
     meaning: "사진을 보세요."
 theme: "Lieux et objets"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: ["la photo"]
 ---
@@ -44,4 +44,3 @@ ph ([[01 Consonnes|Consonnes]])
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]
-📌 기본 단어

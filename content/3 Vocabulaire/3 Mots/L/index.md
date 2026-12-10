@@ -31,6 +31,7 @@ title: "L"
 - [[3 Vocabulaire/3 Mots/L/loin|loin]]
 - [[3 Vocabulaire/3 Mots/L/longtemps|longtemps]]
 - [[3 Vocabulaire/3 Mots/L/lorsque|lorsque]]
+- [[3 Vocabulaire/3 Mots/L/lumière|lumière]]
 - [[3 Vocabulaire/3 Mots/L/lundi|lundi]]
 - [[3 Vocabulaire/3 Mots/L/là-bas|là-bas]]
 - [[3 Vocabulaire/3 Mots/L/là|là]]

@@ -15,7 +15,7 @@ meaning: ["다른 곳에서"]
 display: "ailleurs"
 display_ipa: "ajœʁ"
 display_say: "ailleurs"
-meaning_en: ""
+meaning_en: "elsewhere"
 cognate: ""
 faux_ami: ""
 forms: []
@@ -31,6 +31,8 @@ aliases: []
 
 ## 뜻
 1. 다른 곳에서
+
+**English** · elsewhere
 
 ## 예문
 - **Ailleurs, c'est peut-être différent.** — 다른 곳에서는 다를 수도 있어요.

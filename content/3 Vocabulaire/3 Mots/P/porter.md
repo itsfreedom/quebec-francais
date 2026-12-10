@@ -23,7 +23,7 @@ examples:
   - text: "Je porte des 11."
     meaning: "신발은 11 사이즈를 신어요."
 theme: "Verbes"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: []
 ---

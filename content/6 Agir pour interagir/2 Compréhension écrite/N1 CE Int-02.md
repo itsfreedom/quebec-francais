@@ -36,3 +36,6 @@ tags: [agir]
 2. 교실에서 금지된 것 두 가지를 프랑스어로 말해 보세요.
 3. `zone scolaire` 표지가 보이면 운전자는 무엇을 해야 할까요?
 4. `ARRÊT` 표지는 무슨 뜻이에요?
+
+---
+[[6 Agir pour interagir/2 Compréhension écrite/index|읽기 목록]] · [[N1 CE Int-01|다음]] →

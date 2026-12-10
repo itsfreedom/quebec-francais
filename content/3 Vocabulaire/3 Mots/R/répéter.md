@@ -30,6 +30,8 @@ examples:
     meaning: "다시 말해 주시겠어요?"
   - text: "Excusez-moi, pouvez-vous répéter le numéro ?"
     meaning: "죄송해요, 번호를 다시 말해 주시겠어요?"
+  - text: "Écoutez et répétez."
+    meaning: "듣고 따라 하세요."
 theme: "Consignes"
 origin: "class"
 tags: [francisation, word]
@@ -53,6 +55,7 @@ aliases: ["repeter"]
 - **Écoutez et répétez.** — 듣고 따라 하세요.
 - **Pouvez-vous répéter, s'il vous plaît ?** — 다시 말해 주시겠어요?
 - **Excusez-moi, pouvez-vous répéter le numéro ?** — 죄송해요, 번호를 다시 말해 주시겠어요?
+- **Écoutez et répétez.** — 듣고 따라 하세요.
 
 ---
 📂 주제: [[18 Consignes|Consignes]] · 🔤 [[3 Vocabulaire/3 Mots/index#R|사전 R]]

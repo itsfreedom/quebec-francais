@@ -23,7 +23,7 @@ examples:
   - text: "Il est possible de grouper les mots."
     meaning: "단어를 묶을 수 있어요."
 theme: "Adjectifs"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
@@ -39,4 +39,3 @@ aliases: []
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]
-📌 기본 단어

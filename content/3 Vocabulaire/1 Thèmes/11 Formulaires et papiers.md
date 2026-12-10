@@ -22,15 +22,21 @@ aliases: [서류 작성]
 | [[boulevard\|un boulevard]] [🔊](Media/un-boulevard-ab4bb8.m4a) | 대로, 큰길 · *boulevard* |
 | [[bureau\|un bureau]] [🔊](Media/un-bureau-8520ea.m4a) | 사무실, 책상 |
 | [[cellulaire\|un cellulaire]] [🔊](Media/un-cellulaire-cbbe76.m4a) | 휴대전화 |
+| [[champ\|un champ]] [🔊](Media/un-champ-3f05ee.m4a) | (서식의) 칸, 밭 |
+| [[chèque\|un chèque]] [🔊](Media/un-cheque-6a76c1.m4a) | 수표 · *cheque* |
 | [[citoyenneté\|la citoyenneté]] [🔊](Media/la-citoyennete-103ecd.m4a) | 시민권 · *citizen* |
 | [[code postal\|un code postal]] [🔊](Media/un-code-postal-cc1d22.m4a) | 우편번호 |
+| [[comptant]] [🔊](Media/comptant-cfdab2.m4a) | 현금으로 |
 | [[coordonnées\|des coordonnées]] (f.) [🔊](Media/des-coordonnees-44e178.m4a) | 연락처 (주소 · 전화번호 · 이메일) |
 | [[courriel\|un courriel]] [🔊](Media/un-courriel-72d3b9.m4a) | 이메일 |
+| [[coût\|un coût]] [🔊](Media/un-cout-2ca61e.m4a) | 비용 · *cost* |
+| [[crédit\|un crédit]] [🔊](Media/un-credit-db1406.m4a) | 신용, 신용카드 (une carte de crédit) · *credit* |
 | [[date\|une date]] [🔊](Media/une-date-ff5be7.m4a) | 날짜 · *date* |
 | [[domicile\|le domicile]] [🔊](Media/le-domicile-6fe644.m4a) | 집, 주거지 |
 | [[école\|une école]] [🔊](Media/une-ecole-761192.m4a) | 학교 · *school* |
 | [[élève\|un/une élève]] [🔊](Media/un-eleve-eeed2f.m4a) | 학생 (수업 듣는 사람) |
 | [[état civil\|l'état civil]] (m.) [🔊](Media/l-etat-civil-a2c0f9.m4a) | 혼인 상태 (결혼 여부) |
+| [[expiration\|une expiration]] [🔊](Media/une-expiration-cd5a80.m4a) | 만료 · *expiry* |
 | [[famille\|une famille]] [🔊](Media/une-famille-3fadf8.m4a) | 가족 · *family* |
 | [[fiche\|une fiche]] [🔊](Media/une-fiche-307514.m4a) | 카드, 서식 |
 | [[formulaire\|un formulaire]] [🔊](Media/un-formulaire-21b53a.m4a) | 서식, 신청서 |
@@ -40,6 +46,7 @@ aliases: [서류 작성]
 | [[indicatif régional\|un indicatif régional]] [🔊](Media/un-indicatif-regional-af7790.m4a) | 지역 번호 |
 | [[information\|une information]] [🔊](Media/une-information-a67188.m4a) | 정보 · *information* |
 | [[inscription\|une inscription]] [🔊](Media/une-inscription-47da0d.m4a) | 등록 · *inscription* |
+| [[Interac]] [🔊](Media/interac-fcc0ab.m4a) | 인터랙 (캐나다 직불 결제) · *Interac* |
 | [[juridique]] [🔊](Media/juridique-fc44f7.m4a) | 법적인, 법률의 |
 | [[langue\|une langue]] [🔊](Media/une-langue-882f02.m4a) | 언어 · *language* |
 | [[légalement]] [🔊](Media/legalement-ae38e5.m4a) | 법적으로 · *legally* |
@@ -49,6 +56,7 @@ aliases: [서류 작성]
 | [[numéro\|un numéro]] [🔊](Media/un-numero-51f314.m4a) | 번호 |
 | [[origine\|l'origine]] (f.) [🔊](Media/l-origine-39dc38.m4a) | 출신 · *origin* |
 | [[ouest\|l'ouest]] (m.) [🔊](Media/l-ouest-0153db.m4a) | 서쪽 |
+| [[paiement\|un paiement]] [🔊](Media/un-paiement-7e41c8.m4a) | 결제, 지불 · *payment* |
 | [[personnel\|personnel(le)]] [🔊](Media/personnel-f82366.m4a) | 개인의 · *personal* |
 | [[porte\|une porte]] [🔊](Media/une-porte-c9f5ae.m4a) | 문 |
 | [[poste\|un poste]] [🔊](Media/un-poste-8b4fbd.m4a) | (전화) 내선 번호 |
@@ -64,4 +72,5 @@ aliases: [서류 작성]
 | [[sexe\|le sexe]] [🔊](Media/le-sexe-cf145e.m4a) | 성별 · *sex* |
 | [[signature\|une signature]] [🔊](Media/une-signature-10e468.m4a) | 서명 · *signature* |
 | [[téléphone\|un téléphone]] [🔊](Media/un-telephone-bdd741.m4a) | 전화 · *telephone* |
+| [[titulaire\|un/une titulaire]] [🔊](Media/un-titulaire-845e09.m4a) | (카드 · 계좌) 주인, 명의자 |
 | [[ville\|une ville]] [🔊](Media/une-ville-5b2815.m4a) | 도시 |

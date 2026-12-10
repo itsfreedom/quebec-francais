@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "Levez votre verre : santé !"
     meaning: "잔을 드세요: 건배!"
+  - text: "On ne peut pas apporter de verre dans la salle."
+    meaning: "홀에 유리잔을 가져오면 안 돼요."
 theme: "Salutations"
 origin: "class"
 tags: [francisation, word]
@@ -39,6 +41,7 @@ un verre [🔊](Media/un-verre-65298f.m4a) · les verres [🔊](Media/les-verres
 
 ## 예문
 - **Levez votre verre : santé !** — 잔을 드세요: 건배!
+- **On ne peut pas apporter de verre dans la salle.** — 홀에 유리잔을 가져오면 안 돼요.
 
 ---
 📂 주제: [[01 Salutations|Salutations]] · 🔤 [[3 Vocabulaire/3 Mots/index#V|사전 V]]

@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "Je bois de l'eau."
     meaning: "물을 마셔요."
+  - text: "C'est permis de boire de l'eau."
+    meaning: "물은 마셔도 돼요."
 theme: "Nourriture"
 origin: "class"
 tags: [francisation, word]
@@ -36,6 +38,7 @@ aliases: ["l'eau"]
 
 ## 예문
 - **Je bois de l'eau.** — 물을 마셔요.
+- **C'est permis de boire de l'eau.** — 물은 마셔도 돼요.
 
 ---
 📂 주제: [[16 Nourriture|Nourriture]] · 🔤 [[3 Vocabulaire/3 Mots/index#E|사전 E]]

@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "Voici le quatrième invité."
     meaning: "네 번째 손님이에요."
+  - text: "L'école de langues est au quatrième étage."
+    meaning: "어학원은 4층에 있어요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -36,6 +38,7 @@ aliases: ["quatrieme"]
 
 ## 예문
 - **Voici le quatrième invité.** — 네 번째 손님이에요.
+- **L'école de langues est au quatrième étage.** — 어학원은 4층에 있어요.
 
 ## 발음 · 쓰임
 quatre → quatrième (끝 e를 빼고 -ième)

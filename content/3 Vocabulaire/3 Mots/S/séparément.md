@@ -15,8 +15,8 @@ meaning: ["따로따로, 하나씩"]
 display: "séparément"
 display_ipa: "sepaʁemɑ̃"
 display_say: "séparément"
-meaning_en: ""
-cognate: ""
+meaning_en: "separately"
+cognate: "separately"
 faux_ami: ""
 forms: []
 examples:
@@ -31,6 +31,8 @@ aliases: ["separement"]
 
 ## 뜻
 1. 따로따로, 하나씩
+
+**English** · separately · ≈ *separately* (비슷한 영어 단어)
 
 ## 예문
 - **On prononce séparément chaque chiffre.** — 숫자를 하나씩 따로 읽어요.

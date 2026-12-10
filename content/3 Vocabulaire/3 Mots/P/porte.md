@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "Fermez la porte."
     meaning: "문을 닫으세요."
+  - text: "C'est interdit de retenir les portes."
+    meaning: "문을 잡고 있으면 안 돼요."
 theme: "Formulaires et papiers"
 origin: "class"
 tags: [francisation, word]
@@ -38,6 +40,7 @@ une porte [🔊](Media/une-porte-c9f5ae.m4a) · les portes [🔊](Media/les-port
 
 ## 예문
 - **Fermez la porte.** — 문을 닫으세요.
+- **C'est interdit de retenir les portes.** — 문을 잡고 있으면 안 돼요.
 
 ---
 📂 주제: [[11 Formulaires et papiers|Formulaires et papiers]] · 🔤 [[3 Vocabulaire/3 Mots/index#P|사전 P]]

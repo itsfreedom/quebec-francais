@@ -22,8 +22,10 @@ forms: []
 examples:
   - text: "On mange à midi."
     meaning: "정오에 밥 먹어요."
+  - text: "Il est midi."
+    meaning: "정오예요."
 theme: "Temps et jours"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: ["le midi"]
 ---
@@ -36,6 +38,7 @@ aliases: ["le midi"]
 
 ## 예문
 - **On mange à midi.** — 정오에 밥 먹어요.
+- **Il est midi.** — 정오예요.
 
 ---
 📂 주제: [[06 Temps et jours|Temps et jours]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]

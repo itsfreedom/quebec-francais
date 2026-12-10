@@ -26,6 +26,8 @@ forms:
 examples:
   - text: "Complétez la fiche."
     meaning: "카드를 채우세요."
+  - text: "Complétez les phrases."
+    meaning: "문장을 완성하세요."
 theme: "Consignes"
 origin: "class"
 tags: [francisation, word]
@@ -47,6 +49,7 @@ aliases: ["completer"]
 
 ## 예문
 - **Complétez la fiche.** — 카드를 채우세요.
+- **Complétez les phrases.** — 문장을 완성하세요.
 
 ## 발음 · 쓰임
 명령형 → [[04 Impératif|Impératif]]

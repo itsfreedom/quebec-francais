@@ -23,7 +23,7 @@ examples:
   - text: "J'ai un petit chien."
     meaning: "나는 작은 개가 있어요."
 theme: "Animaux"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: ["un chien"]
 ---
@@ -41,4 +41,3 @@ un chien [🔊](Media/un-chien-81a9d0.m4a) · les chiens [🔊](Media/les-chiens
 
 ---
 📂 주제: [[20 Animaux|Animaux]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]
-📌 기본 단어

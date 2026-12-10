@@ -23,7 +23,7 @@ examples:
   - text: "Où est-ce que j'ai mis ça ?"
     meaning: "그걸 어디에 뒀더라?"
 theme: "Verbes"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: []
 ---

@@ -24,6 +24,8 @@ examples:
     meaning: "프랑스어 수준을 표시하세요."
   - text: "J'indique que je ne comprends pas."
     meaning: "이해 못 했다고 알려요."
+  - text: "Indiquez la bonne réponse."
+    meaning: "맞는 답을 표시하세요."
 theme: "Verbes"
 origin: "class"
 tags: [francisation, word]
@@ -39,6 +41,7 @@ aliases: []
 ## 예문
 - **Indiquez votre niveau de français.** — 프랑스어 수준을 표시하세요.
 - **J'indique que je ne comprends pas.** — 이해 못 했다고 알려요.
+- **Indiquez la bonne réponse.** — 맞는 답을 표시하세요.
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#I|사전 I]]

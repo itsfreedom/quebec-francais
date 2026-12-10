@@ -12,16 +12,19 @@ aliases: [작은 단어]
 | [[à]] [🔊](Media/a-c9759c.m4a) | ~에, ~에서, ~로 |
 | [[absolument]] [🔊](Media/absolument-e1d87f.m4a) | 물론이죠, 완전히 · *absolutely* |
 | [[ailleurs]] [🔊](Media/ailleurs-4ef38f.m4a) | 다른 곳에서 |
+| [[ainsi que]] [🔊](Media/ainsi-que-4887e8.m4a) | 그리고, ~와 함께 |
 | [[alors]] [🔊](Media/alors-8af32f.m4a) | 그럼, 자 |
 | [[après]] [🔊](Media/apres-1b4815.m4a) | ~ 뒤에, ~ 후에 |
 | [[au moins]] [🔊](Media/au-moins-0e6297.m4a) | 적어도, 최소한 |
 | [[au-dessus]] [🔊](Media/au-dessus-d1f7cf.m4a) | 위쪽에 (au-dessus de: ~ 위쪽에, 닿지 않고) |
+| [[aucun\|aucun(e)]] [🔊](Media/aucun-520f22.m4a) | 어떤 ~도 (없는) |
 | [[aussi]] [🔊](Media/aussi-baadce.m4a) | ~도, 또한 |
 | [[autrement]] [🔊](Media/autrement-4541b3.m4a) | 다르게 (autrement dit 다시 말해) |
 | [[avant]] [🔊](Media/avant-a5dba9.m4a) | ~ 전에, ~ 앞에 |
 | [[avec]] [🔊](Media/avec-ba36fe.m4a) | ~와 함께 |
 | [[beaucoup]] [🔊](Media/beaucoup-e3aa4b.m4a) | 많이 |
 | [[bientôt]] [🔊](Media/bientot-65232e.m4a) | 곧 |
+| [[cas\|un cas]] [🔊](Media/un-cas-854260.m4a) | 경우 (en cas de: ~할 경우에) · *case* |
 | [[ce]] [🔊](Media/ce-9b5394.m4a) | 이것, 그것 |
 | [[certain\|certain(e)]] [🔊](Media/certain-efe6b2.m4a) | 어떤 (certains 몇몇), 확실한 · *certain* |
 | [[ces]] [🔊](Media/ces-9d89e2.m4a) | 이, 그 (복수) |
@@ -41,6 +44,7 @@ aliases: [작은 단어]
 | [[dessous]] [🔊](Media/dessous-bf79e5.m4a) | 아래에 (ci-dessous 아래의) |
 | [[devant]] [🔊](Media/devant-ff42a8.m4a) | ~ 앞에 |
 | [[donc]] [🔊](Media/donc-9ffc65.m4a) | 그러니까, 그래서 |
+| [[dorénavant]] [🔊](Media/dorenavant-536897.m4a) | 이제부터, 앞으로 |
 | [[du]] [🔊](Media/du-13a014.m4a) | ~의, ~에서 (de + le) |
 | [[en]] [🔊](Media/en-9cfefe.m4a) | ~에(서), ~로 (언어 · 달) |
 | [[en face]] [🔊](Media/en-face-0bd56a.m4a) | 맞은편에 (en face de: ~ 맞은편에) |
@@ -95,7 +99,7 @@ aliases: [작은 단어]
 | [[quoi]] [🔊](Media/quoi-6f6b9c.m4a) | 무엇 |
 | [[rien]] [🔊](Media/rien-8dda99.m4a) | 아무것도 (없다) |
 | [[sans]] [🔊](Media/sans-0ddd63.m4a) | ~없이 |
-| [[séparément]] [🔊](Media/separement-2565ec.m4a) | 따로따로, 하나씩 |
+| [[séparément]] [🔊](Media/separement-2565ec.m4a) | 따로따로, 하나씩 · *separately* |
 | [[seul\|seul(e)]] [🔊](Media/seul-f51446.m4a) | 유일한, 혼자의 (seul un divorce 이혼만이) |
 | [[seulement]] [🔊](Media/seulement-946f82.m4a) | ~만, 오직 |
 | [[si]] [🔊](Media/si-ac5585.m4a) | 만약 ~면 |

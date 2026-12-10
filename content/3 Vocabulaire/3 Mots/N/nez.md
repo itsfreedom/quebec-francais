@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "J'ai le nez rouge."
     meaning: "코가 빨개요."
+  - text: "J'ai mal au nez."
+    meaning: "코가 아파요."
 theme: "Corps"
 origin: "class"
 tags: [francisation, word]
@@ -38,6 +40,7 @@ un nez [🔊](Media/un-nez-4dd2cd.m4a) · les nez [🔊](Media/les-nez-95c56c.m4
 
 ## 예문
 - **J'ai le nez rouge.** — 코가 빨개요.
+- **J'ai mal au nez.** — 코가 아파요.
 
 ---
 📂 주제: [[15 Corps|Corps]] · 🔤 [[3 Vocabulaire/3 Mots/index#N|사전 N]]

@@ -33,6 +33,3 @@ tags: [agir]
 - [ ] 주소를 `C'est le …`로 말할 수 있다
 - [ ] 전화번호를 숫자로 끊어 말할 수 있다
 - [ ] *Je viens de …*로 나라를 말할 수 있다
-
----
-[[6 Agir pour interagir/3 Production orale/index|말하기 목록]] · [[N1 PO S-02|다음]] →

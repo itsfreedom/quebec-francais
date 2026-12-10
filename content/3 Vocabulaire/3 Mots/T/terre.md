@@ -23,7 +23,7 @@ examples:
   - text: "Le sac est par terre."
     meaning: "가방이 바닥에 있어요."
 theme: "Lieux et objets"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: ["la terre"]
 ---
@@ -41,4 +41,3 @@ une terre [🔊](Media/une-terre-d90b67.m4a) · les terres [🔊](Media/les-terr
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#T|사전 T]]
-📌 기본 단어

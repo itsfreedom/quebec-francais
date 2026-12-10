@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "C'est la dixième porte."
     meaning: "열 번째 문이에요."
+  - text: "J'habite au dixième étage."
+    meaning: "10층에 살아요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -36,6 +38,7 @@ aliases: ["dixieme"]
 
 ## 예문
 - **C'est la dixième porte.** — 열 번째 문이에요.
+- **J'habite au dixième étage.** — 10층에 살아요.
 
 ## 발음 · 쓰임
 dix → dixième

@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "C'est combien ?"
     meaning: "얼마예요?"
+  - text: "Combien de fois ?"
+    meaning: "몇 번이요?"
 theme: "Mots-outils"
 origin: "class"
 tags: [francisation, word]
@@ -37,6 +39,7 @@ aliases: []
 
 ## 예문
 - **C'est combien ?** — 얼마예요?
+- **Combien de fois ?** — 몇 번이요?
 
 ---
 📂 주제: [[04 Mots-outils|Mots-outils]] · 🔤 [[3 Vocabulaire/3 Mots/index#C|사전 C]]

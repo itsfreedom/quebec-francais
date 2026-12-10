@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "Le gymnase est au sous-sol."
     meaning: "체육관은 지하에 있어요."
+  - text: "Le stationnement est au sous-sol."
+    meaning: "주차장은 지하에 있어요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -38,6 +40,7 @@ un sous-sol [🔊](Media/un-sous-sol-57b618.m4a) · les sous-sols [🔊](Media/l
 
 ## 예문
 - **Le gymnase est au sous-sol.** — 체육관은 지하에 있어요.
+- **Le stationnement est au sous-sol.** — 주차장은 지하에 있어요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

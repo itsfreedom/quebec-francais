@@ -22,8 +22,10 @@ forms: []
 examples:
   - text: "C'est une bonne idée !"
     meaning: "좋은 생각이에요!"
+  - text: "C'est une bonne idée !"
+    meaning: "좋은 생각이에요!"
 theme: "Lieux et objets"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: ["idee", "une idée"]
 ---
@@ -38,7 +40,7 @@ une idée [🔊](Media/une-idee-930bbc.m4a) · les idées [🔊](Media/les-idees
 
 ## 예문
 - **C'est une bonne idée !** — 좋은 생각이에요!
+- **C'est une bonne idée !** — 좋은 생각이에요!
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#I|사전 I]]
-📌 기본 단어

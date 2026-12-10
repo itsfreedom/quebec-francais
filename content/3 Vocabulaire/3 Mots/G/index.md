@@ -1,6 +1,7 @@
 ---
 title: "G"
 ---
+- [[3 Vocabulaire/3 Mots/G/galère|galère]]
 - [[3 Vocabulaire/3 Mots/G/garderie|garderie]]
 - [[3 Vocabulaire/3 Mots/G/garçon|garçon]]
 - [[3 Vocabulaire/3 Mots/G/gauche|gauche]]
@@ -8,6 +9,8 @@ title: "G"
 - [[3 Vocabulaire/3 Mots/G/genre|genre]]
 - [[3 Vocabulaire/3 Mots/G/gentil|gentil]]
 - [[3 Vocabulaire/3 Mots/G/gestionnaire|gestionnaire]]
+- [[3 Vocabulaire/3 Mots/G/glacé|glacé]]
+- [[3 Vocabulaire/3 Mots/G/gomme|gomme]]
 - [[3 Vocabulaire/3 Mots/G/gorge|gorge]]
 - [[3 Vocabulaire/3 Mots/G/goût|goût]]
 - [[3 Vocabulaire/3 Mots/G/grammaire|grammaire]]

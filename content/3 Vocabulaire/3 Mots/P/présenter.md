@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "Je présente mon ami aux autres invités."
     meaning: "내 친구를 다른 손님들에게 소개해요."
+  - text: "Tu dois présenter ta carte étudiante."
+    meaning: "학생증을 보여 줘야 해."
 theme: "Salutations"
 origin: "class"
 tags: [francisation, word]
@@ -36,6 +38,7 @@ aliases: ["presenter"]
 
 ## 예문
 - **Je présente mon ami aux autres invités.** — 내 친구를 다른 손님들에게 소개해요.
+- **Tu dois présenter ta carte étudiante.** — 학생증을 보여 줘야 해.
 
 ## 발음 · 쓰임
 s 하나는 모음 사이에서

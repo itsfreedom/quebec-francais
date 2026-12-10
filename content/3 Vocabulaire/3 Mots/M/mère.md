@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "Ma mère est infirmière."
     meaning: "우리 어머니는 간호사예요."
+  - text: "Voici les projets de ma mère."
+    meaning: "이게 우리 어머니의 계획이에요."
 theme: "État civil et famille"
 origin: "class"
 tags: [francisation, word]
@@ -38,6 +40,7 @@ une mère [🔊](Media/une-mere-cb74c0.m4a) · les mères [🔊](Media/les-meres
 
 ## 예문
 - **Ma mère est infirmière.** — 우리 어머니는 간호사예요.
+- **Voici les projets de ma mère.** — 이게 우리 어머니의 계획이에요.
 
 ---
 📂 주제: [[08 État civil et famille|État civil et famille]] · 🔤 [[3 Vocabulaire/3 Mots/index#M|사전 M]]

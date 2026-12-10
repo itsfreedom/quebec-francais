@@ -15,7 +15,7 @@ meaning: ["얻다, 받다"]
 display: "obtenir"
 display_ipa: "ɔptəniʁ"
 display_say: "obtenir"
-meaning_en: ""
+meaning_en: "to obtain, to get"
 cognate: ""
 faux_ami: ""
 forms: []
@@ -31,6 +31,8 @@ aliases: []
 
 ## 뜻
 1. 얻다, 받다
+
+**English** · to obtain, to get
 
 ## 예문
 - **Je pose des questions pour obtenir des informations.** — 정보를 얻으려고 질문해요.

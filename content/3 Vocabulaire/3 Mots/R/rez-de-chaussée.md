@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "La cafétéria est au rez-de-chaussée."
     meaning: "카페테리아는 1층에 있어요."
+  - text: "Au Québec, on dit souvent « premier étage » pour le rez-de-chaussée."
+    meaning: "퀘벡에서는 땅과 같은 층을 흔히 '1층(premier étage)'이라고 해요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -38,6 +40,7 @@ un rez-de-chaussée [🔊](Media/un-rez-de-chaussee-0f9436.m4a) · les rez-de-ch
 
 ## 예문
 - **La cafétéria est au rez-de-chaussée.** — 카페테리아는 1층에 있어요.
+- **Au Québec, on dit souvent « premier étage » pour le rez-de-chaussée.** — 퀘벡에서는 땅과 같은 층을 흔히 '1층(premier étage)'이라고 해요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#R|사전 R]]

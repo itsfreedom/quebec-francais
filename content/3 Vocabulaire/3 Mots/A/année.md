@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "J'habite à Montréal depuis une année."
     meaning: "몬트리올에 산 지 1년 됐어요."
+  - text: "Ce sont les années de galère."
+    meaning: "힘들던 시절이에요."
 theme: "Temps et jours"
 origin: "class"
 tags: [francisation, word]
@@ -39,6 +41,7 @@ l'année [🔊](Media/l-annee-12e824.m4a) · une année [🔊](Media/une-annee-7
 
 ## 예문
 - **J'habite à Montréal depuis une année.** — 몬트리올에 산 지 1년 됐어요.
+- **Ce sont les années de galère.** — 힘들던 시절이에요.
 
 ## 발음 · 쓰임
 [[an]]과 같은 뜻 (기간을 강조할 때 année)

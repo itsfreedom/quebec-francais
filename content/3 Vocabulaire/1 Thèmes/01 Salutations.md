@@ -7,6 +7,7 @@ aliases: [인사]
 ---
 | 단어 | 뜻 |
 | --- | --- |
+| [[accord\|un accord]] [🔊](Media/un-accord-73d90e.m4a) | 동의 (d'accord: 알겠어요, 좋아요) |
 | [[accueillir]] [🔊](Media/accueillir-43d7a6.m4a) | 맞이하다, 맞아들이다 |
 | [[allo]] [🔊](Media/allo-ce92c2.m4a) | 여보세요, 안녕 (퀘벡 일상 인사) |
 | [[arrivée\|une arrivée]] [🔊](Media/une-arrivee-8160b1.m4a) | 도착 · *arrival* |
@@ -16,6 +17,7 @@ aliases: [인사]
 | [[bien sûr]] [🔊](Media/bien-sur-5793f5.m4a) | 물론이죠 |
 | [[bonjour]] [🔊](Media/bonjour-f02368.m4a) | 안녕하세요 (낮 인사) |
 | [[bonsoir]] [🔊](Media/bonsoir-b9a6d0.m4a) | 안녕하세요 (저녁 인사) |
+| [[bravo]] [🔊](Media/bravo-fd9ab4.m4a) | 잘했어요!, 브라보! |
 | [[comment]] [🔊](Media/comment-06d4cd.m4a) | 어떻게 |
 | [[congé\|un congé]] [🔊](Media/un-conge-aadd23.m4a) | 휴가, 작별 (prendre congé 작별 인사하다) |
 | [[conversation\|une conversation]] [🔊](Media/une-conversation-b9906f.m4a) | 대화 · *conversation* |

@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "J'ai un très bon niveau d'anglais."
     meaning: "영어 수준이 아주 좋아요."
+  - text: "Mon enfant est au niveau 1."
+    meaning: "우리 아이는 1단계예요."
 theme: "Classe"
 origin: "class"
 tags: [francisation, word]
@@ -38,6 +40,7 @@ un niveau [🔊](Media/un-niveau-b73e83.m4a) · les niveaux [🔊](Media/les-niv
 
 ## 예문
 - **J'ai un très bon niveau d'anglais.** — 영어 수준이 아주 좋아요.
+- **Mon enfant est au niveau 1.** — 우리 아이는 1단계예요.
 
 ---
 📂 주제: [[17 Classe|Classe]] · 🔤 [[3 Vocabulaire/3 Mots/index#N|사전 N]]

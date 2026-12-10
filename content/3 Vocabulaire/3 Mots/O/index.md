@@ -2,6 +2,7 @@
 title: "O"
 ---
 - [[3 Vocabulaire/3 Mots/O/objet|objet]]
+- [[3 Vocabulaire/3 Mots/O/obligation|obligation]]
 - [[3 Vocabulaire/3 Mots/O/obligatoire|obligatoire]]
 - [[3 Vocabulaire/3 Mots/O/observation|observation]]
 - [[3 Vocabulaire/3 Mots/O/observer|observer]]
@@ -11,6 +12,8 @@ title: "O"
 - [[3 Vocabulaire/3 Mots/O/on|on]]
 - [[3 Vocabulaire/3 Mots/O/Ontario|Ontario]]
 - [[3 Vocabulaire/3 Mots/O/onze|onze]]
+- [[3 Vocabulaire/3 Mots/O/onzième|onzième]]
+- [[3 Vocabulaire/3 Mots/O/opposition|opposition]]
 - [[3 Vocabulaire/3 Mots/O/opposé|opposé]]
 - [[3 Vocabulaire/3 Mots/O/oral|oral]]
 - [[3 Vocabulaire/3 Mots/O/orange|orange]]

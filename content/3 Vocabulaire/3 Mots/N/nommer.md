@@ -22,8 +22,10 @@ forms: []
 examples:
   - text: "Nommez les quatre saisons."
     meaning: "사계절 이름을 말하세요."
+  - text: "Comment nommer les étages au Québec ?"
+    meaning: "퀘벡에서는 층을 어떻게 불러요?"
 theme: "Verbes"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: []
 ---
@@ -36,7 +38,7 @@ aliases: []
 
 ## 예문
 - **Nommez les quatre saisons.** — 사계절 이름을 말하세요.
+- **Comment nommer les étages au Québec ?** — 퀘벡에서는 층을 어떻게 불러요?
 
 ---
 📂 주제: [[03 Verbes|Verbes]] · 🔤 [[3 Vocabulaire/3 Mots/index#N|사전 N]]
-📌 기본 단어

@@ -23,7 +23,7 @@ examples:
   - text: "Je suis en retard."
     meaning: "늦었어요."
 theme: "Temps et jours"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: ["le retard"]
 ---

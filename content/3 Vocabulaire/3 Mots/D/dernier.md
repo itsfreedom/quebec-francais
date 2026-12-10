@@ -26,6 +26,8 @@ forms:
 examples:
   - text: "C'est le dernier invité."
     meaning: "마지막 손님이에요."
+  - text: "La piscine est au dernier étage."
+    meaning: "수영장은 꼭대기 층에 있어요."
 theme: "Nombres"
 origin: "class"
 tags: [francisation, word]
@@ -46,6 +48,7 @@ aliases: []
 
 ## 예문
 - **C'est le dernier invité.** — 마지막 손님이에요.
+- **La piscine est au dernier étage.** — 수영장은 꼭대기 층에 있어요.
 
 ---
 📂 주제: [[05 Nombres|Nombres]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]

@@ -172,6 +172,3 @@ tags: [agir]
 
 > [!info]- 시제
 > ![[03 Temps verbaux]]
-
----
-[[6 Agir pour interagir/1 Compréhension orale/index|듣기 목록]] · [[N1 CO Int-02|다음]] →

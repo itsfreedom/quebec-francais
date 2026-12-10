@@ -22,8 +22,10 @@ forms: []
 examples:
   - text: "Les deux mots sont différents."
     meaning: "두 단어는 달라요."
+  - text: "Les façons de nommer les étages sont différentes."
+    meaning: "층을 부르는 방법이 서로 달라요."
 theme: "Adjectifs"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: ["different"]
 ---
@@ -36,7 +38,7 @@ aliases: ["different"]
 
 ## 예문
 - **Les deux mots sont différents.** — 두 단어는 달라요.
+- **Les façons de nommer les étages sont différentes.** — 층을 부르는 방법이 서로 달라요.
 
 ---
 📂 주제: [[14 Adjectifs|Adjectifs]] · 🔤 [[3 Vocabulaire/3 Mots/index#D|사전 D]]
-📌 기본 단어

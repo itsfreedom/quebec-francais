@@ -40,9 +40,10 @@ TEACHER=re.compile(r'(\d{8})_(?:Isabelle|YiLing)_')
 # 사이트 목차 Cours > Documents 순서: 쉬운 것부터 (2026-12-08 사용자). 사이트 파일 이름 앞에 01, 02 … 를 붙여요 (목차는 파일 이름 순, 보이는 건 제목). 목록에 없는 노트는 맨 뒤
 SIDE=["01 Les lettres de l'alphabet",'02 Majuscules et minuscules','20261118 Phonétique','20261208 Opposition e, é, è','20261202 Liaison - les âges',
       '20261123 Salutations en québécois','20261119 Séance 2',"07 Questions d'identité",'20261124 Nationalités','20261125 Les professions',
-      '20261207 Le matériel scolaire','20261130 Les jours, les mois et la date','20261120 Les chiffres et les nombres','20261204 Les informations personnelles',
+      '20261207 Le matériel scolaire','20261130 Les jours, les mois et la date','20261120 Les chiffres et les nombres','20261209 Les liaisons des heures','20261204 Les informations personnelles',
       '06 Être et avoir','20261203 Les questions','20261126 Pronom interrogatif',"20261208 C'est par là",
-      '03 Inscription','04 Inscription, éducation','05 Éducation, orientation']   # 마지막 셋: Inscription 묶음 (지금 순서대로)
+      '03 Inscription','04 Inscription, éducation','05 Éducation, orientation',
+      "08 Fonctionnement de l'établissement"]   # Inscription 묶음 셋 다음 맨 끝: 12/08 Fonctionnement de l'établissement
 def side_name(n):
     import unicodedata; k=unicodedata.normalize('NFC',n)   # 맥 파일 이름은 é가 나뉘어 있을 수 있어요
     return f'{SIDE.index(k)+1 if k in SIDE else 99:02d} '+re.sub(r'^\d+ ','',n)
@@ -101,7 +102,7 @@ def run():
     pdfs=sorted(glob.glob(f'{Q}/Cours/자료/*.pdf'))
     if pdfs: subprocess.run(['uv','run','-q','--no-project','--python','>=3.12','--with','pymupdf','python3',os.path.join(os.path.dirname(os.path.abspath(__file__)),'redact.py')]+pdfs,check=True)
     idx='---\ntitle: 퀘벡 불어 노트\n---\n\n몬트리올에서 정부 불어 과정(Francisation)을 들으며 매일 정리하는 노트예요. 🔊 발음기호를 누르면 캐나다 프랑스어 음성으로 들을 수 있어요.\n\n## 📅 수업 (주제별)\n'
-    open(f'{Q}/Cours/index.md','w').write('---\ntitle: "Cours"\n---\n\n- [[00 Cours|Thèmes]] — 주제별 수업 내용\n- [[Documents|Documents]] — 수업 자료 · 설명 노트\n')   # 폴더 첫 화면 (자료 폴더는 빼요)
+    open(f'{Q}/Cours/index.md','w').write('---\ntitle: "Cours"\n---\n\n- [[00 Cours|Thèmes]] — 주제별 수업 내용\n- [[Documents|Documents]] — 수업 자료 · 설명 노트\n- [[복습 듣기]] — 날마다 새 단어 복습 오디오\n')   # 폴더 첫 화면 (자료 폴더는 빼요)
     if expl and os.path.exists(f'{Q}/Cours/Documents/Documents.md'):   # 수업 자료 한눈에: 볼트 표의 설명 칸(📝) 링크 → 사이트 Cours/Documents/<설명 노트> (2026-12-04: 볼트 documents.py가 설명 칸을 만들어요)
         d=open(f'{Q}/Cours/Documents/Documents.md').read()
         for n,_,_ in expl: d=d.replace(f'[[{n}\\|📝',f'[[Cours/Documents/{side_name(n)}\\|📝')
@@ -114,11 +115,21 @@ def run():
     # audio
     os.makedirs(f'{Q}/Media',exist_ok=True)
     for a in glob.glob(f'{V}/Media/*.m4a'):
-        if os.path.basename(a) not in BADF and not a.endswith('_복습.m4a'): shutil.copy(a,f'{Q}/Media/')   # 날마다 복습 오디오는 사이트에 안 올려요 (2026-11-29)
+        if os.path.basename(a) not in BADF: shutil.copy(a,f'{Q}/Media/')   # 복습 오디오도 올려요 (2026-12-10 사용자: Cours > 복습 듣기 페이지)
     # keep audio already published in the site repo
     for a in glob.glob(f'{REPO}/content/Media/*.m4a'):
         b=os.path.basename(a)
-        if b not in BADF and not b.endswith('_복습.m4a') and not os.path.exists(f'{Q}/Media/{b}'): shutil.copy(a,f'{Q}/Media/')
+        if b not in BADF and not os.path.exists(f'{Q}/Media/{b}'): shutil.copy(a,f'{Q}/Media/')
+    # Cours > 복습 듣기: 날마다 복습 오디오를 한 페이지에, 최신 날짜가 위, 바로 재생 (2026-12-10)
+    rv=sorted((os.path.basename(a)[:8] for a in glob.glob(f'{Q}/Media/*_복습.m4a')),reverse=True)
+    if rv:
+        WD='월화수목금토일'; import datetime
+        pg='---\ntitle: "복습 듣기"\n---\n\n수업 날마다 나온 새 단어예요. 한국어 뜻을 듣고 불어를 떠올린 다음, 불어를 듣고 따라 말해요. 최신 날짜가 맨 위예요.\n\n'
+        for d in rv:
+            w=WD[datetime.date(int(d[:4]),int(d[4:6]),int(d[6:])).weekday()]
+            tv=f'{V}/_Tools/audio/review/{d}.tsv'; nw=sum(1 for l in open(tv) if l.strip()) if os.path.exists(tv) else 0
+            pg+=f'### {int(d[4:6])}월 {int(d[6:])}일 ({w})'+(f' · 단어 {nw}개' if nw else '')+f'\n\n<audio controls preload="none" src="/quebec-francais/media/{d}_복습.m4a"></audio>\n\n'
+        open(f'{Q}/Cours/복습 듣기.md','w').write(pg)
     used=set()
     for p in glob.glob(f'{Q}/**/*.md',recursive=True): used|=set(re.findall(r'Media/([^)\s]+\.m4a)',open(p).read()))
     have={os.path.basename(a) for a in glob.glob(f'{Q}/Media/*.m4a')}

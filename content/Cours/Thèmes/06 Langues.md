@@ -163,8 +163,8 @@ Pas du tout = 0 · Un peu = 1 · Bien = 2 · Très bien = 3 · Langue maternelle
 > [!example]- 형용사 (9)
 > | 단어 | 뜻 |
 > | --- | --- |
-> | [[maternel\|maternel(le)]] [🔊](Media/maternel-c4570e.m4a) | 어머니의 · *maternal* |
 > | [[petit\|petit(e)]] [🔊](Media/petit-e3ab6d.m4a) | 작은 |
+> | [[maternel\|maternel(le)]] [🔊](Media/maternel-c4570e.m4a) | 어머니의 · *maternal* |
 > | [[excellent\|excellent(e)]] [🔊](Media/excellent-7a3af6.m4a) | 아주 뛰어난 · *excellent* |
 > | [[italien\|italien(ne)]] [🔊](Media/italien-19cb29.m4a) | 이탈리아의, 이탈리아 사람 · *Italian* |
 > | [[marié\|marié(e)]] [🔊](Media/marie-e49c65.m4a) | 결혼한 (기혼) · *married* |

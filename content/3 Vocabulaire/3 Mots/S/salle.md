@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "La salle de classe est au deuxième étage."
     meaning: "교실은 2층에 있어요."
+  - text: "C'est interdit de manger dans la salle de spectacle."
+    meaning: "공연장에서 먹으면 안 돼요."
 theme: "Lieux et objets"
 origin: "class"
 tags: [francisation, word]
@@ -38,6 +40,7 @@ une salle [🔊](Media/une-salle-18a1ca.m4a) · les salles [🔊](Media/les-sall
 
 ## 예문
 - **La salle de classe est au deuxième étage.** — 교실은 2층에 있어요.
+- **C'est interdit de manger dans la salle de spectacle.** — 공연장에서 먹으면 안 돼요.
 
 ---
 📂 주제: [[13 Lieux et objets|Lieux et objets]] · 🔤 [[3 Vocabulaire/3 Mots/index#S|사전 S]]

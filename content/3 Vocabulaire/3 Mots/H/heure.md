@@ -22,6 +22,8 @@ forms: []
 examples:
   - text: "Vous avez l'heure ?"
     meaning: "지금 몇 시인지 아세요?"
+  - text: "Il est une heure."
+    meaning: "지금 1시예요."
 theme: "Expressions avec avoir"
 origin: "class"
 tags: [francisation, word]
@@ -39,6 +41,7 @@ l'heure [🔊](Media/l-heure-fb1db1.m4a) · une heure [🔊](Media/une-heure-865
 
 ## 예문
 - **Vous avez l'heure ?** — 지금 몇 시인지 아세요?
+- **Il est une heure.** — 지금 1시예요.
 
 ## 발음 · 쓰임
 h 묵음 ([[02 Lettres muettes|Lettres muettes]])

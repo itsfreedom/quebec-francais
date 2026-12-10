@@ -23,7 +23,7 @@ examples:
   - text: "J'ai mal au pied."
     meaning: "발이 아파요."
 theme: "Corps"
-origin: "base"
+origin: "class"
 tags: [francisation, word]
 aliases: ["le pied"]
 ---

@@ -9,6 +9,7 @@ title: "N"
 - [[3 Vocabulaire/3 Mots/N/ne|ne]]
 - [[3 Vocabulaire/3 Mots/N/neige|neige]]
 - [[3 Vocabulaire/3 Mots/N/neuf|neuf]]
+- [[3 Vocabulaire/3 Mots/N/neuvième|neuvième]]
 - [[3 Vocabulaire/3 Mots/N/nez|nez]]
 - [[3 Vocabulaire/3 Mots/N/niveau|niveau]]
 - [[3 Vocabulaire/3 Mots/N/nom|nom]]
@@ -26,3 +27,5 @@ title: "N"
 - [[3 Vocabulaire/3 Mots/N/Noël|Noël]]
 - [[3 Vocabulaire/3 Mots/N/numéro|numéro]]
 - [[3 Vocabulaire/3 Mots/N/néerlandais|néerlandais]]
+- [[3 Vocabulaire/3 Mots/N/négatif|négatif]]
+- [[3 Vocabulaire/3 Mots/N/négation|négation]]
