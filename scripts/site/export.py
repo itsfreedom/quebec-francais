@@ -128,7 +128,7 @@ def run():
         for d in rv:
             w=WD[datetime.date(int(d[:4]),int(d[4:6]),int(d[6:])).weekday()]
             tv=f'{V}/_Tools/audio/review/{d}.tsv'; nw=sum(1 for l in open(tv) if l.strip()) if os.path.exists(tv) else 0
-            pg+=f'### {int(d[4:6])}월 {int(d[6:])}일 ({w})'+(f' · 단어 {nw}개' if nw else '')+f'\n\n<audio controls preload="none" src="/quebec-francais/media/{d}_복습.m4a"></audio>\n\n'
+            pg+=f'### {int(d[4:6])}월 {int(d[6:])}일 ({w})'+(f' · 단어 {nw}개' if nw else '')+f'\n\n<audio controls preload="none" src="/media/{d}_복습.m4a"></audio>\n\n'
         open(f'{Q}/Cours/복습 듣기.md','w').write(pg)
     used=set()
     for p in glob.glob(f'{Q}/**/*.md',recursive=True): used|=set(re.findall(r'Media/([^)\s]+\.m4a)',open(p).read()))
