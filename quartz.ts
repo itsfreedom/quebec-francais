@@ -3,6 +3,18 @@ import { loadQuartzConfig, loadQuartzLayout } from "./quartz/plugins/loader/conf
 
 // 볼트 파일 이름의 번호(01, 02 …) 순서대로 정렬하기 — 화면에는 번호 없는 제목만 보여요
 componentRegistry.setOptionOverrides("@quartz-community/explorer", {
+  // 목차는 2단만: 큰 칸 + 바로 아래 칸 (2026-12-18). 더 깊은 쪽은 칸 페이지 목록에서 골라요.
+  // 브라우저에서 따로 돌아가는 함수라 바깥 이름을 쓰면 안 돼요.
+  filterFn: (node: any) => node.slugSegment !== "tags" && node.slugSegments.length <= 2,
+  // 2단 칸(폴더)은 펼치지 않고 바로 그 칸 페이지로 가는 링크로
+  mapFn: (node: any) => {
+    if (node.isFolder && node.slugSegments.length === 2 && node.data) {
+      node.children = []
+      node.isFolder = false
+      const s = String(node.data.slug || "").replace(/\/index$/, "/")
+      node.data = Object.assign({}, node.data, { slug: s })
+    }
+  },
   sortFn: (a: any, b: any) => {
     if (a.isFolder !== b.isFolder) return a.isFolder ? -1 : 1
     // 맨 위 책 순서: 발음 → 대화 → 단어 → 문법 → 수업
