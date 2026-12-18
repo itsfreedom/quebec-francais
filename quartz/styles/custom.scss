@@ -438,3 +438,22 @@ article a.internal[href$=".m4a"] .snd {
   font-size: 0.95em;
   line-height: 1.9;
 }
+
+// 폰 목차: 2단이 다 펼쳐진 채로, 화살표 없이. 누르면 바로 그 페이지로 (2026-12-18)
+@media all and (max-width: 800px) {
+  .explorer .folder-outer {
+    visibility: visible;
+    grid-template-rows: 1fr;
+  }
+  .explorer .folder-icon {
+    display: none;
+  }
+  .explorer .folder-title {
+    color: var(--dark);
+    font-weight: 600;
+  }
+  .explorer .nav-file-title,
+  .explorer .folder-title {
+    padding: 0.2rem 0;
+  }
+}
